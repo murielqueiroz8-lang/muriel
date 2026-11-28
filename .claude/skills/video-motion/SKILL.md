@@ -138,6 +138,14 @@ Modelo: `exemplos/story-plantao.json` (uma única cena `manchete`, 6,5 s, sem ba
 - Os vídeos agora são codificados com `-crf 24 -maxrate 5M` (Reels de 51 s ≈ 13 MB; Story ≈ 1,4 MB).
 - `user_tags` falha se o perfil marcado for privado ou o nome estiver errado; nesse caso publique sem a marcação.
 
+### Pesquisa de notícias (use SEMPRE estas ferramentas primeiro)
+
+A busca da web costuma trazer pouco conteúdo do dia, e `WebFetch` falha em vários sites. Os feeds de notícia, porém, abrem normalmente:
+- `python3 .claude/skills/video-motion/scripts/noticias.py --horas 12 --min-veiculos 2` lista as notícias das últimas horas **agrupadas por assunto, com os veículos que deram cada uma** (g1, Folha, Estadão, CNN Brasil, Agência Brasil, Metrópoles, InfoMoney, Poder360, BBC Brasil). Opções: `--escopo brasil|mundo`, `--busca "dólar,chuva"`, `--top 30`, `--json`. Horários em UTC (Brasília = UTC-3).
+- `python3 .claude/skills/video-motion/scripts/ler.py URL` lê o texto da matéria para conferir números, nomes e datas antes de escrever o roteiro.
+- Uma notícia está **confirmada em 2 fontes** quando aparece com 2 ou mais veículos diferentes no grupo. Cite na tela **só veículos que estão no grupo** (ou que você leu com `ler.py`). Use `WebSearch` só para complementar (contexto, curiosidade, notícias do mundo que os feeds não cobrem).
+- **Nunca desista de entregar.** Se só 2 notícias ficarem confirmadas, faça o Reels com 2 (`"3 notícias"` vira `"2 notícias"` no texto) e avise; só não entregue se não houver nem 2.
+
 ### Foco editorial: Brasil
 
 Pelo menos **2 das 3 notícias de cada Reels** são do Brasil ou têm impacto direto nele (política, economia, cidades, segurança pública, saúde, educação, cultura, esportes, famosos brasileiros); a terceira pode ser mundo, games, filmes, música ou curiosidade. Nos Stories, a maioria das horas também é de Brasil. Priorize g1, Agência Brasil, CNN Brasil, Folha, Estadão, UOL, Poder360 e Metrópoles; na cena `local` use `"bandeira": "🇧🇷"` e a cidade/estado. O estilo e o tom não mudam.
