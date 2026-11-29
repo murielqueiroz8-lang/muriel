@@ -193,3 +193,30 @@ Pelo menos **2 das 3 notícias de cada Reels** são do Brasil ou têm impacto di
 Para notícias diárias: a cada execução, busque as notícias do dia nas editorias pedidas, escolha 1 principal (ou monte um resumo "3 notícias de hoje" com uma `manchete` por notícia e categorias diferentes) e use as demais no `ticker`.
 
 Para conteúdo educativo, mantenha um arquivo `pautas.md` com a lista de temas e marque os já usados. A cada execução: pegue o próximo tema, escreva o roteiro, renderize, salve em `videos/AAAA-MM-DD/` (mp4, capa, legenda.txt) e marque a pauta. Postar automaticamente exige uma conta Instagram Profissional conectada à API do Meta (Graph API, com token); sem isso, entregue os arquivos prontos para upload manual.
+
+## Domingo da Política (todo domingo, o dia inteiro)
+Aos DOMINGOS (confira com `TZ=America/Sao_Paulo date +%u` = 7) o perfil vira o "Domingo da Política": explica a política do Brasil de forma simples e neutra. Estas regras **substituem** as de editoria/3 notícias do prompt da rotina, nesse dia. Nos outros dias, nada muda.
+
+**Regras gerais:** tom neutro e didático; só fatos, números oficiais e posições declaradas; sem opinião, sem torcida, sem ironia com partido ou político; sem meme; sem foto de pessoas (só prédios e instituições). Confirme números e regras em 2 fontes, de preferência oficiais (Agência Senado, Agência Câmara, STF, Planalto, TSE, gov.br) mais um veículo (g1, Folha, Estadão, CNN Brasil, Agência Brasil). Se não conseguir confirmar um número, não use. Se houver mudança recente na regra, diga a data. Fotos: `imagem.py buscar "Congresso Nacional"`, "Palácio do Planalto", "Supremo Tribunal Federal", "Palácio do Itamaraty" etc. (Wikimedia/Agência Brasil), com crédito na tela.
+
+**Reels (1 por hora): UM tema por vídeo**, não 3 notícias. Estrutura: vinheta ("Domingo da Política · DD/MM · EEh") → hook em pergunta ("Você sabe como uma lei nasce?") → 3 capítulos curtos (capitulo + manchete/fatos) que explicam o tema em passos → curiosidade verificada → enquete simples (ex.: "Qual tema você quer ver na semana?") → cta. Entre 50 e 70 s com narração. No título/legenda use "Domingo da Política" e #politica #brasil #explica. Tema pela hora de entrega EE:
+- 07 Os 3 Poderes: quem faz o quê
+- 08 Como uma lei nasce (do projeto à sanção)
+- 09 O que é PEC e por que é mais difícil aprovar
+- 10 Medida provisória: o que é e quanto tempo vale
+- 11 O que faz o STF e como entram os ministros
+- 12 Para onde vai o dinheiro: o Orçamento da União
+- 13 Deputado x senador: quantos são, mandato, o que fazem
+- 14 Como funciona uma eleição (turnos, urna, proporcional x majoritário)
+- 15 Emendas parlamentares: o que são
+- 16 CPI: o que é e como se abre
+- 17 Impeachment: como funciona o processo
+- 18 O presidente e os ministérios: o que cada um decide
+- 19 Estados e municípios: governador, prefeito e câmara de vereadores
+- 20 Como acompanhar o que seu deputado faz (sites oficiais)
+- 21 Resumo da semana política (até 3 notícias confirmadas, tom neutro, com fonte e data)
+Se o tema já foi feito (leia os roteiros de hoje), siga para o próximo da lista; se acabar, escolha outro tema de civismo (ex.: Constituição, partidos, voto obrigatório, Tribunal de Contas).
+
+**Stories (de hora em hora):** só política do dia (Congresso, Planalto, STF, TSE, eleições, economia política), com 2 ou mais veículos, tom neutro. Se não houver notícia política nova, faça um Story "Você sabia?" de civismo (1 fato verificado do tema do Reels da hora).
+
+**Cards (carrossel):** "Política sem juridiquês": 4 slides que explicam um termo ou processo (ex.: o que é PEC, quórum, quem pode propor lei, foro privilegiado, voto em branco x nulo), com foto livre de instituição no slide 1, passo a passo nos slides 2-3 e cta. Não repita tema de card ou Reels do dia.
