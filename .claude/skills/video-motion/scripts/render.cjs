@@ -20,6 +20,7 @@ const bool = (n) => { const i = args.indexOf(n); if (i < 0) return false; args.s
 const musica = flag('--musica');
 const capaSeg = flag('--capa');
 const htmlOnly = bool('--html-only');
+const modoCards = bool('--cards');   // em vez de vídeo, exporta cada cena como imagem JPEG (post de feed / carrossel)
 const [entrada, saidaArg] = args;
 if (!entrada) {
   console.error('Uso: node render.cjs roteiro.json [saida.mp4] [--musica trilha.mp3] [--html-only] [--capa SEG]');
@@ -67,7 +68,7 @@ const tema = Object.assign({
 const catCor = (c) => c.cor || (seres ? tema.acento : corCategoria(c.categoria || roteiro.categoria) || tema.acento);
 const marca = roteiro.marca || {};
 // narração: voz neural pt-BR lendo o texto das cenas (padrão ligado no estilo "seres"; "voz": false desliga)
-const comVoz = (roteiro.voz ?? (roteiro.estilo === 'seres')) && roteiro.som !== false;
+const comVoz = (roteiro.voz ?? (roteiro.estilo === 'seres')) && roteiro.som !== false && !modoCards;
 
 const DUR_PADRAO = { hook: 3, texto: 3.2, step: 4.8, stat: 3.6, cta: 4.2, manchete: 4.6, citacao: 5, enquete: 4.4, vinheta: 1.8, meme: 2.8, clipe: 4, capitulo: 1.4, local: 3.4, curiosidade: 5.2 };
 const durBase = (c) => {
@@ -475,9 +476,10 @@ button{font:inherit;border:0;background:var(--botao);color:var(--botaoTexto);fon
 .content.fatos .mid,.content.citacao .mid{text-align:left}
 .foto{width:100%;aspect-ratio:16/10;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .foto img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
-.content.manchete .foto{aspect-ratio:16/9}
+.content.manchete .foto{aspect-ratio:${H < 1700 ? '3/2' : '16/9'}}
 .news-foto{font-size:68px!important;padding:26px 34px 30px!important}
 .credito-img{font-size:24px;margin-top:-18px;border-top:0;padding-top:0;opacity:.85}
+${H < 1700 ? `.scene{padding-bottom:100px!important;padding-top:150px!important}.content{gap:26px}.content.manchete{gap:20px}.content.manchete .foto{aspect-ratio:16/9}.news-foto{font-size:58px!important;padding:22px 30px 26px!important}.content.manchete .sub{font-size:34px}.credito-img{font-size:22px;margin-top:-4px;line-height:1.25}.fonte{font-size:24px}` : ''}
 .emoji{font-size:180px;line-height:1}
 .tags{display:flex;gap:16px;flex-wrap:wrap}
 .tag{display:inline-flex;align-items:center;gap:14px;font-size:34px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:12px 26px;border-radius:12px;color:#fff;background:var(--acento)}
@@ -665,6 +667,24 @@ window.__seek = (ms) => {
   await page.evaluate(() => document.fonts.ready);
   await page.evaluate(() => window.__seek(0));
   await page.evaluate(() => window.__ready());
+
+  if (modoCards) {   // cada cena vira uma imagem JPEG (o Instagram só aceita JPEG em posts de imagem)
+    const base = saida.replace(/\.mp4$/i, '');
+    const arquivos = [];
+    for (let i = 0; i < cenas.length; i++) {
+      const ms = (cenas[i].inicio + cenas[i].d - 0.5) * 1000;   // cena completa, antes da saída
+      await page.evaluate((m) => window.__seek(m), ms);
+      await page.evaluate(() => window.__ready());
+      const arq = `${base}-card${String(i + 1).padStart(2, '0')}.jpg`;
+      await page.screenshot({ path: arq, type: 'jpeg', quality: 93 });
+      arquivos.push(arq);
+    }
+    await browser.close();
+    fs.rmSync(FRAMES_DIR, { recursive: true, force: true });
+    if (!process.argv.includes('--manter-html')) fs.rmSync(htmlPath, { force: true });
+    console.log('Cards:', JSON.stringify(arquivos));
+    return;
+  }
 
   // áudio: trilha sintetizada + efeitos (desligue com "som": false; só efeitos com "trilha": false)
   const comSom = roteiro.som !== false;
