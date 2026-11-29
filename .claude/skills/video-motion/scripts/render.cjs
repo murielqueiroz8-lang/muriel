@@ -66,6 +66,11 @@ const tema = Object.assign({
 }, noticia ? TEMA_NOTICIA : {}, seres ? TEMA_SERES : {}, roteiro.tema || {});
 // no estilo seres todas as editorias usam o roxo da marca (como nos posts do perfil)
 const catCor = (c) => c.cor || (seres ? tema.acento : corCategoria(c.categoria || roteiro.categoria) || tema.acento);
+// atalhos tolerantes: {"type":"meme","formato":"pov"} vira a cena "pov"; "texto" de um meme vira o texto de cima
+(roteiro.cenas || []).forEach((c) => {
+  if (c.type === 'meme' && c.formato === 'pov') c.type = 'pov';
+  if (c.type === 'meme' && c.texto && !c.topo) c.topo = c.texto;
+});
 const marca = roteiro.marca || {};
 // narração: voz neural pt-BR lendo o texto das cenas (padrão ligado no estilo "seres"; "voz": false desliga)
 const comVoz = (roteiro.voz ?? (roteiro.estilo === 'seres')) && roteiro.som !== false && !modoCards;
