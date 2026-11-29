@@ -13,7 +13,7 @@
 ## Regras de trabalho
 - Responda em **português do Brasil**. Trate por "você", sem presumir gênero.
 - **Nunca** escreva token, senha ou chave em arquivo, commit ou chat. Credenciais só via `request_credential`.
-- **Instagram @seres.hu:** só publique depois que a Muriel responder **"posta"**. Nunca apague nem edite posts já publicados.
+- **Instagram @seres.hu:** só publique depois que a Muriel responder **"posta"**. Exceção única e temporária: em 29/11/2026 (domingo), das 14h às 22h, ela autorizou publicar sozinho o conteúdo do Domingo da Política, com as condições de segurança dos prompts das rotinas; depois disso volta a regra do "posta". Nunca apague nem edite posts já publicados.
 - **Foco editorial: Brasil.** Pelo menos 2 das 3 notícias de cada Reels e a maioria dos Stories são do Brasil (ou com impacto direto nele).
 - **Notícias:** comece por `scripts/noticias.py` e `scripts/ler.py` (feeds de g1, Folha, Estadão, CNN Brasil etc.), complemente com a web (nunca de memória), confirme em pelo menos 2 fontes, mostre fonte e data na tela, não invente citações, política com tom neutro, sem meme em assunto com vítimas (ver `SKILL.md`).
 - **Fotos:** só de licença livre, com crédito na tela, via `scripts/imagem.py` (Wikimedia Commons / Agência Brasil). Nunca foto de site de notícia.
