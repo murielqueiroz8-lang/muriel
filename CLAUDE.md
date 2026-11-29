@@ -25,6 +25,7 @@
 ## Rotinas automáticas
 - Tarefa agendada **"Reels Seres HU"**: 1 Reels por hora, das 7h às 21h (roda no minuto 41 de cada hora, das 6h41 às 20h41, Brasília; ~15 por dia), cada um com 3 notícias, enviado para aprovação. Pasta `videos/AAAA-MM-DD-EEh/` com EE = hora de entrega.
 - Tarefa agendada **"Plantão de Stories Seres HU"**: de hora em hora (7h11–21h11) gera 1 card de notícia (modelo `exemplos/story-plantao.json`) e envia para aprovação.
+- Tarefa agendada **"Cards de notícias"**: posts de imagem/carrossel 4:5 no mesmo estilo, com foto livre e crédito (modelo `exemplos/card-carrossel.json`), enviados para aprovação.
 - Publicação: API do Instagram (token no ambiente, host `graph.facebook.com`; upload por `rupload.facebook.com`).
 
 ## Pendências conhecidas

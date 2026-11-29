@@ -157,6 +157,15 @@ Foto de site de notícia **tem dono**: nunca use, mesmo citando a fonte. Use só
 - **Quando NÃO usar:** pessoas envolvidas em prisão, crime, acidente, doença ou tragédia; pessoas comuns e crianças; qualquer foto cuja licença você não conseguiu confirmar; notícia de hoje de um fato específico (quase nunca existe foto livre). Se `buscar` não achar nada, o vídeo sai **sem foto**, só com o card e o emoji. Nunca invente crédito e nunca use foto de outro assunto só para "ilustrar".
 - A foto deve combinar com a notícia (não use o Planalto para uma notícia que não é de lá).
 
+### Cards de notícia (posts de imagem e carrossel no feed)
+
+Mesmo estilo dos Reels, mas em imagens JPEG 1080x1350 (4:5). Modelo: `exemplos/card-carrossel.json` (3 slides: manchete com foto, fatos, chamada para seguir).
+- No roteiro: `"formato": "4:5"`, `"voz": false`, `"som": false`, `"barraProgresso": false`, `"transicao": "fade"`, sem `ticker`. Cada **cena vira um slide**, na ordem. Use 3 a 4 slides (`manchete` com foto → `fatos` ou `curiosidade` → `cta`).
+- Gerar: `node .claude/skills/video-motion/scripts/render.cjs videos/card-AAAA-MM-DD-HHhMM/roteiro.json videos/card-AAAA-MM-DD-HHhMM/card.mp4 --cards` → cria `card-card01.jpg`, `card-card02.jpg`… (o `.mp4` do comando não é criado). **O Instagram só aceita JPEG** em posts de imagem.
+- **Foto livre com crédito** é o ponto do card: escolha, entre as notícias confirmadas, as que têm foto livre adequada (lugar, prédio, instituição, evento) com `imagem.py`. Sem foto adequada, o card sai com o emoji e a rotina avisa.
+- Legenda: gancho, 1 linha por ponto, "Arrasta pro lado ➡️", hashtags e **os créditos das fotos** ("Foto: Autor / licença / Wikimedia Commons") no final, além do crédito na imagem.
+- **Publicar (precisa de link público das imagens, então só com o repositório público):** para cada slide `POST /17841466108447631/media` com `image_url=<URL raw da imagem>` e `is_carousel_item=true`; depois `POST /media` com `media_type=CAROUSEL`, `children=id1,id2,id3` e `caption`; aguardar `status_code=FINISHED` e `media_publish`. Post de uma imagem só: `image_url` + `caption` direto. Testado até `FINISHED` (sem publicar). Se o link responder 404 (repositório privado), não dá para publicar sozinho: entregue os JPEGs e a legenda para a Muriel postar à mão.
+
 ### Foco editorial: Brasil
 
 Pelo menos **2 das 3 notícias de cada Reels** são do Brasil ou têm impacto direto nele (política, economia, cidades, segurança pública, saúde, educação, cultura, esportes, famosos brasileiros); a terceira pode ser mundo, games, filmes, música ou curiosidade. Nos Stories, a maioria das horas também é de Brasil. Priorize g1, Agência Brasil, CNN Brasil, Folha, Estadão, UOL, Poder360 e Metrópoles; na cena `local` use `"bandeira": "🇧🇷"` e a cidade/estado. O estilo e o tom não mudam.
