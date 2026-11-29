@@ -146,6 +146,17 @@ A busca da web costuma trazer pouco conteúdo do dia, e `WebFetch` falha em vár
 - Uma notícia está **confirmada em 2 fontes** quando aparece com 2 ou mais veículos diferentes no grupo. Cite na tela **só veículos que estão no grupo** (ou que você leu com `ler.py`). Use `WebSearch` só para complementar (contexto, curiosidade, notícias do mundo que os feeds não cobrem).
 - **Nunca desista de entregar.** Se só 2 notícias ficarem confirmadas, faça o Reels com 2 (`"3 notícias"` vira `"2 notícias"` no texto) e avise; só não entregue se não houver nem 2.
 
+### Fotos com licença livre (só estas, sempre com crédito na tela)
+
+Foto de site de notícia **tem dono**: nunca use, mesmo citando a fonte. Use só imagem de licença livre com `scripts/imagem.py`:
+- `python3 .claude/skills/video-motion/scripts/imagem.py buscar "palácio do planalto"` lista fotos do Wikimedia Commons **já filtradas** (domínio público, CC0, CC BY, CC BY-SA; descarta NC, ND e "fair use"), com licença e autor.
+- `python3 .claude/skills/video-motion/scripts/imagem.py baixar "palácio do planalto" --indice 3 --saida videos/<pasta>/foto.jpg` baixa e imprime o `creditoImagem` pronto.
+- `python3 .../imagem.py agenciabrasil URL_DA_MATERIA --saida ...` pega a foto de uma matéria da Agência Brasil **só se** a página declarar Creative Commons e tiver o crédito do fotógrafo.
+- Na cena `manchete`: `"imagem": "foto.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons"`. O crédito aparece na tela com 📷. O caminho da imagem é relativo ao `roteiro.json`.
+- **Quando usar:** notícia sobre lugar, prédio, instituição ou evento conhecido (Palácio do Planalto, Congresso, STF, Esplanada, estádios, cidades). Foto de político só para anúncio ou assunto neutro.
+- **Quando NÃO usar:** pessoas envolvidas em prisão, crime, acidente, doença ou tragédia; pessoas comuns e crianças; qualquer foto cuja licença você não conseguiu confirmar; notícia de hoje de um fato específico (quase nunca existe foto livre). Se `buscar` não achar nada, o vídeo sai **sem foto**, só com o card e o emoji. Nunca invente crédito e nunca use foto de outro assunto só para "ilustrar".
+- A foto deve combinar com a notícia (não use o Planalto para uma notícia que não é de lá).
+
 ### Foco editorial: Brasil
 
 Pelo menos **2 das 3 notícias de cada Reels** são do Brasil ou têm impacto direto nele (política, economia, cidades, segurança pública, saúde, educação, cultura, esportes, famosos brasileiros); a terceira pode ser mundo, games, filmes, música ou curiosidade. Nos Stories, a maioria das horas também é de Brasil. Priorize g1, Agência Brasil, CNN Brasil, Folha, Estadão, UOL, Poder360 e Metrópoles; na cena `local` use `"bandeira": "🇧🇷"` e a cidade/estado. O estilo e o tom não mudam.

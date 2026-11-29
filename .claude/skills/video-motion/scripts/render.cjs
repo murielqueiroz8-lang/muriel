@@ -295,9 +295,10 @@ const CENAS = {
     som('pop', t + 0.25); if (c.fake) som('hit', t + 0.3);
     return `${visual}
       ${tags ? `<div class="tags" style="${anim('vm-pop', t + 0.25, 0.5)}">${tags}</div>` : ''}
-      <h1 class="news">${palavras(c.texto, t + 0.45, 0.09)}</h1>
+      <h1 class="news${img ? ' news-foto' : ''}">${palavras(c.texto, t + 0.45, 0.09)}</h1>
       ${c.sub ? `<p class="sub" style="${anim('vm-up', t + 0.7 + nPal * 0.09, 0.6)}">${rich(c.sub)}</p>` : ''}
-      ${fonteHtml(c, t + 1 + nPal * 0.09)}`;
+      ${fonteHtml(c, t + 1 + nPal * 0.09)}
+      ${c.creditoImagem ? `<div class="fonte credito-img" style="${anim('vm-up', t + 0.9, 0.5)}">📷 ${esc(c.creditoImagem)}</div>` : ''}`;
   },
   fatos(c, t) {
     const cor = catCor(c), itens = c.itens || [];
@@ -474,6 +475,9 @@ button{font:inherit;border:0;background:var(--botao);color:var(--botaoTexto);fon
 .content.fatos .mid,.content.citacao .mid{text-align:left}
 .foto{width:100%;aspect-ratio:16/10;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .foto img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
+.content.manchete .foto{aspect-ratio:16/9}
+.news-foto{font-size:68px!important;padding:26px 34px 30px!important}
+.credito-img{font-size:24px;margin-top:-18px;border-top:0;padding-top:0;opacity:.85}
 .emoji{font-size:180px;line-height:1}
 .tags{display:flex;gap:16px;flex-wrap:wrap}
 .tag{display:inline-flex;align-items:center;gap:14px;font-size:34px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:12px 26px;border-radius:12px;color:#fff;background:var(--acento)}
