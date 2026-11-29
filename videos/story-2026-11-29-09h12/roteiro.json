@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🎢",
+      "texto": "Cano estoura e *alaga* área do Universal Studios, em Los Angeles, horas depois de um terremoto",
+      "sub": "Parque seguiu aberto; bombeiros dizem que a ligação com o tremor é improvável",
+      "fonte": "Folha / Estadão", "data": "28/11/2026", "duracao": 6.5 }
+  ]
+}
