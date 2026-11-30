@@ -220,3 +220,20 @@ Se o tema já foi feito (leia os roteiros de hoje), siga para o próximo da list
 **Stories (de hora em hora):** só política do dia (Congresso, Planalto, STF, TSE, eleições, economia política), com 2 ou mais veículos, tom neutro. Se não houver notícia política nova, faça um Story "Você sabia?" de civismo (1 fato verificado do tema do Reels da hora).
 
 **Cards (carrossel):** "Política sem juridiquês": 4 slides que explicam um termo ou processo (ex.: o que é PEC, quórum, quem pode propor lei, foro privilegiado, voto em branco x nulo), com foto livre de instituição no slide 1, passo a passo nos slides 2-3 e cta. Não repita tema de card ou Reels do dia.
+
+## Publicação automática com checagem de fontes e fake news (autorizada pela Muriel em 30/11/2026, vale até ela revogar)
+A Muriel autorizou as rotinas a PUBLICAR SOZINHAS Reels, Stories e cards de notícia, sem esperar "posta", **desde que o conteúdo passe por esta checagem**. Se qualquer item falhar, NÃO publique: troque a notícia por outra que passe; se não houver, deixe o conteúdo para aprovação e avise. Dúvida = não publica.
+
+**Checklist (faça e registre em 1 linha por notícia no `legenda.txt`, bloco "Fontes (não postar)"):**
+1. **Fonte confiável:** a notícia aparece em 2 ou mais veículos profissionais diferentes (g1, Folha, Estadão, CNN Brasil, Agência Brasil, Poder360, InfoMoney, Metrópoles, BBC, Reuters, AP etc.) OU vem de fonte oficial (gov.br, Planalto, Câmara, Senado, STF, TSE, Inmet, FAB, órgão do governo, nota oficial do clube/empresa). Você LEU as matérias (`ler.py`), não só o título.
+2. **Nada de fonte fraca:** não use rede social, print, "viralizou", "segundo internautas", blog, site desconhecido, fonte anônima única ou notícia sem data. Rumor de famoso, "teria", "supostamente" sem confirmação oficial: não use.
+3. **Checagem de fake news:** busque o assunto com "é falso", "boato", "fake", "checagem" (Lupa, Aos Fatos, g1 Fato ou Fake, Estadão Verifica, Comprova). Se houver checagem apontando falsidade ou distorção, NÃO publique (ou publique só o desmentido, com "fake": true e a fonte da checagem).
+4. **Fatos batem:** números, nomes, cargos, datas e locais iguais nas fontes. Se as fontes divergem, use só o que é consenso e diga "segundo X". Citação só se estiver no texto da fonte, entre aspas e com autor.
+5. **Atualidade:** a notícia é recente e a data na tela é a real. Não republique como novo algo antigo.
+6. **Temas sensíveis** (morte, crime, prisão, acidente, saúde, eleição, acusação a pessoa): exigem 3 veículos ou fonte oficial; tom sóbrio; sem foto de pessoas; sem meme; sem afirmar culpa antes de decisão judicial ("é suspeito", "foi preso", "é investigado").
+7. **Política:** tom neutro; só fatos e posições declaradas, com o autor da declaração; sem adjetivo de opinião; ouça os dois lados quando houver.
+8. **Foto e áudio:** foto só livre com crédito; a voz foi gerada (se saiu "AVISO: não consegui gerar a voz", NÃO publique); quadros conferidos sem texto cortado.
+9. **Não repetir:** sem post com a mesma notícia ou legenda nas últimas horas.
+10. **Sem texto de opinião sua:** você não opina, não conclui, não generaliza além das fontes.
+
+Depois de publicar, envie à Muriel o permalink e as fontes de cada notícia. Se publicou por esta autorização, diga "publicado automaticamente". Nunca apague nem edite posts publicados. Limite: a API aceita 100 publicações por 24 h; se passar de 80, pare e avise.
