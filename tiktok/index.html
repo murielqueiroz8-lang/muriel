@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fila de vídeos do TikTok</title>
+<style>
+  :root {
+    --fundo: #f4f5f7; --cartao: #ffffff; --texto: #1c1f26; --suave: #5d6573; --borda: #d9dde3;
+    --destaque: #2b59ff; --destaque-texto: #ffffff;
+    --ideia: #6b7280; --editando: #b7791f; --pronto: #2b59ff; --postado: #1f8a4c; --atrasado: #c53030;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.45; }
+  header { background: var(--cartao); border-bottom: 1px solid var(--borda); padding: 14px 16px; }
+  header h1 { margin: 0; font-size: 1.25rem; }
+  header p { margin: 2px 0 0; color: var(--suave); font-size: .9rem; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  nav.abas { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  nav.abas button { border: 1px solid var(--borda); background: var(--cartao); padding: 9px 16px; border-radius: 8px; cursor: pointer; font-size: .95rem; color: var(--texto); }
+  nav.abas button[aria-selected="true"] { background: var(--destaque); color: var(--destaque-texto); border-color: var(--destaque); }
+  section.cartao, .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  h2 { margin: 0 0 12px; font-size: 1.05rem; }
+  .resumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .resumo div { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 10px 12px; }
+  .resumo strong { display: block; font-size: 1.5rem; }
+  .resumo span { color: var(--suave); font-size: .85rem; }
+  form .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 4px; }
+  input[type="text"], input[type="url"], input[type="date"], input[type="search"], select, textarea {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--borda); border-radius: 8px; font: inherit; background: #fff; color: var(--texto);
+  }
+  textarea { min-height: 70px; resize: vertical; }
+  .largo { grid-column: 1 / -1; }
+  .botoes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  button.btn { border: 1px solid var(--borda); background: var(--cartao); color: var(--texto); padding: 9px 14px; border-radius: 8px; cursor: pointer; font: inherit; font-size: .9rem; }
+  button.btn.principal { background: var(--destaque); color: var(--destaque-texto); border-color: var(--destaque); }
+  button.btn.perigo { color: var(--atrasado); border-color: var(--atrasado); }
+  button.btn.pequeno { padding: 5px 9px; font-size: .8rem; }
+  .erro { color: var(--atrasado); font-weight: 600; margin-top: 10px; min-height: 1.2em; }
+  .filtros { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .filtros > div { flex: 1 1 200px; }
+  .tabela-wrap { overflow: auto; max-height: 560px; border: 1px solid var(--borda); border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 720px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--borda); text-align: left; vertical-align: top; }
+  th { position: sticky; top: 0; background: #eef0f4; z-index: 1; }
+  tfoot td { font-weight: 600; background: #eef0f4; position: sticky; bottom: 0; }
+  td .acoes { display: flex; gap: 4px; flex-wrap: wrap; }
+  td small { color: var(--suave); display: block; overflow-wrap: anywhere; }
+  .selo { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: .75rem; font-weight: 600; color: #fff; white-space: nowrap; }
+  .st-ideia { background: var(--ideia); } .st-editando { background: var(--editando); }
+  .st-pronto { background: var(--pronto); } .st-postado { background: var(--postado); } .st-atrasado { background: var(--atrasado); }
+  .vazio { color: var(--suave); text-align: center; padding: 20px; }
+  .cal-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .cal-topo h2 { margin: 0; }
+  .cal-grade { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+  .cal-cab { text-align: center; font-weight: 700; font-size: .8rem; color: var(--suave); padding: 4px 0; }
+  .cal-dia { min-height: 92px; border: 1px solid var(--borda); border-radius: 8px; padding: 4px; background: #fff; page-break-inside: avoid; }
+  .cal-dia.vazio-dia { background: transparent; border-color: transparent; }
+  .cal-dia.hoje { border-color: var(--destaque); box-shadow: inset 0 0 0 1px var(--destaque); }
+  .cal-num { display: flex; justify-content: space-between; align-items: center; font-size: .8rem; font-weight: 700; margin-bottom: 3px; }
+  .cal-num button { border: 0; background: transparent; color: var(--destaque); cursor: pointer; font-size: 1rem; line-height: 1; padding: 0 4px; }
+  .chip { display: block; width: 100%; text-align: left; border: 0; border-radius: 5px; color: #fff; font-size: .72rem; padding: 3px 5px; margin-bottom: 3px; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: inherit; }
+  .semdata li { margin-bottom: 6px; }
+  .dias-semana { display: flex; gap: 10px; flex-wrap: wrap; }
+  .dias-semana label { font-weight: 400; display: flex; align-items: center; gap: 4px; margin: 0; }
+  #toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #1c1f26; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: .9rem; max-width: 90vw; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 10; }
+  #toast.visivel { opacity: 1; }
+  .nota { color: var(--suave); font-size: .85rem; }
+  @media (max-width: 640px) {
+    main { padding: 10px; }
+    .cal-dia { min-height: 64px; padding: 2px; }
+    .chip { font-size: .62rem; padding: 2px 3px; }
+    .cal-cab { font-size: .7rem; }
+  }
+  @page { size: A4 landscape; margin: 15mm; }
+  @media print {
+    body { background: #fff; }
+    header, nav.abas, .resumo, #secFila, #secAjustes, .cal-topo button, .semdata-acoes, .cal-num button, #toast { display: none !important; }
+    #secCalendario { display: block !important; border: 0; padding: 0; }
+    .cal-topo { display: block; }
+    .chip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fila de vídeos do TikTok</h1>
+  <p>Organize as músicas, as legendas e as datas de postagem. Os dados ficam salvos neste navegador.</p>
+</header>
+
+<main>
+  <div class="resumo" id="resumo" aria-live="polite"></div>
+
+  <nav class="abas" role="tablist">
+    <button type="button" role="tab" id="abaFila" aria-selected="true">Fila de vídeos</button>
+    <button type="button" role="tab" id="abaCalendario" aria-selected="false">Calendário</button>
+    <button type="button" role="tab" id="abaAjustes" aria-selected="false">Ajustes e backup</button>
+  </nav>
+
+  <!-- FILA -->
+  <div id="secFila">
+    <section class="cartao">
+      <h2 id="tituloForm">Novo vídeo</h2>
+      <form id="form" novalidate>
+        <div class="grade">
+          <div><label for="fMusica">Música *</label><input type="text" id="fMusica" maxlength="120" autocomplete="off"></div>
+          <div><label for="fArtista">Artista</label><input type="text" id="fArtista" maxlength="120" autocomplete="off"></div>
+          <div><label for="fData">Data de postagem</label><input type="date" id="fData"></div>
+          <div>
+            <label for="fStatus">Situação</label>
+            <select id="fStatus">
+              <option value="ideia">Ideia</option>
+              <option value="editando">Editando</option>
+              <option value="pronto">Pronto para postar</option>
+              <option value="postado">Postado</option>
+            </select>
+          </div>
+          <div class="largo"><label for="fLegenda">Legenda</label><textarea id="fLegenda" maxlength="2000"></textarea></div>
+          <div class="largo"><label for="fHashtags">Hashtags (separe por espaço)</label><input type="text" id="fHashtags" maxlength="500" autocomplete="off"></div>
+          <div class="largo"><label for="fLink">Link do vídeo no TikTok (depois de postar)</label><input type="url" id="fLink" placeholder="https://www.tiktok.com/..."></div>
+          <div class="largo"><label for="fNotas">Anotações (trecho da música, ideia de cena, efeitos)</label><textarea id="fNotas" maxlength="2000"></textarea></div>
+        </div>
+        <div class="erro" id="erroForm" role="alert"></div>
+        <div class="botoes">
+          <button type="submit" class="btn principal" id="btnSalvar">Salvar vídeo</button>
+          <button type="button" class="btn" id="btnCancelar">Limpar formulário</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="cartao">
+      <h2>Fila</h2>
+      <div class="filtros">
+        <div><label for="busca">Buscar</label><input type="search" id="busca" placeholder="Música, artista ou legenda"></div>
+        <div>
+          <label for="filtroStatus">Situação</label>
+          <select id="filtroStatus">
+            <option value="">Todas</option>
+            <option value="ideia">Ideia</option>
+            <option value="editando">Editando</option>
+            <option value="pronto">Pronto para postar</option>
+            <option value="postado">Postado</option>
+            <option value="atrasado">Atrasados</option>
+          </select>
+        </div>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Data</th><th>Música</th><th>Legenda</th><th>Situação</th><th>Ações</th></tr></thead>
+          <tbody id="corpoTabela"></tbody>
+          <tfoot><tr><td colspan="5" id="rodape"></td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- CALENDÁRIO -->
+  <section class="cartao" id="secCalendario" hidden>
+    <div class="cal-topo">
+      <div class="botoes" style="margin:0">
+        <button type="button" class="btn" id="mesAnterior" aria-label="Mês anterior">&larr;</button>
+        <button type="button" class="btn" id="mesHoje">Hoje</button>
+        <button type="button" class="btn" id="mesSeguinte" aria-label="Próximo mês">&rarr;</button>
+      </div>
+      <h2 id="tituloMes"></h2>
+      <div class="botoes semdata-acoes" style="margin:0">
+        <button type="button" class="btn principal" id="btnPlanejar">Distribuir datas automaticamente</button>
+        <button type="button" class="btn" id="btnImprimir">Imprimir</button>
+      </div>
+    </div>
+    <div class="cal-grade" id="calGrade"></div>
+    <div class="semdata-acoes" style="margin-top:16px">
+      <h2>Vídeos sem data</h2>
+      <ul class="semdata" id="listaSemData"></ul>
+      <p class="nota">Clique no "+" de um dia para criar um vídeo nele, ou em um vídeo do calendário para editá-lo.</p>
+    </div>
+  </section>
+
+  <!-- AJUSTES -->
+  <div id="secAjustes" hidden>
+    <section class="cartao">
+      <h2>Frequência de postagem</h2>
+      <p class="nota">Dias da semana usados em "Distribuir datas automaticamente" (um vídeo por dia).</p>
+      <div class="dias-semana" id="diasSemana"></div>
+      <div style="margin-top:12px">
+        <label for="hashPadrao">Hashtags padrão (preenchem os vídeos novos)</label>
+        <input type="text" id="hashPadrao" maxlength="500">
+      </div>
+      <div class="botoes"><button type="button" class="btn principal" id="btnSalvarAjustes">Salvar ajustes</button></div>
+    </section>
+
+    <section class="cartao">
+      <h2>Backup dos dados</h2>
+      <p class="nota">Os dados ficam só neste navegador. Para levar para outro navegador ou aparelho, exporte e depois importe o arquivo.</p>
+      <div class="botoes">
+        <button type="button" class="btn principal" id="btnExportar">Exportar JSON</button>
+        <button type="button" class="btn" id="btnImportar">Importar JSON</button>
+        <input type="file" id="arquivoImportar" accept="application/json,.json" hidden>
+        <button type="button" class="btn perigo" id="btnZerar">Apagar todos os dados</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var CHAVE = 'tiktokFila_v1';
+  var VERSAO = 1;
+  var STATUS = { ideia: 'Ideia', editando: 'Editando', pronto: 'Pronto para postar', postado: 'Postado' };
+  var DIAS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  var MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+
+  var estado = null;
+  var editandoId = null;
+  var hoje = new Date();
+  var calAno = hoje.getFullYear();
+  var calMes = hoje.getMonth();
+
+  /* ---------- utilitários ---------- */
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function texto(v) { return typeof v === 'string' ? v.trim() : ''; }
+  function novoId() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+
+  function isoDe(data) { return data.getFullYear() + '-' + pad(data.getMonth() + 1) + '-' + pad(data.getDate()); }
+  function hojeISO() { return isoDe(new Date()); }
+  function dataValida(s) {
+    if (typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+    var p = s.split('-').map(Number);
+    var d = new Date(p[0], p[1] - 1, p[2]);
+    return d.getFullYear() === p[0] && d.getMonth() === p[1] - 1 && d.getDate() === p[2];
+  }
+  function formatarData(s) {
+    if (!dataValida(s)) return '—';
+    var p = s.split('-');
+    return p[2] + '/' + p[1] + '/' + p[0];
+  }
+  function dataLocal(s) { var p = s.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]); }
+
+  function normalizarHashtags(s) {
+    return texto(s).split(/[\s,]+/).filter(Boolean).map(function (h) { return h.charAt(0) === '#' ? h : '#' + h; }).join(' ');
+  }
+  function atrasado(v) { return v.status !== 'postado' && v.data && v.data < hojeISO(); }
+
+  function toast(msg) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('visivel');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { t.classList.remove('visivel'); }, 3200);
+  }
+
+  /* ---------- dados ---------- */
+  function padrao() {
+    return {
+      versao: VERSAO,
+      config: { diasSemana: [1, 3, 5], hashtagsPadrao: '#fyp #musictok #musica' },
+      videos: [
+        { id: novoId() + 'a', musica: '', artista: 'Puma PJL', legenda: '😮‍💨 praga', hashtags: '#boombap #pumapjl #cowboybebop #anime #fyp #musica #musictok #musicabrasileira🇧🇷', data: '2025-02-27', status: 'postado', link: 'https://www.tiktok.com/@murikalim/video/7476259819532373303', notas: 'Cadastrado a partir do TikTok. Preencha o nome da música.' },
+        { id: novoId() + 'b', musica: '', artista: 'Daniel Caesar', legenda: '🙂‍↕️🙂‍↔️ Tempos', hashtags: '#danielceasar #fyp #musictok #musica #foyoupage #foyou #r&b', data: '2025-03-09', status: 'postado', link: 'https://www.tiktok.com/@murikalim/video/7479836817160768823', notas: 'Cadastrado a partir do TikTok. Preencha o nome da música.' },
+        { id: novoId() + 'c', musica: '', artista: 'Daniel Caesar', legenda: '🫠 ele viajou muito', hashtags: '#foyou #foyoupage #musica #danielceasar #fyp #entergalactic #musictok #r&b', data: '2025-03-12', status: 'postado', link: 'https://www.tiktok.com/@murikalim/video/7480924734314630406', notas: 'Cadastrado a partir do TikTok. Preencha o nome da música.' }
+      ]
+    };
+  }
+
+  function normalizarVideo(v) {
+    v = v && typeof v === 'object' ? v : {};
+    return {
+      id: texto(String(v.id || '')) || novoId(),
+      musica: texto(v.musica), artista: texto(v.artista), legenda: texto(v.legenda),
+      hashtags: normalizarHashtags(v.hashtags),
+      data: dataValida(v.data) ? v.data : '',
+      status: STATUS[v.status] ? v.status : 'ideia',
+      link: texto(v.link), notas: texto(v.notas)
+    };
+  }
+
+  /* Converte dados de qualquer versão para a atual. Lança erro se o formato for inválido. */
+  function migrar(obj) {
+    if (Array.isArray(obj)) obj = { videos: obj };
+    if (!obj || typeof obj !== 'object' || !Array.isArray(obj.videos)) throw new Error('Arquivo inválido: não há lista de vídeos.');
+    var base = padrao().config;
+    var cfg = obj.config && typeof obj.config === 'object' ? obj.config : {};
+    var dias = Array.isArray(cfg.diasSemana) ? cfg.diasSemana.filter(function (d) { return d >= 0 && d <= 6 && d % 1 === 0; }) : base.diasSemana;
+    return {
+      versao: VERSAO,
+      config: { diasSemana: dias, hashtagsPadrao: typeof cfg.hashtagsPadrao === 'string' ? normalizarHashtags(cfg.hashtagsPadrao) : base.hashtagsPadrao },
+      videos: obj.videos.map(normalizarVideo)
+    };
+  }
+
+  function carregar() {
+    try {
+      var bruto = localStorage.getItem(CHAVE);
+      if (!bruto) return padrao();
+      return migrar(JSON.parse(bruto));
+    } catch (e) {
+      return padrao();
+    }
+  }
+  function salvar() {
+    try { localStorage.setItem(CHAVE, JSON.stringify(estado)); return true; }
+    catch (e) { toast('Não foi possível salvar neste navegador. Use "Exportar JSON" para guardar seus dados.'); return false; }
+  }
+
+  /* ---------- abas ---------- */
+  var ABAS = { fila: ['abaFila', 'secFila'], calendario: ['abaCalendario', 'secCalendario'], ajustes: ['abaAjustes', 'secAjustes'] };
+  function mostrarAba(nome) {
+    Object.keys(ABAS).forEach(function (k) {
+      $(ABAS[k][0]).setAttribute('aria-selected', k === nome ? 'true' : 'false');
+      $(ABAS[k][1]).hidden = k !== nome;
+    });
+    if (nome === 'calendario') renderCalendario();
+  }
+
+  /* ---------- resumo ---------- */
+  function renderResumo() {
+    var c = { ideia: 0, editando: 0, pronto: 0, postado: 0, atrasado: 0 };
+    estado.videos.forEach(function (v) { c[v.status]++; if (atrasado(v)) c.atrasado++; });
+    var box = $('resumo');
+    box.textContent = '';
+    [['ideia', 'Ideias'], ['editando', 'Editando'], ['pronto', 'Prontos para postar'], ['postado', 'Postados'], ['atrasado', 'Atrasados']].forEach(function (p) {
+      var d = document.createElement('div');
+      var s = document.createElement('strong'); s.textContent = c[p[0]];
+      var l = document.createElement('span'); l.textContent = p[1];
+      d.appendChild(s); d.appendChild(l); box.appendChild(d);
+    });
+  }
+
+  /* ---------- formulário ---------- */
+  function limparForm(dataInicial) {
+    editandoId = null;
+    $('tituloForm').textContent = 'Novo vídeo';
+    $('btnSalvar').textContent = 'Salvar vídeo';
+    $('fMusica').value = ''; $('fArtista').value = ''; $('fLegenda').value = '';
+    $('fHashtags').value = estado.config.hashtagsPadrao || '';
+    $('fData').value = dataInicial || '';
+    $('fStatus').value = 'ideia'; $('fLink').value = ''; $('fNotas').value = '';
+    $('erroForm').textContent = '';
+  }
+  function editar(id) {
+    var v = estado.videos.filter(function (x) { return x.id === id; })[0];
+    if (!v) return;
+    editandoId = id;
+    $('tituloForm').textContent = 'Editar vídeo';
+    $('btnSalvar').textContent = 'Salvar alterações';
+    $('fMusica').value = v.musica; $('fArtista').value = v.artista; $('fLegenda').value = v.legenda;
+    $('fHashtags').value = v.hashtags; $('fData').value = v.data; $('fStatus').value = v.status;
+    $('fLink').value = v.link; $('fNotas').value = v.notas;
+    $('erroForm').textContent = '';
+    mostrarAba('fila');
+    $('form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    $('fMusica').focus();
+  }
+
+  function salvarForm(ev) {
+    ev.preventDefault();
+    var v = normalizarVideo({
+      id: editandoId || novoId(),
+      musica: $('fMusica').value, artista: $('fArtista').value, legenda: $('fLegenda').value,
+      hashtags: $('fHashtags').value, data: $('fData').value, status: $('fStatus').value,
+      link: $('fLink').value, notas: $('fNotas').value
+    });
+    var erro = '';
+    if (!v.musica && !v.legenda) erro = 'Informe ao menos o nome da música ou a legenda.';
+    else if ($('fData').value && !v.data) erro = 'A data informada não é válida.';
+    else if (v.link && !/^https?:\/\//i.test(v.link)) erro = 'O link deve começar com http:// ou https://.';
+    else if (v.status === 'postado' && !v.data) erro = 'Para marcar como "Postado", informe a data da postagem.';
+    if (erro) { $('erroForm').textContent = erro; return; }
+
+    if (editandoId) {
+      estado.videos = estado.videos.map(function (x) { return x.id === editandoId ? v : x; });
+      toast('Vídeo atualizado.');
+    } else {
+      estado.videos.push(v);
+      toast('Vídeo adicionado à fila.');
+    }
+    salvar();
+    limparForm();
+    renderTudo();
+  }
+
+  /* ---------- tabela ---------- */
+  function legendaCompleta(v) { return (v.legenda + ' ' + v.hashtags).trim(); }
+
+  function copiar(s) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = s; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? 'Legenda copiada.' : 'Não foi possível copiar.');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(function () { toast('Legenda copiada.'); }, fallback);
+    } else { fallback(); }
+  }
+
+  function excluir(id) {
+    var v = estado.videos.filter(function (x) { return x.id === id; })[0];
+    if (!v) return;
+    if (!confirm('Excluir "' + (v.musica || v.legenda) + '" da fila? Esta ação não pode ser desfeita.')) return;
+    estado.videos = estado.videos.filter(function (x) { return x.id !== id; });
+    if (editandoId === id) limparForm();
+    salvar(); renderTudo(); toast('Vídeo excluído.');
+  }
+
+  function selo(v) {
+    var s = document.createElement('span');
+    var cls = atrasado(v) ? 'atrasado' : v.status;
+    s.className = 'selo st-' + cls;
+    s.textContent = atrasado(v) ? 'Atrasado' : STATUS[v.status];
+    return s;
+  }
+  function botao(rotulo, classe, fn) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'btn pequeno ' + (classe || ''); b.textContent = rotulo;
+    b.addEventListener('click', fn);
+    return b;
+  }
+
+  function listaFiltrada() {
+    var q = texto($('busca').value).toLowerCase();
+    var f = $('filtroStatus').value;
+    return estado.videos.filter(function (v) {
+      if (f === 'atrasado' && !atrasado(v)) return false;
+      if (f && f !== 'atrasado' && v.status !== f) return false;
+      if (q && (v.musica + ' ' + v.artista + ' ' + v.legenda).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    }).sort(function (a, b) {
+      if (a.data && b.data) return a.data < b.data ? -1 : a.data > b.data ? 1 : 0;
+      if (a.data) return -1;
+      if (b.data) return 1;
+      return 0;
+    });
+  }
+
+  function renderTabela() {
+    var corpo = $('corpoTabela');
+    corpo.textContent = '';
+    var lista = listaFiltrada();
+    if (!lista.length) {
+      var tr = document.createElement('tr'), td = document.createElement('td');
+      td.colSpan = 5; td.className = 'vazio';
+      td.textContent = estado.videos.length ? 'Nenhum vídeo encontrado com esse filtro.' : 'A fila está vazia. Cadastre o primeiro vídeo acima.';
+      tr.appendChild(td); corpo.appendChild(tr);
+    }
+    lista.forEach(function (v) {
+      var tr = document.createElement('tr');
+      var tdData = document.createElement('td'); tdData.textContent = v.data ? formatarData(v.data) : 'Sem data';
+      var tdMus = document.createElement('td');
+      var nome = document.createElement('strong'); nome.textContent = v.musica || '(sem nome da música)';
+      tdMus.appendChild(nome);
+      if (v.artista) { var ar = document.createElement('small'); ar.textContent = v.artista; tdMus.appendChild(ar); }
+      var tdLeg = document.createElement('td'); tdLeg.textContent = v.legenda || '—';
+      if (v.hashtags) { var h = document.createElement('small'); h.textContent = v.hashtags; tdLeg.appendChild(h); }
+      var tdSt = document.createElement('td'); tdSt.appendChild(selo(v));
+      var tdAc = document.createElement('td'); var div = document.createElement('div'); div.className = 'acoes';
+      div.appendChild(botao('Copiar legenda', '', function () { copiar(legendaCompleta(v)); }));
+      if (v.status !== 'postado') {
+        div.appendChild(botao('Marcar postado', '', function () {
+          v.status = 'postado'; if (!v.data) v.data = hojeISO();
+          salvar(); renderTudo(); toast('Marcado como postado.');
+        }));
+      }
+      if (v.link && /^https?:\/\//i.test(v.link)) {
+        var a = document.createElement('a'); a.href = v.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.className = 'btn pequeno'; a.style.textDecoration = 'none'; a.style.display = 'inline-block'; a.textContent = 'Abrir';
+        a.style.border = '1px solid var(--borda)'; a.style.borderRadius = '8px'; a.style.color = 'inherit';
+        div.appendChild(a);
+      }
+      div.appendChild(botao('Editar', '', function () { editar(v.id); }));
+      div.appendChild(botao('Excluir', 'perigo', function () { excluir(v.id); }));
+      tdAc.appendChild(div);
+      [tdData, tdMus, tdLeg, tdSt, tdAc].forEach(function (t) { tr.appendChild(t); });
+      corpo.appendChild(tr);
+    });
+    var c = { ideia: 0, editando: 0, pronto: 0, postado: 0 };
+    lista.forEach(function (v) { c[v.status]++; });
+    $('rodape').textContent = 'Mostrando ' + lista.length + ' de ' + estado.videos.length + ' vídeos — ' +
+      c.ideia + ' ideia(s), ' + c.editando + ' editando, ' + c.pronto + ' pronto(s), ' + c.postado + ' postado(s)';
+  }
+
+  /* ---------- calendário ---------- */
+  function renderCalendario() {
+    $('tituloMes').textContent = MESES[calMes] + ' de ' + calAno;
+    var grade = $('calGrade');
+    grade.textContent = '';
+    DIAS.forEach(function (d) { var c = document.createElement('div'); c.className = 'cal-cab'; c.textContent = d; grade.appendChild(c); });
+    var primeiro = new Date(calAno, calMes, 1).getDay();
+    var total = new Date(calAno, calMes + 1, 0).getDate();
+    var hj = hojeISO();
+    for (var i = 0; i < primeiro; i++) { var e = document.createElement('div'); e.className = 'cal-dia vazio-dia'; grade.appendChild(e); }
+    for (var d = 1; d <= total; d++) {
+      (function (dia) {
+        var iso = calAno + '-' + pad(calMes + 1) + '-' + pad(dia);
+        var cel = document.createElement('div');
+        cel.className = 'cal-dia' + (iso === hj ? ' hoje' : '');
+        var num = document.createElement('div'); num.className = 'cal-num';
+        var n = document.createElement('span'); n.textContent = dia;
+        var mais = document.createElement('button'); mais.type = 'button'; mais.textContent = '+';
+        mais.title = 'Novo vídeo em ' + formatarData(iso); mais.setAttribute('aria-label', 'Novo vídeo em ' + formatarData(iso));
+        mais.addEventListener('click', function () { limparForm(iso); mostrarAba('fila'); $('form').scrollIntoView({ behavior: 'smooth' }); $('fMusica').focus(); });
+        num.appendChild(n); num.appendChild(mais); cel.appendChild(num);
+        estado.videos.filter(function (v) { return v.data === iso; }).forEach(function (v) {
+          var chip = document.createElement('button'); chip.type = 'button';
+          chip.className = 'chip st-' + (atrasado(v) ? 'atrasado' : v.status);
+          chip.textContent = v.musica || v.legenda;
+          chip.title = (v.musica || v.legenda) + (v.artista ? ' — ' + v.artista : '') + ' (' + (atrasado(v) ? 'Atrasado' : STATUS[v.status]) + ')';
+          chip.addEventListener('click', function () { editar(v.id); });
+          cel.appendChild(chip);
+        });
+        grade.appendChild(cel);
+      })(d);
+    }
+    var ul = $('listaSemData'); ul.textContent = '';
+    var sem = estado.videos.filter(function (v) { return !v.data && v.status !== 'postado'; });
+    if (!sem.length) { var li0 = document.createElement('li'); li0.className = 'nota'; li0.textContent = 'Todos os vídeos pendentes têm data.'; ul.appendChild(li0); }
+    sem.forEach(function (v) {
+      var li = document.createElement('li');
+      li.appendChild(document.createTextNode((v.musica || v.legenda) + (v.artista ? ' — ' + v.artista : '') + ' '));
+      li.appendChild(botao('Editar', '', function () { editar(v.id); }));
+      ul.appendChild(li);
+    });
+  }
+
+  function distribuirDatas() {
+    var dias = estado.config.diasSemana;
+    if (!dias.length) { toast('Escolha ao menos um dia da semana em "Ajustes e backup".'); return; }
+    var pendentes = estado.videos.filter(function (v) { return v.status !== 'postado' && !v.data; });
+    if (!pendentes.length) { toast('Não há vídeos pendentes sem data.'); return; }
+    if (!confirm('Atribuir datas a ' + pendentes.length + ' vídeo(s) sem data, nos dias escolhidos, a partir de hoje?')) return;
+    var ocupadas = {};
+    estado.videos.forEach(function (v) { if (v.data) ocupadas[v.data] = true; });
+    var d = new Date(); d.setHours(12, 0, 0, 0);
+    var i = 0, limite = 0;
+    while (i < pendentes.length && limite < 800) {
+      var iso = isoDe(d);
+      if (dias.indexOf(d.getDay()) !== -1 && !ocupadas[iso]) { pendentes[i].data = iso; ocupadas[iso] = true; i++; }
+      d.setDate(d.getDate() + 1); limite++;
+    }
+    salvar(); renderTudo();
+    toast(i + ' vídeo(s) agendado(s).');
+  }
+
+  /* ---------- ajustes ---------- */
+  function renderAjustes() {
+    var box = $('diasSemana'); box.textContent = '';
+    DIAS.forEach(function (nome, idx) {
+      var l = document.createElement('label');
+      var c = document.createElement('input'); c.type = 'checkbox'; c.value = idx;
+      c.checked = estado.config.diasSemana.indexOf(idx) !== -1;
+      l.appendChild(c); l.appendChild(document.createTextNode(' ' + nome));
+      box.appendChild(l);
+    });
+    $('hashPadrao').value = estado.config.hashtagsPadrao || '';
+  }
+  function salvarAjustes() {
+    var dias = [];
+    Array.prototype.forEach.call($('diasSemana').querySelectorAll('input'), function (c) { if (c.checked) dias.push(Number(c.value)); });
+    estado.config.diasSemana = dias;
+    estado.config.hashtagsPadrao = normalizarHashtags($('hashPadrao').value);
+    salvar(); renderAjustes();
+    if (!editandoId) limparForm($('fData').value);
+    toast('Ajustes salvos.');
+  }
+
+  function exportar() {
+    var blob = new Blob([JSON.stringify(estado, null, 2)], { type: 'application/json' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = 'fila-tiktok-' + hojeISO() + '.json';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    toast('Arquivo exportado.');
+  }
+  function importar(arquivo) {
+    if (!arquivo) return;
+    var leitor = new FileReader();
+    leitor.onload = function () {
+      try {
+        var novo = migrar(JSON.parse(leitor.result));
+        if (!confirm('Importar ' + novo.videos.length + ' vídeo(s)? Isso substitui os dados atuais deste navegador.')) return;
+        estado = novo; salvar(); limparForm(); renderAjustes(); renderTudo();
+        toast('Dados importados.');
+      } catch (e) { toast('Não foi possível importar: ' + (e.message || 'arquivo inválido.')); }
+    };
+    leitor.onerror = function () { toast('Não foi possível ler o arquivo.'); };
+    leitor.readAsText(arquivo);
+  }
+  function zerar() {
+    if (!confirm('Apagar TODOS os vídeos e ajustes deste navegador? Exporte um backup antes. Esta ação não pode ser desfeita.')) return;
+    if (!confirm('Confirma de novo: apagar tudo?')) return;
+    estado = { versao: VERSAO, config: padrao().config, videos: [] };
+    salvar(); limparForm(); renderAjustes(); renderTudo();
+    toast('Todos os dados foram apagados.');
+  }
+
+  function renderTudo() { renderResumo(); renderTabela(); renderCalendario(); }
+
+  /* ---------- início ---------- */
+  function iniciar() {
+    estado = carregar();
+    salvar();
+    $('abaFila').addEventListener('click', function () { mostrarAba('fila'); });
+    $('abaCalendario').addEventListener('click', function () { mostrarAba('calendario'); });
+    $('abaAjustes').addEventListener('click', function () { mostrarAba('ajustes'); });
+    $('form').addEventListener('submit', salvarForm);
+    $('btnCancelar').addEventListener('click', function () { limparForm(); });
+    $('busca').addEventListener('input', renderTabela);
+    $('filtroStatus').addEventListener('change', renderTabela);
+    $('mesAnterior').addEventListener('click', function () { calMes--; if (calMes < 0) { calMes = 11; calAno--; } renderCalendario(); });
+    $('mesSeguinte').addEventListener('click', function () { calMes++; if (calMes > 11) { calMes = 0; calAno++; } renderCalendario(); });
+    $('mesHoje').addEventListener('click', function () { var h = new Date(); calAno = h.getFullYear(); calMes = h.getMonth(); renderCalendario(); });
+    $('btnPlanejar').addEventListener('click', distribuirDatas);
+    $('btnImprimir').addEventListener('click', function () { window.print(); });
+    $('btnSalvarAjustes').addEventListener('click', salvarAjustes);
+    $('btnExportar').addEventListener('click', exportar);
+    $('btnImportar').addEventListener('click', function () { $('arquivoImportar').click(); });
+    $('arquivoImportar').addEventListener('change', function (e) { importar(e.target.files[0]); e.target.value = ''; });
+    $('btnZerar').addEventListener('click', zerar);
+    limparForm();
+    renderAjustes();
+    renderTudo();
+  }
+  iniciar();
+})();
+</script>
+</body>
+</html>
