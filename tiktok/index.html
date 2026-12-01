@@ -196,8 +196,10 @@
       <p class="nota">Os dados ficam só neste navegador. Para levar para outro navegador ou aparelho, exporte e depois importe o arquivo.</p>
       <div class="botoes">
         <button type="button" class="btn principal" id="btnExportar">Exportar JSON</button>
-        <button type="button" class="btn" id="btnImportar">Importar JSON</button>
+        <button type="button" class="btn" id="btnImportar">Importar JSON (substitui tudo)</button>
         <input type="file" id="arquivoImportar" accept="application/json,.json" hidden>
+        <button type="button" class="btn" id="btnAdicionar">Adicionar de JSON (sem apagar)</button>
+        <input type="file" id="arquivoAdicionar" accept="application/json,.json" hidden>
         <button type="button" class="btn perigo" id="btnZerar">Apagar todos os dados</button>
       </div>
     </section>
@@ -596,6 +598,25 @@
     leitor.onerror = function () { toast('Não foi possível ler o arquivo.'); };
     leitor.readAsText(arquivo);
   }
+  function adicionar(arquivo) {
+    if (!arquivo) return;
+    var leitor = new FileReader();
+    leitor.onload = function () {
+      try {
+        var novo = migrar(JSON.parse(leitor.result));
+        var ids = {};
+        estado.videos.forEach(function (v) { ids[v.id] = true; });
+        var novos = novo.videos.filter(function (v) { return !ids[v.id]; });
+        if (!novos.length) { toast('Nada a adicionar: esses vídeos já estão na fila.'); return; }
+        if (!confirm('Adicionar ' + novos.length + ' vídeo(s) à fila? Os vídeos atuais continuam como estão.')) return;
+        estado.videos = estado.videos.concat(novos);
+        salvar(); renderTudo();
+        toast(novos.length + ' vídeo(s) adicionado(s).');
+      } catch (e) { toast('Não foi possível adicionar: ' + (e.message || 'arquivo inválido.')); }
+    };
+    leitor.onerror = function () { toast('Não foi possível ler o arquivo.'); };
+    leitor.readAsText(arquivo);
+  }
   function zerar() {
     if (!confirm('Apagar TODOS os vídeos e ajustes deste navegador? Exporte um backup antes. Esta ação não pode ser desfeita.')) return;
     if (!confirm('Confirma de novo: apagar tudo?')) return;
@@ -626,6 +647,8 @@
     $('btnExportar').addEventListener('click', exportar);
     $('btnImportar').addEventListener('click', function () { $('arquivoImportar').click(); });
     $('arquivoImportar').addEventListener('change', function (e) { importar(e.target.files[0]); e.target.value = ''; });
+    $('btnAdicionar').addEventListener('click', function () { $('arquivoAdicionar').click(); });
+    $('arquivoAdicionar').addEventListener('change', function (e) { adicionar(e.target.files[0]); e.target.value = ''; });
     $('btnZerar').addEventListener('click', zerar);
     limparForm();
     renderAjustes();
