@@ -5,9 +5,9 @@
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    { "type": "manchete", "categoria": "Mundo", "icone": "🎬",
-      "texto": "Morre aos 93 anos o ator britânico *Michael Caine*, vencedor de dois Oscars e o Alfred de Batman",
-      "sub": "Família diz que ele morreu em paz, em casa, em Londres",
-      "fonte": "g1 / Folha / Estadão", "data": "01/12/2026", "duracao": 6.5 }
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌍",
+      "texto": "Rival de Netanyahu anuncia acordo com aliados e se aproxima de formar *novo governo em Israel*",
+      "sub": "Eisenkot ainda não tem a maioria no Parlamento e tem até o dia 6 para apresentar a coalizão",
+      "fonte": "g1 / Folha / CNN Brasil", "data": "01/12/2026", "duracao": 6.5 }
   ]
 }
