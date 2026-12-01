@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Congresso promulga a *PEC da Segurança Pública* nesta quinta, às 10h, no plenário do Senado",
+      "sub": "Alcolumbre marcou a sessão solene; texto cria o Susp na Constituição",
+      "fonte": "CNN Brasil / Poder360 / g1 / Folha", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}
