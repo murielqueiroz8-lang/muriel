@@ -1,0 +1,178 @@
+{
+  "versao": 1,
+  "config": {
+    "diasSemana": [
+      1,
+      3,
+      5
+    ],
+    "hashtagsPadrao": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b"
+  },
+  "videos": [
+    {
+      "id": "sos-ant-1",
+      "musica": "",
+      "artista": "Puma PJL",
+      "legenda": "😮‍💨 praga",
+      "hashtags": "#boombap #pumapjl #cowboybebop #anime #fyp #musica #musictok #musicabrasileira🇧🇷",
+      "data": "2025-02-27",
+      "status": "postado",
+      "link": "https://www.tiktok.com/@murikalim/video/7476259819532373303",
+      "notas": "Cadastrado a partir do TikTok. Preencha o nome da música."
+    },
+    {
+      "id": "sos-ant-2",
+      "musica": "",
+      "artista": "Daniel Caesar",
+      "legenda": "🙂‍↕️🙂‍↔️ Tempos",
+      "hashtags": "#danielceasar #fyp #musictok #musica #foyoupage #foyou #r&b",
+      "data": "2025-03-09",
+      "status": "postado",
+      "link": "https://www.tiktok.com/@murikalim/video/7479836817160768823",
+      "notas": "Cadastrado a partir do TikTok. Preencha o nome da música."
+    },
+    {
+      "id": "sos-ant-3",
+      "musica": "",
+      "artista": "Daniel Caesar",
+      "legenda": "🫠 ele viajou muito",
+      "hashtags": "#foyou #foyoupage #musica #danielceasar #fyp #entergalactic #musictok #r&b",
+      "data": "2025-03-12",
+      "status": "postado",
+      "link": "https://www.tiktok.com/@murikalim/video/7480924734314630406",
+      "notas": "Cadastrado a partir do TikTok. Preencha o nome da música."
+    },
+    {
+      "id": "sos-01",
+      "musica": "Rain Down",
+      "artista": "Daniel Caesar feat. Sampha",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-02",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 1 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-02",
+      "musica": "Have a Baby (With Me)",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-04",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 2 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-03",
+      "musica": "Call on Me",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-07",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 3 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-04",
+      "musica": "Baby Blue",
+      "artista": "Daniel Caesar feat. Norwill Simmonds",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-09",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 4 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-05",
+      "musica": "Root of All Evil",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-11",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 5 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-06",
+      "musica": "Who Knows",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-14",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 6 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-07",
+      "musica": "Moon",
+      "artista": "Daniel Caesar feat. Bon Iver",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-16",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 7 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-08",
+      "musica": "Touching God",
+      "artista": "Daniel Caesar feat. Yebba e Blood Orange",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-18",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 8 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-09",
+      "musica": "Sign of the Times",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-21",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 9 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-10",
+      "musica": "Emily's Song",
+      "artista": "Daniel Caesar",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-23",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 10 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-11",
+      "musica": "No More Loving (On Women I Don't Love)",
+      "artista": "Daniel Caesar feat. 646yf4t",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-25",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 11 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    },
+    {
+      "id": "sos-12",
+      "musica": "Sins of the Father",
+      "artista": "Daniel Caesar feat. Bon Iver",
+      "legenda": "",
+      "hashtags": "#danielceasar #danielcaesar #sonofspergy #fyp #musictok #musica #foyou #foyoupage #r&b",
+      "data": "2026-12-28",
+      "status": "ideia",
+      "link": "",
+      "notas": "Son of Spergy, faixa 12 de 12. Escrever a legenda (emoji + frase curta) e escolher o trecho."
+    }
+  ]
+}
