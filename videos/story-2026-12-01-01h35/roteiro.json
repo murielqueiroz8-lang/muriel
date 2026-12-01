@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🏀",
+      "texto": "Brasil vence o México por 85 a 71 e garante vaga na *Copa do Mundo* de basquete de 2027",
+      "sub": "Lucas Dias foi o cestinha, com 20 pontos. O Mundial será no Catar",
+      "fonte": "CNN Brasil / Folha", "data": "30/11/2026", "duracao": 6.5 }
+  ]
+}
