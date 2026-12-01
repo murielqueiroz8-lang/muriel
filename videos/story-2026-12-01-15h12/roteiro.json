@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🎬",
+      "texto": "Morre aos 93 anos o ator britânico *Michael Caine*, vencedor de dois Oscars e o Alfred de Batman",
+      "sub": "Família diz que ele morreu em paz, em casa, em Londres",
+      "fonte": "g1 / Folha / Estadão", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}
