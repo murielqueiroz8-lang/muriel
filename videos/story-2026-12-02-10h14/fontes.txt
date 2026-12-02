@@ -1,0 +1,6 @@
+https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml
+https://www1.folha.uol.com.br/mercado/2026/12/pib-do-brasil-tem-queda-de-04-no-terceiro-trimestre.shtml
+https://www.estadao.com.br/economia/economia-brasileira-recua-04-no-terceiro-trimestre-primeira-queda-em-mais-de-cinco-anos/
+https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-ibge-terceiro-tirmestre-2026/
+Checagem: 5 veículos + IBGE; g1 e Folha lidas; WebSearch de boato/falso sem desmentido.
+Obs: nenhuma curiosidade com 2 veículos na janela; fallback para a notícia mais relevante do Brasil.
