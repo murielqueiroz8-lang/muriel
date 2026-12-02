@@ -118,7 +118,7 @@ function imagemDataURI(p) {
 
 // ---------- efeitos sonoros (marcados no tempo; o áudio é sintetizado no final) ----------
 const SFX = [];
-const som = (tipo, tt) => { SFX.push([tipo, tt]); return ''; };
+const som = (tipo, tt) => { if (tt >= 0) SFX.push([tipo, tt]); return ''; };
 
 // ---------- globo (identidade "mundo/notícias") ----------
 const AZUL = tema.azul || tema.destaque;
@@ -295,7 +295,7 @@ const CENAS = {
     const visual = img
       ? `<div class="foto" style="${anim('vm-up', t + 0.05, 0.6)}"><img src="${img}" style="animation:vm-zoom ${d.toFixed(2)}s linear ${t.toFixed(3)}s both"></div>`
       : c.icone ? `<div class="emoji-wrap" style="${anim('vm-pop', t + 0.05, 0.6)}"><span class="ring" style="animation:vm-ring .9s ease-out ${(t + 0.2).toFixed(3)}s both"></span><span class="emoji" style="animation:vm-bob 2.6s ease-in-out ${t.toFixed(3)}s infinite">${esc(c.icone)}</span></div>` : '';
-    const tags = (c.fake ? `<span class="tag fake">✕</span>` : '') + (c.urgente ? `<span class="tag urg"><i style="animation:vm-blink .9s steps(2,jump-none) ${t.toFixed(3)}s infinite"></i>${esc(c.urgente === true ? 'URGENTE' : c.urgente)}</span>` : '')
+    const tags = (c.contador ? `<span class="tag cont">${esc(c.contador)}</span>` : '') + (c.fake ? `<span class="tag fake">✕</span>` : '') + (c.urgente ? `<span class="tag urg"><i style="animation:vm-blink .9s steps(2,jump-none) ${t.toFixed(3)}s infinite"></i>${esc(c.urgente === true ? 'URGENTE' : c.urgente)}</span>` : '')
       + (c.categoria || roteiro.categoria ? `<span class="tag" style="background:${cor}">${esc(c.categoria || roteiro.categoria)}</span>` : '');
     const nPal = String(c.texto || '').split(/\s+/).length;
     som('pop', t + 0.25); if (c.fake) som('hit', t + 0.3);
@@ -393,8 +393,10 @@ const cenas = (roteiro.cenas || []).map((c, i, arr) => {
   const gerar = CENAS[c.type];
   if (!gerar) throw new Error(`Tipo de cena desconhecido: "${c.type}" (use: ${Object.keys(CENAS).join(', ')})`);
   const ultima = i === arr.length - 1;
-  const html = `<section class="scene" style="animation:vm-in .45s cubic-bezier(.2,.8,.2,1) ${t.toFixed(3)}s both${ultima ? '' : `, vm-out .4s ease-in ${(t + d - 0.4).toFixed(3)}s forwards`}">
-    <div class="content ${c.type}" style="animation:vm-push ${d.toFixed(2)}s linear ${t.toFixed(3)}s both">${gerar(c, t, d)}</div>
+  const abre = i === 0 && roteiro.aberturaPronta;   // a manchete já está inteira no primeiro quadro
+  const tg = abre ? t - 3 : t;
+  const html = `<section class="scene" style="animation:${abre ? (ultima ? 'none' : `vm-out .4s ease-in ${(t + d - 0.4).toFixed(3)}s forwards`) : `vm-in .45s cubic-bezier(.2,.8,.2,1) ${t.toFixed(3)}s both${ultima ? '' : `, vm-out .4s ease-in ${(t + d - 0.4).toFixed(3)}s forwards`}`}">
+    <div class="content ${c.type}" style="animation:vm-push ${d.toFixed(2)}s linear ${t.toFixed(3)}s both">${gerar(c, tg, d)}</div>
     ${c.legenda ? `<div class="caption" style="${anim('vm-up', t + 0.3, 0.4)}">${rich(c.legenda)}</div>` : ''}
   </section>`;
   const inicio = t; t += d;
@@ -415,7 +417,7 @@ const estrelasHtml = enfeites ? Array.from({ length: 9 }, (_, i) => {
 }).join('') + globoSVG('globo-bg', AZUL, 14) : '';
 const quadros = Math.round(TOTAL * FPS);
 const seguro = H >= 1900 ? [220, 380] : H >= 1300 ? [120, 160] : [80, 100];
-const tickerTxt = roteiro.ticker ? (Array.isArray(roteiro.ticker) ? roteiro.ticker : [roteiro.ticker]) : null;
+const tickerTxt = (roteiro.ticker && (roteiro.tickerComVoz || !(comVoz && seres))) ? (Array.isArray(roteiro.ticker) ? roteiro.ticker : [roteiro.ticker]) : null;
 const TK_H = 76, tkBottom = Math.round(seguro[1] * 0.78);
 const padBaixo = tickerTxt ? tkBottom + TK_H + 40 : seguro[1];
 const legBaixo = tickerTxt ? tkBottom + TK_H + 16 : Math.round(seguro[1] * 0.55);
@@ -545,6 +547,11 @@ ${H < 1700 ? `.scene{padding-bottom:100px!important;padding-top:150px!important}
 .estilo-seres .news .hl{color:#fff}
 .estilo-seres .news{--marcador:${AZUL}}
 .emoji-wrap{position:relative;display:grid;place-items:center;width:210px;height:210px}
+.tag.cont{background:transparent;color:var(--suave);border:3px solid currentColor;padding:7px 18px;font-size:28px}
+.estilo-seres .scene:has(.content.manchete){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : 380}px!important}
+.estilo-seres .content.manchete .foto,.estilo-seres .content.manchete .emoji-wrap{width:100%;height:${H < 1700 ? 390 : 520}px;aspect-ratio:auto}
+.estilo-seres .content.manchete .emoji-wrap{border-radius:28px;background:linear-gradient(135deg,rgba(108,43,255,.10),rgba(79,110,247,.16))}
+.estilo-seres .content.manchete .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : 280}px}
 .emoji-wrap .emoji{font-size:170px;line-height:1;display:block}
 .ring{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;border:10px solid var(--acento);pointer-events:none}
 .ring.grande{width:560px;height:560px;margin:-280px 0 0 -280px;border-color:${AZUL}}
@@ -623,7 +630,7 @@ ${tickerHtml}
 ${marca.handle && roteiro.mostrarMarca !== false ? (() => {
   const logo = imagemDataURI(marca.logo);
   return logo && marca.nome
-    ? `<div class="brand com-logo"><img src="${logo}"><div><b>${esc(marca.nome)}</b><small>${esc(marca.handle)}</small></div></div>`
+    ? `<div class="brand com-logo"><img src="${logo}"><div><b>${esc(seres && /muriel queiroz/i.test(marca.nome) ? 'Seres HU' : marca.nome)}</b><small>${esc(marca.handle)}</small></div></div>`
     : `<div class="brand">${esc(marca.handle)}</div>`;
 })() : ''}
 ${cenas.map((c) => c.html).join('\n')}

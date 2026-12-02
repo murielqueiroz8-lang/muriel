@@ -1,15 +1,57 @@
 {
-  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
-  "marca": { "handle": "@seres.hu", "nome": "Seres HU", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
-  "cenas": [
-    { "type": "manchete", "categoria": "Notícia", "icone": "📉",
-      "texto": "PIB do Brasil cai *0,4%* no 3º trimestre, a primeira queda desde 2021",
-      "sub": "Resultado do IBGE na comparação com o 2º trimestre", "fonte": "g1 / Folha / Estadão", "data": "02/12/2026", "duracao": 5 },
-    { "type": "manchete", "categoria": "Explica", "icone": "🗳️",
-      "texto": "Como uma lei nasce: do projeto à *sanção*, em 4 passos",
-      "sub": "Política sem juridiquês", "fonte": "Câmara dos Deputados / Senado", "data": "Explicação", "duracao": 5 },
-    { "type": "manchete", "categoria": "Boletim · 3 notícias", "icone": "📰",
-      "texto": "Em 1 minuto: PIB cai, Fazenda muda de comando e o *Brasileirão* decide o rebaixamento",
-      "sub": "Boletim das 12h", "fonte": "g1 / Folha / Estadão / CNN Brasil", "data": "02/12/2026", "duracao": 5 }
-  ]
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Notícia",
+   "icone": "📉",
+   "texto": "PIB do Brasil cai *0,4%* no 3º trimestre, a primeira queda desde 2021",
+   "sub": "Resultado do IBGE na comparação com o 2º trimestre",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "02/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "manchete",
+   "categoria": "Explica",
+   "icone": "🗳️",
+   "texto": "Como uma lei nasce: do projeto à *sanção*, em 4 passos",
+   "sub": "Política sem juridiquês",
+   "fonte": "Câmara dos Deputados / Senado",
+   "data": "Explicação",
+   "duracao": 5
+  },
+  {
+   "type": "manchete",
+   "categoria": "Boletim · 3 notícias",
+   "icone": "📰",
+   "texto": "Em 1 minuto: PIB cai, Fazenda muda de comando e o *Brasileirão* decide o rebaixamento",
+   "sub": "Boletim das 12h",
+   "fonte": "g1 / Folha / Estadão / CNN Brasil",
+   "data": "02/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "imagem": "../card-2026-12-02-11h22/foto1.jpg",
+   "creditoImagem": "Foto: teste / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "Brasil coloca 7 restaurantes entre os 50 melhores da América Latina",
+   "sub": "Cinco deles ficam em São Paulo; Tuju é o 3º",
+   "fonte": "g1 / Estadão",
+   "data": "02/12/2026",
+   "duracao": 5
+  }
+ ]
 }
