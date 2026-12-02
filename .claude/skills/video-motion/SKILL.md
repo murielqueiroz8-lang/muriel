@@ -237,3 +237,11 @@ A Muriel autorizou as rotinas a PUBLICAR SOZINHAS Reels, Stories e cards de not�
 10. **Sem texto de opinião sua:** você não opina, não conclui, não generaliza além das fontes.
 
 Depois de publicar, envie à Muriel o permalink e as fontes de cada notícia. Se publicou por esta autorização, diga "publicado automaticamente". Nunca apague nem edite posts publicados. Limite: a API aceita 100 publicações por 24 h; se passar de 80, pare e avise.
+
+## Reels: abertura e ritmo novos (revisão de 02/12/2026)
+- **Abertura:** o Reels começa na manchete da notícia mais forte, já inteira no quadro 0 (use `"aberturaPronta": true` no roteiro). Sem vinheta, sem hook separado, sem capítulo gigante.
+- **Estrutura:** manchete 1/3 → fatos (até 2 itens curtos, ou a curiosidade) → manchete 2/3 → fatos → manchete 3/3 → fatos → cta. Use `"contador": "1/3"` na manchete (etiqueta discreta). Sem cenas `capitulo`, `local`, `enquete` e sem `ticker` (a faixa rolando compete com a voz; o render já a ignora quando há voz, a menos que `"tickerComVoz": true`).
+- **Duração-alvo: 40 a 50 s** (teste de 2 notícias deu 29 s). Manchetes de até 14 palavras.
+- **Etiqueta e bloco roxo na mesma altura em todas as peças** (feito no render para o estilo `seres`: o visual, foto ou emoji, ocupa sempre uma caixa de altura fixa; assim o conjunto do feed fica uniforme).
+- **Cabeçalho:** no estilo `seres` o render mostra **Seres HU** (e não "Muriel Queiroz") ao lado do @.
+- **Legenda:** a primeira linha é o fato mais forte (não pergunta enigmática).
