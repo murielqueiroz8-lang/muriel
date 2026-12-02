@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Educação e saúde", "icone": "🍎",
+      "texto": "Comissão do Senado aprova projeto que proíbe *ultraprocessados* nas cantinas das escolas",
+      "sub": "Ainda não é lei: falta nova votação",
+      "fonte": "g1 / Poder360 / CNN Brasil", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}
