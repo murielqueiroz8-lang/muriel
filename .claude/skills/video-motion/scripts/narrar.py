@@ -135,6 +135,26 @@ GRANDEZAS = {"milhão": "milhão", "milhões": "milhões", "bilhão": "bilhão",
 MESES_G = {m: m for m in MESES}
 
 
+# "ê" e "á" soltos o sintetizador lê como "e circunflexo"/"a agudo"; por isso o E vai como fonema do espeak ([[e]]) e as outras vogais sem acento
+LETRAS = {"A": "a", "B": "bê", "C": "cê", "D": "dê", "E": "[[e]]", "F": "éfe", "G": "gê", "H": "agá", "I": "i", "J": "jota", "K": "cá",
+          "L": "éle", "M": "ême", "N": "ene", "O": "ó", "P": "pê", "Q": "quê", "R": "érre", "S": "ésse", "T": "tê", "U": "u", "V": "vê",
+          "W": "dáblio", "X": "xis", "Y": "ípsilon", "Z": "zê", "Ç": "cê", "Á": "a", "É": "[[e]]", "Í": "i", "Ó": "ó", "Ú": "u", "Ã": "a",
+          "Õ": "ó", "Â": "a", "Ê": "[[e]]", "Ô": "ó"}
+
+
+def _carregar_pronuncias():
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "marcas", "seres-hu", "pronuncias.json")
+    try:
+        d = json.load(open(arq, encoding="utf-8"))
+    except Exception:
+        return []
+    itens = [(k, v) for k, v in d.items() if not k.startswith("_") and k.lower() != str(v).lower()]
+    return sorted(itens, key=lambda kv: -len(kv[0]))   # as chaves mais longas primeiro
+
+
+PRONUNCIAS = _carregar_pronuncias()
+
+
 def _num_br(txt):
     """'1.234,5' -> (inteiro, frac|None)."""
     txt = txt.replace(".", "")
@@ -154,9 +174,8 @@ def limpar(texto):
     t = re.sub(r"\*", "", t)
     t = re.sub(r"https?://\S+", "", t)
     t = re.sub(r"[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]", "", t)
-    letras = [c for c in t if c.isalpha()]
-    if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:
-        t = t.lower().capitalize()   # manchete toda em maiúsculas: não soletrar
+    if re.search(r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]", t) and not re.search(r"[a-záéíóúâêôãõç]", t) and len(t.split()) >= 3:
+        t = t.lower().capitalize()   # texto todo em maiúsculas (gritado): não soletrar
     # dias da semana com o dia do mês: "quarta-feira (2)" -> "quarta-feira, dia 2"
     t = re.sub(r"(segunda|terça|quarta|quinta|sexta)(-feira)?\s*\((\d{1,2})\)", r"\1\2, dia \3", t, flags=re.I)
     t = re.sub(r"(sábado|domingo)\s*\((\d{1,2})\)", r"\1, dia \2", t, flags=re.I)
@@ -210,14 +229,19 @@ def limpar(texto):
         w = m.group(0)
         if w in SIGLAS_PALAVRA:
             return SIGLAS_PALAVRA[w]
-        return " ".join(w)
+        return " ".join(LETRAS.get(c, c.lower()) for c in w)   # IBGE -> "i bê gê ê" (o "E" solto seria lido como a palavra "e")
+    for chave, fala in PRONUNCIAS:
+        t = re.sub(r"(?<![\w])" + re.escape(chave) + r"(?![\w])", fala, t, flags=re.I)
     t = re.sub(r"\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,6}\b", sigla, t)
-    t = re.sub(r"\bg1\b", "g um", t, flags=re.I)
+    t = re.sub(r"\bG(7|8|20)\b", lambda m: "gê " + extenso(m.group(1)), t)
+    t = re.sub(r"\bg1\b", "gê um", t, flags=re.I)
     t = t.replace("&", " e ").replace("·", ", ").replace("→", ", ").replace("—", ", ").replace("–", ", ")
     t = re.sub(r"\s*/\s*", " e ", t)
     t = re.sub(r"\bvs\.?\b", "contra", t, flags=re.I)
     t = re.sub(r"\bPix\b", "Pics", t)
+    t = t.replace("[[", "\x01").replace("]]", "\x02")   # preserva os fonemas [[ ]]
     t = re.sub(r"[()\[\]\"“”]", "", t)
+    t = t.replace("\x01", "[[").replace("\x02", "]]")
     t = re.sub(r"\s+([,.;:!?])", r"\1", t)
     t = re.sub(r"\s+", " ", t).strip(" ,;")
     return t
