@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🚗", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Marinelson Almeida - Traveling through Brazil / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Pedágio da *Ponte Rio-Niterói* passa a custar R$ 6,90 para carros",
+     "sub": "Reajuste foi adiado e começou nesta quarta-feira (2)",
+     "fonte": "g1 / CNN Brasil", "data": "02/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* na tarifa:",
+     "itens": [
+       {"icone": "💰", "texto": "Carros: de R$ 6,60 para *R$ 6,90* (+4,55%)"},
+       {"icone": "🏍️", "texto": "Motos pagam *R$ 3,45*"},
+       {"icone": "📋", "texto": "Reajuste *aprovado pela ANTT* e previsto em contrato"}
+     ],
+     "fonte": "g1 / CNN Brasil", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
