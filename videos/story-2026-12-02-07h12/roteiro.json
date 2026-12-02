@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "⛈️",
+      "texto": "Frente fria aumenta o risco de *temporais* no Centro-Sul do Brasil nesta quarta-feira",
+      "sub": "Inmet mantém alertas de tempestade; chuva forte pode atingir Sul, Sudeste e Centro-Oeste",
+      "fonte": "g1 / Metrópoles", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}
