@@ -13,20 +13,25 @@ O modelo é baixado sozinho na primeira vez (67 MB, GitHub k2-fsa/sherpa-onnx) p
 """
 import json, os, re, subprocess, sys, tarfile, urllib.request, wave
 
-VOZ = os.environ.get("VOZ_MODELO", "faber")   # faber (padrão), cadu ou jeff: vozes pt-BR do projeto Piper
-if VOZ not in ("faber", "cadu", "jeff"):
+VOZ = os.environ.get("VOZ_MODELO", "faber")   # faber (padrão), cadu, jeff (Piper) ou dora, alex, santa (Kokoro, mais natural)
+KOKORO = {"dora": 41, "alex": 42, "santa": 43}      # vozes pt-BR do Kokoro: dora (feminina), alex e santa (masculinas)
+if VOZ not in ("faber", "cadu", "jeff") + tuple(KOKORO):
     VOZ = "faber"
-NOME_MODELO = f"vits-piper-pt_BR-{VOZ}-medium"
+USA_KOKORO = VOZ in KOKORO
+NOME_MODELO = "kokoro-multi-lang-v1_0" if USA_KOKORO else f"vits-piper-pt_BR-{VOZ}-medium"
 URL_MODELO = f"https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{NOME_MODELO}.tar.bz2"
 CACHE = os.path.expanduser(os.environ.get("VOZ_CACHE", "~/.cache/seres-voz"))
 PASTA = os.path.join(CACHE, NOME_MODELO)
-VELOCIDADE = float(os.environ.get("VOZ_VELOCIDADE", "1.05"))
+VELOCIDADE = float(os.environ.get("VOZ_VELOCIDADE", "1.0" if USA_KOKORO else "1.05"))
+SR_SAIDA = 22050
+# acabamento da voz sintética: tira o grave que estala, comprime de leve (volume parelho) e dá um pouco de presença
+FILTRO = os.environ.get("VOZ_FILTRO", "highpass=f=80,acompressor=threshold=0.14:ratio=2.5:attack=8:release=120:makeup=1.6,equalizer=f=3200:t=q:w=1.2:g=1.5,alimiter=limit=0.95")
 
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
 
 def garantir_modelo():
-    if os.path.exists(os.path.join(PASTA, f"pt_BR-{VOZ}-medium.onnx")):
+    if os.path.exists(os.path.join(PASTA, "model.onnx" if USA_KOKORO else f"pt_BR-{VOZ}-medium.onnx")):
         return
     os.makedirs(CACHE, exist_ok=True)
     tar = os.path.join(CACHE, "modelo.tar.bz2")
@@ -250,14 +255,25 @@ def limpar(texto):
 def sintetizar(entrada, saida):
     garantir_runtime(); garantir_modelo()
     import numpy as np, sherpa_onnx
-    cfg = sherpa_onnx.OfflineTtsConfig(
-        model=sherpa_onnx.OfflineTtsModelConfig(
-            vits=sherpa_onnx.OfflineTtsVitsModelConfig(
-                model=os.path.join(PASTA, f"pt_BR-{VOZ}-medium.onnx"),
-                tokens=os.path.join(PASTA, "tokens.txt"),
-                data_dir=os.path.join(PASTA, "espeak-ng-data")),
-            num_threads=2, provider="cpu"),
-        max_num_sentences=1)
+    if USA_KOKORO:
+        cfg = sherpa_onnx.OfflineTtsConfig(
+            model=sherpa_onnx.OfflineTtsModelConfig(
+                kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
+                    model=os.path.join(PASTA, "model.onnx"), voices=os.path.join(PASTA, "voices.bin"),
+                    tokens=os.path.join(PASTA, "tokens.txt"), data_dir=os.path.join(PASTA, "espeak-ng-data"),
+                    dict_dir=os.path.join(PASTA, "dict"), lexicon=os.path.join(PASTA, "lexicon-us-en.txt"), lang="pt-br"),
+                num_threads=2, provider="cpu"),
+            max_num_sentences=1)
+    else:
+        cfg = sherpa_onnx.OfflineTtsConfig(
+            model=sherpa_onnx.OfflineTtsModelConfig(
+                vits=sherpa_onnx.OfflineTtsVitsModelConfig(
+                    model=os.path.join(PASTA, f"pt_BR-{VOZ}-medium.onnx"),
+                    tokens=os.path.join(PASTA, "tokens.txt"),
+                    data_dir=os.path.join(PASTA, "espeak-ng-data"),
+                    noise_scale=0.7, noise_scale_w=0.9),   # um pouco mais de variação na entonação do que o padrão (0,667 / 0,8)
+                num_threads=2, provider="cpu"),
+            max_num_sentences=1)
     tts = sherpa_onnx.OfflineTts(cfg)
     os.makedirs(saida, exist_ok=True)
     itens = json.load(open(entrada, encoding="utf-8"))
@@ -285,7 +301,7 @@ def sintetizar(entrada, saida):
         for k, (fr, pausa) in enumerate(pedacos):
             if not re.search(r"[A-Za-zÀ-ú0-9]", fr):
                 continue
-            a = tts.generate(fr, sid=0, speed=VELOCIDADE)
+            a = tts.generate(fr, sid=KOKORO.get(VOZ, 0), speed=VELOCIDADE)
             sr = a.sample_rate
             x = np.array(a.samples, dtype=np.float32)
             f = min(len(x) // 4, int(0.012 * sr))   # fade curto nas pontas: sem estalo entre as frases
@@ -297,11 +313,18 @@ def sintetizar(entrada, saida):
         if not partes:
             continue
         x = np.concatenate(partes + [np.zeros(int(0.12 * sr), dtype=np.float32)])   # respiro no fim
+        if sr != SR_SAIDA:   # o resto do pipeline trabalha em 22,05 kHz
+            x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR_SAIDA / sr)), np.arange(len(x)), x).astype(np.float32)
         arq = os.path.join(saida, it["id"] + ".wav")
         with wave.open(arq, "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR_SAIDA)
             w.writeframes((np.clip(x, -1, 1) * 32000).astype(np.int16).tobytes())
-        res[it["id"]] = {"arquivo": arq, "duracao": len(x) / sr, "texto": txt}
+        if FILTRO:
+            tmp = arq + ".tmp.wav"
+            r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", arq, "-af", FILTRO, "-ar", str(SR_SAIDA), "-ac", "1", tmp])
+            if r.returncode == 0 and os.path.exists(tmp):
+                os.replace(tmp, arq)
+        res[it["id"]] = {"arquivo": arq, "duracao": len(x) / SR_SAIDA, "texto": txt}
     print(json.dumps(res, ensure_ascii=False))
 
 
