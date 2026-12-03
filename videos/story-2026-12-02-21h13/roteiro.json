@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🐔",
+      "texto": "Arábia Saudita abre investigação *antidumping* sobre o frango brasileiro, mas sem restrições por enquanto",
+      "sub": "Brasil responde por 65,7% do frango importado pelos sauditas",
+      "fonte": "g1 / gov.br", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}
