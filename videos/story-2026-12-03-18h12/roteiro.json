@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "⚖️",
+      "texto": "Fachin dá *10 dias* para a PF complementar relatórios sobre ministros do STF no caso Master",
+      "sub": "Pedido veio da PGR; os ministros citados negam irregularidades",
+      "fonte": "g1 / Agência Brasil", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}
