@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "✈️",
+   "texto": "Governo assina hoje MPs com *crédito de R$ 3 bilhões* para aéreas",
+   "sub": "Assinatura prevista às 15h30; pacote mantém imposto menor no leasing",
+   "fonte": "g1 / CNN Brasil / Poder360", "data": "03/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *prevê*:",
+   "itens": [
+    {"icone": "🏦", "texto": "Crédito de *R$ 3 bi* pelo Banco do Brasil"},
+    {"icone": "📄", "texto": "IR do leasing *fica em 3%*, e não sobe a 15%"}
+   ], "fonte": "g1 / Poder360"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "📖",
+   "texto": "Senado aprova projeto que *proíbe alterar* o texto da Bíblia",
+   "sub": "Segue para sanção; traduções e obras comentadas continuam permitidas",
+   "fonte": "BBC / InfoMoney", "data": "02/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *diz* o texto:",
+   "itens": [
+    {"icone": "✍️", "texto": "Veta *retirar ou acrescentar* trechos"},
+    {"icone": "⚖️", "texto": "*Lula* decide entre sancionar ou vetar"}
+   ], "fonte": "InfoMoney / BBC"},
+  {"type": "manchete", "categoria": "Famosos", "icone": "👑",
+   "texto": "Reino Unido nega *proteção policial* a Harry e Meghan, diz porta-voz",
+   "sub": "Caso será reavaliado todo ano, segundo o casal",
+   "fonte": "CNN Brasil / g1", "data": "03/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Famosos", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🛡️", "texto": "O comitê *Ravec* decide a segurança"},
+    {"icone": "🇬🇧", "texto": "Família voltou ao país em *agosto*"}
+   ], "fonte": "CNN Brasil / g1"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
