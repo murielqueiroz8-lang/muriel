@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Pobreza no Brasil cai para *24,8%*, o menor nível desde 2012, aponta o IBGE",
+      "sub": "São 52,8 milhões de pessoas, 3,4 milhões a menos que em 2024",
+      "fonte": "IBGE / Agência Brasil / g1", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}
