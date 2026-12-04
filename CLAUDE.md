@@ -23,6 +23,7 @@
 - **Narração:** os vídeos do Seres HU saem com voz (sem música). Se o render mostrar "AVISO: não consegui gerar a voz", diga isso à Muriel ao entregar.
 
 ## Rotinas automáticas
+- **Fica ligado** (segunda a sábado; no domingo vale o Domingo da Política): série que desmente boatos e golpes **já checados por agências** e entrega a informação verdadeira. Regras na seção "Fica ligado" do `SKILL.md` (use `scripts/checagens.py`). Horários: **cards** das 10h21 e 17h21; **Reels** com entrega às 19h (execução das 18h41); **Story** das 15h11. Nesses horários, o conteúdo é "Fica ligado" em vez da editoria normal. Se não houver boato checado e relevante, siga a editoria normal.
 - **Domingo da Política:** todo DOMINGO o dia inteiro (Reels, Stories e cards) é sobre política do Brasil, de forma didática e neutra: 1 tema por Reels, lista de temas por hora e regras na seção "Domingo da Política" do `SKILL.md`. Nesse dia essa regra **substitui** a de editoria/3 notícias dos prompts das rotinas; leia a seção antes de produzir. Nos outros dias, nada muda.
 - Tarefa agendada **"Reels Seres HU"**: 1 Reels por hora, das 7h às 21h (roda no minuto 41 de cada hora, das 6h41 às 20h41, Brasília; ~15 por dia), cada um com 3 notícias, enviado para aprovação. Pasta `videos/AAAA-MM-DD-EEh/` com EE = hora de entrega.
 - Tarefa agendada **"Plantão de Stories Seres HU"**: de hora em hora (7h11–21h11) gera 1 card de notícia (modelo `exemplos/story-plantao.json`) e envia para aprovação.

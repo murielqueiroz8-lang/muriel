@@ -247,3 +247,23 @@ Depois de publicar, envie à Muriel o permalink e as fontes de cada notícia. Se
 - **Legenda:** a primeira linha é o fato mais forte (não pergunta enigmática).
 - **Telas de "fatos" (Reels/Stories 9:16, estilo `seres`):** herdam o visual (foto ou emoji) da manchete anterior e usam a mesma caixa e a mesma altura, então a tela não fica meio vazia. Para desligar numa cena: `"semVisual": true`; para trocar o emoji: `"icone": "🏭"` na própria cena `fatos`.
 - **Chamada final (`cta` do marca.json):** o subtítulo agora é "Brasil · Política · Economia · Mundo" (igual à bio).
+
+## Fica ligado (série de checagem de boatos)
+Série do @seres.hu que **desmente boatos e golpes que já foram checados por agências de checagem** e entrega a **informação verdadeira**. A etiqueta da cena é `"categoria": "Fica ligado"` e a manchete leva `"fake": true` (selo ✕).
+
+**Como achar o assunto:** `python3 .claude/skills/video-motion/scripts/checagens.py --horas 72` (g1 Fato ou Fake, Lupa, Aos Fatos, Projeto Comprova e Boatos.org). Escolha um boato que circula **agora**, com impacto no dia a dia (golpe, saúde, dinheiro, direitos, política com fatos), e leia a checagem **inteira** com `ler.py`.
+
+**Regras de segurança (valem mais que o resto):**
+1. **Só desminta o que uma agência de checagem já checou.** Nunca declare algo falso por conta própria. Cite na tela: "Checagem: <agência>" e a data.
+2. **A informação verdadeira precisa de base:** o próprio texto da checagem (com fonte oficial citada nele) ou uma fonte oficial/outro veículo. Se não conseguir, não faça.
+3. **Verdade antes do boato.** Não reproduza a imagem, o vídeo ou o print do boato (não ajude a espalhar). Descreva a alegação em uma frase curta, com o selo "falso/enganoso/golpe", e dê mais destaque à informação correta.
+4. **Use o veredito da agência** (falso, enganoso, golpe, sem contexto, verdadeiro) sem endurecer nem suavizar. Se for "verdadeiro", faça "É verdade que…".
+5. **Sem acusar pessoas.** Não cite perfis, influenciadores ou pessoas comuns como autores do boato. Sem foto de pessoas. Em golpe, dê a orientação de segurança (não clicar, não passar dados, denunciar).
+6. **Equilíbrio político:** alterne os lados; escolha pelo alcance e pelo impacto, não pelo partido. Tom neutro.
+7. **Passa no checklist de publicação automática** (2 fontes: a checagem + oficial/outro veículo; nada de rumor; sem repetir tema).
+
+**Formatos:**
+- **Card (4:5):** slide 1 manchete "É *falso* que …" + sub com o veredito curto; slide 2 `fatos` "O que é *verdade*:" (2 a 3 itens); slide 3 cta. Fonte na tela: "<agência> (checagem)".
+- **Reels (9:16, 25 a 40 s):** `aberturaPronta`, manchete "É *falso* que …" → fatos "O que é *verdade*" → cta. Sem ticker.
+- **Story:** uma manchete com `fake: true` e o fato verdadeiro na linha `sub`.
+- **Legenda:** 1ª linha "🚨 FICA LIGADO: …", ❌ o que o boato diz / ✅ o que é verdade, orientação, chamada para marcar quem costuma cair e #ficaligado #fakenews #checagem. Crédito da agência no final.
