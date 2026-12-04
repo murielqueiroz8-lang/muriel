@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Mundo", "icone": "✈️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: CEphoto, Uwe Aranas / CC BY-SA 3.0 / Wikimedia Commons",
+     "texto": "China *prorroga* até 2028 a entrada sem visto para brasileiros",
+     "sub": "Isenção vale para 49 países, incluindo o Brasil",
+     "fonte": "CNN Brasil / Estadão / InfoMoney", "data": "01/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Mundo", "titulo": "O que você *precisa saber*:",
+     "itens": [
+       {"icone": "📅", "texto": "Prazo vai até *31/12/2028*"},
+       {"icone": "🧳", "texto": "Até *30 dias* para turismo, negócios, visita a família ou trânsito"},
+       {"icone": "🚫", "texto": "*Não vale* para trabalho, estudo ou imprensa"}
+     ],
+     "fonte": "CNN Brasil / Estadão / InfoMoney", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

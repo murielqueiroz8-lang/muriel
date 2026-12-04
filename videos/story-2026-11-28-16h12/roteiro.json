@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🌑",
+      "texto": "Eclipse de 2027 vai deixar o dia virar noite por *6 minutos*, mas o *Brasil* fica fora da faixa total",
+      "sub": "Pico em 2/8/2027, perto de Luxor, no Egito, segundo a Nasa",
+      "fonte": "Correio Braziliense / Exame", "data": "28/11/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🏙️",
+   "texto": "GCM que atingiu o *padre Júlio Lancellotti* com gás é afastado das ruas em SP",
+   "sub": "Prefeitura apura o caso; agente fica em serviço administrativo",
+   "fonte": "g1 / Estadão / Metrópoles", "data": "03/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🏛️", "texto": "Prefeitura diz que a guarda foi *hostilizada*"},
+    {"icone": "🗣️", "texto": "O padre diz que foi *apaziguar* a situação"}
+   ], "fonte": "g1 / Estadão"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🚒",
+   "texto": "Incêndio em *supermercado de BH* faz hospital esvaziar ambulatórios",
+   "sub": "Segundo a empresa, não há registro de feridos até o momento",
+   "fonte": "g1 / CNN Brasil / Estadão", "data": "03/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "Até *agora*:",
+   "itens": [
+    {"icone": "🏥", "texto": "*Mais de mil pessoas* saíram dos prédios do hospital"},
+    {"icone": "🚧", "texto": "Avenida *Francisco Sales* foi interditada"}
+   ], "fonte": "g1 / Estadão"},
+  {"type": "manchete", "categoria": "Tecnologia", "icone": "🥸",
+   "texto": "Mercosul divulga por engano foto de *Mauro Vieira com bigode* feito por IA",
+   "sub": "Organização pediu que a imagem fosse desconsiderada",
+   "fonte": "Folha / Poder360", "data": "03/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Tecnologia", "titulo": "O *caso*:",
+   "itens": [
+    {"icone": "📲", "texto": "Foto foi enviada a *jornalistas* em Montevidéu"},
+    {"icone": "✅", "texto": "Nova versão *sem bigode* foi enviada depois"}
+   ], "fonte": "Folha / Poder360"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

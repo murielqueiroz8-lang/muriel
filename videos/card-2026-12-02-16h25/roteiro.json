@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Jorge Oliveira* é eleito presidente do TCU por unanimidade",
+      "sub": "Posse marcada para 9 de dezembro, em Brasília",
+      "fonte": "Folha / Poder360",
+      "data": "02/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *muda* no tribunal:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "*9 votos* em votação simbólica; Anastasia é o vice"
+        },
+        {
+          "icone": "📅",
+          "texto": "Mandato de *1 ano*, em geral renovado: vai até *2028*"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Sucede *Vital do Rêgo*, que segue como ministro da Corte"
+        }
+      ],
+      "fonte": "Folha / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

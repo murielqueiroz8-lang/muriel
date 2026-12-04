@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "₿",
+      "texto": "Bitcoin cai a *menor valor em 2 anos* após alerta sobre criptografia e IA",
+      "sub": "Cotado a US$ 50.700; setor vê reação exagerada do mercado",
+      "fonte": "g1 / BBC News Brasil", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

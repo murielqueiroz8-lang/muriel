@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🗺️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: autor não informado / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*Facções* estão em mais da metade dos municípios da Amazônia Legal, aponta estudo",
+      "sub": "Levantamento do Fórum Brasileiro de Segurança Pública",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que o estudo *mostra*:",
+      "itens": [
+        {"icone": "📍", "texto": "*423 de 773* municípios (54,7%) têm facções"},
+        {"icone": "📈", "texto": "Eram *178* em 2023: mais que *dobrou*"},
+        {"icone": "👥", "texto": "Cerca de *25 milhões* de pessoas vivem nessas cidades"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "*Quem* aparece mais:",
+      "itens": [
+        {"icone": "1️⃣", "texto": "*Comando Vermelho*: 346 municípios"},
+        {"icone": "2️⃣", "texto": "*PCC*: 120 municípios"},
+        {"icone": "⚠️", "texto": "Presença *não significa* controle do território, diz o Fórum"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

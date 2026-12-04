@@ -1,0 +1,158 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "Os ministros de Estado são escolhidos pelo presidente, segundo a Constituição (art. 84)"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 29/11 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 29/11",
+   "texto": "Quem *escolhe* os ministros do Brasil?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O presidente",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O Poder Executivo é exercido pelo *presidente*, auxiliado pelos *ministros*",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+   "sub": "É o que diz o artigo 76 da Constituição",
+   "fonte": "Constituição Federal",
+   "data": "Art. 76 e 84"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O presidente *pode*:",
+   "itens": [
+    {
+     "icone": "✍️",
+     "texto": "*Nomear* e *exonerar* ministros"
+    },
+    {
+     "icone": "🧭",
+     "texto": "Dirigir a *administração federal*, com o auxílio deles"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Não precisa de *aprovação do Senado* para escolher ministro"
+    }
+   ],
+   "fonte": "Constituição Federal, art. 84"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os ministros",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📋",
+   "texto": "Para ser ministro: *brasileiro*, com mais de *21 anos* e direitos políticos",
+   "sub": "Não precisa ser deputado, senador ou concursado",
+   "fonte": "Constituição Federal",
+   "data": "Art. 87"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O que *faz* um ministro:",
+   "itens": [
+    {
+     "icone": "🧭",
+     "texto": "*Orienta e coordena* os órgãos da sua área"
+    },
+    {
+     "icone": "🖊️",
+     "texto": "*Referenda* atos e decretos do presidente"
+    },
+    {
+     "icone": "📑",
+     "texto": "Entrega um *relatório anual* de gestão"
+    }
+   ],
+   "fonte": "Constituição Federal, art. 87"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Na prática",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📜",
+   "texto": "A *lista de ministérios* é definida em lei, e o presidente escolhe quem comanda cada um",
+   "sub": "A Lei 14.600, de 2023, organiza os ministérios",
+   "fonte": "Planalto",
+   "data": "Lei 14.600/2023"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "A *lei* define as pastas"
+    },
+    {
+     "icone": "2️⃣",
+     "texto": "O *presidente* escolhe e demite quem comanda"
+    },
+    {
+     "icone": "3️⃣",
+     "texto": "Os ministros *executam* e assinam junto os atos"
+    }
+   ],
+   "fonte": "Constituição e Lei 14.600/2023"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Ministro precisa do *Senado*?",
+   "texto": "Não. Já os ministros do *STF* são indicados pelo presidente, mas só assumem depois de aprovados pelo *Senado*.",
+   "fonte": "Constituição Federal, art. 84 e 101"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como acompanhar seu deputado",
+    "Constituição",
+    "Partidos políticos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

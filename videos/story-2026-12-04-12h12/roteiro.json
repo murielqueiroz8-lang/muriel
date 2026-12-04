@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "TSE tem *3 votos* para aprovar sem ressalvas as contas da campanha de Lula e Alckmin",
+      "sub": "Julgamento virtual segue até 23h59; diplomação está prevista para 10/12",
+      "fonte": "CNN Brasil / Estadão / InfoMoney", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

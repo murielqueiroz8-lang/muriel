@@ -1,0 +1,3 @@
+https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/armadilha-identifica-30-mil-ataques-hackers-falsa-itaipu-em-24h
+https://www.metropoles.com/brasil/armadilha-digital-registra-30-mil-ataques-hackers-a-falsa-itaipu-em-24h
+Checagem: Metrópoles lida via WebFetch; Agência Brasil confirmada no feed e em várias republicações; busca por boato/fake sem nenhum desmentido. Origem: Itaipu Parquetec (fonte do próprio órgão). Sistema atacado era isca, não a usina.

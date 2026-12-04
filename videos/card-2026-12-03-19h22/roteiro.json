@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Agência Senado from Brasilia, Brazil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Mendonça* prorroga por 60 dias inquéritos da PF sobre Lulinha e mantém o caso no STF",
+      "sub": "PGR pediu o envio à primeira instância",
+      "fonte": "g1 / Folha / CNN Brasil",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "📄",
+          "texto": "Decisões de *11 de novembro*, sob sigilo, atendem pedido da PF"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "A *PGR* quer que o caso vá à Justiça Federal de 1ª instância"
+        },
+        {
+          "icone": "🗣️",
+          "texto": "A *defesa* nega irregularidades e questiona a competência do STF"
+        }
+      ],
+      "fonte": "g1 / Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

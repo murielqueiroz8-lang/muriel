@@ -1,0 +1,21 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "⛪", "texto": "Padre Júlio Lancellotti é atingido por *gás* durante ação da GCM em São Paulo", "sub": "A GCM diz que reagiu a agressões e que o gás não mirou o padre; a Prefeitura vai apurar", "fonte": "g1 / Folha / Estadão", "data": "02/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📍", "texto": "Ação na *Mooca*, zona leste de SP"},
+    {"icone": "🔎", "texto": "Prefeitura diz que vai *apurar* o caso"}], "fonte": "g1 / Estadão"},
+  {"type": "manchete", "categoria": "Economia", "icone": "💼", "texto": "Durigan diz que *Trabuco* vai participar das decisões sobre a PEC do ajuste fiscal", "sub": "Lula ainda vai decidir as medidas; texto pode ir ao Congresso ainda este ano", "fonte": "CNN Brasil / Folha / Estadão", "data": "02/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *disse* Durigan:", "itens": [
+    {"icone": "📜", "texto": "Precatórios podem ser *alvo* da PEC"},
+    {"icone": "⏳", "texto": "Ainda *sem decisão* final de Lula"}], "fonte": "Folha"},
+  {"type": "manchete", "categoria": "Curiosidade", "icone": "🦖", "texto": "Brasileira identifica *nova espécie* de pterossauro em fóssil guardado há 150 anos", "sub": "Fóssil estava em museu da Inglaterra e foi descrito em 1870", "fonte": "BBC Brasil / g1", "data": "02/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Curiosidade", "titulo": "Como *descobriram*:", "itens": [
+    {"icone": "🧠", "texto": "*Tomografia* revelou o crânio por dentro"},
+    {"icone": "🦕", "texto": "Sem dentes e com *crista* na cabeça"}], "fonte": "g1 / BBC Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ],
+ "aberturaPronta": true
+}

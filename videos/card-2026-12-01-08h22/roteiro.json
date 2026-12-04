@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "São Paulo",
+      "icone": "💧",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dornicke / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Conta de água da *Sabesp* sobe 6,2% a partir de 1º de janeiro de 2027",
+      "sub": "Reajuste foi autorizado pela Arsesp e vale para 371 municípios",
+      "fonte": "g1 / Estadão / CNN Brasil",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "São Paulo",
+      "titulo": "O que *você precisa saber*:",
+      "itens": [
+        {
+          "icone": "📈",
+          "texto": "Reajuste de *6,2%*, acima da inflação de cerca de *4,6%* no período"
+        },
+        {
+          "icone": "🏦",
+          "texto": "Governo de SP usa *R$ 4 bi* do fundo Fausp para limitar a alta"
+        },
+        {
+          "icone": "🏗️",
+          "texto": "Sabesp diz ter investido *R$ 15 bi* em obras nos últimos 12 meses"
+        }
+      ],
+      "fonte": "g1 / Estadão / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

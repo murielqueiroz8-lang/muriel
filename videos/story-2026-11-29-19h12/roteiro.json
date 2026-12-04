@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "STF começa a julgar na sexta a *Lei da Dosimetria*, que pode reduzir penas de 455 condenados pelo golpe e pelo 8 de janeiro",
+      "sub": "A aplicação da lei está suspensa há mais de seis meses",
+      "fonte": "g1 / CNN Brasil", "data": "29/11/2026", "duracao": 7,
+      "imagem": "foto.jpg", "creditoImagem": "Agência Senado / CC BY 2.0" }
+  ]
+}

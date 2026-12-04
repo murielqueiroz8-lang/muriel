@@ -1,0 +1,158 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "O Senado julgou os casos de Collor (1992) e Dilma (2016), segundo a Agência Câmara"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 29/11 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 29/11",
+   "texto": "Como funciona um *impeachment*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que é",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "Impeachment é o processo que pode *remover o presidente* do cargo",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+   "sub": "Vale também para vice, ministros de Estado e do STF",
+   "fonte": "Senado Notícias",
+   "data": "Glossário legislativo"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quem *faz* o quê:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "A *Câmara* autoriza abrir o processo"
+    },
+    {
+     "icone": "🧑‍⚖️",
+     "texto": "O *Senado* julga o caso"
+    },
+    {
+     "icone": "📜",
+     "texto": "Só vale por *crime de responsabilidade*"
+    }
+   ],
+   "fonte": "Senado Notícias"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os votos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗳️",
+   "texto": "Na Câmara, a autorização exige *dois terços*: 342 dos 513 deputados",
+   "sub": "Depois, o Senado faz o julgamento",
+   "fonte": "Senado Notícias e Agência Brasil",
+   "data": "Constituição, art. 51"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Para *condenar*:",
+   "itens": [
+    {
+     "icone": "🔢",
+     "texto": "*54* dos 81 senadores precisam votar pela condenação"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Perda do cargo e, em regra, *8 anos* sem função pública"
+    },
+    {
+     "icone": "🧑‍⚖️",
+     "texto": "O julgamento é *presidido* pelo presidente do STF"
+    }
+   ],
+   "fonte": "Senado Notícias"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Na história",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📅",
+   "texto": "O Brasil teve *dois* casos: Collor, em 1992, e Dilma, em 2016",
+   "sub": "Collor renunciou antes do fim do julgamento",
+   "fonte": "Agência Câmara",
+   "data": "Radioagência"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "Collor: *76 a 3* no Senado, em 1992"
+    },
+    {
+     "icone": "2️⃣",
+     "texto": "Dilma: *61 a 20* no Senado, em 31/08/2016"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Dilma perdeu o cargo, mas manteve *direitos políticos*"
+    }
+   ],
+   "fonte": "Agência Brasil e Agência Câmara"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantos votos *bastavam*?",
+   "texto": "No caso Dilma, eram necessários *54 votos* de 81 no Senado. Foram *61* a favor da perda do cargo.",
+   "fonte": "Senado Notícias e Agência Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como acompanhar seu deputado",
+    "Constituição",
+    "Partidos políticos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

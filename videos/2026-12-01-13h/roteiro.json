@@ -1,0 +1,31 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Petrobras reajusta o querosene de aviação em 0,8% em dezembro",
+  "Chuvas deixam mais de 350 desalojados em São Paulo, segundo a Defesa Civil"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/12 · 13h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem *muda de partido* e quem quer *mudar o governo*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "A política *mexeu* com o tabuleiro", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🗳️", "texto": "Boulos deve deixar o PSOL e se filiar ao *PT*, a convite de Lula", "sub": "Ministro conversou com Lula e reúne-se hoje à noite com a bancada petista", "fonte": "Folha / Estadão / g1", "data": "01/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:", "itens": [
+   {"icone": "📅", "texto": "A filiação deve sair *ainda neste ano*"},
+   {"icone": "👥", "texto": "Deputadas como *Erika Hilton* devem seguir o ministro"},
+   {"icone": "🏛️", "texto": "Boulos é *ministro da Secretaria-Geral*"}
+  ], "fonte": "Folha / Estadão"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "local", "lugar": "Carajás, PA", "bandeira": "🇧🇷", "texto": "A Vale quer *dobrar* a aposta no cobre", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Economia", "icone": "⛏️", "texto": "Vale quer produzir *1 milhão de toneladas* de cobre por ano até 2040", "sub": "Meta é cerca de 160% acima das 380 mil toneladas previstas para 2026", "fonte": "CNN Brasil / InfoMoney", "data": "01/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Para que serve o *cobre*?", "texto": "Por conduzir bem a eletricidade, o cobre é usado em *cabos, motores e transformadores*, e é peça da *eletrificação* da economia.", "fonte": "CNN Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Jerusalém, Israel", "bandeira": "🇮🇱", "texto": "O rival de Netanyahu *avança* no Parlamento", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🇮🇱", "texto": "Eisenkot anuncia acordos com a oposição e se aproxima de formar governo em *Israel*", "sub": "Ele tem até domingo (6) para apresentar a coalizão, com possível prorrogação", "fonte": "g1 / Folha / Estadão", "data": "01/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "Quantos votos *precisa*?", "texto": "No *Knesset*, o Parlamento de Israel, é preciso uma maioria de *61* cadeiras para formar governo.", "fonte": "g1 / Folha"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Boulos no PT", "Meta do cobre da Vale", "Governo em Israel"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
