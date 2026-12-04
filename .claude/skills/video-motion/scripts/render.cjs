@@ -308,9 +308,12 @@ const CENAS = {
   },
   fatos(c, t) {
     const cor = catCor(c), itens = c.itens || [];
+    const imgF = c._imagem ? imagemDataURI(c._imagem) : null;
+    const visualF = imgF ? `<div class="foto" style="${anim('vm-up', t + 0.05, 0.6)}"><img src="${imgF}" style="animation:vm-zoom ${(c._vtot || 6).toFixed(2)}s linear ${t.toFixed(3)}s both"></div>`
+      : c._icone ? `<div class="emoji-wrap" style="${anim('vm-pop', t + 0.05, 0.6)}"><span class="emoji" style="animation:vm-bob 2.6s ease-in-out ${t.toFixed(3)}s infinite">${esc(c._icone)}</span></div>` : '';
     const tI = (i) => (c._vi && c._vi[i] != null ? t + c._vi[i] - 0.05 : t + 0.7 + i * 0.9);
     itens.forEach((_, i) => som('tick', tI(i) + 0.05));
-    return `${c.titulo ? `<h2 class="mid" style="${anim('vm-up', t + 0.15, 0.6)}">${rich(c.titulo)}</h2>` : ''}
+    return `${visualF}${c.titulo ? `<h2 class="mid" style="${anim('vm-up', t + 0.15, 0.6)}">${rich(c.titulo)}</h2>` : ''}
       <div class="fatos-list">${itens.map((it, i) => {
         const o = typeof it === 'string' ? { texto: it } : it;
         return `<div class="fato" style="${anim('vm-left', tI(i), 0.55)}border-left-color:${cor}"><span class="fi">${esc(o.icone || '▸')}</span><span>${rich(o.texto)}</span></div>`;
@@ -387,6 +390,12 @@ if (comVoz && !htmlOnly) {
 
 // ---------- linha do tempo ----------
 let t = 0;
+(roteiro.cenas || []).forEach((c, i, arr) => {   // "fatos" herda o visual (foto ou emoji) da manchete anterior: a tela não fica vazia
+  const ant = arr[i - 1];
+  if (seres && H >= 1700 && c.type === 'fatos' && c.semVisual !== true && ant && ant.type === 'manchete') {
+    c._imagem = c.imagem || ant.imagem; c._icone = c.icone || ant.icone;
+  }
+});
 const cenas = (roteiro.cenas || []).map((c, i, arr) => {
   const d = durDe(c);
   (c._vsegs || []).forEach((sg) => VOZ_TRECHOS.push({ arquivo: sg.arquivo, inicio: t + sg.off }));
@@ -548,6 +557,11 @@ ${H < 1700 ? `.scene{padding-bottom:100px!important;padding-top:150px!important}
 .estilo-seres .news{--marcador:${AZUL}}
 .emoji-wrap{position:relative;display:grid;place-items:center;width:210px;height:210px}
 .tag.cont{background:transparent;color:var(--suave);border:3px solid currentColor;padding:7px 18px;font-size:28px}
+.estilo-seres .scene:has(.content.fatos .emoji-wrap),.estilo-seres .scene:has(.content.fatos .foto){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : 380}px!important}
+.estilo-seres .content.fatos .foto,.estilo-seres .content.fatos .emoji-wrap{width:100%;height:${H < 1700 ? 390 : 520}px;aspect-ratio:auto;flex:none}
+.estilo-seres .content.fatos .fato{font-size:${H < 1700 ? 46 : 50}px}
+.estilo-seres .content.fatos .emoji-wrap{border-radius:28px;background:linear-gradient(135deg,rgba(108,43,255,.10),rgba(79,110,247,.16))}
+.estilo-seres .content.fatos .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : 280}px}
 .estilo-seres .scene:has(.content.manchete){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : 380}px!important}
 .estilo-seres .content.manchete .foto,.estilo-seres .content.manchete .emoji-wrap{width:100%;height:${H < 1700 ? 390 : 520}px;aspect-ratio:auto}
 .estilo-seres .content.manchete .emoji-wrap{border-radius:28px;background:linear-gradient(135deg,rgba(108,43,255,.10),rgba(79,110,247,.16))}

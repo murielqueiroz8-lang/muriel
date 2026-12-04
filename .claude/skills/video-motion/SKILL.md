@@ -245,3 +245,5 @@ Depois de publicar, envie à Muriel o permalink e as fontes de cada notícia. Se
 - **Etiqueta e bloco roxo na mesma altura em todas as peças** (feito no render para o estilo `seres`: o visual, foto ou emoji, ocupa sempre uma caixa de altura fixa; assim o conjunto do feed fica uniforme).
 - **Cabeçalho:** no estilo `seres` o render mostra **Seres HU** (e não "Muriel Queiroz") ao lado do @.
 - **Legenda:** a primeira linha é o fato mais forte (não pergunta enigmática).
+- **Telas de "fatos" (Reels/Stories 9:16, estilo `seres`):** herdam o visual (foto ou emoji) da manchete anterior e usam a mesma caixa e a mesma altura, então a tela não fica meio vazia. Para desligar numa cena: `"semVisual": true`; para trocar o emoji: `"icone": "🏭"` na própria cena `fatos`.
+- **Chamada final (`cta` do marca.json):** o subtítulo agora é "Brasil · Política · Economia · Mundo" (igual à bio).
