@@ -1,0 +1,27 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "⛏️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Arquivo/Agência Brasil / CC BY 3.0 br / Wikimedia Commons",
+     "texto": "Governo publica a lista oficial de *27 minerais críticos e estratégicos* do Brasil",
+     "sub": "Resoluções saíram no Diário Oficial da União",
+     "fonte": "Poder360 / CNN Brasil", "data": "04/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* agora:",
+     "itens": [
+       {"icone": "📜", "texto": "*3 resoluções* põem a política de minerais em prática"},
+       {"icone": "🔋", "texto": "Prioridade máxima: *terras raras, lítio, grafita* e níquel"},
+       {"icone": "⏳", "texto": "MDIC tem *15 dias* para propor as cadeias prioritárias"}
+     ],
+     "fonte": "Poder360 / CNN Brasil", "duracao": 5},
+    {"type": "curiosidade", "categoria": "Brasil", "pergunta": "Você sabia?",
+     "texto": "O Brasil tem a *2ª maior reserva* de terras raras do mundo, mas ainda não separa as ligas nem fabrica os ímãs",
+     "etiqueta": "Curiosidade", "fonte": "Poder360", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
