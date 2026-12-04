@@ -267,3 +267,20 @@ Série do @seres.hu que **desmente boatos e golpes que já foram checados por ag
 - **Reels (9:16, 25 a 40 s):** `aberturaPronta`, manchete "É *falso* que …" → fatos "O que é *verdade*" → cta. Sem ticker.
 - **Story:** uma manchete com `fake: true` e o fato verdadeiro na linha `sub`.
 - **Legenda:** 1ª linha "🚨 FICA LIGADO: …", ❌ o que o boato diz / ✅ o que é verdade, orientação, chamada para marcar quem costuma cair e #ficaligado #fakenews #checagem. Crédito da agência no final.
+
+## Salvador e Bahia (espaço fixo na programação)
+A Muriel é de Salvador: o perfil reserva espaços diários para o que acontece em **Salvador e na Bahia**. A etiqueta da cena é `"categoria": "Salvador"` (ou `"Bahia"` fora da capital) com `"icone": "📍"` ou um emoji do assunto. Na legenda, a 1ª linha começa com "📍 Salvador:" ou "📍 Bahia:" e as hashtags incluem #salvador #bahia.
+
+**Como achar:** `python3 .claude/skills/video-motion/scripts/noticias.py --escopo bahia --horas 24 --min-veiculos 2 --top 20` (A Tarde, mais busca de notícias de vários veículos baianos). Leia as matérias com `ler.py`. Confirme com **2 veículos**, sendo **pelo menos um confiável**: g1 (Bahia), Rede Bahia/Globo, Correio, A Tarde, Bahia Notícias, Metro1, Aratu On, Agência Brasil, Folha, Estadão, CNN Brasil, Metrópoles, ou **fonte oficial** (Prefeitura de Salvador, Governo da Bahia/Secom, SSP-BA, Sesab, Defesa Civil/Codesal, Transalvador, Inmet, órgãos federais). Sites que só republicam texto (n1n, fatopaulista, portais desconhecidos) não valem como confirmação. O agrupamento pode juntar matérias parecidas mas diferentes: confira que os dois veículos falam do MESMO fato.
+
+**O que entra (serviço e vida na cidade):** trânsito e obras, chuva e alertas da Defesa Civil, vagas e cursos gratuitos, saúde e vacinação, educação (UFBA, Uneb, Enem), transporte (ônibus, metrô, ferry-boat), cultura e agenda (shows, festas populares, Carnaval), esportes (Bahia, Vitória, atletas baianos), turismo, economia local, decisões da Prefeitura e do Governo. Prefira o que ajuda quem mora ou visita a cidade.
+
+**Cuidados:** segurança pública e mortes: tom sóbrio, sem selo, sem meme, **sem foto de pessoas**, sem nomes de vítimas ou suspeitos não confirmados oficialmente, sem imagens violentas; use "suspeito", "investigado", "foi preso" conforme a fonte. Política local com tom neutro e os dois lados. Nada de rumor de bairro ou de grupo de rede social.
+
+**Fotos livres (Wikimedia, com crédito):** pontos conhecidos de Salvador funcionam bem para ilustrar: Pelourinho, Elevador Lacerda, Farol da Barra, Arena Fonte Nova, Dique do Tororó, Mercado Modelo, Igreja do Bonfim, Cidade Baixa. Use `imagem.py buscar "Elevador Lacerda"`. Foto só do lugar, nunca de pessoas.
+
+**Onde entra na programação (segunda a sábado):**
+- **Cards:** 9h21, 13h21 e 19h21 (1 assunto local por card).
+- **Stories:** 8h11, 12h11 e 18h11.
+- **Reels:** com entrega às 12h e às 18h (execuções das 11h41 e 17h41): **1 das 3 notícias é de Salvador/Bahia** (o Reels continua com pelo menos 2 notícias do Brasil; a baiana conta como Brasil).
+- Se não houver assunto baiano confirmado, siga a editoria normal.

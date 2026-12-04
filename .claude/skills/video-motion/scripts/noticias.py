@@ -5,7 +5,7 @@ Metrópoles, InfoMoney, Poder360, UOL, BBC Brasil). Agrupa as matérias parecida
 deram cada notícia, o que serve para confirmar fatos em 2 fontes.
 
 Uso:
-  python3 noticias.py [--horas 12] [--escopo brasil|mundo|todas] [--busca "dólar,chuva"] [--min-veiculos 2] [--top 25] [--json]
+  python3 noticias.py [--horas 12] [--escopo brasil|mundo|bahia|todas] [--busca "dólar,chuva"] [--min-veiculos 2] [--top 25] [--json]
 
 Para ler o texto de uma matéria (e confirmar os detalhes), use:  python3 ler.py URL
 Cite como fonte SOMENTE os veículos que aparecem no grupo da notícia.
@@ -28,7 +28,14 @@ FEEDS = [  # (veículo, escopo, url)
     ("Poder360", "brasil", "https://www.poder360.com.br/feed/"),
     ("UOL", "brasil", "https://rss.uol.com.br/feed/noticias.xml"),
     ("BBC Brasil", "mundo", "https://feeds.bbci.co.uk/portuguese/rss.xml"),
+    # Salvador e Bahia (só entram com --escopo bahia, para não inundar as listas nacionais)
+    ("g1 Bahia", "bahia", "https://g1.globo.com/rss/g1/bahia/"),
+    ("Correio", "bahia", "https://www.correio24horas.com.br/rss"),
+    ("A Tarde", "bahia", "https://atarde.com.br/rss/"),
+    ("Aratu On", "bahia", "https://www.aratuon.com.br/rss"),
 ]
+# Salvador e Bahia: os feeds próprios do g1 Bahia e do Correio estão parados; a busca de notícias do Bing devolve a matéria original de vários veículos
+BING_BAHIA = ["Salvador Bahia", "Prefeitura de Salvador", "Governo da Bahia", "Bahia polícia Salvador", "Salvador trânsito chuva", "Salvador cultura eventos", "EC Bahia Vitória futebol"]
 MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 PARADAS = set("para como mais sobre apos pelo pela pelos pelas entre contra depois ainda esta este esses essas desde quando sera serao tem foi sao que dos das nos nas uma uns umas com sem por seu sua seus suas ele ela eles elas isso essa esse mesmo hoje ontem diz dizem faz fazem pode podem vai vao ser ter nao sim ano anos dia dias novo nova novos novas".split())
 
@@ -75,6 +82,29 @@ def baixar(feed):
     return itens
 
 
+def baixar_bing(consulta):
+    """Notícias do Bing para uma busca: título, veículo, data e o link ORIGINAL da matéria."""
+    import html as _h, urllib.parse
+    url = "https://www.bing.com/news/search?q=" + urllib.parse.quote(consulta) + "&format=rss&setlang=pt-BR&cc=BR"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; SeresHU/1.0)"})
+        b = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"[aviso] Bing ({consulta}): {str(e)[:60]}", file=sys.stderr)
+        return []
+    itens = []
+    for it in re.findall(r"<item>(.*?)</item>", b, re.S):
+        g = lambda tag: (re.search(rf"<{tag}>(.*?)</{tag}>", it, re.S) or [None, ""])[1]
+        titulo, link = _h.unescape(g("title")).strip(), _h.unescape(g("link")).strip()
+        link = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+        veic = _h.unescape(g("News:Source")).strip() or "?"
+        d = data_de(g("pubDate"))
+        desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _h.unescape(g("description")))).strip()[:220]
+        if titulo and link and d:
+            itens.append({"veiculo": veic, "escopo": "bahia", "titulo": titulo, "link": link, "data": d, "resumo": desc})
+    return itens
+
+
 def agrupar(itens):
     pai = list(range(len(itens)))
     def raiz(i):
@@ -98,7 +128,7 @@ def agrupar(itens):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--horas", type=float, default=12)
-    ap.add_argument("--escopo", default="todas", choices=["brasil", "mundo", "todas"])
+    ap.add_argument("--escopo", default="todas", choices=["brasil", "mundo", "bahia", "todas"])
     ap.add_argument("--busca", default="")
     ap.add_argument("--min-veiculos", type=int, default=1)
     ap.add_argument("--top", type=int, default=25)
@@ -107,9 +137,11 @@ def main():
 
     with ThreadPoolExecutor(8) as ex:
         todos = [i for lista in ex.map(baixar, FEEDS) for i in lista]
+        if a.escopo == "bahia":
+            todos += [i for lista in ex.map(baixar_bing, BING_BAHIA) for i in lista]
     agora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     corte = agora - dt.timedelta(hours=a.horas)
-    itens = [i for i in todos if i["data"] >= corte and (a.escopo == "todas" or i["escopo"] == a.escopo)]
+    itens = [i for i in todos if i["data"] >= corte and ((a.escopo == "todas" and i["escopo"] != "bahia") or i["escopo"] == a.escopo)]
     vistos, unicos = set(), []
     for i in itens:  # tira duplicatas do mesmo link (a mesma matéria em seções diferentes)
         if i["link"] not in vistos:
