@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Saúde", "icone": "🇧🇷",
+      "texto": "Rio confirma a segunda morte por *mpox* em 2026 e libera a 2ª dose da vacina",
+      "sub": "Vítima era homem de 20 a 39 anos, com doença imunossupressora",
+      "fonte": "Agência Brasil / CNN Brasil", "data": "05/12/2026", "duracao": 7 }
+  ]
+}

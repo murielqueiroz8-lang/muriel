@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Segurança Pública", "icone": "🇧🇷",
+      "texto": "Lula assina MP que recria o *Ministério da Segurança Pública*, com PF e PRF na nova pasta",
+      "sub": "Alckmin vai comandar o ministério; Abin passa para a Justiça",
+      "fonte": "g1 / Poder360 / Agência Brasil", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

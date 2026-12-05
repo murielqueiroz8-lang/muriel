@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🕸️",
+      "texto": "Hackers fazem *30 mil* tentativas de ataque a uma \"Itaipu falsa\" em 24 horas",
+      "sub": "A armadilha digital foi montada em Foz do Iguaçu para estudar invasores",
+      "fonte": "Agência Brasil / Metrópoles", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

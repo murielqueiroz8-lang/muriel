@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💰",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Um terço* das propostas do Congresso em 2026 traz risco para as contas públicas",
+      "sub": "Levantamento do Insper analisou 6.303 projetos até 28/11",
+      "fonte": "Folha / Estadão",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como o *monitor* funciona:",
+      "itens": [
+        { "icone": "🤖", "texto": "Usa *inteligência artificial* para ler projetos da Câmara e do Senado" },
+        { "icone": "⚠️", "texto": "Marca os que *aumentam gastos* ou reduzem receitas" },
+        { "icone": "🔎", "texto": "*Não* estima valores nem avalia o mérito dos projetos" }
+      ],
+      "fonte": "Folha / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

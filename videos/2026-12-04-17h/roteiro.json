@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "⚖️",
+   "texto": "PGR denuncia o *ex-presidente do INSS* e outras 19 pessoas na Operação Sem Desconto",
+   "sub": "É a primeira denúncia sobre descontos em aposentadorias",
+   "fonte": "g1 / Folha / Estadão", "data": "04/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📄", "texto": "A denúncia trata de descontos *sem autorização* de aposentados e pensionistas"},
+    {"icone": "🗣️", "texto": "A defesa de Stefanutto diz que vai *provar a inocência*"}
+   ], "fonte": "Folha / Estadão"},
+  {"type": "manchete", "categoria": "Famosos", "icone": "📺",
+   "texto": "*Míriam Leitão* deixa a Globo e a GloboNews após 31 anos",
+   "sub": "Ela segue no jornal O Globo e na rádio CBN",
+   "fonte": "Folha / Metrópoles", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Famosos", "titulo": "O que *foi dito*:",
+   "itens": [
+    {"icone": "📣", "texto": "A Globo confirmou a saída em *comunicado* interno"},
+    {"icone": "✍️", "texto": "Ela disse que o jornalismo é seu *ofício e devoção*"}
+   ], "fonte": "Folha / Metrópoles"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🇺🇸",
+   "texto": "*John Bolton*, ex-assessor de Trump, é condenado a 6 meses de prisão",
+   "sub": "Ele reteve informações sigilosas; promotores pediam 5 anos",
+   "fonte": "g1 / Folha / Estadão", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *aconteceu*:",
+   "itens": [
+    {"icone": "🏛️", "texto": "Ele já tinha se declarado *culpado* em junho"},
+    {"icone": "💵", "texto": "Também pagará multa de *US$ 2,25 milhões*"}
+   ], "fonte": "g1 / Estadão"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

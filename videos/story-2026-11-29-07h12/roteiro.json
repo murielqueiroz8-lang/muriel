@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "Seleção feminina *empata* por 2 a 2 com o Japão, em Hiroshima, mesmo ficando duas vezes na frente",
+      "sub": "Revanche no sábado (5), às 3h, rumo à Copa de 2027 no Brasil",
+      "fonte": "CNN Brasil / Folha", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

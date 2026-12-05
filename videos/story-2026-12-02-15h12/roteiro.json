@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "🌎",
+      "texto": "Ex-primeira-dama do *Paraguai* é acusada de lavagem de dinheiro",
+      "sub": "Caso do colapso do ueno bank; ela foi presa na terça",
+      "fonte": "g1 / Estadão / InfoMoney",
+      "data": "02/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

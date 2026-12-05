@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💡",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Mateus S. Figueiredo / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Aneel* dá mais tempo: prazo da Tarifa Social vai até abril de 2027",
+      "sub": "Famílias têm que regularizar titular e endereço da conta de luz",
+      "fonte": "g1 / Poder360",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda* pra você:",
+      "itens": [
+        {"icone": "📅", "texto": "Prazo passou de 31/12/2026 para *30 de abril de 2027*"},
+        {"icone": "👨‍👩‍👧", "texto": "Conta de luz precisa estar no nome de *alguém da família* beneficiária"},
+        {"icone": "📍", "texto": "Endereço do *CadÚnico* ou BPC deve bater com o da conta"}
+      ],
+      "fonte": "g1 / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os *números*:",
+      "itens": [
+        {"icone": "🏠", "texto": "*2,7 milhões* de famílias ainda tinham pendência (dados de outubro)"},
+        {"icone": "🔔", "texto": "Distribuidoras vão *notificar* as famílias de janeiro a abril"},
+        {"icone": "✅", "texto": "Até lá, o *desconto continua* para quem tem pendência"}
+      ],
+      "fonte": "g1 / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

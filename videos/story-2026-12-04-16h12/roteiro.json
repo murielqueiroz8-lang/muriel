@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Curiosidades",
+      "icone": "🌕",
+      "texto": "Ex-prestador da Nasa admite furto de *roda de robô lunar* e a anunciou no Facebook",
+      "sub": "Peça do rover Viper vale mais de US$ 40 mil e foi oferecida por US$ 2 mil",
+      "fonte": "Folha / Estadão / InfoMoney",
+      "data": "04/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

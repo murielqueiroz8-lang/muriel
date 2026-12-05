@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos e TV", "icone": "📺",
+      "texto": "Luísa Doyle, apresentadora do Bom Dia DF, *pede demissão* da Globo após 16 anos",
+      "sub": "Ela foi retirada da bancada do telejornal e recusou voltar a ser repórter",
+      "fonte": "Folha / Metrópoles", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

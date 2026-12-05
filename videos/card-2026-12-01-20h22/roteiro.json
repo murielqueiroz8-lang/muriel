@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🌳",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: NASA / Public domain / Wikimedia Commons",
+      "texto": "*Fundo Amazônia* destina R$ 93,8 milhões para combater incêndios em 154 áreas protegidas",
+      "sub": "Anúncio veio em meio a recorde de queimadas para novembro",
+      "fonte": "Agência Brasil / Folha / InfoMoney",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Para onde vai o *dinheiro*:",
+      "itens": [
+        { "icone": "🚁", "texto": "*R$ 52,2 mi* em operações aéreas: 3,3 mil horas de voo" },
+        { "icone": "🧑‍🚒", "texto": "*R$ 36,9 mi* em brigadas, equipamentos e veículos" },
+        { "icone": "📡", "texto": "*R$ 4,75 mi* em capacitação e monitoramento" }
+      ],
+      "fonte": "Agência Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Brasil",
+      "pergunta": "Quanto vai ser *protegido*?",
+      "texto": "O projeto do ICMBio dura 30 meses e protege 68 milhões de hectares, área igual a Minas Gerais, Rio e Espírito Santo juntos.",
+      "etiqueta": "VOCÊ SABIA?",
+      "fonte": "Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

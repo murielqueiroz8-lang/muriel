@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🥸",
+      "texto": "Foto do Mercosul editada por *IA* dá bigode ao chanceler Mauro Vieira",
+      "sub": "Organização pediu desculpas e enviou nova foto sem o bigode",
+      "fonte": "g1 / Folha / Poder360", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

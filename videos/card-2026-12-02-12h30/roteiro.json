@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "🍟",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Boaventuravinicius / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Comissão do *Senado* aprova projeto que proíbe venda de ultraprocessados em escolas",
+      "sub": "Texto vale para escolas públicas e privadas; ainda não é lei",
+      "fonte": "g1 / CNN Brasil",
+      "data": "02/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que o projeto *prevê*:",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "Veta *refrigerantes, salgadinhos* e biscoitos recheados nas cantinas"
+        },
+        {
+          "icone": "🥗",
+          "texto": "Cantinas devem oferecer opções *saudáveis*"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Agora segue para a *Câmara*, se não houver recurso"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

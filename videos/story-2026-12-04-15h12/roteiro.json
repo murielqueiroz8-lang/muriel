@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "⛪",
+      "texto": "Vaticano confirma *ato cismático* de grupo ultraconservador",
+      "sub": "Grupo tem presença no Brasil; bispos foram excomungados",
+      "fonte": "g1 / BBC News Brasil", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

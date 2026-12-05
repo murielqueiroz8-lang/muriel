@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🎁", "fake": true,
+   "texto": "É *golpe* a mensagem que promete cartão de Natal de R$ 1 mil do Assaí",
+   "sub": "O Assaí diz que não distribui vouchers por links no WhatsApp",
+   "fonte": "Checagem: g1 Fato ou Fake", "data": "04/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+   "itens": [
+    {"icone": "🏪", "texto": "A rede *não faz* campanha de vale por link"},
+    {"icone": "🚫", "texto": "Não clique: *bloqueie* a mensagem"}
+   ], "fonte": "g1 Fato ou Fake"},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🩺", "fake": true,
+   "texto": "Portaria que *cortava 30%* do piso da enfermagem foi revogada",
+   "sub": "Publicada em 25/11, a portaria foi cancelada dois dias depois",
+   "fonte": "Checagem: Lupa", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que *vale hoje*:",
+   "itens": [
+    {"icone": "📜", "texto": "Nova portaria de *27/11* mantém os repasses"},
+    {"icone": "✅", "texto": "Os *critérios anteriores* seguem valendo"}
+   ], "fonte": "Lupa / Ministério da Saúde"},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "💻", "fake": true,
+   "texto": "É *falso* que o PL das Big Techs permita censurar conteúdo nas redes",
+   "sub": "O projeto trata de concorrência, não de moderação de posts",
+   "fonte": "Checagem: Lupa", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que o projeto *faz*:",
+   "itens": [
+    {"icone": "⚖️", "texto": "Cria regras de *concorrência* para as big techs"},
+    {"icone": "🏛️", "texto": "Foi aprovado na Câmara e *segue ao Senado*"}
+   ], "fonte": "Lupa / g1 / Estadão"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

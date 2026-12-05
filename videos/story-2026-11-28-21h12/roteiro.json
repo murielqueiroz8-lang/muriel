@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "*Milei* diz não ter interesse em ser convidado para a posse de *Lula*",
+      "sub": "Brasil e Argentina vivem crise diplomática há meses",
+      "fonte": "g1 / Folha / Estadão", "data": "28/11/2026", "duracao": 6.5 }
+  ]
+}

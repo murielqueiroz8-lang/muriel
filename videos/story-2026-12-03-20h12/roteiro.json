@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎬",
+      "texto": "*Robert Downey Jr.* aparece de surpresa na *CCXP*, em São Paulo, como Doutor Destino",
+      "sub": "Ator exibiu cenas inéditas de Vingadores: Doutor Destino",
+      "fonte": "CNN Brasil / Folha", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Fachin diz que não cabe a ele sugerir nomes para a vaga no *STF* e que o Senado deve avaliar a escolha de Lula",
+      "sub": "A 11ª cadeira está vaga desde outubro de 2025",
+      "fonte": "Folha / Poder360 / g1", "data": "29/11/2026", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons" }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏭",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: DAR7 / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Produção industrial* recua 0,2% em outubro, aponta o IBGE",
+      "sub": "Resultado ficou abaixo do esperado pelo mercado",
+      "fonte": "Poder360 / InfoMoney / Metrópoles",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que os *números* mostram:",
+      "itens": [
+        {"icone": "📉", "texto": "Queda de *2,8%* ante outubro de 2025"},
+        {"icone": "🔻", "texto": "*Metalurgia* (-3,4%) e *veículos* (-2,0%) pesaram mais"},
+        {"icone": "📊", "texto": "Economistas esperavam *alta de 0,5%* no mês"}
+      ],
+      "fonte": "Poder360 / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "No *acumulado*:",
+      "itens": [
+        {"icone": "⏳", "texto": "O setor perdeu *4,5%* desde maio"},
+        {"icone": "🧮", "texto": "De janeiro a outubro, ainda há *alta de 0,1%*"},
+        {"icone": "⛽", "texto": "*Derivados de petróleo* subiram 2,4%, a maior influência positiva"}
+      ],
+      "fonte": "Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

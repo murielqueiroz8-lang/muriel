@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Esportes", "icone": "🏆",
+   "texto": "Grêmio e Palmeiras decidem a *Copa do Brasil* neste domingo, em Brasília",
+   "sub": "Jogo único, às 16h, no Mané Garrincha",
+   "fonte": "CNN Brasil / Metrópoles", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "O que *está em jogo*:",
+   "itens": [
+    {"icone": "🥇", "texto": "O Palmeiras busca o *penta*; o Grêmio, o *hexa*"},
+    {"icone": "🆕", "texto": "Pela primeira vez, a final é em *jogo único*"}
+   ], "fonte": "CNN Brasil"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🚌",
+   "texto": "Ônibus capota na BR-040, em Juiz de Fora, e deixa *4 mortos* e 23 feridos",
+   "sub": "Segundo o Corpo de Bombeiros, o acidente foi por volta das 3h deste sábado",
+   "fonte": "g1 / CNN Brasil", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📍", "texto": "O ônibus ia de Niterói (RJ) a São João del-Rei (MG), com 27 pessoas"},
+    {"icone": "🔎", "texto": "A causa *ainda é desconhecida* e será investigada"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Filmes", "icone": "🥊",
+   "texto": "Sylvester Stallone receberá *Globo de Ouro especial* pela carreira",
+   "sub": "Prêmio Cecil B. DeMille; a cerimônia principal será em 10 de janeiro",
+   "fonte": "g1 / Folha", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Filmes", "titulo": "Sobre o *prêmio*:",
+   "itens": [
+    {"icone": "📺", "texto": "A entrega será no especial *Golden Eve*, na véspera da cerimônia"},
+    {"icone": "🎬", "texto": "Stallone é o astro de *Rocky* e *Rambo*"}
+   ], "fonte": "g1"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

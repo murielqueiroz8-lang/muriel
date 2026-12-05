@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "✈️",
+      "texto": "Caça *F-16* dos EUA cai perto do Estreito de Ormuz e o piloto é resgatado por um barco-robô",
+      "sub": "Trump diz que o piloto está bem; a causa ainda não foi esclarecida",
+      "fonte": "g1 / Folha (via Wall Street Journal)", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}
