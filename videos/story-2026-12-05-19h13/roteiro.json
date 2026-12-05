@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Lula retira *lesão* no braço e faz cirurgia nas pálpebras em SP; hospital diz que correu tudo bem",
+      "sub": "Previsão é voltar às atividades na segunda-feira (7)",
+      "fonte": "Nota do Sírio-Libanês / g1 / Estadão", "data": "05/12/2026", "duracao": 6.5 }
+  ]
+}
