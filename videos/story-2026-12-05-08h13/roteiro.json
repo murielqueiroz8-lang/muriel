@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "🚗",
+      "texto": "*Christopher Lloyd*, o Doc de De Volta para o Futuro, chega de DeLorean na CCXP",
+      "sub": "Aos 88 anos, ator visita o Brasil pela primeira vez",
+      "fonte": "Folha / CNN Brasil", "data": "04/12/2026", "duracao": 7 }
+  ]
+}
