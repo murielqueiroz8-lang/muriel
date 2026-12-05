@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽",
+   "texto": "Raphinha faz dois e chega a *100 gols* pelo Barcelona",
+   "sub": "Barça venceu o Celta de Vigo por 4 a 1",
+   "fonte": "Estadão / Metrópoles", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Esportes",
+   "itens": [
+    {"icone": "🇧🇷", "texto": "É o *4º brasileiro* a chegar a 100 gols pelo clube"},
+    {"icone": "🔝", "texto": "Tem *21 gols* e lidera a artilharia da La Liga"}
+   ], "fonte": "Estadão / Metrópoles"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🏴",
+   "texto": "Igor Thiago salva o Brentford e *empata* com o City aos 43 do 2º tempo",
+   "sub": "1 a 1 pela Premier League",
+   "fonte": "Estadão / Metrópoles", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Esportes",
+   "itens": [
+    {"icone": "⚽", "texto": "Haaland abriu o placar de *pênalti*, aos 44 do 1º tempo"},
+    {"icone": "📊", "texto": "O City ficou com *29 pontos*, atrás do Arsenal, que tem 30"}
+   ], "fonte": "Estadão"},
+  {"type": "manchete", "categoria": "Saúde", "icone": "🔬",
+   "texto": "Agência da OMS classifica fumar maconha como *provavelmente cancerígeno*",
+   "sub": "Grupo 2A, segundo estudo publicado na Lancet Oncology",
+   "fonte": "Estadão / Metrópoles", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Saúde",
+   "itens": [
+    {"icone": "🚬", "texto": "A avaliação vale só para a maconha *fumada*, não para óleos ou vaporizadores"},
+    {"icone": "⚠️", "texto": "As provas para *câncer de pulmão* foram consideradas insuficientes"}
+   ], "fonte": "Estadão / Metrópoles"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
