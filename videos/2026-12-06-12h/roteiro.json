@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 12h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "Para onde vai o *dinheiro* do governo federal?", "sub": "Entenda o Orçamento em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que é o Orçamento", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "💰", "imagem": "foto1.jpg", "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons", "texto": "O *Orçamento da União* diz quanto e onde gastar o dinheiro federal em um ano", "sub": "O Executivo propõe e o Congresso transforma em lei", "fonte": "Câmara dos Deputados · Senado", "data": "Portais oficiais"},
+  {"categoria": "Política", "type": "fatos", "titulo": "São 3 leis:", "itens": [
+    {"icone": "📅", "texto": "*PPA*: planejamento para *4 anos*"},
+    {"icone": "🧭", "texto": "*LDO*: metas e prioridades do ano seguinte. *LOA*: o orçamento em si"}
+   ], "fonte": "Câmara dos Deputados · Senado"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "O caminho", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🖋️", "texto": "O *presidente* escreve o projeto e o *Congresso* pode alterar", "sub": "Primeiro na CMO, comissão de deputados e senadores", "fonte": "Câmara dos Deputados", "data": "Portal oficial"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Depois da comissão:", "itens": [
+    {"icone": "🏛️", "texto": "Votação em *sessão conjunta* do Congresso"},
+    {"icone": "✅", "texto": "Volta ao presidente, que *sanciona* e vira lei"}
+   ], "fonte": "Câmara dos Deputados · Senado"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Na prática", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🔎", "texto": "Com a lei aprovada, o governo *libera as verbas* e o Congresso *fiscaliza*", "sub": "Ele avalia arrecadação, repasses e aplicação dos recursos", "fonte": "Senado", "data": "Portal oficial"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Se precisar mudar:", "itens": [
+    {"icone": "📨", "texto": "O presidente pode pedir *créditos adicionais*"},
+    {"icone": "🗳️", "texto": "O *Congresso* decide se aprova"}
+   ], "fonte": "Senado"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Por que o PPA dura 4 anos?", "texto": "O último ano do *PPA* é o *primeiro* do governo seguinte, para os programas *não pararem* na troca de governo, segundo a *Câmara*.", "fonte": "Câmara dos Deputados · Senado"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Como é uma eleição", "Emendas", "CPI"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
