@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 09h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "O que é uma *PEC* e por que é tão *difícil* aprovar?", "sub": "Entenda em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que é", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📖", "imagem": "foto1.jpg", "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons", "texto": "A *PEC* é a proposta que muda a *Constituição*", "sub": "É mais rígida que uma lei comum", "fonte": "Constituição Federal", "data": "Art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem pode propor:", "itens": [
+    {"icone": "👥", "texto": "Um *terço* dos deputados ou dos senadores"},
+    {"icone": "🏛️", "texto": "O *presidente* ou mais da metade das *Assembleias* estaduais"}
+   ], "fonte": "Constituição Federal"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "A votação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "texto": "Cada Casa vota *duas vezes*, e precisa de *três quintos* dos votos", "sub": "É mais que a maioria simples", "fonte": "Constituição Federal", "data": "Art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Votos mínimos:", "itens": [
+    {"icone": "🔢", "texto": "Câmara: *308* dos 513 deputados, em dois turnos"},
+    {"icone": "🔢", "texto": "Senado: *49* dos 81 senadores, em dois turnos"}
+   ], "fonte": "Correio da Manhã · Congresso em Foco"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Sem sanção", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📜", "texto": "A PEC não vai à sanção: é *promulgada* pelo próprio Congresso", "sub": "O presidente não pode sancionar nem vetar", "fonte": "Constituição Federal · Senado Verifica", "data": "Art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Limites:", "itens": [
+    {"icone": "✍️", "texto": "As Mesas da *Câmara* e do *Senado* promulgam a emenda"},
+    {"icone": "🛑", "texto": "Não se pode acabar com *direitos individuais* ou o *voto direto*"}
+   ], "fonte": "Constituição Federal"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Como foi a PEC mais recente?", "texto": "Em *14/10/2026* o Senado aprovou a PEC do fim da escala 6x1 com *75 votos a favor* e 1 contra. O mínimo era *49*.", "fonte": "CNN Brasil · Correio da Manhã"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
