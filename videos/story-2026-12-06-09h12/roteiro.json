@@ -1,13 +1,23 @@
 {
   "estilo": "seres",
-  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
   "barraProgresso": false,
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    { "type": "manchete", "categoria": "Domingo da Política", "icone": "🏛️",
-      "texto": "Lula passa por *duas cirurgias* em São Paulo e deve retomar as atividades na segunda-feira",
-      "sub": "Boletim do Sírio-Libanês: procedimentos sem intercorrências",
-      "fonte": "Agência Brasil / Folha / Estadão", "data": "05/12/2026", "duracao": 6.5 }
+    {
+      "type": "manchete",
+      "categoria": "Domingo da Política",
+      "icone": "🏛️",
+      "texto": "Lula faz *duas cirurgias* em SP e volta ao trabalho na segunda",
+      "sub": "Boletim do Sírio-Libanês: sem intercorrências",
+      "fonte": "Agência Brasil / Folha / Estadão",
+      "data": "05/12/2026",
+      "duracao": 6.5
+    }
   ]
 }
