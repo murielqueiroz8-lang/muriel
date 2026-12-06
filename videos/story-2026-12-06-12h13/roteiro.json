@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Você sabia?", "icone": "🏛️",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Fbaraglia / Domínio público / Wikimedia Commons",
+      "texto": "O *Orçamento* da União é uma lei: o de 2026 é a Lei 15.346, sancionada em janeiro",
+      "sub": "Ele reserva R$ 158,63 bi ao Bolsa Família e passa pelo Congresso",
+      "fonte": "Agência Senado / CNN Brasil", "data": "14/01/2026", "duracao": 6.5 }
+  ]
+}
