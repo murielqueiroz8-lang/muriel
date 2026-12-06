@@ -1,0 +1,18 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Política sem juridiquês", "icone": "🧾", "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons", "texto": "O que faz o *TCU* e quem fiscaliza o dinheiro público?", "sub": "Domingo da Política · explicado sem juridiquês", "fonte": "Constituição, arts. 71 e 73 / Conjur", "data": "06/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "Como o TCU *funciona*:", "itens": [
+      {"icone": "🏛️", "texto": "*Auxilia o Congresso* a fiscalizar o dinheiro da União"},
+      {"icone": "👥", "texto": "São *9 ministros*: 6 indicados pelo Congresso e 3 pela Presidência"},
+      {"icone": "🔎", "texto": "*Julga as contas* de quem administra dinheiro, bens e valores públicos federais"}
+    ], "fonte": "Constituição Federal, arts. 71 e 73 / Conjur", "duracao": 6},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "E as contas do *presidente*?", "itens": [
+      {"icone": "📄", "texto": "O TCU emite um *parecer prévio* em até *60 dias*"},
+      {"icone": "✅", "texto": "Pode recomendar *aprovar*, aprovar com ressalvas ou *rejeitar*"},
+      {"icone": "🗳️", "texto": "Quem *decide* é o *Congresso*: o parecer não o obriga"}
+    ], "fonte": "Constituição Federal, art. 71 / Portal do TCU", "duracao": 6},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
