@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🪨",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que são as *cláusulas pétreas* da Constituição?",
+      "sub": "O que nem o Congresso pode mudar, sem juridiquês",
+      "fonte": "Constituição, art. 60 / CNJ",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "O *núcleo duro* protegido:",
+      "itens": [
+        {
+          "icone": "🗺️",
+          "texto": "A *forma federativa* de Estado"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "O voto *direto, secreto, universal e periódico*"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "A *separação dos Poderes*"
+        }
+      ],
+      "fonte": "Constituição, art. 60, § 4º / CNJ",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Na *prática*:",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "Nem proposta de emenda que *tente abolir* esses temas pode ser votada"
+        },
+        {
+          "icone": "📜",
+          "texto": "Entram também os *direitos e garantias individuais* (art. 5º)"
+        },
+        {
+          "icone": "🔒",
+          "texto": "Mudança só com *nova Constituição*, segundo o CNJ"
+        }
+      ],
+      "fonte": "Constituição, art. 60, § 4º / CNJ",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
