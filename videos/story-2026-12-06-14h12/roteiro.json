@@ -1,0 +1,13 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {"type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+   "texto": "Lula diz que vai conversar com partidos aliados e anunciar *mais ministros* nesta semana",
+   "sub": "Até agora, só Trabuco (Fazenda) e Alckmin (Segurança Pública) foram anunciados",
+   "fonte": "g1 / Estadão", "data": "06/12/2026", "duracao": 7.5}
+ ]
+}
