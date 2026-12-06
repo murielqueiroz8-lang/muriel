@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Domingo da Política",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+   "texto": "O que é o *recesso parlamentar* e quando o Congresso para de votar?",
+   "sub": "Política sem juridiquês",
+   "fonte": "Congresso Nacional / Agência Senado",
+   "data": "06/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Domingo da Política",
+   "titulo": "Como o recesso *funciona*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Sem convocação extra, vai de *18 a 31 de julho* e de *23 de dezembro a 1º de fevereiro*"
+    },
+    {
+     "icone": "💰",
+     "texto": "O de julho só vale se o Congresso aprovar a *LDO* (lei de diretrizes orçamentárias)"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Sem sessões normais: *recesso* não é o Congresso fechado"
+    }
+   ],
+   "fonte": "Congresso Nacional / Agência Senado",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Domingo da Política",
+   "titulo": "E se surgir uma *urgência*?",
+   "itens": [
+    {
+     "icone": "👥",
+     "texto": "A *Comissão Representativa* (7 senadores e 16 deputados) zela pelas prerrogativas do Congresso"
+    },
+    {
+     "icone": "📣",
+     "texto": "Pode haver *convocação extraordinária* em caso de urgência ou interesse público relevante"
+    },
+    {
+     "icone": "📌",
+     "texto": "Nela, o Congresso só delibera sobre a *matéria para a qual foi convocado*"
+    }
+   ],
+   "fonte": "Congresso Nacional / Agência Senado",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
