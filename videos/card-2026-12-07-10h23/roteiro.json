@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "💸", "fake": true,
+     "texto": "É *falso* que o split payment vai tirar 20,95% de cada compra no Pix ou cartão",
+     "sub": "Checagem: Boatos.org e Lupa · veredito: falso",
+     "fonte": "Boatos.org / Lupa (checagem)", "data": "05/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🏪", "texto": "O split payment *separa os tributos* de compras de bens e serviços na hora do pagamento"},
+       {"icone": "🚫", "texto": "*Não* cria imposto sobre o Pix: transferir R$ 100 a um amigo *não* tem retenção"},
+       {"icone": "📅", "texto": "Teste começou em *15/10/2026*; uso *opcional* a partir do 2º semestre de 2027 e *obrigatório só em 2033*"}
+     ],
+     "fonte": "Lupa / Receita Federal / Boatos.org", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
