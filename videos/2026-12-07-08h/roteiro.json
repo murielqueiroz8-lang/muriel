@@ -1,0 +1,25 @@
+{
+  "estilo": "seres", "aberturaPronta": true,
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "🏛️", "contador": "1/3",
+      "texto": "Governo *deve enviar* hoje ao Congresso a PEC do ajuste fiscal",
+      "sub": "Proposta mira emendas e gastos obrigatórios", "fonte": "CNN Brasil / Poder360 / InfoMoney", "data": "07/12/2026" },
+    { "type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+      "itens": [ { "icone": "✂️", "texto": "Prevê *reduzir emendas* parlamentares" }, { "icone": "🛡️", "texto": "Planalto *descarta* mexer em saúde, educação e benefícios" } ],
+      "fonte": "CNN Brasil" },
+    { "type": "manchete", "categoria": "Economia", "icone": "💰", "contador": "2/3",
+      "texto": "Copom decide a *Selic* na quarta (9), a última decisão do ano",
+      "sub": "Taxa está em 13,75% ao ano", "fonte": "Estadão / CNN Brasil", "data": "07/12/2026" },
+    { "type": "fatos", "categoria": "Economia", "titulo": "O que *esperam*:",
+      "itens": [ { "icone": "📊", "texto": "Itaú BBA prevê Selic *mantida* em 13,75%" }, { "icone": "📅", "texto": "IPCA de novembro sai na *sexta* (11)" } ],
+      "fonte": "Estadão / CNN Brasil" },
+    { "type": "manchete", "categoria": "Mundo", "icone": "✈️", "contador": "3/3",
+      "texto": "Malásia retoma buscas pelo avião do *voo MH370*, sumido há 12 anos",
+      "sub": "Boeing 777 desapareceu em 2014 com 239 pessoas", "fonte": "g1 / Folha / CNN Brasil", "data": "07/12/2026" },
+    { "type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+      "itens": [ { "icone": "🚢", "texto": "Navio busca no *Oceano Índico* por 60 dias" }, { "icone": "📄", "texto": "Empresa só recebe se *achar* os destroços" } ],
+      "fonte": "g1 / Folha" },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo" }
+  ]
+}
