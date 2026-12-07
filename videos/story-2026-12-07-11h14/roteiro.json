@@ -6,8 +6,8 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
-      "texto": "Mercado prevê *inflação de 5,32%* em 2027 e corta a estimativa de crescimento do PIB para 0,71%",
-      "sub": "Boletim Focus, do Banco Central, sai antes da reunião do Copom",
+      "texto": "Mercado prevê *inflação de 5,32%* em 2027 e PIB de apenas 0,71%",
+      "sub": "Boletim Focus, do Banco Central",
       "fonte": "g1 / Poder360 / Estadão", "data": "07/12/2026", "duracao": 8.5 }
   ]
 }
