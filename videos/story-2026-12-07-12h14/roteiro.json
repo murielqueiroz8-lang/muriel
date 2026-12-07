@@ -5,10 +5,9 @@
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    { "type": "manchete", "categoria": "Salvador", "icone": "📍",
-      "texto": "Salvador tem *feriado* amanhã, dia de Nossa Senhora da Conceição da Praia, com missas desde as 5h e procissão no Comércio",
-      "sub": "Missa principal às 8h, com o cardeal Dom Sergio da Rocha; shoppings têm horário especial",
-      "fonte": "Correio / A Tarde / Alô Alô Bahia", "data": "07/12/2026", "duracao": 7,
-      "imagem": "foto.jpg", "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons" }
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Só *35,82%* das localidades indígenas têm internet, diz IBGE",
+      "sub": "38,86% não tinham nenhum meio de telecomunicação",
+      "fonte": "Agência Brasil / Poder360 / Metrópoles", "data": "07/12/2026", "duracao": 7 }
   ]
 }
