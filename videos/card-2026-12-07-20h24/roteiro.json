@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Tecnologia",
+      "icone": "🔐",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Sputniktilt / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Nestlé* investiga possível ataque hacker em meio a onda de incidentes pelo mundo",
+      "sub": "Empresa diz que as operações seguem normais",
+      "fonte": "g1 / CNN Brasil",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Tecnologia",
+      "titulo": "O que *se sabe* até agora:",
+      "itens": [
+        { "icone": "🔎", "texto": "A Nestlé apura *indícios* de incidente e chamou *especialistas externos*" },
+        { "icone": "🏭", "texto": "Até o momento, *sem impacto* nas operações, segundo a empresa" },
+        { "icone": "🌍", "texto": "LG Energy Solution parou *15 fábricas* após ataque; a maioria já voltou" }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
