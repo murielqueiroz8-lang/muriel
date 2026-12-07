@@ -1,0 +1,75 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏥",
+   "contador": "1/3",
+   "texto": "Grupo armado invade clínica na Bolívia para tentar *resgatar* o *Pablo Escobar de Goiás*",
+   "sub": "Bolívia decreta emergência e quer expulsar o brasileiro",
+   "fonte": "g1, CNN Brasil e Gazeta do Povo",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "itens": [
+    {"icone": "👮", "texto": "Segundo o governo boliviano, *32 homens* invadiram e *7 policiais* os renderam"},
+    {"icone": "🤝", "texto": "A Bolívia diz que age com a *Polícia Federal* para *expulsar* o brasileiro"}
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🤝",
+   "contador": "2/3",
+   "texto": "Canadá diz ter interesse em acordo com o *Brasil* ou com o *Mercosul*",
+   "sub": "Primeiro-ministro Mark Carney disse que a iniciativa teria de partir daqui",
+   "fonte": "CNN Brasil e Folha",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {"icone": "🗣️", "texto": "Para Carney, a decisão é do *Brasil* e do *Mercosul*"},
+    {"icone": "📉", "texto": "O Mercosul recebia *11,3%* das exportações brasileiras em 2010 e *7,4%* em 2025"}
+   ],
+   "fonte": "Folha (dados do ComexStat)"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🏛️",
+   "contador": "3/3",
+   "texto": "Governo Trump quer usar *400 milhões de dólares* do TikTok para construir um *arco do triunfo*",
+   "sub": "Dinheiro vem de acordo sobre a privacidade de crianças",
+   "fonte": "g1 e Folha (Reuters)",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "itens": [
+    {"icone": "⚖️", "texto": "A Casa Branca diz que o *Departamento de Justiça* considerou o uso *legal*"},
+    {"icone": "🗣️", "texto": "O senador democrata *Ed Markey* diz que parece *ilegal* e pede investigação"}
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
