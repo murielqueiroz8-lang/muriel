@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Salvador", "icone": "📍", "contador": "1/3",
+   "texto": "Salvador tem *feriado* amanhã, dia da padroeira da Bahia",
+   "sub": "Missa às 8h com o cardeal Dom Sergio da Rocha e procissão no Comércio",
+   "fonte": "Correio / A Tarde", "data": "07/12/2026",
+   "imagem": "foto1.jpg", "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons"},
+  {"type": "fatos", "categoria": "Salvador", "titulo": "O que *abre e fecha*:",
+   "itens": [
+    {"icone": "🛍️", "texto": "Shopping Barra abre das *9h às 22h*"},
+    {"icone": "⛪", "texto": "Última missa do dia, às *15h30*"}
+   ], "fonte": "A Tarde / Correio"},
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "contador": "2/3",
+   "texto": "Felipe Salto *integra a transição* de Trabuco na Fazenda",
+   "sub": "Economista aceitou convite do futuro ministro, em Brasília",
+   "fonte": "Estadão / InfoMoney", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📊", "texto": "Salto é economista-chefe da *Warren* e já dirigiu a IFI"},
+    {"icone": "🗓️", "texto": "Equipe só assume em *janeiro de 2027*"}
+   ], "fonte": "Estadão / InfoMoney"},
+  {"type": "manchete", "categoria": "Filmes", "icone": "🎬", "contador": "3/3",
+   "texto": "New York Times compra o *Letterboxd* por US$ 330 milhões",
+   "sub": "Rede social de cinema tem 35 milhões de usuários",
+   "fonte": "Folha / Poder360", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Filmes", "titulo": "O que *muda*:",
+   "itens": [
+    {"icone": "🆓", "texto": "Continua *gratuito*, com plano pago"},
+    {"icone": "📅", "texto": "Negócio deve fechar no *1º trimestre* de 2027"}
+   ], "fonte": "Folha / Poder360"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
