@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "👶",
+      "texto": "Ex-BBB Sarah Andrade *anuncia* que está grávida do primeiro filho",
+      "sub": "Ela e o namorado francês, Bruce Gervais, deram a notícia em vídeo",
+      "fonte": "CNN Brasil / Folha", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}
