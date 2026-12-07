@@ -1,0 +1,25 @@
+{
+  "estilo": "seres", "aberturaPronta": true,
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Esportes", "icone": "🏆", "contador": "1/3",
+      "texto": "Palmeiras vence o Grêmio por *2 a 1* e é pentacampeão da Copa do Brasil",
+      "sub": "Final única no Mané Garrincha, em Brasília", "fonte": "Estadão / Folha / CNN Brasil", "data": "06/12/2026" },
+    { "type": "fatos", "categoria": "Esportes", "titulo": "Como foi:",
+      "itens": [ { "icone": "⚽", "texto": "Gols de *Flaco López* e *Arias* no 1º tempo" }, { "icone": "✈️", "texto": "Time viaja ao *Catar* para a Intercontinental" } ],
+      "fonte": "Estadão / CNN Brasil" },
+    { "type": "manchete", "categoria": "Política", "icone": "🏛️", "contador": "2/3",
+      "texto": "Governador de Alagoas, Paulo Dantas, *renuncia* e Marcelo Victor assume",
+      "sub": "Mandato terminaria em cerca de um mês", "fonte": "CNN Brasil / Folha / Estadão", "data": "06/12/2026" },
+    { "type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+      "itens": [ { "icone": "📄", "texto": "Renúncia vale desde as *16h* de domingo (6)" }, { "icone": "🪑", "texto": "Vice-governador *renunciou* em 9 de outubro" } ],
+      "fonte": "CNN Brasil / Folha" },
+    { "type": "manchete", "categoria": "Tecnologia", "icone": "🔋", "contador": "3/3",
+      "texto": "LG suspende produção de baterias no mundo após *ataque hacker*",
+      "sub": "Empresa fornece baterias para Tesla e GM", "fonte": "g1 / Folha / Estadão / CNN Brasil", "data": "07/12/2026" },
+    { "type": "fatos", "categoria": "Tecnologia", "titulo": "O que *se sabe*:",
+      "itens": [ { "icone": "🌙", "texto": "Ataque detectado na madrugada de *domingo*" }, { "icone": "🔧", "texto": "Retomada será *gradual*, sem prazo" } ],
+      "fonte": "g1 / CNN Brasil" },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo" }
+  ]
+}
