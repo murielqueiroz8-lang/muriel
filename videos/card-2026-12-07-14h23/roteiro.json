@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Governo apresenta hoje, às 15h, a *PEC do ajuste fiscal* para conter gastos e elevar a arrecadação",
+      "sub": "Texto ainda precisa ser analisado por deputados e senadores",
+      "fonte": "Estadão / CNN Brasil / Folha",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que o pacote *prevê*, segundo fontes do governo:",
+      "itens": [
+        {
+          "icone": "🏦",
+          "texto": "CSLL dos *bancos* sobe de 20% para *25%*"
+        },
+        {
+          "icone": "🌾",
+          "texto": "IR mínimo de *10%* para grandes produtores do agro (renda acima de R$ 600 mil/ano)"
+        },
+        {
+          "icone": "✂️",
+          "texto": "*Contenção* de emendas parlamentares e gatilho para limitar o gasto"
+        }
+      ],
+      "fonte": "CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "📜",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: Mariordo (Mario Roberto Durán Ortiz) / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Próximo passo: PEC vai ao *Congresso*, com relatoria de Camilo Santana",
+      "sub": "Apresentação do plano às 15h, com Durigan, Trabuco e Moretti",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
