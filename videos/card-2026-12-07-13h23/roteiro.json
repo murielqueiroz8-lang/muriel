@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Economia", "icone": "💸", "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Pix* bate recorde: 330,5 milhões de transações em um único dia",
+      "sub": "O Banco Central diz que o recorde foi na sexta (4) e movimentou R$ 188,2 bilhões",
+      "fonte": "g1 / CNN Brasil", "data": "07/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Economia", "titulo": "O que *mostram* os números:",
+      "itens": [
+        { "icone": "📈", "texto": "*330,5 milhões* de transações na sexta (4)" },
+        { "icone": "💰", "texto": "Elas movimentaram *R$ 188,2 bilhões*" },
+        { "icone": "🗓️", "texto": "O recorde anterior era de *319,7 milhões*, em 6 de novembro" }
+      ],
+      "fonte": "g1 / CNN Brasil", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}
