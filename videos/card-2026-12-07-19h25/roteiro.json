@@ -1,0 +1,32 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "🏦", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Governo prepara *IOF* sobre novas aplicações em *LCI e LCA*, hoje isentas",
+     "sub": "Cobrança virá por decreto, dentro do pacote fiscal",
+     "fonte": "g1 / Folha / Agência Brasil", "data": "07/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *já* foi dito:",
+     "itens": [
+       {"icone": "🆕", "texto": "Vale só para *novas aplicações*; o que já foi comprado fica de fora"},
+       {"icone": "🧮", "texto": "Alíquota *equivalente a 5% do IR*, segundo o ministro Durigan; valor exato não saiu"},
+       {"icone": "💰", "texto": "Governo estima *R$ 4 bi* em 2027, segundo a Folha"}
+     ],
+     "fonte": "g1 / Folha / Agência Brasil", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "Entenda *rapidinho*:",
+     "itens": [
+       {"icone": "🏠", "texto": "*LCI*: o investidor empresta ao banco, que aplica no setor imobiliário"},
+       {"icone": "🌾", "texto": "*LCA*: mesma lógica, para o agronegócio"},
+       {"icone": "📊", "texto": "Hoje, LCA e LCI somam *R$ 1,12 tri* em estoque na B3 (nov/2026)"}
+     ],
+     "fonte": "g1 / Folha / B3", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+     "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
