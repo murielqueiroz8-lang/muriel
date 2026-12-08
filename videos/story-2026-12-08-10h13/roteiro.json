@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Recorde", "icone": "🇧🇷",
+      "texto": "*Pix* bate recorde e passa de 330 milhões de transações em um único dia",
+      "sub": "Foram R$ 188,2 bilhões movimentados na sexta (4), diz o Banco Central",
+      "fonte": "Agência Brasil / Folha", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}
