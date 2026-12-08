@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasília", "icone": "🚨",
+     "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Senado from Brasilia, Brazil / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Homem *ameaça explodir* caminhonete na Esplanada, em Brasília, e acaba preso",
+     "sub": "Itamaraty e Ministério da Saúde foram evacuados",
+     "fonte": "Agência Brasil / Estadão / Poder360", "data": "08/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasília", "titulo": "O que *se sabe*:",
+     "itens": [
+       {"icone": "🚓", "texto": "Ele estacionou em frente ao *Itamaraty* e pedia para falar com uma autoridade"},
+       {"icone": "🏢", "texto": "Prédios do *Itamaraty* e da *Saúde* foram evacuados e vias, fechadas"},
+       {"icone": "🤝", "texto": "Depois de negociar com a PM, ele *se rendeu* sem violência"}
+     ],
+     "fonte": "Agência Brasil / Estadão / Poder360", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasília", "titulo": "E *agora*:",
+     "itens": [
+       {"icone": "🔎", "texto": "A PM apura o caso; o homem *ainda não foi identificado* oficialmente"},
+       {"icone": "🐕", "texto": "O esquadrão antibombas e um cão farejador *vistoriaram* o veículo"}
+     ],
+     "fonte": "Estadão / Poder360", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
