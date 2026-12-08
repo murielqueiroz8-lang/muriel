@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Economia","icone": "💵","contador": "1/3",
+   "texto": "*Dólar* sobe mais de *1%* e chega a *R$ 5,79* após o pacote fiscal",
+   "sub": "Na segunda (7), a moeda fechou a R$ 5,69; Ibovespa cai","fonte": "g1, Folha e CNN Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "📊","texto": "Analistas dizem que o pacote é *positivo*, mas *insuficiente* para estabilizar a dívida"},
+    {"icone": "🏦","texto": "Amanhã (9) é a *Superquarta*: decisões de juros do *Brasil* e dos *EUA*"}],
+   "fonte": "g1 / Folha / CNN Brasil"},
+  {"type": "manchete","categoria": "Educação","icone": "🏆","contador": "2/3",
+   "texto": "Dois professores brasileiros são finalistas do *Nobel da Educação*",
+   "sub": "Rodrigo da Vitória Gomes e Paulo Roberto Jubilut entre os 50 do Global Teacher Prize","fonte": "CNN Brasil e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Educação","itens": [
+    {"icone": "🔬","texto": "*Rodrigo* dá aulas de ciências para presos em *Linhares (ES)*"},
+    {"icone": "🎥","texto": "*Jubilut* tem aulas gratuitas de *biologia* no YouTube; o prêmio é de *US$ 1 milhão*"}],
+   "fonte": "CNN Brasil / Estadão"},
+  {"type": "manchete","categoria": "Música","icone": "🎤","contador": "3/3",
+   "texto": "*Carlinhos Brown* diz que não sabia de pedido contra a marca *Mano Brown*: *alguém errou feio*",
+   "sub": "Empresa dele pediu ao INPI a anulação do registro, em março","fonte": "g1, Folha e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Música","itens": [
+    {"icone": "⚖️","texto": "A defesa de *Mano Brown* diz que os caminhos musicais dos dois são *distintos*"},
+    {"icone": "📝","texto": "O *INPI* ainda não se pronunciou sobre o caso"}],
+   "fonte": "g1 / Estadão"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
