@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "INSS divulga o calendário de 2027: os pagamentos começam em *25 de janeiro*",
+      "sub": "Quem recebe um salário mínimo é pago primeiro; consulte no Meu INSS ou no 135",
+      "fonte": "g1 / Folha", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}
