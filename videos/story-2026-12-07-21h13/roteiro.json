@@ -5,9 +5,9 @@
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇨🇦",
-      "texto": "Canadá diz ter interesse em acordo comercial com o *Brasil* ou com o Mercosul",
-      "sub": "Premiê Carney: a iniciativa teria de partir do Brasil e do bloco",
-      "fonte": "CNN Brasil / Folha", "data": "07/12/2026", "duracao": 6.5 }
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🌾",
+      "texto": "Fundo do Mubadala eleva para *R$ 8* por ação a oferta pela Kepler Weber, fabricante de silos",
+      "sub": "Oferta passa de R$ 7,50 para R$ 8; leilão segue marcado para 17 de dezembro",
+      "fonte": "Folha / Estadão", "data": "07/12/2026", "duracao": 6.5 }
   ]
 }
