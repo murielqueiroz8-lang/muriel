@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Bahia",
+      "icone": "🔥",
+      "texto": "*Bahia* vende 41,5% da *Bahiagás* à japonesa Mitsui por R$ 1,33 bi",
+      "sub": "Contrato saiu no Diário Oficial nesta terça (8)",
+      "fonte": "CNN Brasil / Correio / Valor Econômico",
+      "data": "08/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Bahia",
+      "titulo": "O que *se sabe* sobre a venda:",
+      "itens": [
+        {
+          "icone": "🏢",
+          "texto": "A Mitsui, que já era sócia, vai de *41,5% para 83%* do capital total"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "O Estado diz que mantém *51% das ações com voto* e o controle da empresa"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "Venda foi alvo de ação na Justiça e de *críticas da oposição*; o governo defende atrair investimento"
+        }
+      ],
+      "fonte": "CNN Brasil / Correio / Valor Econômico",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
