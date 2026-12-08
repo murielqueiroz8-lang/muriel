@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇨🇦",
+      "texto": "Canadá diz ter interesse em acordo comercial com o *Brasil* ou com o Mercosul",
+      "sub": "Premiê Carney: a iniciativa teria de partir do Brasil e do bloco",
+      "fonte": "CNN Brasil / Folha", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}
