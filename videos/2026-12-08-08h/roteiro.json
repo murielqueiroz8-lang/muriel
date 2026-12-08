@@ -1,0 +1,89 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💸",
+   "contador": "1/3",
+   "texto": "Novo pacote fiscal do governo prevê *cortar R$ 78,4 bilhões* e subir imposto de *bancos* e *Big Techs*",
+   "sub": "Para valer, as medidas precisam passar pelo Congresso",
+   "fonte": "g1 e Agência Brasil",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "🏦",
+     "texto": "A *CSLL dos bancos* sobe de *20% para 25%* e as Big Techs passam a pagar *Cide*"
+    },
+    {
+     "icone": "📉",
+     "texto": "O limite de alta dos gastos cai de *2,5%* para *1,8%* ao ano"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "contador": "2/3",
+   "texto": "*Ricardinho* deixa a Globo e será o novo *executivo de futebol* do Corinthians",
+   "sub": "Ele atuará na gestão de Sérgio Janikian, a partir de janeiro",
+   "fonte": "CNN Brasil e Estadão",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "O clube tem dívida de quase *R$ 3 bilhões* e salários atrasados"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "📵",
+   "contador": "3/3",
+   "texto": "Reino Unido vai *proibir* redes sociais para menores de *16 anos* a partir de maio",
+   "sub": "A regra vale a partir de 26 de maio de 2027",
+   "fonte": "g1 (BBC) e Estadão",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "itens": [
+    {
+     "icone": "📱",
+     "texto": "Cerca de *200 plataformas* serão atingidas; apps de mensagem ficam fora"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A Ofcom poderá multar em até *18 milhões de libras* ou *10%* do faturamento"
+    }
+   ],
+   "fonte": "g1 (BBC)"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
