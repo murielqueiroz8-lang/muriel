@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Música",
+      "icone": "🎵",
+      "texto": "A *Vevo*, dos clipes no YouTube, vai fechar em 2027 após 17 anos",
+      "sub": "Clipes seguem nos canais dos artistas",
+      "fonte": "g1 / Estadão",
+      "data": "09/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
