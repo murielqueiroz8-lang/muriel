@@ -6,8 +6,8 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "👗",
-      "texto": "Vestido da vingança da princesa Diana é vendido por *US$ 5,8 milhões* e bate recorde mundial em leilão",
-      "sub": "US$ 7,2 milhões com taxas, na Sotheby's de Nova York",
+      "texto": "Vestido da vingança de Diana é vendido por *US$ 5,8 milhões*, recorde em leilão",
+      "sub": "US$ 7,2 milhões com taxas, na Sotheby's",
       "fonte": "CNN Brasil / InfoMoney", "data": "09/12/2026", "duracao": 6.5 }
   ]
 }
