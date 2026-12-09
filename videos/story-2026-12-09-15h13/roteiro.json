@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "👗",
+      "texto": "Vestido da vingança da princesa Diana é vendido por *US$ 5,8 milhões* e bate recorde mundial em leilão",
+      "sub": "US$ 7,2 milhões com taxas, na Sotheby's de Nova York",
+      "fonte": "CNN Brasil / InfoMoney", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}
