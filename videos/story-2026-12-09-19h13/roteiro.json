@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Clima", "icone": "🌡️",
+      "texto": "Inmet emite *alerta vermelho* de onda de calor para *144 cidades* de cinco estados",
+      "sub": "Bahia, Tocantins, Piauí, Minas e Goiás, até segunda-feira (14)",
+      "fonte": "Estadão / Folha", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}
