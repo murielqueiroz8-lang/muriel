@@ -1,0 +1,42 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🌾",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Roosevelt Pinheiro/ABr / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Pacote fiscal deve atingir *537 mil produtores rurais*, estima a CNA",
+      "sub": "Número equivale a 55% dos que declaram IR, segundo a entidade",
+      "fonte": "CNN Brasil / g1",
+      "data": "08/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que o *pacote* prevê para o campo:",
+      "itens": [
+        {"icone": "💰", "texto": "Incluir renda rural acima de *R$ 600 mil/ano* no imposto mínimo"},
+        {"icone": "📄", "texto": "IOF sobre novas *LCAs* e LCIs, por decreto"},
+        {"icone": "🏛️", "texto": "Governo estima *R$ 6 bi* em 2027 só no IR. CNA teme crédito mais caro"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
