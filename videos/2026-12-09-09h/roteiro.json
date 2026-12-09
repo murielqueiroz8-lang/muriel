@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Segurança","icone": "🚔","contador": "1/3",
+   "texto": "*PF* faz operação contra esquema que desviava *fuzis* para facções e milícias do RJ",
+   "sub": "São 11 mandados de prisão e 37 de busca, em 9 cidades",
+   "fonte": "g1 e CNN Brasil","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Segurança","itens": [
+   {"icone": "📄","texto": "Segundo a PF, o grupo usava *documentos falsos* para comprar armas em nome de terceiros"},
+   {"icone": "🔎","texto": "As duas fases anteriores prenderam *20 pessoas* e apreenderam *32 armas*"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete","categoria": "Política","icone": "🏛️","contador": "2/3",
+   "texto": "Relator diz que corte em *emendas* no ajuste fiscal será de *R$ 11 bi*",
+   "sub": "O governo havia proposto cortar R$ 17,2 bi",
+   "fonte": "CNN Brasil e InfoMoney","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Política","itens": [
+   {"icone": "💰","texto": "Governo já pagou *R$ 40,2 bi* em emendas de janeiro a novembro de 2026"},
+   {"icone": "📅","texto": "Relatores querem votar o pacote até *sexta (11)*"}],
+   "fonte": "InfoMoney / CNN Brasil"},
+  {"type": "manchete","categoria": "Mundo","icone": "🌏","contador": "3/3",
+   "texto": "*Coreia do Norte* dispara mísseis balísticos, e Seul faz reunião de emergência",
+   "sub": "Um dos mísseis percorreu mais de 800 km",
+   "fonte": "g1 e CNN Brasil","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Mundo","itens": [
+   {"icone": "🇯🇵","texto": "O *Japão* relatou dois possíveis lançamentos; o primeiro parece ter caído fora de sua zona econômica"},
+   {"icone": "🌐","texto": "O disparo vem *dias* após Kim visitar a *China* e antes do G20, em Miami"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
