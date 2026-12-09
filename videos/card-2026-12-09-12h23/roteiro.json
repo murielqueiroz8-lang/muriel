@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "📦",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Complexo Industrial Portuário de Suape from Brasil / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "Governo *eleva* imposto de importação de vidros, tecidos sintéticos e correias de metal",
+      "sub": "Novas alíquotas de 30% e 35%, publicadas no Diário Oficial",
+      "fonte": "Estadão / CNN Brasil",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda*:",
+      "itens": [
+        {
+          "icone": "⚙️",
+          "texto": "Correias de metal e tecidos sintéticos vão a *30%* a partir de 10/12"
+        },
+        {
+          "icone": "🪟",
+          "texto": "Vidros planos (flotados) vão a *35%* a partir de 26/12"
+        },
+        {
+          "icone": "📆",
+          "texto": "Alíquotas valem por *um ano* (Resolução Gecex 998)"
+        }
+      ],
+      "fonte": "Estadão / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
