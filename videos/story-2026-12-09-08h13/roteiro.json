@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "🔥",
+      "texto": "Meme *67* é o que mais cresceu nas buscas do Google no Brasil em 2026, e a Copa foi o assunto do ano",
+      "sub": "Metade dos 10 memes do ranking é de futebol",
+      "fonte": "g1 / Folha", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}
