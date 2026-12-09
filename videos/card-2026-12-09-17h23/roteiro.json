@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🚨", "fake": true,
+     "texto": "É *golpe* o site que promete *96% de desconto* em dívidas com o nome da *Serasa*",
+     "sub": "Página usa logo da empresa e pede CPF; Serasa diz que o site não é dela",
+     "fonte": "Lupa (checagem)", "data": "09/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "icone": "🛡️",
+     "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🌐", "texto": "O endereço oficial é *serasa.com.br*; o do golpe termina em *.fun*"},
+       {"icone": "🧾", "texto": "A proposta é *igual* para qualquer CPF: a consulta não é real"},
+       {"icone": "📣", "texto": "Na dúvida, *não passe dados* e denuncie no canal da Serasa"}
+     ],
+     "fonte": "Lupa (checagem)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
