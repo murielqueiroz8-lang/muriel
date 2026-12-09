@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type":"manchete","categoria":"Economia","icone":"💰","contador":"1/3",
+   "texto":"Relator propõe *IR de 5%* sobre *LCI e LCA* a partir de 2027",
+   "sub":"Proposta faz parte do ajuste fiscal e ainda será votada na Câmara",
+   "fonte":"CNN Brasil, Folha e Poder360","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Economia","itens":[
+   {"icone":"📜","texto":"Títulos emitidos *até a lei* continuam *isentos*, segundo o parecer"},
+   {"icone":"🏦","texto":"O texto mantém o aumento da *CSLL dos bancos*, de *20% para 25%*"}],
+   "fonte":"CNN Brasil / Poder360"},
+  {"type":"manchete","categoria":"Brasil","icone":"🚄","contador":"2/3",
+   "texto":"Governo formaliza acordo para *retomar o trem-bala* entre *Rio e São Paulo*",
+   "sub":"Ainda não há data para obras nem para o início da operação",
+   "fonte":"g1 e Metrópoles","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Brasil","itens":[
+   {"icone":"📏","texto":"O trajeto teria *417 km*, passando por *11 municípios*"},
+   {"icone":"💶","texto":"Empresas e governo ainda precisam *captar investimento*"}],
+   "fonte":"g1 / Metrópoles"},
+  {"type":"manchete","categoria":"Esportes","icone":"⚽","contador":"3/3",
+   "texto":"*Real Madrid* vence o *Arsenal* por *4 a 2* e lidera a Champions",
+   "sub":"Mbappé marcou duas vezes; Vinicius Júnior ficou no banco",
+   "fonte":"Folha e CNN Brasil","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Esportes","itens":[
+   {"icone":"🔥","texto":"Os *seis gols* saíram no *primeiro tempo*"},
+   {"icone":"✅","texto":"*Seis vitórias em seis jogos* e vaga direta nas *oitavas*"}],
+   "fonte":"Folha / CNN Brasil"},
+  {"type":"cta","texto":"Segue o *Seres HU* para notícias todo dia","botao":"Seguir","sub":"Brasil · Política · Economia · Mundo","rodape":"SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
