@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "AGU pede na Justiça que dez influenciadores paguem *R$ 29,5 milhões* por propaganda de bets",
+      "sub": "Ação ainda não foi julgada; valores vão de R$ 127 mil a R$ 12 milhões",
+      "fonte": "g1 / CNN Brasil / Estadão", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}
