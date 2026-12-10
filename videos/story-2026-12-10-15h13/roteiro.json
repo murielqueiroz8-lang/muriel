@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌎",
+      "texto": "Trump diz que os EUA vão *prorrogar* a trégua comercial com a China",
+      "sub": "Acordo vence em 10 de janeiro; Trump e Xi se reúnem no G20",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}

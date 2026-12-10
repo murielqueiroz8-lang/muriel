@@ -1,0 +1,4 @@
+https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml
+https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-china/
+https://www1.folha.uol.com.br/mercado/2026/12/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-a-china.shtml
+Checagem: 3 matérias lidas (ler.py), fatos batem (fala de Trump 10/12, trégua vence 10/01, encontro com Xi no G20); busca por boato/checagem sem nenhum desmentido.
