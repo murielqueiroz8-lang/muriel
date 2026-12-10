@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "PF faz *buscas* contra servidor do *STF* em operação sobre venda de decisões",
+      "sub": "Ele é suspeito de lavar dinheiro do esquema",
+      "fonte": "Folha / CNN Brasil / Estadão",
+      "data": "10/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
