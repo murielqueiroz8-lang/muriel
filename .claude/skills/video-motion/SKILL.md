@@ -238,7 +238,8 @@ A Muriel autorizou as rotinas a PUBLICAR SOZINHAS Reels, Stories e cards de not�
 
 Depois de publicar, envie à Muriel o permalink e as fontes de cada notícia. Se publicou por esta autorização, diga "publicado automaticamente". Nunca apague nem edite posts publicados. Limite: a API aceita 100 publicações por 24 h; se passar de 80, pare e avise.
 
-## Reels: abertura e ritmo novos (revisão de 02/12/2026)
+## (DESATIVADO em 10/12/2026 — voltou o estilo clássico) Reels: abertura e ritmo novos (revisão de 02/12/2026)
+> A Muriel pediu para **voltar ao estilo anterior dos Reels**. A estrutura abaixo (abertura direta, sem vinheta/hook/capítulo/enquete, 40-50 s) NÃO deve mais ser usada nos Reels. As correções de layout e de voz continuam valendo. Use "Reels: estilo clássico" mais abaixo.
 - **Abertura:** o Reels começa na manchete da notícia mais forte, já inteira no quadro 0 (use `"aberturaPronta": true` no roteiro). Sem vinheta, sem hook separado, sem capítulo gigante.
 - **Estrutura:** manchete 1/3 → fatos (até 2 itens curtos, ou a curiosidade) → manchete 2/3 → fatos → manchete 3/3 → fatos → cta. Use `"contador": "1/3"` na manchete (etiqueta discreta). Sem cenas `capitulo`, `local`, `enquete` e sem `ticker` (a faixa rolando compete com a voz; o render já a ignora quando há voz, a menos que `"tickerComVoz": true`).
 - **Duração-alvo: 40 a 50 s** (teste de 2 notícias deu 29 s). Manchetes de até 14 palavras.
@@ -284,3 +285,8 @@ A Muriel é de Salvador: o perfil reserva espaços diários para o que acontece 
 - **Stories:** 8h11, 12h11 e 18h11.
 - **Reels:** com entrega às 12h e às 18h (execuções das 11h41 e 17h41): **1 das 3 notícias é de Salvador/Bahia** (o Reels continua com pelo menos 2 notícias do Brasil; a baiana conta como Brasil).
 - Se não houver assunto baiano confirmado, siga a editoria normal.
+
+
+## Reels: estilo clássico (volta em 10/12/2026, pedido da Muriel)
+Estrutura dos Reels de "3 notícias" (a que estava em uso até 02/12): **vinheta** ("notícia do dia · DD/MM · EEh") → **hook** em pergunta/contraste, com o selo "3 notícias em 1 minuto" e "Fica até o fim: tem enquete 👀" → para cada notícia: **capitulo** (N de 3) → **local** (se houver lugar específico; Brasil com 🇧🇷 e cidade/estado) → **manchete** (fonte + data) → **fatos** ou **curiosidade** (até 3 itens) → (se for leve, um meme da biblioteca ou original de emoji) → **enquete** com as 3 notícias → **cta**. Com **faixa de letreiro** (`"ticker"` com 1 a 2 notícias do dia, preferindo o Brasil) e `"tickerComVoz": true` (sem isso o render esconde a faixa quando há voz). **Sem** `aberturaPronta` e sem `contador`. Duração: **60 a 70 s** com a narração. A capa é a do render (fim da primeira cena) e o `thumb_offset` da publicação acompanha. Legenda: gancho em pergunta, 1 linha por notícia, chamada para comentar A/B/C.
+Quando o assunto for do espaço "Fica ligado", "Salvador e Bahia" ou do "Domingo da Política", vale a regra daquela seção para a escolha do tema; o formato do vídeo continua o clássico.

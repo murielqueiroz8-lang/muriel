@@ -557,15 +557,15 @@ ${H < 1700 ? `.scene{padding-bottom:100px!important;padding-top:150px!important}
 .estilo-seres .news{--marcador:${AZUL}}
 .emoji-wrap{position:relative;display:grid;place-items:center;width:210px;height:210px}
 .tag.cont{background:transparent;color:var(--suave);border:3px solid currentColor;padding:7px 18px;font-size:28px}
-.estilo-seres .scene:has(.content.fatos .emoji-wrap),.estilo-seres .scene:has(.content.fatos .foto){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : 380}px!important}
-.estilo-seres .content.fatos .foto,.estilo-seres .content.fatos .emoji-wrap{width:100%;height:${H < 1700 ? 390 : 520}px;aspect-ratio:auto;flex:none}
+.estilo-seres .scene:has(.content.fatos .emoji-wrap),.estilo-seres .scene:has(.content.fatos .foto){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : (tickerTxt ? 290 : 380)}px!important}
+.estilo-seres .content.fatos .foto,.estilo-seres .content.fatos .emoji-wrap{width:100%;height:${H < 1700 ? 390 : (tickerTxt ? 340 : 520)}px;aspect-ratio:auto;flex:none}
 .estilo-seres .content.fatos .fato{font-size:${H < 1700 ? 46 : 50}px}
 .estilo-seres .content.fatos .emoji-wrap{border-radius:28px;background:linear-gradient(135deg,rgba(108,43,255,.10),rgba(79,110,247,.16))}
-.estilo-seres .content.fatos .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : 280}px}
-.estilo-seres .scene:has(.content.manchete){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : 380}px!important}
-.estilo-seres .content.manchete .foto,.estilo-seres .content.manchete .emoji-wrap{width:100%;height:${H < 1700 ? 390 : 520}px;aspect-ratio:auto}
+.estilo-seres .content.fatos .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : (tickerTxt ? 210 : 280)}px}
+.estilo-seres .scene:has(.content.manchete){justify-content:flex-start!important;padding-top:${H < 1700 ? 180 : (tickerTxt ? 290 : 380)}px!important}
+.estilo-seres .content.manchete .foto,.estilo-seres .content.manchete .emoji-wrap{width:100%;height:${H < 1700 ? 390 : (tickerTxt ? 340 : 520)}px;aspect-ratio:auto}
 .estilo-seres .content.manchete .emoji-wrap{border-radius:28px;background:linear-gradient(135deg,rgba(108,43,255,.10),rgba(79,110,247,.16))}
-.estilo-seres .content.manchete .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : 280}px}
+.estilo-seres .content.manchete .emoji-wrap .emoji{font-size:${H < 1700 ? 230 : (tickerTxt ? 210 : 280)}px}
 .emoji-wrap .emoji{font-size:170px;line-height:1;display:block}
 .ring{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;border:10px solid var(--acento);pointer-events:none}
 .ring.grande{width:560px;height:560px;margin:-280px 0 0 -280px;border-color:${AZUL}}

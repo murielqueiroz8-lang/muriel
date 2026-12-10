@@ -1,0 +1,52 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "ticker": [
+  "Prazo para justificar ausência no 1º turno termina na quinta (3)",
+  "Golpe do falso emprego no RS é alvo de operação em SP"
+ ],
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Pesquisa Atlas/Bloomberg: Lula é *desaprovado* por 49,2% e *aprovado* por 48%",
+   "sub": "É a primeira vez em 2026 que a desaprovação fica abaixo de 50%",
+   "fonte": "Estadão / InfoMoney",
+   "data": "02/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Desaprovação *caiu* de 53%, em outubro"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Governo é *ruim ou péssimo* para 45,4%"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Música",
+   "icone": "🎧",
+   "texto": "Spotify revela os mais ouvidos de 2026: *MC Ryan SP* lidera no Brasil",
+   "sub": "Henrique & Juliano ficam em 2º e Panda em 3º",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "02/12/2026"
+  }
+ ],
+ "tickerComVoz": true,
+ "voz": false,
+ "som": false
+}
