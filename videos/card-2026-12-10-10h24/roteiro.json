@@ -1,0 +1,47 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "💰",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "fake": true,
+      "texto": "É *falso* que o salário mínimo será de R$ 2.200 em 2027",
+      "sub": "Vídeo com César Tralli é deepfake feito por IA",
+      "fonte": "Aos Fatos (checagem)",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        { "icone": "📄", "texto": "A proposta do governo para 2027 é de *R$ 1.741* (hoje: R$ 1.621)" },
+        { "icone": "⏳", "texto": "O valor *ainda não* foi fixado: depende do INPC de novembro, que sai em 11/12" },
+        { "icone": "📜", "texto": "O reajuste sai por *decreto* e vale a partir de 1º de janeiro" }
+      ],
+      "fonte": "Aos Fatos / Congresso em Foco / Band",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
