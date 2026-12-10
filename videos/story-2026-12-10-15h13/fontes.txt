@@ -1,4 +1,3 @@
-https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml
-https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-china/
-https://www1.folha.uol.com.br/mercado/2026/12/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-a-china.shtml
-Checagem: 3 matérias lidas (ler.py), fatos batem (fala de Trump 10/12, trégua vence 10/01, encontro com Xi no G20); busca por boato/checagem sem nenhum desmentido.
+https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-justica-suspende-posse-de-janikian/
+https://www.estadao.com.br/esportes/futebol/justica-suspende-temporariamente-a-posse-de-sergio-janikian-como-presidente-do-corinthians-npres/
+Checagem: 2 matérias lidas (ler.py) + WebSearch com Gazeta Esportiva, Lance, Terra confirmando; fatos batem (posse de 4/1 suspensa, perícia, eleição não anulada). Sem checagem de boato contrária. Troca: Trump/China e Amodei já estavam em Reels de hoje.
