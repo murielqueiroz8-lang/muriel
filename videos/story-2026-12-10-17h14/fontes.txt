@@ -1,0 +1,3 @@
+https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets
+https://www1.folha.uol.com.br/mercado/2026/12/servicos-tem-recuo-inesperado-em-outubro-e-ibge-ve-impacto-da-proibicao-das-bets.shtml
+Checagem: matérias lidas (ler.py), dado oficial do IBGE (PMS); WebSearch por boato/checagem sem desmentido; Reuters previa +0,1% (Folha).
