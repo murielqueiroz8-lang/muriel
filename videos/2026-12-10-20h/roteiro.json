@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trabuco mantém chefes da Receita e da PGFN na Fazenda, diz g1",
+  "Relator na Câmara diz que não muda o mérito da PEC do ajuste, diz g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 10/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Um *banco* nos EUA e um Natal com *risco* de choque",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "*Itaú* recebe aval da *FDIC* para abrir banco nos *EUA*",
+   "sub": "Falta só a autorização do Fed para operar",
+   "fonte": "g1 / Estadão",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Desde quando o Itaú está lá?",
+   "texto": "O Itaú atua nos *Estados Unidos* desde *1979*.",
+   "fonte": "g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "O alerta é no *centro* da capital",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "🎄",
+   "texto": "MP aponta *risco de choque* na decoração de *Natal* do centro de SP",
+   "sub": "Recomenda desligar as instalações; prefeitura diz que não houve incidentes",
+   "fonte": "Folha / CNN Brasil",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "O que a *perícia* viu:",
+   "itens": [
+    {
+     "icone": "⚡",
+     "texto": "Estruturas metálicas *sem aterramento*"
+    },
+    {
+     "icone": "🔌",
+     "texto": "Emendas feitas só com *fita isolante*"
+    },
+    {
+     "icone": "📍",
+     "texto": "Viaduto do Chá e Theatro Municipal entre os locais"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "💼",
+   "texto": "Lula diz que vai enviar ao Congresso projeto sobre *supersalários*",
+   "sub": "Segundo ele, ainda nesta semana",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🗣️",
+     "texto": "Falou na diplomação no *TSE*, em Brasília"
+    },
+    {
+     "icone": "💰",
+     "texto": "O teto do funcionalismo é de *R$ 46.366,19*"
+    },
+    {
+     "icone": "📄",
+     "texto": "Os detalhes do projeto *não foram divulgados*"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Itaú nos EUA",
+    "Risco no Natal de SP",
+    "Projeto dos supersalários"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
