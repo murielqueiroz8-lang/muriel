@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Streaming", "icone": "🎬",
+      "texto": "Senado aprova taxa de *3%* para Netflix e *0,8%* para YouTube e redes, e o texto vai à sanção",
+      "sub": "Dinheiro vai para o fundo do audiovisual; regras valem em 1 ano",
+      "fonte": "g1 / BBC Brasil / Folha", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}
