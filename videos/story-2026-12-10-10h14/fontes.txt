@@ -1,0 +1,3 @@
+https://www1.folha.uol.com.br/mercado/2026/12/gasto-em-viagens-nacionais-bate-recorde-e-alagoas-fica-em-1o-lugar-veja-ranking-de-2025.shtml (lida com ler.py)
+https://www.metropoles.com/brasil/ibge-viagens-nacionais-batem-recorde-e-atingem-208-milhoes-em-2025 (lida via WebFetch; 20,8 mi de viagens batem com a Folha)
+Checagem: busca por boato/falso sem resultado; dados da Pnad Contínua Turismo (IBGE), divulgados em 10/12/2026.
