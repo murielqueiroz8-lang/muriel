@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🏦",
+      "texto": "*Itaú* recebe aval dos EUA para abrir um banco e agora espera só o *Federal Reserve*",
+      "sub": "A aprovação do FDIC veio antes do previsto pelo banco",
+      "fonte": "g1 / Estadão", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}
