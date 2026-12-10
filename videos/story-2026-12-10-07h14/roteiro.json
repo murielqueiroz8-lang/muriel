@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌡️",
+      "texto": "Inmet emite *alerta vermelho* de onda de calor para cinco estados, até segunda (14)",
+      "sub": "BA, MG, GO, PI e TO: até 5°C acima da média por 5 dias",
+      "fonte": "Agência Brasil / CNN Brasil", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}
