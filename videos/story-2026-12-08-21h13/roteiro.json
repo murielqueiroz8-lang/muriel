@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Mundo",
+      "icone": "🇺🇸",
+      "texto": "Steven Cheung deixa a comunicação da *Casa Branca* em 2027",
+      "sub": "Aliado de Trump há dez anos, vai para o setor privado",
+      "fonte": "g1 / Folha / Estadão",
+      "data": "08/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

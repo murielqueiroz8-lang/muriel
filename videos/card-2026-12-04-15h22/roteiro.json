@@ -1,0 +1,57 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "👶",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Arley da Cruz / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Câmara aprova a *PEC da primeira infância* e texto segue para o Senado",
+      "sub": "448 votos no 1º turno e 465 no 2º",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "04/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que a PEC *prevê*:",
+      "itens": [
+        {"icone": "📜", "texto": "Inclui a *primeira infância* (até 6 anos) entre as prioridades da Constituição"},
+        {"icone": "🏫", "texto": "Dever do Estado criar *políticas e serviços*, como creches"},
+        {"icone": "📊", "texto": "União, estados e municípios devem *divulgar* o que gastam por ano"}
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E *agora*?",
+      "itens": [
+        {"icone": "🗳️", "texto": "Foram *3 votos contra* no 1º turno e *nenhum* no 2º"},
+        {"icone": "🏛️", "texto": "O texto vai ao *Senado*, onde precisa de ao menos *49 votos* em cada turno"}
+      ],
+      "fonte": "Folha / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

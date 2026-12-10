@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Domingo da Política", "type": "manchete", "icone": "🏛️",
+      "texto": "Bolsonaro recebe *alta* após 16 dias internado em Brasília e volta à prisão domiciliar",
+      "sub": "Segundo a equipe médica, o tratamento segue em casa, com fisioterapia",
+      "fonte": "g1 / Folha / CNN Brasil", "data": "05/12/2026", "duracao": 7 }
+  ]
+}

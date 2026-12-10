@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🔋",
+      "texto": "Ataque hacker faz a LG parar fábricas de baterias no mundo; produção volta em *sete unidades*",
+      "sub": "Empresa fornece baterias para Tesla e GM e investiga o caso",
+      "fonte": "g1 / CNN Brasil", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

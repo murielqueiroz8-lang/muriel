@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "⚽",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Oh-Barcelona.com from Barcelona, Spain / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Raphinha* faz dois e chega aos 100 gols pelo Barcelona",
+      "sub": "Barça goleou o Celta de Vigo por 4 a 1 no Camp Nou",
+      "fonte": "Estadão / CNN Brasil / Metrópoles",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "O que *marcou* o jogo:",
+      "itens": [
+        {
+          "icone": "⚽",
+          "texto": "Raphinha entrou no 2º tempo e marcou *2 gols* na vitória por 4 a 1"
+        },
+        {
+          "icone": "🇧🇷",
+          "texto": "É o *4º brasileiro* a chegar a 100 gols pelo clube, atrás de Rivaldo, Neymar e Evaristo"
+        },
+        {
+          "icone": "📈",
+          "texto": "Barcelona é *líder* de La Liga com 45 pontos"
+        }
+      ],
+      "fonte": "Estadão / CNN Brasil / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

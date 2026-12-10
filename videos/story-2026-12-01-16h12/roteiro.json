@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "ENTENDA", "categoria": "Curiosidade", "icone": "🇧🇷",
+      "texto": "Plano Clima cita *insetos comestíveis*, mas o documento não prevê trocar a carne nem criar meta de consumo",
+      "sub": "É uma proposição para a agricultura familiar, e o assunto viralizou",
+      "fonte": "Poder360 / InfoMoney", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

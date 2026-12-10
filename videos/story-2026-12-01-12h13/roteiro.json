@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Congresso se despede de *Eunício Oliveira*; Lula e cúpula dos Três Poderes vão ao velório",
+      "sub": "Ex-presidente do Senado morreu aos 74 anos; o Congresso decretou luto de 3 dias",
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "data": "01/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

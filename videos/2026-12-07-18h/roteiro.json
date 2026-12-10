@@ -1,0 +1,94 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "contador": "1/3",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Ridiculopathy / CC0 / Wikimedia Commons",
+   "texto": "Festa da padroeira *bloqueia ruas* e muda ônibus e VLT em Salvador",
+   "sub": "Terça (8) é feriado; vias do Comércio fecham a partir das 5h",
+   "fonte": "A Tarde / bahia.ba / Semob",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *muda* na terça:",
+   "itens": [
+    {
+     "icone": "🚧",
+     "texto": "Av. da França e Rua da Bélgica *fecham às 5h*"
+    },
+    {
+     "icone": "🚇",
+     "texto": "VLT opera só das *8h40 às 12h*"
+    }
+   ],
+   "fonte": "A Tarde / bahia.ba"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "contador": "2/3",
+   "texto": "Governo vai cobrar *IOF* de novas aplicações em *LCI e LCA*",
+   "sub": "Fazenda diz que o imposto equivale a 5% de IR e não atinge o estoque",
+   "fonte": "InfoMoney / Folha / CNN Brasil",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *vale saber*:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Vem por *decreto*, ainda sem data nem alíquota"
+    },
+    {
+     "icone": "💰",
+     "texto": "Só vale para aplicações *novas*"
+    }
+   ],
+   "fonte": "InfoMoney / Folha"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🏀",
+   "contador": "3/3",
+   "texto": "Revista com *Michael Jordan* de 1984 é vendida por *R$ 3,2 milhões*",
+   "sub": "Novo recorde para uma revista em leilão, nos EUA",
+   "fonte": "Folha / Yahoo Sports",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "titulo": "O *detalhe*:",
+   "itens": [
+    {
+     "icone": "💵",
+     "texto": "A revista custava *US$ 1,95* nas bancas e foi vendida por *US$ 561,2 mil*"
+    }
+   ],
+   "fonte": "Folha / Yahoo Sports"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type":"manchete","categoria":"Brasil","icone":"🚗","contador":"1/3",
+   "texto":"Comissão da Câmara aprova *permissão para dirigir* aos *16 anos*",
+   "sub":"O texto ainda precisa passar pelo plenário e pelo Senado",
+   "fonte":"g1 e CNN Brasil","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Brasil","itens":[
+   {"icone":"👥","texto":"Só com *adulto habilitado* há *2 anos* ao lado"},
+   {"icone":"🕔","texto":"Só em *área urbana*, das *5h às 23h59*"}],
+   "fonte":"g1 / CNN Brasil"},
+  {"type":"manchete","categoria":"Economia","icone":"🥩","contador":"2/3",
+   "texto":"*EUA* abrem nova investigação sobre *JBS* e *National Beef*",
+   "sub":"Apuração antitruste; ainda não há acusação formal",
+   "fonte":"g1, CNN Brasil e InfoMoney (Reuters)","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Economia","itens":[
+   {"icone":"📜","texto":"Vai checar o cumprimento de uma *lei de 1921*"},
+   {"icone":"🥩","texto":"Trump quer reagir aos *preços recordes* da carne"}],
+   "fonte":"g1 / InfoMoney (Reuters)"},
+  {"type":"manchete","categoria":"Cultura","icone":"🎶","contador":"3/3",
+   "texto":"*Gilberto Gil* recebe da *USP* o *14º título* de doutor honoris causa",
+   "sub":"É o 2º músico brasileiro a receber a honraria da USP, após Marisa Monte",
+   "fonte":"g1 e Estadão","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Cultura","itens":[
+   {"icone":"🎻","texto":"A *orquestra da USP* tocou *Drão* e *Expresso 2222*"},
+   {"icone":"🎤","texto":"Gil disse que a *música popular* carrega uma *visão de mundo*"}],
+   "fonte":"g1 / Estadão"},
+  {"type":"cta","texto":"Segue o *Seres HU* para notícias todo dia","botao":"Seguir","sub":"Brasil · Política · Economia · Mundo","rodape":"SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

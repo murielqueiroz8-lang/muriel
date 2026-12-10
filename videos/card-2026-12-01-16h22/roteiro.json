@@ -1,0 +1,24 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Política", "icone": "🏛️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Arley da Cruz / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Congresso promulga a *PEC da Segurança Pública* nesta quinta, 3 de dezembro",
+     "sub": "Cerimônia às 10h, no plenário do Senado",
+     "fonte": "g1 / CNN Brasil / Folha", "data": "01/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Política", "titulo": "O que a PEC *prevê*:",
+     "itens": [
+       {"icone": "🤝", "texto": "Cria o *Susp*, sistema que integra União, estados e municípios"},
+       {"icone": "🔒", "texto": "Chefes de facções cumprem pena em *presídio de segurança máxima*"},
+       {"icone": "🛣️", "texto": "PRF passa a atuar também em *ferrovias e hidrovias* federais"}
+     ], "fonte": "g1 / CNN Brasil", "duracao": 5},
+    {"type": "fatos", "categoria": "Política", "titulo": "O *caminho* até aqui:",
+     "itens": [
+       {"icone": "🗳️", "texto": "Senado aprovou em *3 de novembro*, em dois turnos"},
+       {"icone": "✅", "texto": "*73* votos no 1º turno e *75* no 2º"},
+       {"icone": "🏢", "texto": "Aprovada, ela abre caminho ao *Ministério da Segurança Pública*, que Alckmin vai chefiar"}
+     ], "fonte": "CNN Brasil / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Política sem juridiquês", "icone": "🏛️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons", "texto": "O que é *imunidade parlamentar* e o que ela protege de verdade?", "sub": "Domingo da Política · explicado sem juridiquês", "fonte": "Constituição, art. 53 / Conjur / Gazeta do Povo", "data": "06/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "O que ela *protege*:", "itens": [
+      {"icone": "🗣️", "texto": "*Opiniões, palavras e votos* de deputados e senadores: não geram processo civil nem penal"},
+      {"icone": "🚔", "texto": "*Prisão* só em *flagrante de crime inafiançável*"},
+      {"icone": "🗳️", "texto": "Preso, os autos vão à Casa em *24 horas*, e ela decide por *voto aberto*"}
+    ], "fonte": "Constituição Federal, art. 53 / Conjur", "duracao": 6},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "O que ela *não* é:", "itens": [
+      {"icone": "🚫", "texto": "Não é *impunidade* geral: protege a *função*, não a pessoa"},
+      {"icone": "⚠️", "texto": "Excesso de fala pode gerar processo por *quebra de decoro*, nas comissões de ética"},
+      {"icone": "📜", "texto": "A proteção contra prisão vale desde a *diplomação*"}
+    ], "fonte": "Gazeta do Povo / Conjur", "duracao": 6},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

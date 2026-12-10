@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Goiás","icone": "🚔","contador": "1/3",
+   "texto": "*Pablo Escobar de Goiás* é expulso da Bolívia e chega a Goiânia sob escolta",
+   "sub": "Engri Júnior de Almeida Maia estava internado após tentativa de resgate","fonte": "g1 e CNN Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Goiás","itens": [
+    {"icone": "🏥","texto": "Um grupo armado invadiu a clínica na Bolívia na *segunda (7)*"},
+    {"icone": "✈️","texto": "A *Polícia Federal* apoiou a remoção para o Brasil"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete","categoria": "Política","icone": "⚖️","contador": "2/3",
+   "texto": "Moraes autoriza deputado eleito na defesa de Bolsonaro, mas *proíbe visitas*",
+   "sub": "Decisão do STF desta terça sobre Vitor Hugo (PL-GO)","fonte": "g1 e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Política","itens": [
+    {"icone": "📝","texto": "Moraes citou *desvio de finalidade* no pedido"},
+    {"icone": "👥","texto": "Bolsonaro já tem *31 advogados* autorizados a visitá-lo"}],
+   "fonte": "g1 / Estadão"},
+  {"type": "manchete","categoria": "Economia","icone": "🌍","contador": "3/3",
+   "texto": "Dívida global bate recorde de *US$ 372 trilhões*, aponta o IIF",
+   "sub": "Alta de mais de US$ 6 trilhões só no terceiro trimestre","fonte": "g1 e CNN Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "📈","texto": "A dívida chegou a quase *311% do PIB* mundial"},
+    {"icone": "⏳","texto": "Mais de *US$ 10 trilhões* em dívidas públicas vencem em 2027"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

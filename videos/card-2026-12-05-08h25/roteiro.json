@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Cultura pop",
+      "icone": "🧙",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (CCXP 2016): Macacaosapao / CC0 / Wikimedia Commons",
+      "texto": "Elenco de *O Senhor dos Anéis* celebra os 25 anos do filme na *CCXP*, em São Paulo",
+      "sub": "Elijah Wood e outros três atores subiram ao palco na sexta (4)",
+      "fonte": "CNN Brasil / Folha",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cultura pop",
+      "titulo": "O que *rolou* no 2º dia:",
+      "itens": [
+        {
+          "icone": "🎬",
+          "texto": "O primeiro filme da trilogia foi *exibido* no começo do dia"
+        },
+        {
+          "icone": "🧝",
+          "texto": "*Elijah Wood*, Dominic Monaghan, Billy Boyd e John Rhys-Davies no palco"
+        },
+        {
+          "icone": "❤️",
+          "texto": "Monaghan elogiou o público brasileiro, *tão conectado* com as emoções"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cultura pop",
+      "titulo": "E *mais* na CCXP 2026:",
+      "itens": [
+        {
+          "icone": "🚗",
+          "texto": "*Christopher Lloyd*, o Doc Brown, chegou de DeLorean ao palco"
+        },
+        {
+          "icone": "🌙",
+          "texto": "Dubladoras de *Sailor Moon* marcaram os 30 anos da dublagem brasileira"
+        },
+        {
+          "icone": "📅",
+          "texto": "O evento vai até *6 de dezembro*, na São Paulo Expo"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

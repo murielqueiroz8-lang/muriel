@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula participa da corrida dos *96 anos* do MEC, em Brasília, e diz que vai manter investimentos em educação",
+      "sub": "Caminhada de 3 km na Esplanada, com ministros e servidores",
+      "fonte": "g1 / Agência Brasil", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Domingo da Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Arley da Cruz / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Lei ordinária*, *lei complementar* e *PEC*: qual é a diferença?",
+      "sub": "Política sem juridiquês: o que muda é o quórum",
+      "fonte": "Constituição Federal / Câmara dos Deputados",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Quantos votos *cada uma* exige:",
+      "itens": [
+        {
+          "icone": "📄",
+          "texto": "*Lei ordinária:* maioria simples dos votos, em turno único"
+        },
+        {
+          "icone": "📘",
+          "texto": "*Lei complementar:* maioria absoluta dos membros da Casa (Art. 69)"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "*PEC:* 3/5 dos membros, em 2 turnos, em cada Casa (Art. 60)"
+        }
+      ],
+      "fonte": "Constituição Federal / Câmara dos Deputados",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Em *números*, hoje:",
+      "itens": [
+        {
+          "icone": "🔢",
+          "texto": "Maioria absoluta: *257* dos 513 deputados e *41* dos 81 senadores"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "3/5 para PEC: *308* deputados e *49* senadores"
+        },
+        {
+          "icone": "✍️",
+          "texto": "A PEC muda a *própria Constituição*; as outras leis, não"
+        }
+      ],
+      "fonte": "Constituição Federal / Câmara dos Deputados",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Segurança","icone": "🕯️","contador": "1/3",
+   "texto": "Prefeito de *Rio Bonito* (RJ), *Marcos Abrahão*, é morto a tiros",
+   "sub": "Ele caminhava por uma ciclovia nesta quarta (9)",
+   "fonte": "g1, CNN Brasil e Estadão","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Segurança","itens": [
+   {"icone": "🔎","texto": "A *Polícia Civil* investiga o caso e ainda busca a autoria"},
+   {"icone": "🏛️","texto": "A Câmara havia aberto, em *18/11*, processo de cassação contra ele"}],
+   "fonte": "CNN Brasil / g1"},
+  {"type": "manchete","categoria": "Mundo","icone": "🌍","contador": "2/3",
+   "texto": "Parlamento de *Israel* vota na quinta (10) governo que pode tirar *Netanyahu*",
+   "sub": "Gadi Eisenkot precisa de maioria simples no Knesset",
+   "fonte": "CNN Brasil e g1","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Mundo","itens": [
+   {"icone": "🗳️","texto": "O bloco de Eisenkot tem *47 de 120* cadeiras; o de Netanyahu, *46*"},
+   {"icone": "⚖️","texto": "A votação pode ser decidida por *um único* parlamentar"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete","categoria": "Curiosidade","icone": "👴","contador": "3/3",
+   "texto": "Idosos devem superar crianças e adolescentes no *Brasil* por volta de *2029*",
+   "sub": "Projeção do IBGE, citada em reportagem sobre o envelhecimento",
+   "fonte": "BBC News Brasil e g1","data": "09/12/2026"},
+  {"type": "fatos","categoria": "Curiosidade","itens": [
+   {"icone": "📈","texto": "Expectativa de vida chegou a *76,9 anos* em 2025, a maior da série"},
+   {"icone": "🌐","texto": "No mundo, esse marco só vem a partir de *2047*, segundo a ONU"}],
+   "fonte": "BBC News Brasil"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 08h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "Você sabe como uma *lei nasce*?", "sub": "Do projeto à sanção, em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O projeto", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📝", "imagem": "foto1.jpg", "creditoImagem": "Foto: Fbaraglia / Domínio público / Wikimedia Commons", "texto": "Tudo começa com um *projeto de lei*, apresentado no Congresso", "sub": "Antes de ir ao plenário, ele passa pelas comissões", "fonte": "Senado Federal", "data": "Jovem Senador"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Nas comissões:", "itens": [
+    {"icone": "🔎", "texto": "Grupos de parlamentares *analisam* o texto e dão um *parecer*"},
+    {"icone": "✍️", "texto": "O texto pode ser *aprovado*, *alterado* ou *rejeitado*"}
+   ], "fonte": "Senado Federal"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "A votação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "texto": "O projeto precisa ser aprovado na *Câmara* e no *Senado*", "sub": "Uma Casa inicia, a outra revisa", "fonte": "Rádio Senado", "data": "Senado Federal"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quantos votos:", "itens": [
+    {"icone": "✅", "texto": "Lei ordinária: *maioria simples* dos presentes"},
+    {"icone": "🔢", "texto": "Lei complementar: *257* deputados e *41* senadores"}
+   ], "fonte": "Senado Federal"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Sanção ou veto", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🖊️", "texto": "O presidente da República pode *sancionar* ou *vetar* o projeto", "sub": "Se vetar, o Congresso analisa o veto", "fonte": "Congresso Nacional", "data": "Art. 66 da Constituição"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Prazos e regras:", "itens": [
+    {"icone": "⏳", "texto": "O presidente tem *15 dias úteis* para decidir"},
+    {"icone": "⚖️", "texto": "Derrubar veto exige *257* deputados e *41* senadores"}
+   ], "fonte": "Congresso Nacional"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E se o presidente não responder?", "texto": "Se passar o prazo sem manifestação, o projeto é considerado *sancionado*. É a chamada *sanção tácita*.", "fonte": "Congresso Nacional"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

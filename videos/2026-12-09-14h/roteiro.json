@@ -1,0 +1,81 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🧾",
+   "contador": "1/3",
+   "texto": "Senado aprova *CBS de 10,5%* para 2027, abaixo dos *11,3%* do *TCU*",
+   "sub": "Comissão de Assuntos Econômicos aprovou com urgência; texto vai ao plenário",
+   "fonte": "g1, Folha, Estadão e Metrópoles",
+   "data": "09/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "A alíquota vale só em *2027* e será *recalculada* para 2028"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "contador": "2/3",
+   "texto": "Poupança tem *maior retirada* para um novembro desde *1995*: *R$ 14,74 bi*",
+   "sub": "Dados do Banco Central; a Selic está em *13,75%* ao ano",
+   "fonte": "Agência Brasil e Folha",
+   "data": "09/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "No ano, a retirada já soma *R$ 90 bi*, mais que todo o ano passado"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇮🇷",
+   "contador": "3/3",
+   "texto": "*Irã* decreta *feriado nacional* por surto de *gripe* e falta de combustível",
+   "sub": "Repartições fecharam e as aulas passaram a ser online",
+   "fonte": "CNN Brasil e Folha",
+   "data": "09/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "itens": [
+    {
+     "icone": "⛽",
+     "texto": "O governo também citou a *economia de combustível*, em meio ao bloqueio naval dos *EUA*"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

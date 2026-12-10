@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🏖️",
+      "texto": "Câmara do *Rio* pode votar hoje taxa de *R$ 15* por pessoa a cada diária de hospedagem",
+      "sub": "Valor pode variar de R$ 7,50 a R$ 22,50; a cobrança só começaria em 2027",
+      "fonte": "Estadão / InfoMoney / CNN Brasil", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}

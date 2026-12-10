@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 13h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "*Deputado* ou *senador*: qual é a diferença?", "sub": "Entenda em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Quantos são", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏛️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Eurico Zimbres / CC BY-SA 2.5 / Wikimedia Commons", "texto": "A *Câmara* tem *513 deputados* e o *Senado* tem *81 senadores*", "sub": "Juntas, as duas Casas formam o Congresso Nacional", "fonte": "Congresso Nacional · Senado", "data": "Portais oficiais"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem representa quem:", "itens": [
+    {"icone": "👥", "texto": "*Deputados*: quanto mais habitantes, mais cadeiras"},
+    {"icone": "🗺️", "texto": "*Senado*: *3 senadores* por estado e pelo DF"}
+   ], "fonte": "Congresso Nacional · Senado"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Mandato e voto", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⏳", "texto": "Deputado tem mandato de *4 anos* e senador, de *8 anos*", "sub": "O Senado renova 1/3 e 2/3 das vagas, alternadamente", "fonte": "Congresso Nacional · Senado", "data": "Portais oficiais"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Como são eleitos:", "itens": [
+    {"icone": "🗳️", "texto": "Deputados: sistema *proporcional*"},
+    {"icone": "🔁", "texto": "Senadores: renovação a cada *4 anos*, de forma alternada"}
+   ], "fonte": "Congresso Nacional"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "O que cada um faz", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📜", "texto": "As duas Casas *votam as leis*, e cada uma tem *tarefas próprias*", "sub": "Uma inicia e a outra revisa os projetos", "fonte": "Congresso Nacional · Senado", "data": "Portais oficiais"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Só de cada Casa:", "itens": [
+    {"icone": "🏛️", "texto": "*Senado*: aprova embaixadores e magistrados"},
+    {"icone": "📑", "texto": "*Câmara*: primeira a discutir projetos do Executivo"}
+   ], "fonte": "Senado · Congresso Nacional"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Todo estado tem o mesmo peso?", "texto": "No *Senado*, sim: *3 senadores* cada. Na *Câmara*, não: o mínimo é *8 deputados* e o máximo é *70* por estado.", "fonte": "Senado · Congresso Nacional"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Como é uma eleição", "Emendas", "CPI"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

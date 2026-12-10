@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Ford vai encerrar a produção de carros na Alemanha em 2028",
+  "PF faz operação contra ataques cibernéticos a instituições financeiras"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/12 · 10h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Qual *palavra* define 2026?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💵", "texto": "Dólar abre em *queda*, perto de R$ 5,54, de olho em Trabuco e Febraban", "sub": "Mercado acompanha almoço com Durigan, Trabuco e Galípolo", "fonte": "g1 / CNN Brasil", "data": "01/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que o mercado *olha*:", "itens": [
+   {"icone": "📉", "texto": "Dólar cedia *0,56%* às 9h10, a R$ 5,54"},
+   {"icone": "🏦", "texto": "Durigan e *Trabuco* juntos pela 1ª vez após o anúncio"},
+   {"icone": "🇺🇸", "texto": "Dados de *emprego* dos EUA no radar"}
+  ], "fonte": "g1 / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Negócios", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "⚡", "texto": "Cemig elege *Otto Reis* como novo presidente da companhia", "sub": "Ele assume em 6 de janeiro de 2027", "fonte": "CNN Brasil / Folha", "data": "01/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *já* se sabe:", "itens": [
+   {"icone": "🗳️", "texto": "Eleito pelo *conselho de administração*"},
+   {"icone": "💼", "texto": "Hoje é CIO da *CSN Mineração*"},
+   {"icone": "🔁", "texto": "Substitui *Marco Aurélio Vasconcelos*, eleito na Taesa"}
+  ], "fonte": "CNN Brasil / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🤖", "texto": "*Slopaganda* é a palavra do ano de 2026 para Oxford", "sub": "Termo define propaganda de baixa qualidade feita com IA", "fonte": "g1 / CNN Brasil", "data": "01/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quanto *cresceu* o uso?", "texto": "Segundo a Oxford, o uso da palavra subiu *1.300%* em relação ao ano passado. Em 2025, a escolhida foi *rage bait*.", "fonte": "g1 / CNN Brasil"},
+  {"type": "meme", "emoji": "🤖", "topo": "Eu vendo mais um vídeo", "base": "feito por IA", "som": "boing"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Dólar e Trabuco", "Novo presidente da Cemig", "Slopaganda"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

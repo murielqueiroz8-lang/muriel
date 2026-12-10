@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "*Djavan* vai tocar pela 1ª vez no Réveillon de Copacabana, em show pelos 50 anos de carreira",
+      "sub": "Ele sobe no Palco Rio, o maior já montado na festa, ao lado de Simone Mendes e Pedro Sampaio",
+      "fonte": "Diário do Rio / Correio da Manhã", "data": "19/11/2026", "duracao": 6.5 }
+  ]
+}

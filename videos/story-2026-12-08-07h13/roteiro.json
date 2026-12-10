@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Brasil",
+      "icone": "🌊",
+      "texto": "Cientistas mapeiam em *Abrolhos*, na Bahia, a maior floresta marinha tropical do mundo",
+      "sub": "Área de algas de 14,5 mil km², segundo estudo da UFRJ, PUC-Rio e Ufes",
+      "fonte": "CNN Brasil / Folha",
+      "data": "08/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

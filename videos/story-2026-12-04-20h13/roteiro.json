@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Filmes",
+      "icone": "🕷️",
+      "texto": "*Homem-Aranha: Além do Aranhaverso* ganha trailer na CCXP e estreia em *17 de junho*",
+      "sub": "Sony mostrou a prévia em São Paulo",
+      "fonte": "CNN Brasil / Folha",
+      "data": "04/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

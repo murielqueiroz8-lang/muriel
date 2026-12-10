@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "PIB do Brasil cai *0,4%* no terceiro trimestre, a primeira queda desde 2021",
+      "sub": "Serviços puxaram o recuo, segundo o IBGE",
+      "fonte": "g1 / Folha / Estadão", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

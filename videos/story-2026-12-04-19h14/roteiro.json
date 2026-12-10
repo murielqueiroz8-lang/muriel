@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Segurança pública", "icone": "🇧🇷",
+      "texto": "PM do Rio publica a compra de *mil fuzis* por R$ 10,1 milhões, com entrega em 2027",
+      "sub": "Segundo a PM, eles vão substituir os fuzis mais antigos",
+      "fonte": "Agência Brasil / Diário Oficial do RJ", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

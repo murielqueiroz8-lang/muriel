@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Moraes* pede vista e suspende julgamento das escolas cívico-militares de SP",
+      "sub": "Ele tem até 90 dias para devolver o processo ao plenário virtual do STF",
+      "fonte": "CNN Brasil / Poder360",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como *está* o julgamento:",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "Gilmar Mendes (relator) votou pela *constitucionalidade*, com ressalvas"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "Zanin votou pela *inconstitucionalidade* da lei paulista"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Prazo da vista: *90 dias*, que podem ser estendidos pelo recesso"
+        }
+      ],
+      "fonte": "CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

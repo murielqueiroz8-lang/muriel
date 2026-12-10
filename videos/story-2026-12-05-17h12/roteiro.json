@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "O brasileiro *Estêvão* entra e faz golaço, e o Chelsea vence o Liverpool por 3 a 0",
+      "sub": "Premier League: Barcola foi expulso e o gol saiu no ângulo de Alisson",
+      "fonte": "CNN Brasil / Estadão", "data": "05/12/2026", "duracao": 6.5 }
+  ]
+}

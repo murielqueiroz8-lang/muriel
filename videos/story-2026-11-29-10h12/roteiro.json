@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Pará registra *8.120 focos* de queimadas em 20 dias de novembro, o maior número desde 2016",
+      "sub": "Amapá também tem recorde, em meio ao El Niño, segundo dados do Inpe",
+      "fonte": "Folha / Inpe", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

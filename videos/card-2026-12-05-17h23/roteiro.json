@@ -1,0 +1,28 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🗽", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Lyssuel Calvet from São Luis, Brasil / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Prefeitura de São Luís pede à Justiça o fim da ação contra a *estátua da Havan*",
+     "sub": "Ação do MP-MA pede a retirada da réplica de 35 metros",
+     "fonte": "g1 / CNN Brasil", "data": "05/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *dizem* os lados:",
+     "itens": [
+       {"icone": "⚖️", "texto": "O *MP-MA* pede a retirada da estátua e *R$ 500 mil* por danos morais coletivos"},
+       {"icone": "🏛️", "texto": "A *Prefeitura* diz que a loja tem alvará e Habite-se, e que o licenciamento da estátua está em andamento"},
+       {"icone": "🏬", "texto": "*Luciano Hang* diz que pode fechar a loja de São Luís sem garantia dos alvarás"}
+     ], "fonte": "g1 / CNN Brasil", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Próximas *datas*:",
+     "itens": [
+       {"icone": "📅", "texto": "*28 de janeiro de 2027*: audiência de conciliação marcada pela Justiça"},
+       {"icone": "🗓️", "texto": "*11 de janeiro de 2027*: data em que a Havan diz que iniciaria o fechamento, se as autorizações forem anuladas"}
+     ], "fonte": "g1 / CNN Brasil", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

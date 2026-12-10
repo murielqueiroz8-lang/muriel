@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🏥",
+   "texto": "Lula faz cirurgia para retirar *lesões de pele* e na pálpebra, em SP",
+   "sub": "Sírio-Libanês diz que não houve intercorrências",
+   "fonte": "g1 / CNN Brasil / Estadão", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política",
+   "itens": [
+    {"icone": "💪", "texto": "Lesões retiradas do *braço direito* e excesso de pele das *pálpebras*"},
+    {"icone": "📅", "texto": "Segundo o hospital, ele estará apto a voltar às atividades na *segunda (7)*"}
+   ], "fonte": "g1 / nota do Sírio-Libanês"},
+  {"type": "manchete", "categoria": "Política", "icone": "🏥",
+   "texto": "Bolsonaro recebe *alta* após 15 dias internado em Brasília",
+   "sub": "Ele foi para casa, onde cumpre prisão domiciliar",
+   "fonte": "Poder360 / CNN Brasil / g1", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Política",
+   "itens": [
+    {"icone": "📋", "texto": "Internado no *DF Star* desde *20 de novembro*, com suboclusão intestinal e broncopneumonia"},
+    {"icone": "🩺", "texto": "Boletim: ele *seguirá acompanhamento* domiciliar com a equipe médica"}
+   ], "fonte": "Poder360 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Cultura", "icone": "🏛️",
+   "texto": "Obra de *Picasso* é furtada de museu da UFJF, em Juiz de Fora",
+   "sub": "A Polícia Federal foi acionada",
+   "fonte": "g1 / Estadão / Metrópoles", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Cultura",
+   "itens": [
+    {"icone": "🐟", "texto": "A peça é a cerâmica *Sujet Poisson*, de 1952, exposta havia *25 anos*"},
+    {"icone": "🔎", "texto": "A UFJF notou o sumiço na *quinta (3)* e abriu processo interno"}
+   ], "fonte": "g1 / Estadão"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

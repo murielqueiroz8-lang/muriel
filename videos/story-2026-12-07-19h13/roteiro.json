@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🇧🇷",
+   "texto": "Anvisa *afasta* diretor investigado pela PF por suposto favorecimento a empresas",
+   "sub": "Ele nega irregularidades; o presidente da agência assume a área",
+   "fonte": "g1 / Poder360 / nota da Anvisa",
+   "data": "07/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

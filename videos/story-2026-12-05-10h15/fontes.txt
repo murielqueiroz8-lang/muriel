@@ -1,0 +1,5 @@
+g1 https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/apos-inquerito-do-mp-criticas-e-memes-nunes-determina-afastamento-de-fiscais-de-contratos-de-decoracao-de-natal-em-sp.ghtml (lida)
+Estadão https://www.estadao.com.br/sao-paulo/nunes-afasta-gestores-do-contrato-de-decoracao-natalina-em-sao-paulo/ (lida)
+Folha https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml
+Metrópoles https://www.metropoles.com/sao-paulo/controladoria-afasta-fiscais-dos-contratos-da-decoracao-de-natal-de-sp
+Checagem: 4 veículos no grupo do noticias.py, 2 lidas; WebSearch por boato/checagem sem nenhum desmentido. Valores: R$6,1 mi + R$13,6 mi = R$19,7 mi (Estadão).

@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 06/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 06/12",
+   "texto": "Como funciona um *impeachment* no *Brasil*?",
+   "sub": "Entenda em 1 minuto 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Como começa",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📜",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+   "texto": "O *impeachment* pode tirar o presidente do cargo por *crime de responsabilidade*",
+   "sub": "Não é crime comum: a pena não é prisão nem multa",
+   "fonte": "Agência Senado",
+   "data": "Glossário legislativo"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quem pede:",
+   "itens": [
+    {
+     "icone": "🧑",
+     "texto": "*Qualquer cidadão* com direitos políticos pode apresentar o pedido"
+    },
+    {
+     "icone": "📘",
+     "texto": "Os crimes estão na *Lei 1.079/1950* e na Constituição"
+    }
+   ],
+   "fonte": "Agência Senado · Gazeta do Povo"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O papel da Câmara",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "A *Câmara* precisa autorizar o processo com *342 votos*, dois terços dos deputados",
+   "sub": "Antes, uma comissão especial faz um relatório",
+   "fonte": "Agência Senado",
+   "data": "Glossário legislativo"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Depois da Câmara:",
+   "itens": [
+    {
+     "icone": "➡️",
+     "texto": "Aprovado, o processo segue para o *Senado*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O julgamento",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "O *Senado* julga e a condenação exige *54 senadores*, dois terços da Casa",
+   "sub": "O voto é aberto",
+   "fonte": "Agência Senado · Gazeta do Povo",
+   "data": "Glossário legislativo"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Se for condenado:",
+   "itens": [
+    {
+     "icone": "🚪",
+     "texto": "O presidente *perde o cargo*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Fica *8 anos* sem exercer função pública"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Já aconteceu no Brasil?",
+   "texto": "Sim: o país teve dois impeachments de presidentes, o de *Collor*, em *1992*, e o de *Dilma Rousseff*, em *2016*.",
+   "fonte": "Gazeta do Povo · Agência Senado"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Ministérios",
+    "Prefeitos e vereadores",
+    "Partidos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

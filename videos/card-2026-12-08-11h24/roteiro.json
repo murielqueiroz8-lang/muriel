@@ -1,0 +1,18 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Turismo", "icone": "🏜️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Paulo Cattelan / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Cidade 'porta de entrada' dos *Lençóis Maranhenses* anuncia taxa diária para turistas",
+     "sub": "Barreirinhas (MA) cobrará de quem visitar a sede e o vilarejo de Atins",
+     "fonte": "Estadão / InfoMoney", "data": "08/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Turismo", "titulo": "O que *se sabe*:",
+     "itens": [
+       {"icone": "💵", "texto": "*R$ 5* por dia na sede e *R$ 20* por dia em Atins"},
+       {"icone": "📱", "texto": "Pagamento por *aplicativo*, por pessoa e por dia"},
+       {"icone": "⏳", "texto": "*Data de início* e canais ainda serão divulgados"}],
+     "fonte": "Estadão / InfoMoney (segundo a Prefeitura)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

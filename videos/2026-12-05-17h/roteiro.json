@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Mundo", "icone": "🇺🇸",
+   "texto": "EUA executam por *fuzilamento* o ex-major Nidal Hasan, do atentado de Fort Hood",
+   "sub": "É a primeira execução militar por fuzilamento nos EUA desde a Segunda Guerra",
+   "fonte": "g1 / Folha / Metrópoles", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *aconteceu*:",
+   "itens": [
+    {"icone": "📅", "texto": "Hasan matou *13 pessoas* na base de Fort Hood, no Texas, em 2009"},
+    {"icone": "⚖️", "texto": "A Justiça *negou* os pedidos da defesa para adiar a execução"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🎰",
+   "texto": "Mega da Virada 2026 deve pagar *mais de R$ 1 bilhão*, segundo a Caixa",
+   "sub": "O sorteio será em 1º de janeiro de 2027",
+   "fonte": "InfoMoney / Caixa", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "Para *apostar*:",
+   "itens": [
+    {"icone": "⏰", "texto": "Apostas até *22h de 31/12*, no app, no site ou nas lotéricas"},
+    {"icone": "💵", "texto": "Aposta simples de 6 números custa *R$ 6*"}
+   ], "fonte": "InfoMoney / Caixa"},
+  {"type": "manchete", "categoria": "Famosos", "icone": "🎗️",
+   "texto": "Atriz *Aline Fanju* revela diagnóstico de mieloma múltiplo, câncer no sangue",
+   "sub": "Ela diz que o prognóstico é muito bom e fará transplante de medula no fim do ano",
+   "fonte": "g1 / Folha", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "O que *ela contou*:",
+   "itens": [
+    {"icone": "🩺", "texto": "Soube em junho; já fez *radioterapia* e faz imunoterapia"},
+    {"icone": "🔬", "texto": "O mieloma é *raro*: cerca de 1% de todos os tipos de câncer"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🔥",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Coordenação-Geral de Observação da Terra/INPE / CC BY-SA 2.0 / Wikimedia Commons",
+   "texto": "*Dino* dá 15 dias úteis para União e 10 estados informarem como punem quem causa incêndios florestais",
+   "sub": "Decisão do STF vale para Amazônia e Pantanal",
+   "fonte": "g1 / CNN Brasil",
+   "data": "01/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que o ministro *pediu*:",
+   "itens": [
+    {
+     "icone": "📑",
+     "texto": "*Relatórios* sobre desapropriações, indenizações e multas pagas"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "CNJ e CNMP devem informar como *Justiça e MP* atuam nos casos"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Valem *Acre, Amapá, Amazonas, Maranhão, MT, MS, Pará, RO, RR e TO*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O *contexto*:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "Focos de calor no país estão *7% maiores* até 29/11, segundo o Inpe"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Para Dino, culpar só o *El Niño* seria muito equivocado"
+    },
+    {
+     "icone": "📅",
+     "texto": "A ação é da *Rede Sustentabilidade*; em abril de 2025 ele já mandou desapropriar imóveis"
+    }
+   ],
+   "fonte": "g1",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Política",
+   "icone": "🇧🇷",
+   "texto": "Em live, Lula diz que ficou *nervoso* no Mercosul e critica alinhamento aos EUA",
+   "sub": "Falou ao lado de André Janones",
+   "fonte": "g1 / Metrópoles",
+   "data": "06/12/2026",
+   "duracao": 7.5
+  }
+ ]
+}

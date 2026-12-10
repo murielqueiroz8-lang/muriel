@@ -1,0 +1,141 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 06/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 06/12",
+   "texto": "Quem *manda* no governo: o *presidente* ou os *ministros*?",
+   "sub": "Entenda em 1 minuto 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O presidente",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+   "texto": "O *Poder Executivo* é exercido pelo *presidente*, auxiliado pelos *ministros*",
+   "sub": "Está no artigo 76 da Constituição",
+   "fonte": "Constituição Federal",
+   "data": "Art. 76"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O que o presidente faz:",
+   "itens": [
+    {
+     "icone": "✍️",
+     "texto": "*Nomeia e exonera* os ministros de Estado"
+    },
+    {
+     "icone": "🧭",
+     "texto": "Exerce a *direção superior* da administração federal"
+    }
+   ],
+   "fonte": "Constituição Federal, art. 84"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os ministros",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🧑‍💼",
+   "texto": "Os *ministros de Estado* coordenam e supervisionam os *órgãos federais* da sua área",
+   "sub": "Também assinam junto os atos e decretos do presidente",
+   "fonte": "Constituição Federal",
+   "data": "Art. 87"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Outras tarefas:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "Expedem *instruções* para executar leis e decretos"
+    },
+    {
+     "icone": "📊",
+     "texto": "Entregam um *relatório anual* ao presidente"
+    }
+   ],
+   "fonte": "Constituição Federal, art. 87"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem cria ministérios",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "Quem cria e extingue *ministérios* é a *lei*, aprovada pelo *Congresso*",
+   "sub": "O número de ministérios muda de um governo para outro",
+   "fonte": "Constituição Federal",
+   "data": "Art. 88"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na prática:",
+   "itens": [
+    {
+     "icone": "🔁",
+     "texto": "Cada presidente *propõe* a estrutura do seu governo"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "O *Congresso* precisa transformar a proposta em lei"
+    }
+   ],
+   "fonte": "Constituição Federal, art. 88"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Que idade precisa ter?",
+   "texto": "Para ser ministro, basta ser brasileiro, ter mais de *21 anos* e direitos políticos. Para ser presidente, a idade mínima é *35 anos*.",
+   "fonte": "Constituição Federal · TSE"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Prefeitos e vereadores",
+    "Partidos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

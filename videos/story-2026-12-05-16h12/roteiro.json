@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Curiosidade", "icone": "🏺",
+      "texto": "Arqueólogos acham duas tumbas reais *maias* intactas, com mais de 1.500 anos, na Guatemala",
+      "sub": "Elas estavam lacradas sob um palácio saqueado, em La Honradez",
+      "fonte": "g1 / Folha", "data": "05/12/2026", "duracao": 6.5 }
+  ]
+}

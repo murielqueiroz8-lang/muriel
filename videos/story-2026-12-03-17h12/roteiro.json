@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💻",
+      "texto": "Câmara aprova texto-base que dá ao *Cade* mais poder sobre as big techs",
+      "sub": "O projeto não inclui regras de moderação de conteúdo; destaques ainda serão votados",
+      "fonte": "g1 / Estadão / Folha", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

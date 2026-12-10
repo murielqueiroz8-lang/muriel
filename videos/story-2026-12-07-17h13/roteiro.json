@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Governo apresenta pacote que pode poupar até *R$ 78 bilhões* em 2027 e propõe PEC com trava para gastos",
+      "sub": "Plano inclui corte de emendas e mais tributos para bancos e big techs",
+      "fonte": "Folha / CNN Brasil", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

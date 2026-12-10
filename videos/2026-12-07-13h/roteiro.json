@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Ciência", "icone": "🌊", "contador": "1/3",
+   "texto": "Brasil tem a *maior floresta marinha tropical* do mundo, diz estudo",
+   "sub": "Algas cobrem 14,5 mil km² entre o sul da Bahia e o norte do Espírito Santo",
+   "fonte": "g1 / InfoMoney", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Ciência", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📏", "texto": "Área equivale a *19 vezes* a cidade de Nova York"},
+    {"icone": "🔬", "texto": "Estudo da *UFRJ*, PUC-Rio e UFES saiu na Current Biology"}
+   ], "fonte": "g1 / InfoMoney"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🎾", "contador": "2/3",
+   "texto": "João Fonseca *está fora* da exibição contra Alcaraz por lesão no joelho",
+   "sub": "Guto Miguel entra no lugar; jogo é sábado (12), em São Paulo",
+   "fonte": "Estadão / CNN Brasil", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "O que *ele disse*:",
+   "itens": [
+    {"icone": "🩹", "texto": "Diz que não é nada que *preocupe*"},
+    {"icone": "🇦🇺", "texto": "Garante presença no *Australian Open*, em janeiro"}
+   ], "fonte": "Estadão / CNN Brasil"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "⚽", "contador": "3/3",
+   "texto": "Grupo com Bezos e o brasileiro Saverin *pode comprar 38%* do Liverpool",
+   "sub": "Reguladores aprovaram a entrada do consórcio no clube inglês",
+   "fonte": "Folha / g1", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *muda*:",
+   "itens": [
+    {"icone": "🏢", "texto": "FSG segue *dona da maioria* e do comando do clube"},
+    {"icone": "📅", "texto": "Acordo foi anunciado em *agosto* e agora foi aprovado"}
+   ], "fonte": "Folha / g1"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

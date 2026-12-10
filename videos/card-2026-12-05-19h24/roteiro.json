@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "₿",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Satheesh Sankaran / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "*Bitcoin* cai mais de 10% e vai a US$ 43 mil após alerta da NSA sobre criptografia",
+      "sub": "É o menor valor desde 2024, segundo a CNN Brasil",
+      "fonte": "g1 / CNN Brasil",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *aconteceu*:",
+      "itens": [
+        {
+          "icone": "🛡️",
+          "texto": "A *NSA* pediu, na quarta (2), a migração para criptografia pós-quântica"
+        },
+        {
+          "icone": "📉",
+          "texto": "Cripto perdeu *US$ 242 bi* em 24 h, segundo o g1"
+        },
+        {
+          "icone": "🏢",
+          "texto": "*Google, Apple e Microsoft* apoiaram o alerta"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *não* foi dito:",
+      "itens": [
+        {
+          "icone": "🔍",
+          "texto": "A NSA *não apontou falha* específica no bitcoin"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "Autoridades dizem que *não há ameaça imediata* e generalizada"
+        },
+        {
+          "icone": "🌐",
+          "texto": "Mudar a rede exige *coordenação global*"
+        }
+      ],
+      "fonte": "g1 (com AP) / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

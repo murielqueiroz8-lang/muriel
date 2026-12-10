@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "aberturaPronta": true,
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Economia", "icone": "📉", "contador": "1/3",
+      "texto": "PIB do Brasil cai *0,4%* no 3º trimestre, a primeira queda desde 2021",
+      "sub": "Resultado do IBGE na comparação com o 2º trimestre", "fonte": "g1 / Folha / Estadão", "data": "02/12/2026" },
+    { "type": "fatos", "categoria": "Economia", "titulo": "O que *pesou*:",
+      "itens": [ { "icone": "🏭", "texto": "Indústria e comércio *recuaram* no período" }, { "icone": "📅", "texto": "Foi a *primeira queda* desde 2021" } ],
+      "fonte": "g1 / Folha / Estadão" },
+    { "type": "manchete", "categoria": "Energia", "icone": "🔋", "contador": "2/3",
+      "texto": "Primeiro leilão de baterias do Brasil é *suspenso* após falha de acesso",
+      "sub": "CCEE e Aneel apuram a causa", "fonte": "CNN Brasil / InfoMoney / Poder360", "data": "02/12/2026" },
+    { "type": "fatos", "categoria": "Energia", "titulo": "O que *se sabe*:",
+      "itens": [ { "icone": "⏱️", "texto": "Começou às *10h* e parou a pedido das empresas" }, { "icone": "⏭️", "texto": "Segundo leilão na *sexta (4)*" } ],
+      "fonte": "CNN Brasil / InfoMoney / Poder360" },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo" }
+  ]
+}

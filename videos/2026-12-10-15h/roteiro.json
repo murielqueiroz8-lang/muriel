@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "contador": "1/3",
+   "texto": "Senado aprova *PEC do ajuste fiscal* em *2º turno* por *66 votos a 8*",
+   "sub": "O texto agora segue para a Câmara dos Deputados",
+   "fonte": "Folha e Estadão", "data": "10/12/2026",
+   "imagem": "foto1.jpg", "creditoImagem": "Foto: Arley da Cruz / CC BY-SA 4.0 / Wikimedia Commons"},
+  {"type": "fatos", "categoria": "Política", "itens": [
+    {"icone": "✂️", "texto": "O corte nas emendas cai de *30% para 10%* quando o gatilho é acionado"},
+    {"icone": "🗳️", "texto": "No 1º turno foram *68 votos a 7*; eram precisos 49"}],
+   "fonte": "Estadão / Folha"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🤝", "contador": "2/3",
+   "texto": "Trump diz que vai *prorrogar* a *trégua comercial* com a *China*",
+   "sub": "Os novos termos ainda não foram divulgados",
+   "fonte": "g1 e Folha", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "itens": [
+    {"icone": "📅", "texto": "A trégua atual vence em *10 de janeiro de 2027*"},
+    {"icone": "🇺🇸", "texto": "Trump e Xi Jinping devem se encontrar no *G20*, em Miami"}],
+   "fonte": "g1 / Folha"},
+  {"type": "manchete", "categoria": "Cultura", "icone": "🎶", "contador": "3/3",
+   "texto": "*Gilberto Gil* recebe o título de *doutor honoris causa* da *USP*",
+   "sub": "Cerimônia aconteceu na quarta, em São Paulo",
+   "fonte": "CNN Brasil e Folha", "data": "09/12/2026"},
+  {"type": "fatos", "categoria": "Cultura", "itens": [
+    {"icone": "🎓", "texto": "É o *15º título* do tipo: 9 no Brasil, 2 nos EUA e 4 na Europa"},
+    {"icone": "💬", "texto": "Gil falou em *reconciliação histórica* entre o saber erudito e o das ruas"}],
+   "fonte": "CNN Brasil / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
