@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "💶",
+      "texto": "União Europeia fecha acordo para criar o *euro digital*, previsto para 2029",
+      "sub": "Moeda terá saldo limitado a cerca de 3 mil euros; texto ainda precisa de aprovação final",
+      "fonte": "g1 / Estadão / Poder360", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}
