@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🔥", "contador": "1/3",
+   "texto": "Caixa libera *vale-recarga* do *Gás do Povo* para *4,6 milhões* de famílias",
+   "sub": "O vale dá direito a um botijão de 13 quilos de graça",
+   "fonte": "Agência Brasil e Metrópoles", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Brasil",
+   "itens": [
+    {"icon": "🏪", "icone": "🏪", "texto": "Retirada em *revendas credenciadas*, com a maquininha azul da Caixa"},
+    {"icone": "📅", "texto": "Os vales saem todo *dia 10* de cada mês"}],
+   "fonte": "Agência Brasil"},
+  {"type": "manchete", "categoria": "Economia", "icone": "📉", "contador": "2/3",
+   "texto": "Setor de *serviços recua 0,3%* em outubro, a *2ª queda* seguida",
+   "sub": "IBGE aponta efeito da proibição das bets em comunicação e publicidade",
+   "fonte": "Estadão e Poder360", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Economia",
+   "itens": [
+    {"icone": "📊", "texto": "Em 12 meses, o setor ainda *cresce 1,5%*"},
+    {"icone": "🚚", "texto": "*Transportes* subiram *1,5%* no mês"}],
+   "fonte": "IBGE / Poder360"},
+  {"type": "manchete", "categoria": "Música", "icone": "🏆", "contador": "3/3",
+   "texto": "*Anitta* leva *Artista, Álbum e Show do Ano* no Prêmio Multishow",
+   "sub": "Black Pantera, de Uberaba, venceu como Rock do Ano",
+   "fonte": "Estadão e g1", "data": "09/12/2026"},
+  {"type": "fatos", "categoria": "Música",
+   "itens": [
+    {"icone": "🎤", "texto": "A *33ª edição* foi na *quarta (9)*, no Rio de Janeiro"},
+    {"icone": "🎸", "texto": "Black Pantera venceu com *Fogo nos Racistas*"}],
+   "fonte": "Estadão / g1"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
