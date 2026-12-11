@@ -1,0 +1,138 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "MUNDO",
+  "tickerComVoz": true,
+  "ticker": [
+    "Câmara analisa a PEC do ajuste fiscal aprovada pelo Senado",
+    "ABL escolhe \"juventude\" como a primeira palavra do ano"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 10/12 · 21h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "Lula virou *oficialmente* presidente de novo. E mais?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "Política",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Brasília, DF",
+      "bandeira": "🇧🇷",
+      "texto": "O *TSE* entregou o diploma ao presidente",
+      "duracao": 3.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "📜",
+      "texto": "*Lula e Alckmin* são diplomados pelo TSE para o novo mandato",
+      "sub": "A posse no Congresso está marcada para 5 de janeiro de 2027",
+      "fonte": "g1 / CNN Brasil / Agência Brasil",
+      "data": "10/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "No *discurso*, Lula:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Defendeu uma *reforma política*"
+        },
+        {
+          "icone": "💰",
+          "texto": "Criticou o valor do *fundo partidário*"
+        },
+        {
+          "icone": "🎙️",
+          "texto": "Disse que o ciclo *se encerra*"
+        }
+      ],
+      "fonte": "g1 / Agência Brasil"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Economia",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏦",
+      "texto": "Trabuco mantém os chefes da *Receita Federal* e da *PGFN* na Fazenda",
+      "sub": "Barreirinhas e Anelize Almeida seguem nos cargos em 2027",
+      "fonte": "Ministério da Fazenda via g1 / Agência Brasil",
+      "data": "10/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Você sabia?",
+      "pergunta": "E o *recorde*?",
+      "texto": "A PGFN recuperou *R$ 66,1 bilhões* da dívida ativa em 2025, mais que os R$ 59,9 bilhões de 2024.",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Música",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Califórnia, EUA",
+      "bandeira": "🇺🇸",
+      "texto": "Morreu o autor de *American Pie*",
+      "duracao": 3.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Música",
+      "icone": "🎸",
+      "texto": "Morre aos 81 anos *Don McLean*, o autor de *American Pie*",
+      "sub": "Ele teve uma parada cardíaca, segundo a Variety",
+      "fonte": "g1 / Folha / CNN Brasil",
+      "data": "10/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Curiosidade",
+      "pergunta": "Por que ela é *famosa*?",
+      "texto": "*American Pie* ficou 4 semanas em 1º na Billboard e foi a mais longa a liderar a parada por mais de 50 anos.",
+      "fonte": "Folha"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais* chamou sua atenção?",
+      "opcoes": [
+        "Diplomação de Lula",
+        "Trabuco e a Receita",
+        "Morte de Don McLean"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}
