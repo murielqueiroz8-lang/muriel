@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Famosos",
+      "icone": "📺",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: LucasJSantos14 / CC BY 4.0 / Wikimedia Commons",
+      "texto": "*A Praça é Nossa* chega ao fim no SBT após 39 anos",
+      "sub": "Carlos Alberto de Nóbrega, de 90 anos, vai se aposentar",
+      "fonte": "CNN Brasil / Estadão / g1",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Famosos",
+      "titulo": "A *história* do programa:",
+      "itens": [
+        { "icone": "🪑", "texto": "Nasceu em *1956* como A Praça da Alegria, criada por Manoel de Nóbrega" },
+        { "icone": "📺", "texto": "No SBT desde *7 de maio de 1987*, com Carlos Alberto" },
+        { "icone": "🏅", "texto": "Mais de *70 anos* de carreira do humorista, diz o SBT" }
+      ],
+      "fonte": "CNN Brasil / Estadão / g1",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Famosos",
+      "titulo": "O que *muda* na TV:",
+      "itens": [
+        { "icone": "🚫", "texto": "*Sem episódios novos* a partir desta sexta (11)" },
+        { "icone": "🔁", "texto": "O programa segue só com *reprises*, em dia e horário a definir" },
+        { "icone": "💬", "texto": "Segundo o SBT, ele pediu a aposentadoria para *cuidar da saúde*" }
+      ],
+      "fonte": "CNN Brasil / Estadão / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
