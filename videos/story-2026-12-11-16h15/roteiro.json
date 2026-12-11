@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidade",
+      "icone": "🇦🇷",
+      "texto": "*12.331 argentinos* registraram residência no Brasil em 2026, mais que o dobro da média",
+      "sub": "Dados da Polícia Federal até outubro",
+      "fonte": "g1 / Folha / BBC",
+      "data": "11/12/2026",
+      "duracao": 7
+    }
+  ]
+}
