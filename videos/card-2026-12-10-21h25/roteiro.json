@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "📺", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Streaming terá *cota de 10%* de obras brasileiras no catálogo; texto vai à sanção",
+     "sub": "Senado aprovou o projeto na quarta (9)",
+     "fonte": "Agência Senado / g1 / Folha", "data": "10/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* no catálogo:",
+     "itens": [
+       {"icone": "🇧🇷", "texto": "Mínimo de *10%* de obras brasileiras, metade de produtoras independentes"},
+       {"icone": "📈", "texto": "Começa em *2%* um ano após a lei e sobe *1,6%* ao ano"},
+       {"icone": "🔎", "texto": "Filmes e séries nacionais com *visibilidade* na página inicial e nas buscas"}
+     ],
+     "fonte": "Agência Senado", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
