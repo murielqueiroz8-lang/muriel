@@ -1,0 +1,54 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fabio Gomes / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Prefeitura de Salvador cria a *Bolsa Cobrador* após ônibus atrasarem a saída",
+      "sub": "Auxílio de até 6 salários vai para cobradores",
+      "fonte": "Correio / A Tarde / Aratu On",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *foi anunciado*:",
+      "itens": [
+        {"icone": "💰", "texto": "*Bolsa Cobrador*: 6 salários, após o seguro-desemprego"},
+        {"icone": "🎓", "texto": "*Cursos* e vagas de emprego, com cartão de transporte ativo"},
+        {"icone": "🏛️", "texto": "Projeto de lei vai à *Câmara* na próxima semana"}
+      ],
+      "fonte": "Correio / Aratu On",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *muda* nos ônibus:",
+      "itens": [
+        {"icone": "🚌", "texto": "Cobradores terão *folga aos domingos*, depois sábados e feriados"},
+        {"icone": "📅", "texto": "A Prefeitura *não vai contratar* novos cobradores a partir de jan/2027"},
+        {"icone": "🛑", "texto": "Ônibus *atrasaram a saída* das garagens nesta sexta (11)"}
+      ],
+      "fonte": "A Tarde / Aratu On",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
