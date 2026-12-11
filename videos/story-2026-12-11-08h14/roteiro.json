@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Games", "icone": "🎮",
+      "texto": "*GTA 6* é eleito o Jogo do Ano no The Game Awards 2026",
+      "sub": "Game da Rockstar levou o principal prêmio da noite, em Los Angeles",
+      "fonte": "Folha / Estadão", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
