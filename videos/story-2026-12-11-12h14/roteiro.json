@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "STF retoma na segunda o julgamento sobre a *escala 5x2*, que começa a valer dia 16",
+      "sub": "Votação no plenário virtual vai até as 23h55 de terça (15)",
+      "fonte": "g1 / Agência Brasil", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
