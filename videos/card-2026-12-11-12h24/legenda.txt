@@ -1,0 +1,22 @@
+🏭 A Gerdau vai suspender os contratos de mais de 100 trabalhadores do setor de laminação em Divinópolis (MG)!
+
+📅 A suspensão dura 3 meses, a partir de janeiro de 2027
+⛏️ A empresa cita a falta de minério de ferro a custo competitivo
+📚 Segundo o sindicato, os trabalhadores farão curso de qualificação
+🔥 Em novembro, a Gerdau já tinha encerrado a produção de aço na cidade
+
+Arrasta pro lado ➡️
+
+E você, conhece alguém de Divinópolis ou região? Comenta aqui 👇
+
+Segue para notícias todo dia!
+
+#brasil #economia #minasgerais #divinopolis #gerdau #emprego #industria #noticias
+
+Foto: Paulo JC Nogueira / CC BY-SA 3.0 / Wikimedia Commons
+
+---
+Fontes (não postar):
+https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/gerdau-suspende-contratos-dos-trabalhadores-do-setor-de-laminacao-em-divinopolis.ghtml
+https://www.metropoles.com/minas-gerais/apos-demissoes-gerdau-suspende-contratos-de-140-funcionarios-em-mg
+Checagem: g1 lida com ler.py; Metrópoles lida via WebFetch; busca "Gerdau Divinópolis" sem boato/checagem contrária; número de afetados diverge (118 sindicato/g1 x 140 Metrópoles), usado "mais de 100".
