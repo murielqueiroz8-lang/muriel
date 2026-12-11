@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerComVoz": true,
+ "ticker": [
+  "Ibovespa sobe e dólar cai a R$ 5,73, de olho na inflação e no pacote fiscal"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Alerta *vermelho* de calor e a volta do *dinheiro* de empresas?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Oeste da Bahia",
+   "bandeira": "🇧🇷",
+   "texto": "Um *alerta* do Inmet",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🌡️",
+   "texto": "Inmet mantém alerta *vermelho* de onda de calor no *oeste da Bahia*",
+   "sub": "O aviso vale pelo menos até segunda (14)",
+   "fonte": "Agência Brasil / Inmet / g1",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *diz* o aviso:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Em vigor desde *quarta (9)*"
+    },
+    {
+     "icone": "🔥",
+     "texto": "Temperatura *5 °C acima* da média, por 5 dias ou mais"
+    }
+   ],
+   "fonte": "Agência Brasil / Inmet"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "A *Câmara* votou a PEC do ajuste fiscal",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Câmara *tira os limites* das doações de empresas para campanhas eleitorais",
+   "sub": "Mudança na PEC do ajuste fiscal; as regras ainda dependem de lei",
+   "fonte": "g1 / Estadão / Folha",
+   "data": "11/12/2026",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Doações de empresas estavam proibidas desde *2015*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "*212 votos* para manter limites; eram necessários *308*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎭",
+   "texto": "Justiça manda a Prefeitura de SP estudar a *segurança* dos megablocos do Carnaval 2027",
+   "sub": "Estudos devem ficar prontos até 5 de janeiro",
+   "fonte": "Estadão / Folha",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🎪",
+     "texto": "*10 circuitos* de megablocos serão avaliados"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "O MP citou *superlotação* na Consolação em fevereiro"
+    }
+   ],
+   "fonte": "Estadão / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Calor na Bahia",
+    "Doações de empresas",
+    "Megablocos em SP"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
