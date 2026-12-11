@@ -1,0 +1,157 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerComVoz": true,
+ "ticker": [
+  "Mark Zuckerberg anuncia que será pai pela quarta vez",
+  "Papa Leão XIV pede que líderes católicos cooperem com autoridades em casos de abuso"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem o *Brasil* vai enfrentar na *Copa*? E o que mais *mudou*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷",
+   "texto": "O *sorteio* da Copa Feminina é hoje",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Brasil conhece hoje os adversários na *Copa do Mundo Feminina* 2027",
+   "sub": "Sorteio às 13h30, no Rio; é a primeira Copa feminina na América do Sul",
+   "fonte": "Folha / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *esperar*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Sorteio no *MAM*, no Rio de Janeiro"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "Brasil é *cabeça de chave* do Grupo A"
+    },
+    {
+     "icone": "🏟️",
+     "texto": "Estreia em *24/6*, no Maracanã"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O *MPDFT* abriu um inquérito sobre a Anvisa",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "💉",
+   "texto": "MP abre inquérito sobre regras da *Anvisa* para canetas emagrecedoras",
+   "sub": "A agência tem 15 dias para responder; o inquérito não aponta irregularidades",
+   "fonte": "g1 / Metrópoles",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que o MP *quer saber*:",
+   "itens": [
+    {
+     "icone": "🔬",
+     "texto": "Se as regras têm *base técnica*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Efeito nos *preços* e na oferta"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Resposta da Anvisa em *15 dias*"
+    }
+   ],
+   "fonte": "g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Miami, Flórida",
+   "bandeira": "🇺🇸",
+   "texto": "A *cúpula* do G20 é na semana que vem",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌐",
+   "texto": "China confirma que *Xi Jinping* vai à cúpula do G20 na Flórida",
+   "sub": "Viagem de 13 a 16 de dezembro; encontro com Trump é esperado",
+   "fonte": "g1 / CNN Brasil",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "O que está em *jogo*?",
+   "texto": "A trégua comercial entre EUA e China vence em *10 de janeiro*. Trump diz que vai prorrogar; Pequim não confirmou.",
+   "fonte": "g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Sorteio da Copa Feminina",
+    "Inquérito sobre canetas",
+    "Xi no G20"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
