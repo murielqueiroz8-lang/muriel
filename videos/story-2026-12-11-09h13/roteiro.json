@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🛒",
+      "texto": "Inflação oficial sobe *0,36%* em novembro e chega a *4,82%* em 12 meses",
+      "sub": "IBGE: alimentos e bebidas subiram 1,70%, puxados pelo tomate",
+      "fonte": "IBGE / g1 / Folha / Estadão", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
