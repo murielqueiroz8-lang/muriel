@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Famosos", "icone": "⚖️",
+      "texto": "Produtor é condenado a *44 anos* de prisão pela morte do ator Jeff Machado",
+      "sub": "Júri do Rio o condenou por homicídio e outros 7 crimes; a defesa vai recorrer",
+      "fonte": "g1 / Metrópoles", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
