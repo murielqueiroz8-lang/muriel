@@ -1,0 +1,30 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Fluminense anuncia a saída de Ganso após oito temporadas",
+    "Netflix vai transmitir as Copas de 2030 e 2034 nos EUA"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 11/12 · 18h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Sexta à noite: *o que* você precisa saber", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Salvador", "duracao": 1.3},
+    {"type": "local", "lugar": "Salvador, BA", "bandeira": "🇧🇷", "texto": "O fim de semana *musical* de Salvador", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Salvador", "icone": "🎶", "texto": "*Maria Rita*, Nattan e Carlinhos Brown agitam o fim de semana em Salvador", "sub": "Programação vai de sexta (11) a domingo (13)", "fonte": "A Tarde / Bnews", "data": "11/12/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quem *comemora* 80 anos?", "texto": "*Paulinho Boca de Cantor*, dos Novos Baianos, celebra 80 anos com show no Rio Vermelho nesta sexta.", "fonte": "A Tarde"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Saúde", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Saúde", "icone": "⚠️", "texto": "Anvisa manda recolher *suplementos Tomix* e proíbe lote de coxinha congelada", "sub": "Coxinha Tutti Quitute teve Salmonella e E. coli acima do limite", "fonte": "Agência Brasil / Estadão", "data": "11/12/2026"},
+    {"type": "fatos", "categoria": "Saúde", "titulo": "O que *vale saber*:", "itens": [
+      {"icone": "🚫", "texto": "Suplementos Tomix: sem regularização, venda *suspensa*"},
+      {"icone": "🥟", "texto": "Só o lote *L 02102026* da coxinha, validade 02/01/2027"},
+      {"icone": "🤢", "texto": "Bactérias podem causar *diarreia, febre e vômitos*"}
+    ], "fonte": "Agência Brasil / Estadão"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Futebol", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "Justiça dá liminar e *Yuri Alberto* fica livre para deixar o Corinthians", "sub": "Clube deve recorrer; atacante cita atrasos de pagamento", "fonte": "CNN Brasil / Estadão", "data": "11/12/2026"},
+    {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "Qual é o *placar* dele?", "texto": "Yuri Alberto disputou *246 jogos* pelo Corinthians e fez *87 gols* desde 2022.", "fonte": "CNN Brasil"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Fim de semana em Salvador", "Recolhimento da Anvisa", "Yuri Alberto livre"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}
