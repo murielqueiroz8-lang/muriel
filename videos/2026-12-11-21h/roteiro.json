@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Conselho da Kepler Weber recomenda não aceitar oferta do Mubadala de R$ 8 por ação"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Dólar *cai*, app do BB *trava* e Minas define *equipe*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "texto": "Dólar fecha a *R$ 5,75* e a bolsa cai *3%* na semana",
+   "sub": "Ibovespa fechou a 165.174 pontos; petróleo recuou cerca de 6%",
+   "fonte": "Agência Brasil / InfoMoney / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "Como *fechou*:",
+   "itens": [
+    {
+     "icone": "💵",
+     "texto": "Dólar *-0,54%* no dia e *+0,74%* na semana"
+    },
+    {
+     "icone": "📉",
+     "texto": "Ibovespa *-0,24%*, aos *165.174* pontos"
+    },
+    {
+     "icone": "🛢️",
+     "texto": "*Petrobras* caiu cerca de *4%* com o petróleo"
+    }
+   ],
+   "fonte": "Agência Brasil / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "📱",
+   "texto": "App do *Banco do Brasil* trava na sexta e volta ao normal",
+   "sub": "Banco diz que os canais já operam normalmente",
+   "fonte": "g1 / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "📱",
+     "texto": "Pico de queixas por volta das *17h50*"
+    },
+    {
+     "icone": "✅",
+     "texto": "Banco diz que *já normalizou*"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Já houve problema em *3 de novembro*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Cleitinho anuncia *Daiana Castilho* na Cultura e *Daniel Nepomuceno* no Turismo de MG",
+   "sub": "O governador eleito de Minas divulgou os nomes nesta sexta (11)",
+   "fonte": "g1 / Metrópoles",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "Quem *são*:",
+   "itens": [
+    {
+     "icone": "📚",
+     "texto": "Daiana é *historiadora* e atuou na *Cultura* e no *Itamaraty*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Daniel é *advogado* e foi do *Ministério do Turismo*"
+    },
+    {
+     "icone": "⚽",
+     "texto": "Ele presidiu o *Atlético-MG* de 2014 a 2017"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Dólar e bolsa",
+    "App do BB",
+    "Equipe de MG"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
