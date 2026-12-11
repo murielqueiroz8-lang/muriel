@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "São Paulo", "icone": "🎄",
+      "texto": "Prefeitura de SP desliga *enfeites de Natal* do centro após MP apontar risco de choque elétrico",
+      "sub": "Prefeitura diz que não houve registro de choques e que a empresa fará readequação da fiação",
+      "fonte": "Agência Brasil / Estadão / Metrópoles", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
