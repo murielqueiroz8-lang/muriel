@@ -6,8 +6,8 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
-      "texto": "STF retoma na segunda o julgamento sobre a *escala 5x2*, que começa a valer dia 16",
-      "sub": "Votação no plenário virtual vai até as 23h55 de terça (15)",
+      "texto": "STF retoma na segunda o julgamento da *escala 5x2*",
+      "sub": "A nova escala começa a valer na quarta (16)",
       "fonte": "g1 / Agência Brasil", "data": "11/12/2026", "duracao": 6.5 }
   ]
 }
