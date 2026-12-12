@@ -6,7 +6,7 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🔬",
-      "texto": "Lourdes registra mais de *7 mil* curas relatadas, mas só *72* foram reconhecidas como milagre pela Igreja",
+      "texto": "Lourdes: mais de *7 mil* curas relatadas, só *72* reconhecidas como milagre pela Igreja",
       "sub": "Médica do santuário diz que a medicina só avalia o que não consegue explicar",
       "fonte": "BBC News Brasil / g1 / Folha", "data": "12/12/2026", "duracao": 6.5 }
   ]
