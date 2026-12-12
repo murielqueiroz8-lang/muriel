@@ -1,0 +1,22 @@
+🏖️ Rio vai ter gradis e revista com detector de metais nas praias aos fins de semana!
+
+🕖 Começa neste domingo (13), das 7h às 21h, por 60 dias
+👮 2 mil agentes municipais por fim de semana, com apoio das polícias
+🚫 Proibidos: armas, drogas, fogos de artifício e aparelhos de som
+📍 Leme, Copacabana, Ipanema, Leblon, Arpoador, Flamengo e outros trechos
+🚌 Linhas de ônibus da orla com reforço de até 50%
+
+Arrasta pro lado ➡️
+
+Você acha que a medida vai ajudar? Comenta aqui! 👇
+
+Segue para notícias todo dia!
+
+#brasil #rio #riodejaneiro #praias #copacabana #ipanema #noticias #seresHU
+
+Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons
+
+Fontes (não postar):
+https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.shtml
+https://www.metropoles.com/brasil/rio-tera-revista-nos-acesso-as-praias-por-60-dias-a-partir-deste-domingo
+Checagem: Folha (lida com ler.py) e Metrópoles (lida via WebFetch) batem em data, horário, agentes e locais; anúncio oficial da Prefeitura; busca por "é falso/boato/checagem" sem resultado contrário. Notícia já saiu em Reel das 9h; card traz detalhes novos.

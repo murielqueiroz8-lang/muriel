@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+   "texto": "Rio terá *gradis e revista* com detector de metais nas praias aos fins de semana",
+   "sub": "Operação Tolerância Zero começa neste domingo (13) e dura 60 dias",
+   "fonte": "Folha / Metrópoles",
+   "data": "12/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *muda* nas praias:",
+   "itens": [
+    {
+     "icone": "🕖",
+     "texto": "Fins de semana, das *7h às 21h*, por 2 meses"
+    },
+    {
+     "icone": "👮",
+     "texto": "*2 mil* agentes municipais por fim de semana, com as polícias"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Proibidos: *armas, drogas, fogos* e aparelhos de som"
+    }
+   ],
+   "fonte": "Folha / Metrópoles",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "*Onde* vai valer:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "*Leme, Copacabana, Ipanema, Leblon*, Arpoador e Flamengo"
+    },
+    {
+     "icone": "🚌",
+     "texto": "Linhas de ônibus da orla ganham *reforço de até 50%*"
+    },
+    {
+     "icone": "📊",
+     "texto": "Prefeitura mapeou *59 trechos* críticos de roubos e furtos"
+    }
+   ],
+   "fonte": "Folha / Metrópoles",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
