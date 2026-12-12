@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Brasil cumprimenta Eisenkot e espera que novo governo de Israel trabalhe pela paz"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o Congresso *promulgou* e quem Lula vai *anunciar* hoje?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📜",
+   "texto": "Congresso *promulga* a emenda do *ajuste fiscal*",
+   "sub": "Emenda 143 também volta a permitir doação de empresas a campanhas",
+   "fonte": "Agência Brasil / g1",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Promulgada na *sexta (11)*"
+    },
+    {
+     "icone": "📉",
+     "texto": "Regras para *conter a dívida pública*"
+    },
+    {
+     "icone": "🏢",
+     "texto": "Doação de *empresas* volta, nas regras de *lei*"
+    }
+   ],
+   "fonte": "Agência Brasil / g1"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Desde quando era *proibido*?",
+   "texto": "O STF proibiu doações de empresas a campanhas em *2015*.",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "texto": "Lula deve *anunciar ministros* hoje, em live às 11h",
+   "sub": "Trabuco (Fazenda) e Alckmin (Segurança Pública) já estão confirmados",
+   "fonte": "Poder360 / Metrópoles",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🎥",
+     "texto": "Live com o deputado *André Janones*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Nomes do *Centrão* só depois da viagem"
+    },
+    {
+     "icone": "✈️",
+     "texto": "Lula vai ao *G20, nos EUA*, no domingo"
+    }
+   ],
+   "fonte": "Poder360 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Baric, Sérvia",
+   "bandeira": "🇷🇸"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇷🇸",
+   "texto": "Explosões em fábrica perto de Belgrado deixam *700 feridos*",
+   "sub": "Autoridades confirmam mortes; causa ainda é desconhecida",
+   "fonte": "g1 / CNN Brasil / BBC",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏭",
+     "texto": "Fábrica de explosivos *Prva Iskra*"
+    },
+    {
+     "icone": "🚒",
+     "texto": "Moradores foram *evacuados*"
+    },
+    {
+     "icone": "💧",
+     "texto": "Água potável *não deve ser consumida*"
+    }
+   ],
+   "fonte": "Estadão / BBC / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Ajuste fiscal",
+    "Ministros de Lula",
+    "Explosão na Sérvia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
