@@ -1,0 +1,4 @@
+https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml
+https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/aneel-aprova-nova-tarifa-que-varia-preco-conforme-horario-do-dia-e-deve-atingir-57-milhoes-de-clientes.shtml
+https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo
+Checagem: 3 veículos lidos (ler.py), fatos batem (aprovada 11/12, a partir de 2028, >500 kWh/mês, ~5,7 mi unidades); WebSearch por boato/fake sem nenhuma checagem contrária.
