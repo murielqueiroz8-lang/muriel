@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muriel Queiroz dos Santos | Administrativo, Financeiro e DP – Salvador</title>
-<meta name="description" content="Site profissional de Muriel Queiroz dos Santos: experiência administrativa, financeira e de departamento pessoal em Salvador, Bahia.">
-<meta name="theme-color" content="#0f2e28">
+<title>Muriel Queiroz dos Santos | Administração e Finanças em Salvador</title>
+<meta name="description" content="Conheça minha trajetória em finanças e departamento pessoal no Grupo Alves da Cunha, veja os aplicativos que desenvolvi e baixe meu currículo.">
+<meta name="theme-color" content="#103d33">
+<link rel="canonical" href="https://murielqueiroz8-lang.github.io/muriel/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muriel Queiroz dos Santos · Administrativo, Financeiro e DP">
 <meta property="og:description" content="Estudante de Administração em Salvador com experiência em contas a pagar e a receber, departamento pessoal e criação de aplicativos internos com IA.">
@@ -19,31 +20,32 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Lora:ital@0;1&amp;display=swap">
 <style>
-/* Identidade: verde-pinho escuro nas faixas de destaque, papel claro esverdeado no conteúdo,
-   dourado da logo como único detalhe quente. Gráfico em degraus = trajetória de crescimento. */
 :root {
-  --pine: #0f2e28;
-  --pine-2: #17413a;
-  --pine-line: #2a564d;
+  --pine: #103d33;
+  
+--pine-2: #17413a;
+  --pine-line: #3f665d;
   --on-pine: #eef4f0;
   --on-pine-muted: #b6cbc3;
   --mint: #8fd9bd;
   --gold: #f2c46d;
-  --paper: #f1f4ef;
+  --paper: #faf9f3;
   --surface: #ffffff;
-  --ink: #14231f;
+  --ink: #103d33;
   --muted: #4c5d58;
   --line: #d3ddd7;
-  --accent: #1b5e4c;
+  --accent: #21735a;
   --accent-soft: #e0eee7;
   --warm-soft: #f8ecd2;
   --warm-ink: #7a4f0c;
-  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --f-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  --radius: 14px;
-  --nav-h: 64px;
+  --serif: "Lora", Georgia, serif;
+  --f-body: "DM Sans", "Segoe UI", Arial, sans-serif;
+  --f-display: var(--f-body);
+  
+--radius: 14px;
+  --nav-h: 80px;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -55,11 +57,11 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px)); -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 1.0625rem; line-height: 1.6; overflow-x: hidden; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 1.0625rem; line-height: 1.6;  }
 img, video, svg { max-width: 100%; }
-.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.wrap { width: 100%; max-width: 1216px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
 a { color: var(--accent); text-underline-offset: 3px; }
 h1, h2, h3 { font-family: var(--f-display); line-height: 1.12; margin: 0; text-wrap: balance; }
 p { margin: 0; }
@@ -75,20 +77,20 @@ p { margin: 0; }
 .btn-solid:hover { background: #f6d38d; }
 .btn-line { border-color: rgba(238,244,240,.45); color: var(--on-pine); background: transparent; }
 .btn-line:hover { border-color: var(--mint); color: var(--mint); }
-.btn-ink { background: var(--accent); color: #fff; }
-.btn-ink:hover { background: var(--pine-2); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-ink { color: var(--pine); } :root:not([data-theme="light"]) .btn-ink:hover { color: var(--on-pine); } }
-
 /* Navegação */
-.topbar { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--pine) 94%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--on-pine); border-bottom: 1px solid var(--pine-line); padding-top: env(safe-area-inset-top, 0px); }
+.topbar {
+  position: sticky; top: 0; z-index: 30; background: var(--paper);
+  border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px);
+}
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: var(--nav-h); }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--on-pine); text-decoration: none; font-family: var(--f-display); font-weight: 700; font-size: 1.05rem; white-space: nowrap; }
-.brand .mark { width: 32px; height: 32px; flex: none; }
-.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
-.nav a { display: block; padding: 8px 12px; border-radius: 999px; color: var(--on-pine-muted); text-decoration: none; font-weight: 600; font-size: .96rem; transition: color .2s, background-color .2s; }
-.nav a:hover { color: var(--on-pine); background: rgba(238,244,240,.08); }
-.nav a[aria-current="true"] { color: var(--pine); background: var(--mint); }
-.menu-btn { display: none; align-items: center; gap: 8px; min-height: 42px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--pine-line); background: transparent; color: var(--on-pine); font: 600 .96rem var(--f-body); cursor: pointer; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.25rem; letter-spacing: -.045em; white-space: nowrap; }
+.brand .mark { width: 39px; height: 39px; flex: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: clamp(16px,2.4vw,38px); }
+.nav a { display: block; padding: 10px 0; color: var(--ink); text-decoration: none; font-size: .97rem; }
+.nav a:hover, .nav a[aria-current] { text-decoration: underline; text-underline-offset: 7px; text-decoration-color: #cd9132; text-decoration-thickness: 2px; }
+.nav .contact-link { display: flex; gap: 12px; align-items: center; border-radius: 999px; padding: 11px 22px; text-decoration: none; font-weight: 700; }
+
+.menu-btn { display: none; align-items: center; gap: 8px; min-height: 42px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--pine-line); background: transparent; color: var(--ink); font: 600 .96rem var(--f-body); cursor: pointer; }
 .menu-btn .bars { width: 16px; height: 2px; background: currentColor; position: relative; }
 .menu-btn .bars::before, .menu-btn .bars::after { content: ""; position: absolute; left: 0; width: 16px; height: 2px; background: currentColor; transition: transform .2s; }
 .menu-btn .bars::before { top: -5px; } .menu-btn .bars::after { top: 5px; }
@@ -96,63 +98,90 @@ p { margin: 0; }
 .menu-btn[aria-expanded="true"] .bars::before { transform: translateY(5px) rotate(45deg); }
 .menu-btn[aria-expanded="true"] .bars::after { transform: translateY(-5px) rotate(-45deg); }
 .progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; transform-origin: left; transform: scaleX(0); background: var(--gold); }
-@media (max-width: 880px) {
+@media (max-width: 965px) {
+  :root { --nav-h: 67px; }
+  .brand { font-size: 1.08rem; }
+  .brand .mark { width: 34px; height: 34px; }
   .menu-btn { display: inline-flex; }
-  .nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--pine); border-bottom: 1px solid var(--pine-line); display: none; }
+  .nav { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - var(--nav-h)); overflow: auto; background: var(--paper); border-bottom: 1px solid var(--line); display: none; box-shadow: 0 20px 22px #051c1410; }
   .nav.open { display: block; }
-  .nav ul { flex-direction: column; padding: 8px max(20px, env(safe-area-inset-left, 0px)) 16px; }
+  .nav ul { flex-direction: column; align-items: stretch; gap: 2px; padding: 8px max(20px, env(safe-area-inset-left, 0px)) 16px; }
   .nav a { padding: 12px 14px; border-radius: 10px; font-size: 1.05rem; }
 }
 
-/* Abertura */
-.hero { position: relative; background: var(--pine); color: var(--on-pine); overflow: hidden; }
-.hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 48px; align-items: end; padding-top: clamp(48px, 9vw, 104px); padding-bottom: clamp(32px, 4vw, 48px); }
-.steps-art { position: absolute; right: 0; bottom: 0; width: min(500px, 40%); height: auto; opacity: .7; pointer-events: none; }
-.role { color: var(--mint); font-weight: 600; font-size: 1.08rem; margin-bottom: 18px; }
-.hero h1 { font-size: clamp(2.6rem, 7.4vw, 5.4rem); font-weight: 800; letter-spacing: -.03em; line-height: .98; }
-.hero h1 span { display: block; color: var(--on-pine-muted); font-weight: 700; }
-.value { font-size: clamp(1.15rem, 2.2vw, 1.35rem); color: var(--on-pine); max-width: 36ch; margin: 26px 0 30px; line-height: 1.5; }
-.paths { display: flex; flex-wrap: wrap; gap: 12px; }
-.card-id { background: var(--pine-2); border: 1px solid var(--pine-line); border-radius: var(--radius); padding: 22px 24px; position: relative; }
-.card-id { margin-top: 104px; }
-.avatar { display: block; width: 176px; height: 176px; margin: -124px 0 14px; filter: drop-shadow(0 10px 18px rgba(0,0,0,.28)); cursor: default; }
-.avatar:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 50%; }
-.avatar .av-eyes, .avatar .av-arm, .avatar .av-body { transform-box: view-box; }
-.avatar .av-eyes { transform-origin: 120px 116px; }
-.avatar .av-arm { transform-origin: 78px 196px; }
-@media (prefers-reduced-motion: no-preference) {
-  .avatar .av-eyes { animation: blink 5.5s infinite 2s; }
-  .avatar .av-arm { animation: wave 1.6s ease-in-out .9s 2; }
-  .avatar:hover .av-arm, .avatar:focus-visible .av-arm { animation: wave 1.6s ease-in-out 1; }
-  .avatar .av-body { animation: breathe 4.5s ease-in-out infinite; }
+/* Apresentação */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 5%;
+  padding-block: clamp(46px, 5vw, 74px);
 }
-@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
-@keyframes wave { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-14deg); } 40% { transform: rotate(8deg); } 60% { transform: rotate(-12deg); } 80% { transform: rotate(6deg); } }
-@keyframes breathe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
-@media (max-width: 860px) { .card-id { margin-top: 72px; } .avatar { width: 124px; height: 124px; margin-top: -86px; } }
-.card-id h2 { font-size: 1rem; font-family: var(--f-body); font-weight: 700; color: var(--mint); margin-bottom: 14px; }
-.card-id dl { margin: 0; display: grid; gap: 12px; }
-.card-id dl div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding-bottom: 12px; border-bottom: 1px dashed var(--pine-line); }
-.card-id dl div:last-child { border-bottom: 0; padding-bottom: 0; }
-.card-id dt { color: var(--on-pine-muted); font-size: .92rem; }
-.card-id dd { margin: 0; font-weight: 600; min-width: 0; }
-.facts { list-style: none; margin: 0 0 clamp(28px, 4vw, 44px); padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 62%; border-top: 1px solid var(--pine-line); position: relative; }
-.hero .facts-wrap { display: block; padding-top: 0; padding-bottom: 0; }
-.facts li { padding: 18px 20px 22px 0; display: flex; flex-direction: column; gap: 2px; color: var(--on-pine-muted); font-size: .95rem; line-height: 1.35; }
-.facts strong { font-family: var(--f-display); color: var(--on-pine); font-size: 1.6rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
-@media (max-width: 860px) {
-  .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
-  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
+.place, .kicker {
+  display: flex; align-items: center; gap: 9px; color: var(--accent);
+  text-transform: uppercase; letter-spacing: .15em; font-size: .77rem; font-weight: 700;
 }
-@media (max-width: 860px) { .steps-art { display: none; } }
-@media (max-width: 420px) { .paths .btn { flex: 1 1 100%; } .card-id dl div { grid-template-columns: 1fr; gap: 2px; } }
-@media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(14px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
-  .reveal.d1 { animation-delay: .08s; } .reveal.d2 { animation-delay: .18s; } .reveal.d3 { animation-delay: .28s; } .reveal.d4 { animation-delay: .38s; }
-  .steps-art path.trace { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 1.6s .3s ease-out forwards; }
+.place { margin-bottom: 21px; }
+.place svg, .paths svg, .facts svg, .nav svg {
+  fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round;
+  stroke-linecap: round; width: 19px; height: 19px; flex: none;
 }
-@keyframes rise { to { opacity: 1; transform: none; } }
-@keyframes draw { to { stroke-dashoffset: 0; } }
+.hero h1 {
+  font: 400 clamp(3.4rem, 6.42vw, 5.4rem)/1.04 var(--serif);
+  letter-spacing: -.062em; color: var(--ink); text-wrap: initial;
+}
+.hero h1 em { display: block; color: var(--accent); }
+.hero h1 em span, .role b { color: #cf8c21; }
+.role { margin: 24px 0 12px; font-weight: 700; font-size: clamp(1rem, 1.48vw, 1.2rem); letter-spacing: -.025em; }
+.role b { margin-inline: .15em; }
+.value { text-wrap: pretty; color: var(--muted); max-width: 46ch; font-size: clamp(1.02rem, 1.4vw, 1.15rem); line-height: 1.62; }
+.paths { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+.paths .btn { padding: 13px 23px; min-height: 52px; gap: 12px; font-weight: 700; border-width: 1px; }
+.primary, .nav .contact-link { background: var(--ink); color: var(--paper); }
+.primary:hover, .nav .contact-link:hover { background: var(--accent); color: var(--paper); }
+.secondary { color: var(--ink); border-color: var(--ink); }
+.secondary:hover { background: var(--accent-soft); }
+.portrait { position: relative; margin: 8px 12px 0 0; }
+.portrait img, .portrait::before { border-radius: 50% 50% 9px 9px / 47% 47% 9px 9px; }
+.portrait img { width: 100%; display: block; height: auto; }
+.portrait::before { content: ""; position: absolute; inset: -11px -11px 11px 11px; border: 1.5px solid #d59b42; z-index: -1; }
+.spark { position: absolute; width: 14%; left: 0; top: 5%; fill: #df9f38; }
+.highlights { color: var(--on-pine); background: var(--pine); }
+.facts { list-style: none; display: grid; grid-template-columns: 1.16fr .94fr 1fr .85fr; padding-block: 34px; }
+.facts li + li { border-left: 1px solid var(--pine-line); padding-left: clamp(22px,3.6vw,52px); }
+.facts a { display: flex; align-items: center; gap: 17px; font-size: .92rem; color: var(--on-pine-muted); text-decoration: none; }
+.facts strong { display: block; font: 400 clamp(1.45rem,2.3vw,2rem)/1.3 var(--serif); letter-spacing: -.04em; color: var(--on-pine); }
+.facts svg { color: var(--gold); width: 36px; height: 36px; stroke-width: 1.55; }
+.facts a:hover strong { color: var(--gold); }
+@media (max-width: 1040px) {
+  .facts a { gap: 11px; font-size: .83rem; }
+  .facts li + li { padding-left: 20px; }
+  .facts svg { width: 29px; }
+  .paths .btn { padding-inline: 16px; }
+}
+@media (max-width: 820px) {
+  .intro { grid-template-columns: 1fr; gap: 40px; max-width: 640px; padding-block: 38px 0; }
+  .portrait { width: 89%; max-width: 410px; justify-self: center; }
+  .portrait img { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+  .hero h1 { font-size: clamp(2.55rem,11.6vw,4.9rem); }
+  .place { margin-bottom: 15px; }
+  .role { margin-top: 17px; }
+  .value { max-width: none; }
+  .paths { margin-top: 22px; gap: 10px; }
+  .facts { grid-template-columns: 1fr 1fr; gap: 22px 0; padding-block: 25px; }
+  .facts li:nth-child(odd) { border: 0; padding: 0 10px 0 0; }
+  .facts a { align-items: start; }
+  .facts svg { height: 27px; width: 26px; }
+}
+@media (max-width: 540px) {
+  .role { font-size: clamp(.91rem,3.7vw,1.1rem); text-wrap: balance; }
+  .role b { margin: 0; }
+  .paths .btn { padding: 10px; font-size: .9rem; gap: 6px; flex: 1 0 auto; min-height: 47px; }
+  .paths svg { width: 17px; }
+  .facts strong { font-size: 1.25rem; }
+  .facts a { display: block; }
+  .facts svg { display: none; }
+}
 
 /* Seções */
 .section { padding-block: clamp(56px, 8vw, 96px); }
@@ -381,10 +410,78 @@ footer a { color: var(--on-pine); }
   .hero, .contact, footer, .feature { background: #fff !important; color: #000 !important; }
   .hero h1 span, .value, .card-id dt, .contact .lead { color: #333 !important; }
 }
+/* Títulos e navegação entre os projetos */
+.kicker { margin-bottom: 14px; }
+.kicker::before { content: ""; width: 32px; height: 2px; background: #d59832; }
+.head h2, .about h2, .contact h2 {
+  font: 400 clamp(2rem, 3.45vw, 3.15rem)/1.15 var(--serif);
+  letter-spacing: -.045em;
+}
+#experiencia, #competencias { background: var(--surface); }
+.about a { font-weight: 700; }
+.head { align-items: center; }
+.project-index { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+.project-index a {
+  display: inline-flex; align-items: center; gap: 12px; padding: 10px 18px;
+  border-radius: 8px; font-weight: 700; border: 1px solid var(--line); font-size: .95rem; text-decoration: none;
+}
+.project-index a::after { content: '↓'; }
+.project-index a:hover, .project-index a:focus-visible { background: var(--accent-soft); }
+#projetos article { scroll-margin-top: 18px; }
+.feature { align-items: center; }
+.feature .player { order: initial; }
+.feature.flip .player { order: -1; }
+.player .unavailable { color: var(--gold); }
+.feature.light .unavailable { color: var(--warm-ink); }
+video[hidden] { display: none; }
+.player .poster { display: block; width: 100%; }
+.lightbox { overflow: auto; overscroll-behavior: contain; }
+.lightbox img { max-height: min(72dvh, calc(100dvh - 160px)); }
+body:has(.lightbox[open]) { overflow: hidden; }
+.lb-bar { position: sticky; top: 0; }
+#guide { font: inherit; color: var(--on-pine); background: none; border: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; padding: 10px 0; }
+.buddy-body { background: transparent; border: 0; padding: 0; }
+.buddy-bubble { max-width: min(220px, 46vw); }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+@media (max-width: 900px) {
+  .feature.flip .player { order: initial; }
+  .project-index a { flex: 1 0 auto; justify-content: space-between; }
+}
+@media (max-width: 540px) {
+  .course summary, .course .row { display: flex; flex-direction: column; align-items: stretch; }
+  .course .hrs { justify-content: space-between; }
+  .lb-bar { justify-content: center; gap: 5px; }
+  .lb-btn { padding-inline: 8px; font-size: .87rem; }
+  .lightbox figcaption { font-size: .88rem; }
+  .project-index a { width: 100%; }
+  .feature, .case-card.solo, .mailbox { padding: 18px; }
+  .contact .wrap { gap: 24px; }
+  .mailbox .mail { font-size: clamp(.96rem,4.6vw,1.25rem); }
+  .shot .cap { overflow-wrap: anywhere; }
+  footer .wrap { font-size: .85rem; }
+}
+@media print {
+  :root { --ink: #000; --muted: #222; --accent: #14392b; --paper: white; --surface: white; }
+  .portrait, .highlights, .project-index, .solo-extra, .mailbox .label, .copied, footer { display: none; }
+  .intro, .contact .wrap, .feature, .feature.flip, .case-card.solo, .head { display: block; }
+  .intro, .section, .contact .wrap { padding-block: 14px; }
+  .hero h1, .head h2, .about h2, .contact h2 { font-size: 1.6rem; }
+  .hero h1 em { display: inline; color: inherit; }
+  .stop, .feature, .case-card, .course { break-inside: avoid; }
+  .degree, .mailbox, .feature * { color: black !important; background: white !important; }
+  .mailbox .mail { color: black; }
+}
+@media (max-width: 389px) {
+  .role .last-dot { display: none; }
+  .role span { display: block; }
+  .menu-btn { padding-inline: 10px; }
+  .topbar .wrap { gap: 8px; }
+}
+
 </style>
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
 
 <header class="topbar">
   <div class="wrap">
@@ -397,122 +494,48 @@ footer a { color: var(--on-pine); }
         <li><a href="#projetos">Projetos</a></li>
         <li><a href="#competencias">Competências</a></li>
         <li><a href="#formacao">Formação</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a class="contact-link" href="#contato">Contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
       </ul>
     </nav>
     <span class="progress" aria-hidden="true"></span>
   </div>
 </header>
 
-<main id="inicio">
+<main id="inicio" tabindex="-1">
   <section class="hero" aria-labelledby="nome">
-    <svg class="steps-art" viewBox="0 0 760 360" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
-      <g stroke="#2a564d" stroke-width="1">
-        <line x1="0" y1="90" x2="760" y2="90"/><line x1="0" y1="180" x2="760" y2="180"/><line x1="0" y1="270" x2="760" y2="270"/>
-        <line x1="190" y1="0" x2="190" y2="360"/><line x1="380" y1="0" x2="380" y2="360"/><line x1="570" y1="0" x2="570" y2="360"/>
-      </g>
-      <path class="trace" d="M0 330 H190 V270 H380 V180 H570 V90 H700" fill="none" stroke="#8fd9bd" stroke-width="3"/>
-      <path class="trace" d="M684 74 L716 90 L684 106" fill="none" stroke="#f2c46d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle cx="190" cy="270" r="6" fill="#0f2e28" stroke="#8fd9bd" stroke-width="3"/>
-      <circle cx="380" cy="180" r="6" fill="#0f2e28" stroke="#8fd9bd" stroke-width="3"/>
-      <circle cx="570" cy="90" r="7" fill="#f2c46d"/>
-    </svg>
-    <div class="wrap">
-      <div>
-        <p class="role reveal">Administrativo, financeiro e departamento pessoal</p>
-        <h1 id="nome" class="reveal d1">Muriel Queiroz <span>dos Santos</span></h1>
-        <p class="value reveal d2">Organizo rotinas financeiras e de pessoal com atenção aos detalhes e crio ferramentas que deixam o trabalho da equipe mais organizado.</p>
-        <div class="paths reveal d3">
-          <a class="btn btn-solid" href="#projetos">Ver projetos</a>
-          <a class="btn btn-line" href="#experiencia">Conhecer a trajetória</a>
-          <a class="btn btn-line" href="#contato">Entrar em contato</a>
+    <div class="wrap intro">
+      <div class="intro-copy">
+        <p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Salvador, Bahia</p>
+        <h1 id="nome">Muriel Queiroz <em>dos Santos<span>.</span></em></h1>
+        <p class="role">Administração <b>·</b> Finanças <b class="last-dot">·</b> <span>Departamento pessoal</span></p>
+        <p class="value">Sou estagiário administrativo-financeiro no Grupo Alves da Cunha. Desenvolvi dois aplicativos internos para organizar tarefas e controlar prazos e documentos.</p>
+        <div class="paths">
+          <a class="btn primary" href="#projetos">Ver projetos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn secondary" download="Curriculo-Muriel-Queiroz.pdf" href="assets/Curriculo-Muriel-Queiroz.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar currículo<span class="sr-only"> (PDF, uma página)</span></a>
         </div>
       </div>
-      <aside class="card-id reveal d4" aria-labelledby="ficha-t">
-        <svg class="avatar" viewBox="0 0 240 240" role="img" aria-labelledby="av-t" tabindex="0">
-<title id="av-t">Ilustração de Muriel Queiroz, de blazer verde e camisa branca, acenando</title>
-<defs>
-  <clipPath id="av-c"><circle cx="120" cy="120" r="116"/></clipPath>
-</defs>
-<circle cx="120" cy="120" r="116" fill="#17413a"/>
-<circle cx="120" cy="120" r="116" fill="none" stroke="#8fd9bd" stroke-width="4"/>
-<g clip-path="url(#av-c)">
-  <path d="M10 196 H70 V170 H130 V140 H190 V112 H232" fill="none" stroke="#2a564d" stroke-width="3"/>
-  <g class="av-body">
-    <g transform="translate(0 -12)">
-    <path d="M44 250 C46 196 74 178 120 176 C166 178 194 196 196 250 Z" fill="#0f2e28"/>
-    <path d="M100 178 L120 214 L140 178 Z" fill="#f6f7f5"/>
-    <path d="M114 186 L126 186 L123 196 L127 226 L120 234 L113 226 L117 196 Z" fill="#f2c46d"/>
-    <path d="M100 178 L120 214 L108 222 L90 184 Z" fill="#1f6b57"/>
-    <path d="M140 178 L120 214 L132 222 L150 184 Z" fill="#1f6b57"/>
-    <rect x="150" y="204" width="14" height="14" rx="3.5" fill="#1f6b57" stroke="#8fd9bd" stroke-width="1.2"/>
-    <path d="M153.2 215V207.6l3.4 4 2.4-2.9V215" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <path d="M107 148 H133 V168 C126 174 114 174 107 168 Z" fill="#9c6340"/>
-    <ellipse cx="81" cy="118" rx="7" ry="10" fill="#a86b45"/>
-    <ellipse cx="159" cy="118" rx="7" ry="10" fill="#a86b45"/>
-    <ellipse cx="120" cy="112" rx="38" ry="44" fill="#b9784c"/>
-    <g fill="#1d1612">
-      <circle cx="88" cy="86" r="14"/><circle cx="102" cy="74" r="15"/><circle cx="120" cy="70" r="16"/>
-      <circle cx="138" cy="74" r="15"/><circle cx="152" cy="86" r="14"/><circle cx="82" cy="100" r="10"/>
-      <circle cx="158" cy="100" r="10"/><circle cx="110" cy="80" r="12"/><circle cx="130" cy="80" r="12"/>
-    </g>
-    <g fill="#2c221c">
-      <circle cx="96" cy="72" r="5"/><circle cx="118" cy="62" r="5"/><circle cx="142" cy="70" r="5"/><circle cx="156" cy="84" r="4"/>
-    </g>
-    <path d="M98 104 q8 -5 16 -1" fill="none" stroke="#1d1612" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M126 103 q8 -4 16 1" fill="none" stroke="#1d1612" stroke-width="3.2" stroke-linecap="round"/>
-    <g class="av-eyes" fill="#1d1612">
-      <ellipse cx="106" cy="116" rx="4" ry="5"/>
-      <ellipse cx="134" cy="116" rx="4" ry="5"/>
-    </g>
-    <path d="M120 120 q-3 10 1 12" fill="none" stroke="#8a5536" stroke-width="2.4" stroke-linecap="round"/>
-    <path d="M107 138 q13 11 26 0" fill="none" stroke="#5b3221" stroke-width="3.2" stroke-linecap="round"/>
-    <ellipse cx="98" cy="130" rx="6" ry="3.5" fill="#c9856a" opacity=".45"/>
-    <ellipse cx="142" cy="130" rx="6" ry="3.5" fill="#c9856a" opacity=".45"/>
-  </g>
-  <g class="av-arm">
-    <path d="M78 196 C62 186 54 172 50 158" fill="none" stroke="#0f2e28" stroke-width="22" stroke-linecap="round"/>
-    <path d="M49 156 L47 150" fill="none" stroke="#f6f7f5" stroke-width="20" stroke-linecap="round"/>
-    <g fill="#b9784c">
-      <ellipse cx="45" cy="134" rx="13" ry="15"/>
-      <rect x="34" y="112" width="6" height="20" rx="3"/>
-      <rect x="41" y="108" width="6" height="22" rx="3"/>
-      <rect x="48" y="110" width="6" height="21" rx="3"/>
-      <rect x="55" y="128" width="6" height="16" rx="3" transform="rotate(35 58 136)"/>
-    </g>
-  </g>
-</g>
-</svg>
-        <h2 id="ficha-t">Ficha resumida</h2>
-        <dl>
-          <div><dt>Cargo atual</dt><dd>Estagiário Administrativo-Financeiro</dd></div>
-          <div><dt>Empresa</dt><dd>Grupo Alves da Cunha</dd></div>
-          <div><dt>Formação</dt><dd>Administração, UNIFTC (previsão 2028)</dd></div>
-          <div><dt>Local</dt><dd>Salvador, Bahia</dd></div>
-          <div><dt>Sistemas</dt><dd>TOTVS RM, Bimer, Alterdata, e-Contador</dd></div>
-        </dl>
-      </aside>
+      <div class="portrait">
+        <img src="assets/salvador.webp" width="960" height="960" fetchpriority="high" alt="Ilustração de um profissional trabalhando no computador, com o Farol da Barra ao fundo">
+        <svg aria-hidden="true" viewBox="0 0 76 72" class="spark"><path d="M30 6Q32 34 58 36Q32 38 30 66Q28 38 2 36Q28 34 30 6 M61 0Q62 14 75 15Q62 16 61 30Q60 16 47 15Q60 14 61 0"/></svg>
+      </div>
     </div>
-    <div class="wrap facts-wrap">
-      <ul class="facts" aria-label="Destaques">
-        <li><strong>+2 anos</strong> no Grupo Alves da Cunha</li>
-        <li><strong>3 áreas</strong> administrativo, DP e financeiro</li>
-        <li><strong>2 apps</strong> internos criados com IA</li>
-        <li><strong>13 cursos</strong> complementares concluídos</li>
+    <div class="highlights">
+      <ul class="wrap facts" aria-label="Destaques da trajetória">
+        <li><a href="#experiencia"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="19" rx="3"/><path d="M11 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M3 15q13 6 26 0M16 16v4"/></svg><span><strong>+2 anos</strong>no Grupo Alves da Cunha</span></a></li>
+        <li><a href="#competencias"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 14 7-14 7L2 10ZM2 16l14 7 14-7M2 22l14 7 14-7"/></svg><span><strong>3 áreas</strong>de atuação</span></a></li>
+        <li><a href="#projetos"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="28" height="20" rx="3"/><path d="M16 24v5m-6 0h12M12 11l-3 3 3 3m8-6 3 3-3 3m-3-7-2 8"/></svg><span><strong>2 aplicativos</strong>de uso interno</span></a></li>
+        <li><a href="#formacao"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 5 14 7-14 7L2 12ZM7 15v8q9 7 18 0v-8M30 12v10"/></svg><span><strong>13 cursos</strong>complementares</span></a></li>
       </ul>
     </div>
   </section>
 
-  <div id="conteudo"></div>
-
   <section class="section" id="sobre" aria-labelledby="sobre-t">
     <div class="wrap about">
-      <h2 id="sobre-t">Da rotina administrativa ao financeiro</h2>
+      <div><p class="kicker">Sobre mim</p><h2 id="sobre-t">Da administração ao desenvolvimento de aplicativos</h2></div>
       <div class="text">
-        <p>Sou estudante de Administração e tenho experiência nas áreas administrativa, financeira e de departamento pessoal. Comecei como Jovem Aprendiz no Grupo Alves da Cunha e hoje atuo como Estagiário Administrativo-Financeiro na mesma empresa.</p>
-        <p>No dia a dia, trabalho com contas a pagar e a receber, notas fiscais, faturamento, conciliação e controle de fundo fixo. Antes, no departamento pessoal, cuidei de admissões, benefícios e documentação trabalhista. Gosto de organizar processos e, com apoio de inteligência artificial, criei aplicativos internos que hoje ajudam as equipes do financeiro e do DP.</p>
-        <p><a href="https://www.linkedin.com/in/muriel-queiroz-69b7222a0" target="_blank" rel="noopener">Ver perfil no LinkedIn<span class="sr-only"> (abre em nova aba)</span></a></p>
+        <p>Comecei como jovem aprendiz no Grupo Alves da Cunha. Passei pelo departamento pessoal e hoje trabalho no financeiro enquanto curso Administração na UNIFTC.</p>
+        <p>Com apoio de inteligência artificial, criei o <a href="#demonstracao">Fluxo Financeiro</a> para reunir as tarefas da equipe e o <a href="#doccontrol">DocControl</a> para acompanhar a documentação dos funcionários.</p>
+        <p><a href="https://www.linkedin.com/in/muriel-queiroz-69b7222a0" target="_blank" rel="noopener">Meu perfil no LinkedIn ↗<span class="sr-only"> (abre em nova aba)</span></a></p>
       </div>
     </div>
   </section>
@@ -520,7 +543,7 @@ footer a { color: var(--on-pine); }
   <section class="section" id="experiencia" aria-labelledby="exp-t">
     <div class="wrap">
       <div class="head">
-        <h2 id="exp-t">Trajetória no Grupo Alves da Cunha</h2>
+        <div><p class="kicker">Experiência</p><h2 id="exp-t">Grupo Alves da Cunha</h2></div>
         <p>Três funções na mesma empresa, do apoio administrativo ao setor financeiro.</p>
       </div>
       <ol class="timeline" reversed>
@@ -529,7 +552,7 @@ footer a { color: var(--on-pine); }
           <div class="body">
             <h3>Estagiário Administrativo-Financeiro</h3>
             <p class="org">Grupo Alves da Cunha</p>
-            <p>Análise e lançamento de notas fiscais, contas a pagar e a receber, preparação de remessas bancárias, faturamento, baixa de títulos, conciliação financeira, controle de fundo fixo e elaboração de planilhas. Também criei, com apoio de inteligência artificial, os aplicativos internos DocControl e Fluxo Financeiro.</p>
+            <p>Analiso notas fiscais, preparo remessas bancárias e acompanho as contas a pagar e a receber. Também faço faturamento, baixa de títulos, conciliação financeira e controle do fundo fixo.</p>
             <ul class="tags" aria-label="Sistemas usados"><li>TOTVS RM</li><li>Bimer</li><li>Excel</li></ul>
           </div>
         </li>
@@ -558,10 +581,15 @@ footer a { color: var(--on-pine); }
   <section class="section" id="projetos" aria-labelledby="proj-t">
     <div class="wrap">
       <div class="head">
-        <h2 id="proj-t">Soluções para o dia a dia das equipes</h2>
+        <div><p class="kicker">Projetos</p><h2 id="proj-t">Projetos em destaque</h2></div>
         <p>Dois aplicativos internos criados com apoio de inteligência artificial e um projeto acadêmico em equipe.</p>
       </div>
 
+      <nav class="project-index" aria-label="Escolha um projeto">
+        <a href="#demonstracao">Fluxo Financeiro</a>
+        <a href="#doccontrol">DocControl</a>
+        <a href="#codigo-etica">Código de Ética e Conduta</a>
+      </nav>
       <article class="feature" id="demonstracao" aria-labelledby="ff-t">
         <div>
           <div class="meta"><span class="chip">2026</span><span class="chip ai">Criado com apoio de IA</span></div>
@@ -569,15 +597,15 @@ footer a { color: var(--on-pine); }
           <p class="where">Grupo Alves da Cunha</p>
           <dl class="case">
             <div><dt>Objetivo</dt><dd>Organizar as atividades diárias do setor financeiro.</dd></div>
-            <div><dt>Minha contribuição</dt><dd>Criei o aplicativo web com apoio de inteligência artificial.</dd></div>
-            <div><dt>Resultado</dt><dd>Controle da produção prevista para cada dia, com economia de tempo, menos erros e uma rotina financeira mais organizada.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Desenvolvi um painel que reúne tarefas, responsáveis e prazos em um calendário.</dd></div>
+            <div><dt>Resultado</dt><dd>A equipe pode comparar o que planejou para o dia com as tarefas concluídas e identificar atrasos.</dd></div>
           </dl>
           <ul class="modules" aria-label="Funcionalidades">
             <li>Painel de indicadores</li><li>Tarefas com filtros</li><li>Calendário de prazos</li><li>Relatórios</li><li>Acesso por perfil</li>
           </ul>
         </div>
         <div class="player">
-          <video controls playsinline preload="metadata" poster="assets/dashboard.webp" aria-label="Vídeo de demonstração do Fluxo Financeiro">
+          <video controls playsinline preload="none" poster="assets/dashboard.webp" aria-label="Vídeo de demonstração do Fluxo Financeiro">
             <source src="assets/fluxo-financeiro-demo.mp4" type="video/mp4">
             Seu navegador não reproduz vídeos. <a href="assets/fluxo-financeiro-demo.mp4">Baixe o vídeo</a>.
           </video>
@@ -604,15 +632,15 @@ footer a { color: var(--on-pine); }
           <p class="where">Grupo Alves da Cunha</p>
           <dl class="case">
             <div><dt>Objetivo</dt><dd>Controlar os documentos de cada funcionário em um aplicativo web.</dd></div>
-            <div><dt>Minha contribuição</dt><dd>Criei o aplicativo com apoio de inteligência artificial. Ele é usado pelas equipes financeira e de departamento pessoal.</dd></div>
-            <div><dt>Resultado</dt><dd>Economia de tempo, menos erros e um processo documental mais organizado.</dd></div>
+            <div><dt>Minha contribuição</dt><dd>Reuni o cadastro de funcionários, a consulta de documentos e os alertas de vencimento em uma aplicação web.</dd></div>
+            <div><dt>Resultado</dt><dd>As equipes do financeiro e do departamento pessoal conseguem identificar documentos pendentes ou próximos do vencimento.</dd></div>
           </dl>
           <ul class="modules" aria-label="Funcionalidades">
             <li>Cadastro de funcionários</li><li>Ativos e inativos</li><li>Gestão de documentos</li><li>Alertas de vencimento</li><li>Relatórios</li>
           </ul>
         </div>
         <div class="player">
-          <video controls playsinline preload="metadata" poster="assets/dc-painel.webp" aria-label="Vídeo de demonstração do DocControl">
+          <video controls playsinline preload="none" poster="assets/dc-painel.webp" aria-label="Vídeo de demonstração do DocControl">
             <source src="assets/doccontrol-demo.mp4" type="video/mp4">
             Seu navegador não reproduz vídeos. <a href="assets/doccontrol-demo.mp4">Baixe o vídeo</a>.
           </video>
@@ -644,7 +672,7 @@ footer a { color: var(--on-pine); }
         <dl class="case">
           <div><dt>Objetivo</dt><dd>Elaborar um código de ética e conduta para a empresa Cavalcanti Diniz Contabilidade.</dd></div>
           <div><dt>Minha contribuição</dt><dd>Liderei a equipe e fiquei responsável pelo contato com a empresa e pela coleta de informações.</dd></div>
-          <div><dt>Resultado</dt><dd>Código elaborado pela equipe, que usou inteligência artificial como apoio.</dd></div>
+          <div><dt>Resultado</dt><dd>Elaboramos um documento com orientações sobre conduta, proteção de dados e relações de trabalho.</dd></div>
         </dl>
         <div class="solo-extra">
           <div class="doc-summary">
@@ -674,8 +702,8 @@ footer a { color: var(--on-pine); }
   <section class="section" id="competencias" aria-labelledby="comp-t">
     <div class="wrap">
       <div class="head">
-        <h2 id="comp-t">O que trago para a equipe</h2>
-        <p>Conhecimentos técnicos, sistemas e competências comportamentais, agrupados por área.</p>
+        <div><p class="kicker">Competências</p><h2 id="comp-t">Áreas de atuação</h2></div>
+        <p>Minha experiência reúne rotinas financeiras, gestão de documentos e trabalho em equipe.</p>
       </div>
       <div class="skills">
         <div class="skill">
@@ -701,8 +729,8 @@ footer a { color: var(--on-pine); }
   <section class="section" id="formacao" aria-labelledby="form-t">
     <div class="wrap">
       <div class="head">
-        <h2 id="form-t">Formação e cursos</h2>
-        <p>Graduação em andamento e cursos complementares. Abra cada curso para ver os detalhes.</p>
+        <div><p class="kicker">Formação</p><h2 id="form-t">Graduação e cursos</h2></div>
+        <p>Curso Administração na UNIFTC e concluí 13 cursos complementares em gestão, comunicação e desenvolvimento profissional.</p>
       </div>
       <div class="edu-grid">
         <div>
@@ -738,14 +766,14 @@ footer a { color: var(--on-pine); }
     <div class="wrap">
       <div>
         <h2 id="cont-t">Vamos conversar?</h2>
-        <p class="lead">Tenho interesse em oportunidades nas áreas administrativa, financeira e de departamento pessoal. Para contato profissional, escreva para o e-mail ao lado.</p>
+        <p class="lead">Tenho interesse em oportunidades em administração, finanças e departamento pessoal. Você pode me chamar pelo LinkedIn ou enviar um e-mail.</p>
       </div>
       <div class="mailbox">
         <p class="label">E-mail profissional</p>
         <span class="mail" id="email">murielqueiroz8@gmail.com</span>
         <div class="mail-actions">
           <button class="btn btn-solid" type="button" id="copy-btn">Copiar e-mail</button>
-          <a class="btn btn-line" href="mailto:murielqueiroz8@gmail.com">Abrir no e-mail</a>
+          <a class="btn btn-line" href="mailto:murielqueiroz8@gmail.com">Enviar e-mail</a>
           <a class="btn btn-line" href="https://www.linkedin.com/in/muriel-queiroz-69b7222a0" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
         </div>
         <p class="copied" id="copy-msg" role="status" aria-live="polite"></p>
@@ -756,7 +784,7 @@ footer a { color: var(--on-pine); }
 
 <div class="buddy" id="buddy" hidden>
   <p class="buddy-bubble" aria-hidden="true"></p>
-  <div class="buddy-body">
+  <button type="button" class="buddy-body" aria-label="Ver dica da seção">
     <svg class="buddy-svg" viewBox="0 0 100 168" aria-hidden="true" focusable="false">
       <ellipse class="b-shadow" cx="50" cy="163" rx="24" ry="4" fill="rgba(15,46,40,.22)"/>
       <g class="b-all">
@@ -777,14 +805,15 @@ footer a { color: var(--on-pine); }
         <path d="M44 41 q6 5 12 0" fill="none" stroke="#5b3221" stroke-width="1.8" stroke-linecap="round"/>
       </g>
     </svg>
-  </div>
+  </button>
   <button class="buddy-hide" type="button" aria-label="Ocultar o personagem animado">×</button>
 </div>
 
 <footer>
   <div class="wrap">
     <span class="who"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1f6b57"/><path d="M11 36V15l10 12 7-8.4V36" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 18.6 36.5 10M30.5 10h6v6" fill="none" stroke="#f2c46d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Muriel Queiroz dos Santos, Salvador, Bahia</span>
-    <a href="#inicio">Voltar ao topo</a>
+    <button type="button" id="guide" aria-pressed="false" hidden>Ativar guia animado</button>
+    <a href="#inicio">Voltar ao topo ↑</a>
   </div>
 </footer>
 
@@ -795,12 +824,49 @@ footer a { color: var(--on-pine); }
     <button class="lb-btn" type="button" data-close aria-label="Fechar imagem ampliada">Fechar</button>
   </div>
   <figure>
-    <img src="" alt="">
-    <figcaption><span id="lb-cap"></span><span class="count"></span></figcaption>
+    <img alt="">
+    <figcaption aria-live="polite"><span id="lb-cap"></span><span class="count"></span></figcaption>
   </figure>
 </dialog>
 
 <script>
+/* A reprodução de um vídeo interrompe a outra demonstração. */
+const demos = document.querySelectorAll('.player video');
+demos.forEach(video => {
+  video.addEventListener('play', () => {
+    demos.forEach(other => { if (other !== video) other.pause(); });
+  });
+  const source = video.querySelector('source');
+  source.addEventListener('error', () => {
+    const poster = new Image();
+    poster.src = video.poster;
+    poster.alt = 'Painel do aplicativo';
+    poster.className = 'poster';
+    video.hidden = true;
+    video.after(poster);
+    const note = video.parentElement.querySelector('p');
+    note.className = 'unavailable';
+    note.textContent = 'Vídeo indisponível. Confira as telas do aplicativo na galeria abaixo.';
+  });
+});
+
+/* Deslize horizontal na imagem ampliada. */
+const galleryImage = document.querySelector('#lightbox img');
+let touchStart;
+galleryImage.addEventListener('touchstart', event => {
+  touchStart = event.touches.length === 1 ? event.touches[0] : null;
+}, {passive:true});
+galleryImage.addEventListener('touchend', event => {
+  if (!touchStart || event.touches.length) return;
+  const end = event.changedTouches[0];
+  const dx = end.clientX - touchStart.clientX;
+  const dy = end.clientY - touchStart.clientY;
+  touchStart = null;
+  if (Math.abs(dx) > Math.max(50, 1.5 * Math.abs(dy))) {
+    document.querySelector('[data-step="' + (dx < 0 ? 1 : -1) + '"]').click();
+  }
+}, {passive:true});
+
 /* Ano de progresso da graduação (mar/2025 a dez/2028) */
 (function () {
   var bar = document.querySelector('.track .bar i');
@@ -815,6 +881,10 @@ footer a { color: var(--on-pine); }
   var btn = document.querySelector('.menu-btn'), nav = document.getElementById('menu');
   var label = btn.querySelector('.menu-label');
   function set(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); label.textContent = open ? 'Fechar' : 'Menu'; }
+  function outside(e) { if (!btn.contains(e.target) && !nav.contains(e.target)) set(false); }
+  document.addEventListener('click', outside);
+  document.addEventListener('focusin', outside);
+  window.matchMedia('(max-width: 965px)').addEventListener('change', function () { set(false); });
   btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
@@ -906,8 +976,15 @@ footer a { color: var(--on-pine); }
 (function () {
   var el = document.getElementById('buddy');
   if (!el) return;
-  try { if (localStorage.getItem('buddyOff') === '1') return; } catch (e) {}
-  el.hidden = false;
+  var guide = document.getElementById('guide');
+  guide.hidden = false;
+  function enableGuide(on) {
+    el.hidden = !on;
+    guide.setAttribute('aria-pressed', String(on));
+    guide.textContent = on ? 'Desativar guia animado' : 'Ativar guia animado';
+    if (on) update();
+  }
+  guide.addEventListener('click', function () { enableGuide(el.hidden); });
   var bubble = el.querySelector('.buddy-bubble');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   var hero = document.querySelector('.hero');
@@ -956,7 +1033,9 @@ footer a { color: var(--on-pine); }
     }
   }
   function update() {
+    if (el.hidden) return;
     var show = hero ? window.scrollY > hero.offsetHeight * 0.55 : true;
+    el.inert = !show;
     el.classList.toggle('on', show);
     target = computeTarget();
     if (!raf) raf = requestAnimationFrame(step);
@@ -973,8 +1052,7 @@ footer a { color: var(--on-pine); }
     say(last ? tips[last] : 'Olá! Role a página para conhecer meu trabalho.');
   });
   el.querySelector('.buddy-hide').addEventListener('click', function () {
-    el.hidden = true;
-    try { localStorage.setItem('buddyOff', '1'); } catch (e) {}
+    enableGuide(false);
   });
   x = target = computeTarget();
   el.style.setProperty('--bx', x + 'px');
@@ -983,3 +1061,4 @@ footer a { color: var(--on-pine); }
 </script>
 </body>
 </html>
+
