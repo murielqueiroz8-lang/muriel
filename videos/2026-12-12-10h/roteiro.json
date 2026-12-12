@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Lula define nomes do PT e espaço do centrão na Esplanada, dizem CNN e Metrópoles"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 12/12 · 10h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem *joga hoje* e quem *venceu* a luta do ano?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "duracao": 1.3},
+  {"type": "local", "lugar": "Doha, Catar", "bandeira": "🇶🇦"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "*Palmeiras* enfrenta o Mamelodi hoje, às 14h, por vaga na final contra o PSG", "sub": "Semifinal da Copa Intercontinental", "fonte": "CNN Brasil / Estadão", "data": "12/12/2026"},
+  {"type": "fatos", "titulo": "O que *se sabe*:", "itens": [
+   {"icone": "🏟️", "texto": "Jogo no *Estádio Jassim Bin Hamad*, em Doha"},
+   {"icone": "✅", "texto": "Palmeiras venceu o *Toluca por 2 a 1* na quarta (9)"},
+   {"icone": "⏱️", "texto": "Empate: *prorrogação* e, depois, pênaltis"}
+  ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "capitulo", "numero": 2, "total": 3, "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🏆", "texto": "*Ferroviária e Fluminense* decidem hoje a Copinha Feminina, às 17h", "sub": "Final no Canindé, com transmissão da TV Brasil", "fonte": "Agência Brasil / Diário do Rio", "data": "12/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quem já ganhou a Copinha Feminina?", "texto": "Só times do *Rio* levantaram a taça até hoje. A Ferroviária, de Araraquara, é a *primeira de São Paulo* numa final.", "fonte": "Agência Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "duracao": 1.3},
+  {"type": "local", "lugar": "Cardiff, País de Gales", "bandeira": "🇬🇧"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🥊", "texto": "*Joshua vence Fury* por pontos e vira tricampeão mundial dos pesos-pesados", "sub": "Luta em Cardiff foi marcada por vaias do público", "fonte": "CNN Brasil / Estadão", "data": "12/12/2026"},
+  {"type": "fatos", "titulo": "O que *se sabe*:", "itens": [
+   {"icone": "📋", "texto": "Dois juízes deram *116 a 112*; um viu *empate*"},
+   {"icone": "👥", "texto": "Cerca de *77 mil pessoas* no estádio"},
+   {"icone": "💰", "texto": "Cada um levou *US$ 100 milhões* de bolsa"}
+  ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Palmeiras x Mamelodi", "Final da Copinha F", "Joshua x Fury"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
