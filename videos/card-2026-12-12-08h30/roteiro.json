@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Ciência",
+      "icone": "🌿",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Alcimar Nascimento / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Povos indígenas da Amazônia faziam *pães* e os enterravam há 800 anos",
+      "sub": "Estudo na revista Science mudou o que se sabia sobre os “pães de índio”",
+      "fonte": "g1 / Metrópoles / Agência FAPESP",
+      "data": "12/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Ciência",
+      "titulo": "O que a pesquisa *mostrou*:",
+      "itens": [
+        {
+          "icone": "🔬",
+          "texto": "*44 exemplares* analisados: antes vistos como fungos, eram alimentos preparados"
+        },
+        {
+          "icone": "🥔",
+          "texto": "Feitos com *mandioca*, batata-mairá e outros vegetais"
+        },
+        {
+          "icone": "⏳",
+          "texto": "O mais antigo é de *1215 a 1435*, antes da chegada dos europeus"
+        }
+      ],
+      "fonte": "g1 / Agência FAPESP",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Ciência",
+      "icone": "🏛️",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: Ministério da Ciência, Tecnologia e Inovação from Brasília - DF, Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Os pães eram *enterrados* para durar, mesmo no calor úmido da floresta",
+      "sub": "Pesquisa liderada por pesquisadoras do MAE-USP, com apoio da FAPESP",
+      "fonte": "g1 / Agência FAPESP",
+      "data": "12/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
