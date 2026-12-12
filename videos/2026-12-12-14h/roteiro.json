@@ -1,0 +1,136 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump oferecerá jantar a Xi Jinping após a Cúpula do G20, dizem CNN Brasil e g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Lula *adiou* o anúncio dos ministros. E agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Lula *adia* anúncio de ministros para depois da viagem aos EUA",
+   "sub": "Presidente disse que ainda conversa com os partidos",
+   "fonte": "Estadão / Folha",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📺",
+     "texto": "Anúncio era esperado na *live* de sábado (12)"
+    },
+    {
+     "icone": "✈️",
+     "texto": "Lula viaja *domingo (13)* para o G20, nos EUA"
+    },
+    {
+     "icone": "📅",
+     "texto": "Nomes saem na *semana que vem*, ao voltar"
+    }
+   ],
+   "fonte": "Estadão / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🍀",
+   "texto": "Mega-Sena sorteia *R$ 12 milhões* neste domingo (13)",
+   "sub": "Concurso 3.098; ninguém acertou as seis dezenas no último",
+   "fonte": "Agência Brasil",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Qual é a *chance*?",
+   "texto": "A aposta simples custa *R$ 6*, e a chance de acertar as seis dezenas é de *1 em 50 milhões*.",
+   "fonte": "Agência Brasil / Caixa"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Tecnologia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🛫",
+   "texto": "Ataque hacker expõe dados de *575 mil passageiros* de aéreas europeias",
+   "sub": "Ryanair, Jet2 e Wizz Air confirmaram os incidentes",
+   "fonte": "g1 / CNN Brasil",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *vazou*:",
+   "itens": [
+    {
+     "icone": "✈️",
+     "texto": "Ryanair: *500 mil* passageiros, sem dados de pagamento"
+    },
+    {
+     "icone": "🔐",
+     "texto": "Jet2: *75 mil* clientes afetados"
+    },
+    {
+     "icone": "📧",
+     "texto": "Wizz Air: *e-mails* expostos, em incidente separado"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Lula adia ministros",
+    "Mega-Sena de R$ 12 milhões",
+    "Dados vazados de aéreas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
