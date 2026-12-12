@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "Palmeiras perde nos pênaltis por 5 a 4 para o *Mamelodi* e está fora da Copa Intercontinental",
+      "sub": "0 a 0 no tempo normal e na prorrogação; sul-africanos pegam o PSG na final",
+      "fonte": "CNN Brasil / Lance", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}
