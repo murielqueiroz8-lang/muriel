@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Música", "icone": "🎤",
+      "texto": "*Ludmilla* será a voz da música oficial da Copa do Mundo Feminina de 2027, no Brasil",
+      "sub": "Anúncio feito pela cantora; Copa será de 24/06 a 25/07 de 2027",
+      "fonte": "CNN Brasil / Folha", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}
