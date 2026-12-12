@@ -1,0 +1,22 @@
+📍 Salvador: a partir deste domingo (13), os ônibus da cidade passam a circular sem cobradores! 🚌
+
+💳 Quem tem cartão aproxima do validador eletrônico
+📱 Sem cartão? Dá para usar o app KIM e ler o QR Code no validador
+📅 Sábados, feriados e pontos facultativos: mesma regra a partir de 19/12
+🗓️ Nos dias úteis, os ônibus continuam com cobradores
+
+Arrasta pro lado ➡️
+
+Você já usa o cartão ou o app KIM? Conta aqui nos comentários! 👇
+
+Segue para notícias todo dia!
+
+#salvador #bahia #brasil #ônibus #transportepublico #mobilidade #salvadorcard #notícias #seresHU
+
+Foto: Heylenny / CC BY-SA 4.0 / Wikimedia Commons (recorte)
+
+Fontes (não postar):
+https://bahianoticias.com.br/noticia/324502-onibus-de-salvador-vao-circular-sem-cobradores-aos-domingos-a-partir-deste-final-de-semana
+https://diariodotransporte.com.br/2026/12/11/salvador-ba-aprova-auxilio-de-ate-seis-salarios-para-cobradores-de-onibus/
+https://g1.globo.com/ba/bahia/noticia/2026/12/11/aprova-auxilio-para-cobradores.ghtml
+Checagem: matérias lidas com ler.py (Bahia Notícias, com informe da Semob, + Diário do Transporte + g1); WebSearch de boato/checagem sem nenhuma checagem de falsidade. Ângulo novo: o card de ontem tratou da Bolsa Cobrador, este é o serviço ao passageiro.

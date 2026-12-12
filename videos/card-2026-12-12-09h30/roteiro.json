@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "🚌",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Heylenny / CC BY-SA 4.0 / Wikimedia Commons (recorte)",
+      "texto": "Ônibus de Salvador passam a circular *sem cobradores* aos domingos, a partir de *13/12*",
+      "sub": "Passageiro valida o cartão sozinho no validador",
+      "fonte": "Bahia Notícias / Diário do Transporte / g1",
+      "data": "12/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Como *pagar* a passagem:",
+      "itens": [
+        {
+          "icone": "💳",
+          "texto": "Aproxime o *cartão* do validador eletrônico"
+        },
+        {
+          "icone": "📱",
+          "texto": "Sem cartão? Use o *app KIM* e leia o QR Code"
+        },
+        {
+          "icone": "📅",
+          "texto": "Sábados e feriados: *a partir de 19/12*. Dias úteis não mudam"
+        }
+      ],
+      "fonte": "Bahia Notícias / Diário do Transporte",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
