@@ -1,0 +1,5 @@
+g1: https://g1.globo.com/ciencia/noticia/2026/12/12/indigenas-faziam-paes-e-os-enterravam-na-amazonia-ha-800-anos-revela-estudo.ghtml
+Metrópoles: https://www.metropoles.com/ciencia/indigenas-amazonicos-faziam-paes-ha-800-anos-mostra-estudo
+Agência FAPESP: https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803
+Jornal da USP: https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/
+Checagem: g1 lido; busca por boato/falso sem nenhuma checagem contrária; estudo na Science (10/12), fonte oficial FAPESP/USP. Datação C14 mais antiga 1215-1435, por isso "até 800 anos". Aneel/PEC descartadas por já terem sido postadas.
