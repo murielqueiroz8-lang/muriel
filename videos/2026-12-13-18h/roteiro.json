@@ -1,0 +1,147 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 13/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 13/12",
+   "texto": "O que o *presidente* decide? E os *ministros*?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O presidente",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *presidente* chefia o Poder Executivo, *auxiliado* pelos ministros",
+   "sub": "Artigo 76 da Constituição",
+   "fonte": "Constituição Federal · art. 76",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O presidente pode:",
+   "itens": [
+    {
+     "icone": "🤝",
+     "texto": "*Nomear e exonerar* os ministros"
+    },
+    {
+     "icone": "✍️",
+     "texto": "*Sancionar* ou *vetar* leis"
+    },
+    {
+     "icone": "🎖️",
+     "texto": "Comandar as *Forças Armadas*"
+    }
+   ],
+   "fonte": "Constituição Federal · art. 84"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os ministros",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗂️",
+   "texto": "Cada *ministro* coordena e supervisiona a sua *área* do governo",
+   "sub": "Os atos do presidente levam a assinatura do ministro",
+   "fonte": "Constituição Federal · art. 87",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O ministro também:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "*Expede instruções* para aplicar as leis"
+    },
+    {
+     "icone": "📊",
+     "texto": "Entrega *relatório anual* ao presidente"
+    }
+   ],
+   "fonte": "Constituição Federal · art. 87"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Os limites",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "Há decisões que o presidente *não toma* sozinho",
+   "sub": "Precisa do Congresso em alguns casos",
+   "fonte": "Constituição Federal · art. 84",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Depende do Congresso:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Ministros do STF*: aprovação do Senado"
+    },
+    {
+     "icone": "🌍",
+     "texto": "*Tratados* internacionais: referendo do Congresso"
+    }
+   ],
+   "fonte": "Constituição Federal · art. 84"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Qual a idade mínima para ser ministro?",
+   "texto": "Basta ter *21 anos*. Para ser *presidente*, são *35 anos*.",
+   "fonte": "Constituição Federal · arts. 14 e 87"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Voto obrigatório"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
