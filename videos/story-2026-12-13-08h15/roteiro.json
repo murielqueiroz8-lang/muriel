@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Domingo da Política", "icone": "🇧🇷",
+      "texto": "Você sabia? O povo pode propor lei com *1%* do eleitorado, em pelo menos *5 estados*",
+      "sub": "Iniciativa popular: mínimo de 0,3% do eleitorado em cada um",
+      "fonte": "Constituição, art. 61 / Câmara", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}
