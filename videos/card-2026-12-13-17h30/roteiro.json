@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🗳️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: José Cruz / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Voto *obrigatório* no Brasil: quem precisa votar e quem *não precisa*?",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "TSE / Constituição (art. 14)",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quem *é obrigado* a votar:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "Quem tem *18 anos ou mais* e *menos de 70*"
+        },
+        {
+          "icone": "📜",
+          "texto": "Regra está no *artigo 14* da Constituição"
+        },
+        {
+          "icone": "✅",
+          "texto": "Quem falta precisa *justificar a ausência* ou pagar *multa*"
+        }
+      ],
+      "fonte": "TSE / Constituição (art. 14)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Para quem o voto é *facultativo*:",
+      "itens": [
+        {
+          "icone": "🧑",
+          "texto": "Jovens de *16 e 17 anos*"
+        },
+        {
+          "icone": "👵",
+          "texto": "Pessoas com *70 anos ou mais*"
+        },
+        {
+          "icone": "✍️",
+          "texto": "Pessoas *analfabetas*"
+        }
+      ],
+      "fonte": "TSE / Constituição (art. 14)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
