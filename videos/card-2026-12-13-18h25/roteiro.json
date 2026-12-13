@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "*Plebiscito* e *referendo*: qual é a diferença?",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "Lei 9.709/1998 (Planalto) / TSE",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Os dois são *consultas* ao povo:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "*Plebiscito*: o povo vota *antes* da lei ou da medida existir"
+        },
+        {
+          "icone": "✅",
+          "texto": "*Referendo*: o povo vota *depois*, para *aprovar* ou *rejeitar* o que já foi decidido"
+        },
+        {
+          "icone": "📜",
+          "texto": "Servem para temas de *grande relevância*, previstos na *Lei 9.709/1998*"
+        }
+      ],
+      "fonte": "Lei 9.709/1998 (Planalto) / TSE",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como *acontece*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Nacional: *decreto legislativo*, por proposta de *1/3* dos membros da Câmara ou do Senado"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "A *Justiça Eleitoral* organiza a votação"
+        },
+        {
+          "icone": "🔫",
+          "texto": "Exemplo: *referendo de 2005* sobre venda de armas. O *Não* venceu com *cerca de 64%*"
+        }
+      ],
+      "fonte": "Lei 9.709/1998 (Planalto) / TSE / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
