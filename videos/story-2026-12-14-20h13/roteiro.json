@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🤖",
+      "texto": "Governo anuncia o *Instituto Nacional de Inteligência Artificial*, no Recife, com R$ 120 milhões",
+      "sub": "Sede no Porto Digital vai formar 500 profissionais",
+      "fonte": "g1 / Estadão", "data": "14/12/2026", "duracao": 6.5 }
+  ]
+}
