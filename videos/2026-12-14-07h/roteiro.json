@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Terremoto na China deixa ao menos 61 mortos",
+  "Instagram e WhatsApp tiveram instabilidade na madrugada"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 14/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *mexe com o Brasil* nesta segunda?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Trabalho",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O *STF* julga a escala de trabalho",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Trabalho",
+   "icone": "⚖️",
+   "texto": "Dino vota para *manter em 16 de dezembro* o início da nova escala 5x2",
+   "fala": "Dino vota para manter em 16 de dezembro o início da nova escala cinco por dois",
+   "sub": "Julgamento no plenário virtual do STF vai até terça (15)",
+   "fonte": "g1 / Estadão / CNN Brasil",
+   "data": "13-14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Trabalho",
+   "titulo": "O que o voto *prevê*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Transição *começa em 16/12*, sem adiamento geral"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Jornada de até *8h24 por dia*, sem hora extra nos 24 min"
+    },
+    {
+     "icone": "📝",
+     "texto": "A PGR defendeu *mais prazo* para as empresas"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "🚒",
+   "texto": "Incêndio atinge *prédios na 25 de Março*, no centro de São Paulo",
+   "sub": "Fogo começou perto da meia-noite; Bombeiros dizem que está controlado",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    {
+     "icone": "🏬",
+     "texto": "Mais de *30 lojas* foram atingidas"
+    },
+    {
+     "icone": "🚧",
+     "texto": "Um prédio de 7 andares tem *risco de desabar*"
+    }
+   ],
+   "fonte": "g1 (Corpo de Bombeiros)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Lula chega a Miami para o *G20* e terá encontro com Xi Jinping",
+   "sub": "Cúpula é nesta segunda (14) e terça (15)",
+   "fonte": "Folha / CNN Brasil / g1",
+   "data": "13/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "A agenda de *Lula*:",
+   "itens": [
+    {
+     "icone": "🇨🇳",
+     "texto": "Reunião bilateral com *Xi Jinping*"
+    },
+    {
+     "icone": "🇺🇸",
+     "texto": "Sem pedido de reunião com *Trump*, diz o governo"
+    }
+   ],
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais importa* para você?",
+   "opcoes": [
+    "Escala 5x2 no STF",
+    "Incêndio na 25 de Março",
+    "Lula no G20"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
