@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Música", "icone": "🎸",
+      "texto": "Titãs anunciam turnê dos 30 anos do *Acústico MTV* com seis nomes da formação original",
+      "sub": "Show de estreia em 7 de agosto de 2027, em São Paulo",
+      "fonte": "Estadão / CNN Brasil / g1", "data": "14/12/2026", "duracao": 6.5 }
+  ]
+}
