@@ -1,0 +1,74 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🚒",
+      "texto": "Incêndio atinge *quatro prédios* na região da 25 de Março, em São Paulo",
+      "sub": "Um edifício de sete andares tem risco de desabar, diz o Corpo de Bombeiros",
+      "fonte": "Folha / Estadão / Agência Brasil",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que se *sabe* até agora:",
+      "itens": [
+        {
+          "icone": "🕛",
+          "texto": "O fogo começou perto da *meia-noite de domingo (13)*, na Rua Comendador Afonso Kherlakian"
+        },
+        {
+          "icone": "🏢",
+          "texto": "Prédio de *7 andares* tem rachaduras e risco de desabamento"
+        },
+        {
+          "icone": "🩹",
+          "texto": "Um *vigilante* teve queimaduras leves nas mãos"
+        }
+      ],
+      "fonte": "Folha / Estadão / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Na região, *neste momento*:",
+      "itens": [
+        {
+          "icone": "🚒",
+          "texto": "Cerca de *60 bombeiros* e 21 viaturas atuam no local"
+        },
+        {
+          "icone": "🚧",
+          "texto": "*3 quarteirões* isolados e *20 imóveis* interditados"
+        },
+        {
+          "icone": "⚠️",
+          "texto": "Bombeiros pedem para *evitar a área*"
+        }
+      ],
+      "fonte": "Folha / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
