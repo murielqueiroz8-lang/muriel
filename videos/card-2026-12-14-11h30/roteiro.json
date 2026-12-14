@@ -1,0 +1,74 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Serviços",
+      "icone": "🛂",
+      "texto": "PF passa a exigir *conta gov.br* para pedir passaporte, inclusive de crianças",
+      "sub": "Vale desde esta segunda-feira (14), com novo formulário no site da PF",
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Serviços",
+      "titulo": "O que *muda* no pedido:",
+      "itens": [
+        {
+          "icone": "🔐",
+          "texto": "Login com CPF e senha da conta *gov.br* (bronze, prata ou ouro)"
+        },
+        {
+          "icone": "👧",
+          "texto": "Menores de 18 anos também precisam de *conta própria*"
+        },
+        {
+          "icone": "✍️",
+          "texto": "Parte dos dados vem *preenchida* da conta, diz a PF"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Serviços",
+      "titulo": "O que *continua* igual:",
+      "itens": [
+        {
+          "icone": "🌐",
+          "texto": "O pedido segue sendo feito *pela internet*, no site da PF"
+        },
+        {
+          "icone": "🏢",
+          "texto": "O atendimento *presencial* continua sendo necessário"
+        },
+        {
+          "icone": "💵",
+          "texto": "Taxa comum: *R$ 257,25* (urgência: R$ 334,42)"
+        }
+      ],
+      "fonte": "g1 / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
