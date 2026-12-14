@@ -1,0 +1,54 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Cúpula do G20 começa hoje em Miami, com Lula presente",
+  "Ferrari anuncia saída de Fred Vasseur da chefia da equipe de F1"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 14/12 · 09h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *travou* no STF e o que o *WhatsApp* tem a ver com o Cade?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "STF", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "⚖️",
+   "texto": "Mendonça pede vista e *adia* julgamento sobre policiais em gabinetes do STF",
+   "sub": "Fachin votou a favor da proibição; Fux divergiu",
+   "fonte": "g1 / CNN Brasil / Poder360", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *aconteceu*:",
+   "itens": [
+    {"icone": "✅", "texto": "*Fachin* votou para proibir policiais nos gabinetes"},
+    {"icone": "↔️", "texto": "*Fux* defendeu uma regra alternativa"},
+    {"icone": "⏳", "texto": "Vista pode adiar a análise por *até 90 dias*"}
+   ],
+   "fonte": "g1 / CNN Brasil / Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Tecnologia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💬",
+   "texto": "Cade abre *processo contra a Meta* por restringir IAs concorrentes no WhatsApp",
+   "sub": "Decisão é de sexta (11) e saiu no Diário Oficial desta segunda (14)",
+   "fonte": "Poder360 / InfoMoney", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que o *Cade apura*:",
+   "itens": [
+    {"icone": "🤖", "texto": "Suspeita de *favorecer a Meta AI* no WhatsApp"},
+    {"icone": "📝", "texto": "A Meta tem *30 dias* para apresentar defesa"},
+    {"icone": "🏛️", "texto": "Decisão final é do *Tribunal do Cade*"}
+   ],
+   "fonte": "Poder360 / InfoMoney"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Gansu, China", "bandeira": "🇨🇳", "texto": "Terremoto atinge o *noroeste* do país", "duracao": 3.4},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🌏",
+   "texto": "Terremoto na China deixa *mais de 60 mortos*, segundo a mídia estatal",
+   "sub": "Frio e neve dificultam o resgate; Xi Jinping pediu todos os esforços",
+   "fonte": "InfoMoney (Reuters) / CNN Brasil", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🏠", "texto": "Mais de *6.300 casas* danificadas ou destruídas"},
+    {"icone": "📏", "texto": "Magnitude: *5,4* (EUA) ou *5,8* (China)"},
+    {"icone": "🥶", "texto": "Temperaturas ficam *abaixo de zero*"}
+   ],
+   "fonte": "InfoMoney (Reuters) / CNN Brasil"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais importa* para você?",
+   "opcoes": ["Vista no STF", "Cade contra a Meta", "Terremoto na China"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
