@@ -1,0 +1,54 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "MC Livinho diz ter se decepcionado com colegas após a Dança dos Famosos",
+  "Helicóptero que levaria Papai Noel a festa cai nas Filipinas; 5 feridos"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 14/12 · 10h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "A *5x2* começa quarta? E o que o *G20* tem a ver com o dólar?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Trabalho", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🗓️",
+   "texto": "Moraes acompanha Dino, e STF tem *2 a 0* para manter início da escala 5x2 na quarta",
+   "sub": "Julgamento no plenário virtual vai até terça (15)",
+   "fonte": "g1 / Poder360 / Metrópoles", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *vale até agora*:",
+   "itens": [
+    {"icone": "✅", "texto": "Dino e Moraes votam por *começar em 16/12*"},
+    {"icone": "⏱️", "texto": "Jornada máxima vai de *44 para 42 horas*"},
+    {"icone": "🗳️", "texto": "Votação segue até *terça (15), 23h59*"}
+   ],
+   "fonte": "g1 / Poder360 / Metrópoles"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Miami, EUA", "bandeira": "🇺🇸", "texto": "A cúpula do *G20* acontece hoje e amanhã", "duracao": 3.4},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🌎",
+   "texto": "Lula e Trump estão no *G20 em Miami*, mas sem reunião bilateral prevista",
+   "sub": "Diplomatas não descartam uma conversa reservada",
+   "fonte": "g1 / BBC News Brasil", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📅", "texto": "A cúpula vai *14 e 15 de dezembro*"},
+    {"icone": "🤝", "texto": "Os dois estarão juntos em *pelo menos 5 ocasiões*"},
+    {"icone": "🇨🇳", "texto": "Lula tem encontros com *Xi Jinping*, México e Canadá"}
+   ],
+   "fonte": "g1 / BBC News Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💵",
+   "texto": "Dólar abre a semana em alta, perto de *R$ 5,77*, com o G20 no radar",
+   "sub": "Alta de 0,42% por volta das 9h, a R$ 5,774",
+   "fonte": "g1 / Metrópoles", "data": "14/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que o *mercado olha*:",
+   "itens": [
+    {"icone": "🌐", "texto": "Encontro entre *Trump e Xi* no G20"},
+    {"icone": "📑", "texto": "*Pacote fiscal* concluído no Congresso na sexta"},
+    {"icone": "🏦", "texto": "*Ata do Banco Central* sai nesta semana"}
+   ],
+   "fonte": "g1 / Metrópoles"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais importa* para você?",
+   "opcoes": ["Escala 5x2", "Lula e Trump no G20", "Dólar em alta"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

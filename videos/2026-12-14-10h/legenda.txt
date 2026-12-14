@@ -1,0 +1,16 @@
+🗓️ A escala 5x2 começa na quarta? E o que o G20 tem a ver com o dólar? 3 notícias em 1 minuto 👇
+
+⚖️ Moraes acompanhou Dino, e o STF tem 2 a 0 para manter o início da escala 5x2 em 16/12; a votação virtual vai até terça (15), às 23h59.
+🌎 Lula e Trump estão em Miami para o G20 (14 e 15/12), mas não há reunião bilateral prevista entre eles.
+💵 O dólar abriu a semana em alta, perto de R$ 5,77, com o G20 e o pacote fiscal no radar.
+
+💬 Qual notícia mais importa para você? Comenta A (5x2), B (G20) ou C (dólar)!
+
+Segue para notícias todo dia! 📲
+
+#brasil #noticias #escala5x2 #stf #g20 #dolar #economia #politica #sereshu
+
+Fontes (não postar):
+1. https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml | https://www.poder360.com.br/poder-justica/moraes-acompanha-dino-para-manter-fim-da-6-x-1-a-partir-de-4a/ | https://www.metropoles.com/brasil/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro — 3 veículos lidos (g1, Poder360, Metrópoles); fatos batem (2x0, início 16/12, 44→42h, votação até 15/12 23h59); busca de boato: Lupa (09/12) desmentiu post falso sobre a 5x2, que não é a notícia usada; sem checagem contra o fato; tom neutro, só votos declarados.
+2. https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml | https://www.bbc.com/portuguese/articles/cr894jw1j95eo — g1 (lida) e BBC News Brasil (mesmo conteúdo, grupo do noticias.py); sem boato checado contra o fato; confirmado em buscas ("sem bilateral confirmada"); só fatos de agenda, sem opinião.
+3. https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml | https://www.metropoles.com/brasil/dolar-abre-semana-em-alta-a-r-577-com-g20-no-radar-e-focus-pessimista — g1 (lida: +0,42%, R$ 5,774 perto das 9h) e Metrópoles (título: R$ 5,77); cotação varia no dia, por isso o texto diz "abre" e "perto de".
