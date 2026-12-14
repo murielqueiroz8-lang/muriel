@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "📈", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Mercado eleva *pela 4ª semana* seguida a projeção de inflação de 2026, a 5,20%",
+     "sub": "Dado do Boletim Focus, do Banco Central",
+     "fonte": "InfoMoney / g1 / Poder360", "data": "14/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que o *Focus* projeta:",
+     "itens": [
+       {"icone": "📊", "texto": "Inflação de 2026 sobe de 5,18% para *5,20%*"},
+       {"icone": "💵", "texto": "Dólar no fim do ano segue em *R$ 5,60*"},
+       {"icone": "🏭", "texto": "PIB de 2026 fica em *1,70%*; o de 2027, em 0,70%"}
+     ],
+     "fonte": "InfoMoney / g1 / Poder360", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
