@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Clima",
+      "icone": "⛈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Felipe Valduga / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Rio Grande do Sul segue sob *aviso de grande perigo* para tempestades",
+      "sub": "Alerta do Inmet vale do extremo oeste ao extremo sul do estado",
+      "fonte": "Agência Brasil / Canal Rural",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "O que o *Inmet* prevê:",
+      "itens": [
+        {"icone": "🌧️", "texto": "Chuva forte, trovoadas, *rajadas de vento* e granizo"},
+        {"icone": "🟠", "texto": "Aviso *laranja* no resto do RS, em SC e no oeste do PR"},
+        {"icone": "🌡️", "texto": "No Nordeste, aviso de *onda de calor* do oeste da Bahia ao sul do Piauí"}
+      ],
+      "fonte": "Agência Brasil / Canal Rural",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        {"icone": "🌳", "texto": "Não se abrigue *debaixo de árvores* durante rajadas"},
+        {"icone": "🔌", "texto": "Em área de perigo, desligue aparelhos elétricos e, se possível, o *quadro geral*"},
+        {"icone": "📞", "texto": "Emergência: Defesa Civil *199* ou Bombeiros *193*"}
+      ],
+      "fonte": "Orientações do Inmet (SBT News)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
