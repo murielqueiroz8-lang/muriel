@@ -1,0 +1,157 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Ata do Copom sai amanhã (15), diz a CNN Brasil",
+  "Filme \"Bruna Surfistinha 2\" ganha trailer; estreia em 25/2"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 14/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Cuca *fica*, a bolsa *cai* e Londres acusa Moscou",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Santos, SP",
+   "bandeira": "🇧🇷",
+   "texto": "O Peixe *segue* com o mesmo técnico",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Santos renova com o técnico *Cuca* até dezembro de 2027",
+   "sub": "Anúncio foi feito pelo clube nesta segunda-feira",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏆",
+     "texto": "O time garantiu vaga na *Libertadores*"
+    },
+    {
+     "icone": "📊",
+     "texto": "*134 jogos* e mais de *1.000 pontos* no Brasileirão"
+    },
+    {
+     "icone": "📅",
+     "texto": "Começa um ano no comando de um time pela 1ª vez desde *2015*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Ibovespa *recua* com a Vale e o temor fiscal; dólar avança",
+   "sub": "Por volta das 13h30, a bolsa caía 0,6% e o dólar subia 0,55%",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números* da tarde:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Ibovespa na faixa de *164,2 mil pontos*"
+    },
+    {
+     "icone": "💵",
+     "texto": "Dólar perto de *R$ 5,78*"
+    },
+    {
+     "icone": "⛏️",
+     "texto": "Vale caía *3,3%*, com o minério de ferro em queda"
+    }
+   ],
+   "fonte": "CNN Brasil (cotações de 13h30)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🖥️",
+   "texto": "Reino Unido acusa a Rússia de *ataque cibernético* ao setor de energia",
+   "sub": "Londres aplica sanções a uma unidade do FSB; Moscou nega",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *dizem os lados*:",
+   "itens": [
+    {
+     "icone": "🇬🇧",
+     "texto": "Londres diz ter *quase certeza* de que foi o FSB"
+    },
+    {
+     "icone": "⚡",
+     "texto": "Ataque, de junho, teve *impacto limitado*"
+    },
+    {
+     "icone": "🇷🇺",
+     "texto": "Kremlin chama as acusações de *infundadas*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais importa* para você?",
+   "opcoes": [
+    "Cuca segue no Santos",
+    "Bolsa e dólar hoje",
+    "Acusação do Reino Unido"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
