@@ -1,0 +1,130 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Cacique Raoni morre aos 94 anos, em Mato Grosso",
+    "Lula critica exclusão da África do Sul da Cúpula do G20"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 14/12 · 17h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "Os *penduricalhos* acabaram *mesmo*? E o que Fachin disse sobre *ex-presos*?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "Judiciário",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Judiciário",
+      "icone": "⚖️",
+      "texto": "Salário de juízes *subiu em 23 tribunais* após decisão do STF",
+      "sub": "Estudo divulgado hoje",
+      "fonte": "g1 / Folha",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Judiciário",
+      "titulo": "O que *o estudo mostra*:",
+      "itens": [
+        {
+          "icone": "👩‍⚖️",
+          "texto": "*39%* dos magistrados passaram a receber *mais*"
+        },
+        {
+          "icone": "💰",
+          "texto": "Cortes de *R$ 731 mi* foram quase compensados por *R$ 723 mi* em outros pagamentos"
+        }
+      ],
+      "fonte": "g1 / Folha (Transparência Brasil e parceiras)"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Brasil",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🏛️",
+      "texto": "Fachin diz que o *dever do Estado não acaba* quando a pena termina",
+      "sub": "Fala do presidente do STF em evento do CNJ",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *ele defendeu*:",
+      "itens": [
+        {
+          "icone": "🤝",
+          "texto": "*Reintegrar* quem saiu do sistema prisional, com trabalho, moradia e estudo"
+        },
+        {
+          "icone": "📋",
+          "texto": "Apoio ao plano *Pena Justa*, contra a superlotação nos presídios"
+        }
+      ],
+      "fonte": "CNN Brasil / Estadão"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Filmes",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Filmes",
+      "icone": "💍",
+      "texto": "*O Senhor dos Anéis: A Caçada por Gollum* ganha *primeiro trailer*",
+      "sub": "Warner divulgou hoje; estreia marcada para 17/12/2027",
+      "fonte": "Folha / Estadão",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Filmes",
+      "etiqueta": "Você sabia?",
+      "pergunta": "Quem está no filme?",
+      "texto": "*Andy Serkis* dirige e volta como *Gollum*. *Jamie Dornan* faz um *Aragorn* mais jovem, e *Kate Winslet* canta no trailer.",
+      "fonte": "Folha / Estadão"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais importa* para você?",
+      "opcoes": [
+        "Salários de juízes",
+        "Fachin e ex-presos",
+        "Trailer de Gollum"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}
