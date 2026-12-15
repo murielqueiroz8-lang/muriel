@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Rio de Janeiro","icone": "🚨","contador": "1/3",
+   "texto": "Vinicius Drumond, herdeiro do bicheiro *Luizinho Drumond*, é morto a tiros em shopping no Rio",
+   "sub": "O crime foi na garagem de um shopping da Barra da Tijuca","fonte": "g1, CNN Brasil e Folha","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Rio de Janeiro","itens": [
+    {"icone": "📍","texto": "A Polícia Civil apura *autoria e motivação* do crime"},
+    {"icone": "📅","texto": "Ele já tinha sobrevivido a um *atentado em julho de 2025*"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete","categoria": "Economia","icone": "🐔","contador": "2/3",
+   "texto": "União Europeia adia para *quarta-feira* decisão sobre frango e mel do Brasil",
+   "sub": "A reunião não teve quórum mínimo, informou a ABPA","fonte": "g1 e CNN Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "⛔","texto": "As exportações estão *suspensas desde 3 de setembro*"},
+    {"icone": "⏳","texto": "Sem decisão favorável, o setor teme ficar para *maio de 2027*"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete","categoria": "Música","icone": "🎤","contador": "3/3",
+   "texto": "Bad Bunny é escolhido *Ícone do Ano* de 2026 pela revista Time",
+   "sub": "Ele fez dois shows lotados em São Paulo em fevereiro","fonte": "Estadão, CNN Brasil e Folha","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Música","itens": [
+    {"icone": "🏆","texto": "Foi o primeiro disco em espanhol a vencer *Álbum do Ano* no Grammy"},
+    {"icone": "💵","texto": "A turnê arrecadou *US$ 467,5 milhões* em 57 shows"}],
+   "fonte": "CNN Brasil / Estadão"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

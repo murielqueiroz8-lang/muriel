@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Gastronomia", "icone": "🍽️",
+      "texto": "Tuju, de São Paulo, é eleito o *3º melhor* restaurante da América Latina pelo 50 Best",
+      "sub": "Peruano Kjolle lidera o ranking; Brasil tem 7 casas entre as 50 melhores",
+      "fonte": "Folha / Estadão", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

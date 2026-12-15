@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🛣️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: EUDOXIO / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "PRF começa a *Operação Rodovida*, com mais fiscalização nas rodovias federais até 14 de fevereiro",
+      "sub": "Foco em Natal, Ano Novo, férias e Carnaval",
+      "fonte": "Agência Brasil / g1",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *se sabe* da operação:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "*3 fases*: Natal e Ano Novo (até 3/1), férias (4 a 31/1) e Carnaval (1º a 14/2)"
+        },
+        {
+          "icone": "🚨",
+          "texto": "Foco em *excesso de velocidade*, ultrapassagem indevida, álcool e cinto"
+        },
+        {
+          "icone": "📊",
+          "texto": "Dez a fev. passados: *alta de 4,65%* nas ocorrências e mortes, diz a PRF"
+        }
+      ],
+      "fonte": "Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

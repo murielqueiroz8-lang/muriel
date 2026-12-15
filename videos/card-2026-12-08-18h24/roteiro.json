@@ -1,0 +1,57 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🗓️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fronteira / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "INSS divulga o *calendário de 2027*: pagamentos começam em *25 de janeiro*",
+      "sub": "Calendário foi publicado nesta terça (8)",
+      "fonte": "g1 / Folha",
+      "data": "08/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como *funciona* em 2027:",
+      "itens": [
+        {"icone": "📅", "texto": "Até 1 salário mínimo: de *25/01 a 05/02*"},
+        {"icone": "💳", "texto": "Acima do mínimo: a partir de *1º de fevereiro*"},
+        {"icone": "🔢", "texto": "A data vale pelo *final do cartão*, sem o dígito após o traço"}
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Para *consultar*:",
+      "itens": [
+        {"icone": "📱", "texto": "App *Meu INSS* ou meu.inss.gov.br"},
+        {"icone": "☎️", "texto": "Central *135*, de segunda a sábado, das 7h às 22h"}
+      ],
+      "fonte": "g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

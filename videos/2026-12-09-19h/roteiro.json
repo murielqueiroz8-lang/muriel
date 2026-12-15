@@ -1,0 +1,16 @@
+{
+  "estilo": "seres",
+  "aberturaPronta": true,
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🗓️", "fake": true, "contador": "1/2", "texto": "É *falso* que a escala *5x2* aumenta a jornada e corta horas extras", "sub": "Post no Facebook e no WhatsApp engana; a Lupa checou", "fonte": "Lupa (checagem)", "data": "09/12/2026"},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*", "itens": [
+      {"icone": "⏱️", "texto": "A jornada segue de *até 8 horas por dia*, e a hora extra continua valendo"},
+      {"icone": "📅", "texto": "Desde *16/12* são *2 folgas* por semana, e o dia não é fixo na quarta"}], "fonte": "Lupa / g1"},
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🔒", "fake": true, "contador": "2/2", "texto": "É *falso* o alerta de *50 mil presos* saindo na *saidinha de Natal*", "sub": "A mensagem circula desde 2024; Aos Fatos não achou comunicado oficial", "fonte": "Aos Fatos (checagem)", "data": "09/12/2026"},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*", "itens": [
+      {"icone": "📜", "texto": "Desde a *Lei 14.843, de 2024*, não há saída de Natal para visitar a família"},
+      {"icone": "⚖️", "texto": "O semiaberto só sai para *curso*, com *autorização do juiz*"}], "fonte": "Aos Fatos"},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

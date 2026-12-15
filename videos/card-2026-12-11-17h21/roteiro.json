@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "⛏️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Marcos Cardoso Jr / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Tribunal de Contas de MG *suspende* licenciamento de dois grandes projetos de *terras raras*",
+      "sub": "Colossus (Poços de Caldas) e Caldeira (Caldas), no Sul de Minas",
+      "fonte": "g1 / Folha / Metrópoles",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        { "icone": "⚖️", "texto": "Decisão cautelar do TCE-MG, assinada na *quinta (10)*" },
+        { "icone": "☢️", "texto": "Estudos não avaliaram a *proximidade* com a antiga mina de *urânio* da INB" },
+        { "icone": "✅", "texto": "As *licenças prévias* foram mantidas; o processo é que *para*" }
+      ],
+      "fonte": "g1 / Folha / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *vem agora*:",
+      "itens": [
+        { "icone": "🏛️", "texto": "Segunda Câmara do TCE analisa a decisão na *terça (15), às 10h*" },
+        { "icone": "💰", "texto": "Os dois projetos somam cerca de *R$ 5 bi* em investimentos previstos" },
+        { "icone": "🗣️", "texto": "A Viridis diz que a licença prévia *segue válida* e que vai colaborar" }
+      ],
+      "fonte": "g1 / Folha / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

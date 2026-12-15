@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: TSE - Tribunal Superior Eleitoral / Public domain / Wikimedia Commons",
+   "texto": "Política sem juridiquês: *voto em branco* e *voto nulo* são a mesma coisa?",
+   "sub": "Entenda a diferença na urna e o que acontece com cada um",
+   "fonte": "TSE / O Povo",
+   "data": "29/11/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como *votar* em cada um:",
+   "itens": [
+    {
+     "icone": "⬜",
+     "texto": "*Branco*: aperta a tecla BRANCO e confirma"
+    },
+    {
+     "icone": "🔢",
+     "texto": "*Nulo*: digita um número inexistente (como 00) e confirma"
+    },
+    {
+     "icone": "📊",
+     "texto": "Os dois *contam* na estatística, mas não são votos válidos"
+    }
+   ],
+   "fonte": "TSE / O Povo",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *muda* no resultado:",
+   "itens": [
+    {
+     "icone": "🚫",
+     "texto": "*Não* vão para nenhum candidato"
+    },
+    {
+     "icone": "📜",
+     "texto": "Constituição: eleito quem tem a maioria, *excluídos* brancos e nulos"
+    },
+    {
+     "icone": "❌",
+     "texto": "*Mito*: maioria de nulos não anula a eleição"
+    }
+   ],
+   "fonte": "Constituição (art. 77) / TSE",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

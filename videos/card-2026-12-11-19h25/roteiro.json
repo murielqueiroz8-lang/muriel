@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💡",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: WOtP / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "Aneel aprova a *Tarifa Hora Certa*: o preço da luz vai mudar conforme o horário",
+      "sub": "Vale a partir de 2028, para quem consome 500 kWh/mês ou mais",
+      "fonte": "Agência Brasil / CNN Brasil / InfoMoney",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Quem *entra* na regra:",
+      "itens": [
+        {"icone": "🏪", "texto": "*5,7 milhões* de unidades, como comércios e casas de alto consumo"},
+        {"icone": "🏠", "texto": "Casa média gasta *160 kWh* por mês, abaixo do limite de 500"},
+        {"icone": "🚫", "texto": "Fora: *Tarifa Social*, pré-pago e iluminação pública"}
+      ],
+      "fonte": "Agência Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {"icone": "🕒", "texto": "*Três faixas* de preço: ponta, intermediária e fora de ponta"},
+        {"icone": "📅", "texto": "Entrada em *etapas*, de 2028 a 2031"},
+        {"icone": "🧾", "texto": "*3 contas informativas* antes da cobrança valer"}
+      ],
+      "fonte": "CNN Brasil / Agência Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

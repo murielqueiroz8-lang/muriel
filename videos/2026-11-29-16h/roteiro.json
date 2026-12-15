@@ -1,0 +1,37 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "A CPI da Covid, no Senado, teve prazo de 90 dias, segundo a Rádio Senado"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 29/11 · 16h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 29/11", "texto": "Como se abre uma *CPI*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que é", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🔎", "texto": "CPI é uma comissão do Congresso com *poderes de investigação*", "imagem": "foto1.jpg", "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons", "sub": "Serve para fiscalizar a administração pública", "fonte": "Agência Senado", "data": "Constituição, art. 58"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Ela *pode*:", "itens": [
+    {"icone": "🗣️", "texto": "Convocar *depoentes*, que são obrigados a comparecer"},
+    {"icone": "🏦", "texto": "Pedir quebra de *sigilo* bancário, fiscal e telefônico"},
+    {"icone": "📄", "texto": "Requisitar *documentos* de órgãos públicos"}
+   ], "fonte": "Agência Senado"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Como se abre", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "✍️", "texto": "Para abrir, são *três* requisitos previstos na Constituição", "sub": "Assinaturas, fato determinado e prazo definido", "fonte": "Rádio Senado", "data": "Constituição, art. 58"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Os *requisitos*:", "itens": [
+    {"icone": "👥", "texto": "*1/3* da Casa: 27 senadores ou 171 deputados"},
+    {"icone": "🎯", "texto": "Um *fato determinado* a ser investigado"},
+    {"icone": "⏳", "texto": "Um *prazo* de funcionamento"}
+   ], "fonte": "Agência Senado e Agência Câmara"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "E depois?", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⚖️", "texto": "A CPI *não condena* ninguém: ela investiga e encaminha as conclusões", "sub": "Pode pedir ao Ministério Público o indiciamento de responsáveis", "fonte": "Rádio Senado", "data": "09/04/2021"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Atenção:", "itens": [
+    {"icone": "🤐", "texto": "Investigado tem *direito ao silêncio*"},
+    {"icone": "🙋", "texto": "Testemunha deve *dizer a verdade*"},
+    {"icone": "🏛️", "texto": "Só o *Ministério Público* pode denunciar à Justiça"}
+   ], "fonte": "Agência Senado"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quantos senadores *assinaram*?", "texto": "A CPI da Covid teve *32 assinaturas* de senadores, mais que as 27 exigidas, e *90 dias* para investigar.", "fonte": "Rádio Senado"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Impeachment", "Como acompanhar seu deputado", "Constituição"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

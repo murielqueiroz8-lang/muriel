@@ -1,0 +1,158 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "Emendas aprovadas no Orçamento de 2026 chegaram a R$ 61 bilhões, segundo a Agência Brasil"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 29/11 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 29/11",
+   "texto": "O que são *emendas parlamentares*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que são",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Emendas são *mudanças* que deputados e senadores fazem no Orçamento",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+   "sub": "Servem para indicar onde parte do dinheiro público será aplicada",
+   "fonte": "Agência Brasil",
+   "data": "31/08/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na *prática*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "O governo propõe o Orçamento e o *Congresso* pode alterá-lo"
+    },
+    {
+     "icone": "📍",
+     "texto": "Parlamentares indicam *obras e projetos* em estados e cidades"
+    },
+    {
+     "icone": "🤝",
+     "texto": "O dinheiro também é *moeda de negociação* entre governo e Congresso"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os tipos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗂️",
+   "texto": "São *três* tipos principais: individuais, de bancada e de comissão",
+   "sub": "Cada um tem limite e regra própria",
+   "fonte": "Agência Brasil",
+   "data": "31/08/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quanto *pode*:",
+   "itens": [
+    {
+     "icone": "👤",
+     "texto": "Individuais: até *2%* da receita corrente líquida, de execução obrigatória"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "De bancada: até *1%*, também obrigatória"
+    },
+    {
+     "icone": "🏢",
+     "texto": "De comissão: *não* são obrigatórias"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Transparência",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔍",
+   "texto": "O STF exige *rastreabilidade*: saber quem indicou e para onde foi o dinheiro",
+   "sub": "Em 2022, o Supremo julgou inconstitucional o chamado orçamento secreto",
+   "fonte": "STF",
+   "data": "19/12/2022"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Emendas chegaram a *R$ 61 bilhões* no Orçamento de 2026"
+    },
+    {
+     "icone": "📊",
+     "texto": "Para 2027, o governo reservou *R$ 44,8 bilhões* às obrigatórias"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Os gastos podem ser consultados no *Portal da Transparência*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto foi pago *sem clareza*?",
+   "texto": "Segundo o STF, entre 2019 e 2024 foram pagos *R$ 186,3 bilhões* em emendas sem clareza sobre origem e destino.",
+   "fonte": "STF"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como funciona uma CPI",
+    "Impeachment",
+    "Como acompanhar seu deputado"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

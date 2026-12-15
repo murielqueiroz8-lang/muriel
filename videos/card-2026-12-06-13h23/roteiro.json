@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Eduardo Coutinho from Belo Horizonte, Brasil / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "O que é *foro privilegiado* e quem tem direito a ele?",
+      "sub": "Domingo da Política · o nome certo é foro por prerrogativa de função",
+      "fonte": "Câmara dos Deputados / Conjur",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {"icone": "🏛️", "texto": "Certas autoridades são julgadas em *tribunais específicos*, e não na primeira instância"},
+        {"icone": "⚖️", "texto": "No *STF*: presidente, vice, ministros, senadores e deputados federais"},
+        {"icone": "📍", "texto": "No *STJ*: governadores. No *TJ estadual*: prefeitos"}
+      ],
+      "fonte": "Câmara dos Deputados",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "O que o *STF decidiu*:",
+      "itens": [
+        {"icone": "📅", "texto": "Desde *2018*: só vale para crimes cometidos *no cargo* e ligados a ele"},
+        {"icone": "🔁", "texto": "Em *março de 2025*, por *7 votos a 4*, o foro passou a valer *mesmo após deixar o cargo*"},
+        {"icone": "🚫", "texto": "*Não é imunidade*: a autoridade pode ser investigada e condenada"}
+      ],
+      "fonte": "Conjur / Gazeta do Povo / Câmara",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

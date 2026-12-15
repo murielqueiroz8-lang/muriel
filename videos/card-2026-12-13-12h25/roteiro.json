@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "Quem pode *propor uma lei* no Brasil? Até você",
+      "sub": "O que diz a Constituição (art. 61)",
+      "fonte": "Câmara dos Deputados",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Quem pode *propor*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "*Deputados e senadores*, sozinhos ou em grupo, e as comissões do Congresso"
+        },
+        {
+          "icone": "🖋️",
+          "texto": "*Presidente da República*, STF, tribunais superiores e Procurador-Geral da República"
+        },
+        {
+          "icone": "🧑‍🤝‍🧑",
+          "texto": "*Cidadãos*, pela iniciativa popular"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição (art. 61)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Iniciativa *popular*:",
+      "itens": [
+        {
+          "icone": "✍️",
+          "texto": "Precisa de assinaturas de *1% do eleitorado nacional*"
+        },
+        {
+          "icone": "🗺️",
+          "texto": "Em *pelo menos 5 estados*, com *0,3%* dos eleitores de cada um"
+        },
+        {
+          "icone": "📥",
+          "texto": "Vai para a *Câmara*, que analisa como qualquer projeto"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição (art. 61, §2º)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

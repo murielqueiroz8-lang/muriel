@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Justiça", "icone": "⚖️",
+   "texto": "STF já tem *cinco votos* para manter a Lei da Dosimetria",
+   "sub": "Julgamento no plenário virtual vai até 15 de dezembro",
+   "fonte": "BBC / Folha", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Justiça", "titulo": "O que *consta*:",
+   "itens": [
+    {"icone": "🗳️", "texto": "Moraes, Toffoli, Gilmar, Zanin e Nunes Marques votaram *a favor da lei*"},
+    {"icone": "📝", "texto": "A redução de pena *não é automática*: cada defesa precisa pedir a revisão"}
+   ], "fonte": "BBC / Folha"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "✈️",
+   "texto": "Caça *F-16* dos EUA cai perto do Estreito de Ormuz, e o piloto é resgatado",
+   "sub": "Trump diz que o piloto está bem; a causa da queda não foi confirmada",
+   "fonte": "g1 / Folha / Estadão", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🚤", "texto": "O resgate foi feito por um *barco não tripulado*, segundo autoridades dos EUA"},
+    {"icone": "❓", "texto": "O Irã fala em *fogo amigo*; Washington não confirmou"}
+   ], "fonte": "g1 / Folha / Estadão"},
+  {"type": "manchete", "categoria": "Cultura", "icone": "🚗",
+   "texto": "*Christopher Lloyd*, o Doc Brown, chega de DeLorean à CCXP em SP",
+   "sub": "Foi a primeira vez do ator de 88 anos no Brasil",
+   "fonte": "Folha / CNN Brasil", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Cultura", "titulo": "Na *CCXP 2026*:",
+   "itens": [
+    {"icone": "💍", "texto": "Painel celebrou *25 anos* de O Senhor dos Anéis"},
+    {"icone": "🎬", "texto": "Stallone *cancelou* a vinda; Samuel L. Jackson está mantido"}
+   ], "fonte": "Folha / CNN Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

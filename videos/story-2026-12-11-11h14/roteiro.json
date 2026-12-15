@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "📊",
+      "texto": "Prévia do PIB do Banco Central sobe *0,1%* em outubro, mas cai *0,7%* sobre um ano antes",
+      "sub": "Indústria recuou 0,2% e serviços ficaram estáveis",
+      "fonte": "g1 / Estadão", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}

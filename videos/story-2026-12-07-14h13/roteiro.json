@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Nikolas Ferreira *deixa de seguir* três filhos de Bolsonaro e racha na direita vai às redes",
+      "sub": "Valdemar Costa Neto viaja aos EUA para tentar apaziguar a crise",
+      "fonte": "Estadão / InfoMoney", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

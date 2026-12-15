@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "📍",
+      "texto": "Festa da *Conceição da Praia* fecha ruas do Comércio, em Salvador, e muda o trajeto de ônibus",
+      "sub": "Bloqueios desde as 5h; missa às 8h e procissão em seguida",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "fonte": "Correio / A Tarde", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}

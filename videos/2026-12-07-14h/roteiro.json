@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🏫", "contador": "1/3",
+   "texto": "IBGE: só *18%* das comunidades indígenas tinham ensino médio",
+   "sub": "Dado do Censo 2022, divulgado nesta segunda (7)",
+   "fonte": "g1 / InfoMoney / IBGE", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *mostra o Censo*:",
+   "itens": [
+    {"icone": "📍", "texto": "*2.060* comunidades não tinham escola nem espaço para aulas"},
+    {"icone": "📶", "texto": "Quase *39%* não tinham nenhum meio de telecomunicação"}
+   ], "fonte": "g1 / InfoMoney / IBGE"},
+  {"type": "manchete", "categoria": "Música", "icone": "🎸", "contador": "2/3",
+   "texto": "Lollapalooza 2027 anuncia *side shows* com Geese, Lola Young e Adéla",
+   "sub": "Shows extras em São Paulo, de 17 a 22 de março",
+   "fonte": "g1 / Folha", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Música", "titulo": "O que *você precisa saber*:",
+   "itens": [
+    {"icone": "🎟️", "texto": "Venda começa *terça (8), ao meio-dia*, na Ticketmaster"},
+    {"icone": "💰", "texto": "Inteira vai de *R$ 480 a R$ 550*, sem taxas"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "manchete", "categoria": "Saúde", "icone": "🌍", "contador": "3/3",
+   "texto": "Nigéria se declara *livre do ebola* após 42 dias sem novos casos",
+   "sub": "Anúncio do Ministério da Saúde do país",
+   "fonte": "Agência Brasil / Folha", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "O que *foi informado*:",
+   "itens": [
+    {"icone": "📋", "texto": "Declaração segue os *critérios da OMS*"},
+    {"icone": "🛡️", "texto": "Não houve *transmissão* a partir do caso importado"}
+   ], "fonte": "Agência Brasil / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

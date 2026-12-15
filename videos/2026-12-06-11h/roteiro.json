@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 11h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "O que faz o *STF* e como entram os *ministros*?", "sub": "Entenda em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que é o STF", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⚖️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons", "texto": "O *STF* é o guardião da *Constituição* e tem *11 ministros*", "sub": "Julga se leis e atos respeitam a Constituição", "fonte": "Agência Brasil · Aos Fatos", "data": "Art. 101"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem pode ser ministro:", "itens": [
+    {"icone": "🇧🇷", "texto": "Cidadão com *notável saber jurídico* e *reputação ilibada*"},
+    {"icone": "🏛️", "texto": "Não precisa ser juiz de carreira, mas tem de ser *aprovado pelo Senado*"}
+   ], "fonte": "Agência Brasil · Aos Fatos"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "O caminho", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🖋️", "texto": "O *presidente* indica e o *Senado* precisa aprovar o nome", "sub": "Antes, o indicado passa por uma sabatina na CCJ", "fonte": "CNN Brasil · Agência Brasil", "data": "Rito de escolha"},
+  {"categoria": "Política", "type": "fatos", "titulo": "A aprovação:", "itens": [
+    {"icone": "🎤", "texto": "A *sabatina* na CCJ costuma durar entre *8 e 12 horas*"},
+    {"icone": "🗳️", "texto": "No plenário, são precisos *41 dos 81* senadores"}
+   ], "fonte": "CNN Brasil · Agência Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "As vagas", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📅", "texto": "Uma *vaga* só abre com *aposentadoria*, renúncia, morte ou impeachment", "sub": "A aposentadoria compulsória é aos 75 anos", "fonte": "Aos Fatos · Agência Brasil", "data": "Rito de escolha"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Depois da aprovação:", "itens": [
+    {"icone": "📜", "texto": "O presidente publica o *decreto de nomeação* no Diário Oficial"},
+    {"icone": "🧑‍⚖️", "texto": "O indicado toma *posse* e passa a julgar"}
+   ], "fonte": "Aos Fatos"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "O Senado já barrou algum indicado?", "texto": "Segundo a *CNN Brasil*, o Senado não rejeita um indicado ao STF desde o governo de *Floriano Peixoto*, que terminou em *1894*.", "fonte": "CNN Brasil"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["O Orçamento", "Como é uma eleição", "Emendas"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

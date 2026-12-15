@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🌎",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Intendencia de Montevideo / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Cúpula do *Mercosul* começa em Montevidéu em meio à tensão entre Brasil e Argentina",
+      "sub": "Lula e Milei não terão reunião bilateral",
+      "fonte": "Estadão / CNN Brasil / Planalto",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *está em jogo*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "É a *69ª cúpula* do bloco, nos dias 3 e 4 de dezembro"
+        },
+        {
+          "icone": "🔄",
+          "texto": "A presidência do bloco *passa para a Argentina*"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Debate: negociar acordos *só em conjunto* ou liberar os bilaterais"
+        }
+      ],
+      "fonte": "Estadão / CNN Brasil / Planalto",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O clima *entre os países*:",
+      "itens": [
+        {
+          "icone": "🇧🇷",
+          "texto": "Brasil *rebaixou* as relações diplomáticas com a Argentina"
+        },
+        {
+          "icone": "🚫",
+          "texto": "Itamaraty diz que *não haverá* encontro bilateral Lula-Milei"
+        },
+        {
+          "icone": "📉",
+          "texto": "Itamaraty fala em *paralisia* nas negociações do bloco neste semestre"
+        }
+      ],
+      "fonte": "Estadão / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

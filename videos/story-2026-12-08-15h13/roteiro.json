@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "fake": true, "categoria": "Fica ligado", "icone": "🇧🇷",
+      "texto": "É *falso* que o split payment vai confiscar 20,95% de cada compra no Pix ou no cartão",
+      "sub": "Receita: o mecanismo não cria tributo nem aumenta a carga",
+      "fonte": "Lupa (checagem) / Boatos.org", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}

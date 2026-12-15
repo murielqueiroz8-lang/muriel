@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🛡️",
+   "texto": "MP que cria o *Ministério da Segurança Pública* sai no Diário Oficial",
+   "sub": "Alckmin comandará a pasta; Abin vai para a Justiça",
+   "fonte": "g1 / CNN Brasil", "data": "04/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *muda*:",
+   "itens": [
+    {"icone": "🚓", "texto": "Nova pasta coordena *PF, PRF* e Polícia Penal Federal"},
+    {"icone": "🕵️", "texto": "A *Abin* passa a ser subordinada ao Ministério da Justiça"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "⚖️",
+   "texto": "TJ-GO propõe devolver *R$ 12 milhões* pagos a mais a magistrados",
+   "sub": "CNJ analisa a proposta em até 15 dias",
+   "fonte": "g1 / Metrópoles", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "💳", "texto": "Descontos em *12 parcelas mensais* na folha"},
+    {"icone": "📉", "texto": "O saldo anterior apontava *R$ 35 milhões*"}
+   ], "fonte": "g1"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🛒",
+   "texto": "Supermercado Woolworths diz que dados de *14 milhões* de clientes podem ter vazado",
+   "sub": "Rede australiana sofreu ataque hacker",
+   "fonte": "g1 / Folha", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🔐", "texto": "Dados bancários e *senhas não* foram afetados"},
+    {"icone": "📧", "texto": "Vazaram nomes, e-mails, telefones e endereços"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

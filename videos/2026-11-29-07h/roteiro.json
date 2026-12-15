@@ -1,0 +1,30 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "BRASIL",
+  "ticker": [
+    "Seleção feminina empata em 2 a 2 com o Japão em amistoso em Hiroshima",
+    "Última partida do ano contra o Japão será no sábado (5), às 3h"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 29/11 · 07h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "R$ 82 milhões *hoje* e uma despedida", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Loterias", "duracao": 1.3},
+    {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "texto": "O sorteio acontece *hoje*, às 11h", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Brasil", "icone": "🍀", "texto": "Mega-Sena 3092 pode pagar *R$ 82 milhões* neste domingo", "sub": "Sorteio às 11h; na quinta ninguém acertou as seis dezenas", "fonte": "g1 / Folha / CNN Brasil", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Qual a *chance*?", "texto": "Em um jogo simples de R$ 6, a chance de acertar é de *1 em 50 milhões*.", "fonte": "g1 / Caixa"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Economia", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Economia", "icone": "🛍️", "texto": "Black Friday acabou, mas as ofertas seguem até *hoje*", "sub": "7 das 10 maiores varejistas ainda exibiam a campanha", "fonte": "CNN Brasil / g1", "data": "29/11/2026"},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *mostram* os levantamentos:", "itens": [
+      {"icone": "🏷️", "texto": "Descontos anunciados chegam a *80%*"},
+      {"icone": "🛒", "texto": "Amazon e Magalu *lideraram* os descontos"},
+      {"icone": "🔍", "texto": "Desconto real: compare com *o histórico*"}
+    ], "fonte": "CNN Brasil / g1"},
+    {"type": "meme", "pov": true, "formato": "pov", "texto": "POV: a Black Friday acabou e o carrinho continua cheio", "reacoes": ["🛒","😳","🤑"], "base": "Só até domingo!"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Música", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Música", "icone": "🎵", "texto": "Morre *Mike Love*, cofundador dos Beach Boys, aos 85 anos", "sub": "Ele morreu no sábado (28), cercado pela família; causa não divulgada", "fonte": "g1 / CNN Brasil / Folha", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Legado", "pergunta": "O tamanho da *banda*", "texto": "Os Beach Boys já venderam mais de *100 milhões* de discos no mundo.", "fonte": "CNN Brasil / g1"},
+    {"type": "enquete", "pergunta": "Qual notícia mais *chamou* sua atenção?", "opcoes": ["Mega-Sena de R$ 82 mi", "Ofertas pós Black Friday", "Morte de Mike Love"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

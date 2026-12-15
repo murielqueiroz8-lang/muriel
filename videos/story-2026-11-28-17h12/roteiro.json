@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🛍️",
+      "texto": "*Black Friday* deve movimentar *R$ 11,5 bilhões* no varejo, mas o crédito segura o crescimento em 1,8%",
+      "sub": "Projeção da CNC; outra estimativa vê R$ 13,3 bi só no e-commerce",
+      "fonte": "CNC / O POVO / Neotrust", "data": "28/11/2026", "duracao": 6.5 }
+  ]
+}

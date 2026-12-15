@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🚗",
+      "texto": "CEO da *Ferrari* admite: o primeiro elétrico, o Luce, foi apresentado na cor errada",
+      "sub": "Azul-claro não funciona na Europa, diz Vigna; carro custa R$ 3,4 milhões",
+      "fonte": "g1 / Folha", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}

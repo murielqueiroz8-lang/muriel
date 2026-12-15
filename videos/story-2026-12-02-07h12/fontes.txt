@@ -1,0 +1,3 @@
+https://www.metropoles.com/brasil/clima-frente-fria-aumenta-risco-de-temporais-no-centro-sul-nesta-4a
+https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/02/bh-e-regiao-metropolitana-tem-risco-de-temporais-com-avanco-de-frente-fria.ghtml
+Checagem: g1 lido com ler.py (Metrópoles veio vazio; resumo do feed lido); WebSearch "é falso/boato" sem desmentido; alertas do Inmet confirmados por vários veículos (Itatiaia, Canal Rural, Agenda do Poder).

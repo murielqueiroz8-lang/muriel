@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌍",
+      "texto": "Sánchez deixa o governo da *Espanha* e análise aponta efeitos para o Brasil na Europa",
+      "sub": "BBC e g1: acordo Mercosul-UE e investimentos entram na conta",
+      "fonte": "BBC News Brasil / g1", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Mundo", "icone": "🔐", "contador": "1/3",
+   "texto": "*Nestlé* confirma *ataque hacker* que acessou dados de funcionários e parceiros",
+   "sub": "A empresa diz que as operações seguem normais",
+   "fonte": "g1 e CNN Brasil", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Mundo",
+   "itens": [
+    {"icone": "🕵️", "texto": "Especialistas externos investigam o *vazamento*"},
+    {"icone": "⚠️", "texto": "Nestlé orienta *desconfiar de e-mails e links suspeitos*"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Cultura", "icone": "🏛️", "contador": "2/3",
+   "texto": "Brasil anuncia *curadores* do pavilhão na *Bienal de Arquitetura de Veneza*",
+   "sub": "Naia Alban Suarez, João Carlos Ferreira e Pedro Alban Calmon",
+   "fonte": "Folha e Estadão", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Cultura",
+   "itens": [
+    {"icone": "📅", "texto": "A mostra será de *8 de maio a 21 de novembro de 2027*"},
+    {"icone": "🇨🇳", "texto": "Pela 1ª vez, a curadoria geral é de *arquitetos chineses*"}],
+   "fonte": "Folha / Estadão"},
+  {"type": "manchete", "categoria": "Curiosidade", "icone": "🧬", "contador": "3/3",
+   "texto": "O único *Nobel nascido no Brasil* é o *pai dos transplantes*",
+   "sub": "Peter Medawar, Nobel de Medicina em 1960",
+   "fonte": "g1 e BBC Brasil", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Curiosidade",
+   "itens": [
+    {"icone": "🔬", "texto": "Pesquisas sobre *tolerância imunológica* abriram caminho aos transplantes"},
+    {"icone": "🇬🇧", "texto": "Ele tinha *cidadania britânica* e não conta como laureado brasileiro"}],
+   "fonte": "g1 / BBC Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

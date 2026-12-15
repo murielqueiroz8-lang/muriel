@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🎰",
+      "texto": "*Mega-Sena* acumulada pode pagar R$ 88 milhões hoje à noite",
+      "sub": "Concurso 3093: ninguém acertou as 6 dezenas no 3092",
+      "fonte": "CNN Brasil / Poder360 (Agência Brasil)",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Como *apostar* hoje:",
+      "itens": [
+        {
+          "icone": "🕗",
+          "texto": "Apostas até as *20h* (Brasília); sorteio às *21h*, em São Paulo"
+        },
+        {
+          "icone": "🎟️",
+          "texto": "Aposta simples (6 dezenas): *R$ 6*; online, mínimo de *R$ 30*"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Bolão: mínimo de *R$ 15*, com cotas a partir de R$ 6"
+        }
+      ],
+      "fonte": "CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

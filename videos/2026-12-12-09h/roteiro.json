@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Unifap abre seletivo com 7 vagas para professor substituto em Macapá"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 12/12 · 09h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *muda* nas praias do Rio e quem *voltou* do exílio?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "duracao": 1.3},
+  {"type": "local", "lugar": "Rio de Janeiro, RJ", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🏖️", "texto": "Rio terá *revista de banhistas* nas praias a partir de domingo", "sub": "Operação Tolerância Zero vale por 60 dias, aos fins de semana", "fonte": "Folha / Metrópoles", "data": "11/12/2026"},
+  {"type": "fatos", "titulo": "O que *muda*:", "itens": [
+    {"icone": "🛡️", "texto": "Gradis e *detectores de metais* nos acessos"},
+    {"icone": "⏰", "texto": "Fins de semana, das *7h às 21h*"},
+    {"icone": "👮", "texto": "Cerca de *2 mil agentes* por fim de semana"}], "fonte": "Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🗳️", "texto": "Flávio e Eduardo Bolsonaro *pedem à cúpula do PL* o comando da fundação do partido", "sub": "Encontro com Valdemar Costa Neto foi nos EUA, na sexta (11)", "fonte": "Folha / g1", "data": "12/12/2026"},
+  {"type": "fatos", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📝", "texto": "Nota pública cita *fundação partidária*"},
+    {"icone": "🏛️", "texto": "Eles também propõem *mais espaço* nas decisões"},
+    {"icone": "⏳", "texto": "Mudanças *ainda não* foram anunciadas"}], "fonte": "Folha / g1"},
+  {"type": "capitulo", "numero": 3, "total": 3, "duracao": 1.3},
+  {"type": "local", "lugar": "Barcelona, Espanha", "bandeira": "🇪🇸"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "✈️", "texto": "Líder separatista catalão *Puigdemont volta à Espanha* após 9 anos de exílio", "sub": "Ele chegou a Barcelona num voo vindo de Bruxelas", "fonte": "Folha / g1", "data": "12/12/2026"},
+  {"type": "fatos", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "⚖️", "texto": "Processo foi *arquivado* pela Justiça"},
+    {"icone": "🇧🇪", "texto": "Ele vivia na *Bélgica* desde 2017"},
+    {"icone": "📅", "texto": "Promete *revelar planos* em 17/12, diz a Folha"}], "fonte": "Folha / g1"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Revista nas praias", "Fundação do PL", "Volta de Puigdemont"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

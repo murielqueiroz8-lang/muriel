@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "contador": "1/3",
+   "texto": "Comissão da Câmara vota hoje PEC que reduz a *maioridade penal* para *16 anos*",
+   "sub": "Sessão está prevista para as 10h desta terça",
+   "fonte": "g1, CNN Brasil e Metrópoles", "data": "08/12/2026"},
+  {"type": "fatos", "categoria": "Política",
+   "itens": [
+    {"icone": "📜", "texto": "O texto vale para *todos os crimes*; o PT defende só *crimes hediondos*"},
+    {"icone": "🗳️", "texto": "Para valer, a PEC precisa de *308 votos* em *dois turnos* e do aval do Senado"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Curiosidade", "icone": "🌊", "contador": "2/3",
+   "texto": "Cientistas mapeiam na *Bahia* a maior *floresta marinha tropical* do mundo",
+   "sub": "Fica no Banco dos Abrolhos, entre Bahia e Espírito Santo",
+   "fonte": "CNN Brasil e Folha", "data": "08/12/2026"},
+  {"type": "fatos", "categoria": "Curiosidade",
+   "itens": [
+    {"icone": "📏", "texto": "São *14.500 km²* de algas, o equivalente a *12 vezes* a cidade do Rio"},
+    {"icone": "🔬", "texto": "O estudo, da UFRJ, PUC-Rio e Ufes, saiu na revista *Current Biology*"}
+   ], "fonte": "CNN Brasil / Folha"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "⚖️", "contador": "3/3",
+   "texto": "*New York Times* processa empresa de *Elon Musk* por usar artigos para treinar o *Grok*",
+   "sub": "Ação pede bilhões de dólares em indenização",
+   "fonte": "g1 e CNN Brasil", "data": "08/12/2026"},
+  {"type": "fatos", "categoria": "Mundo",
+   "itens": [
+    {"icone": "📰", "texto": "O jornal diz que o chatbot *reproduz* o conteúdo do Times *palavra por palavra*"},
+    {"icone": "🤐", "texto": "A empresa *não respondeu* de imediato ao pedido de comentário"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

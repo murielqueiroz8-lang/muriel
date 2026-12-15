@@ -1,0 +1,29 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "BRASIL",
+  "ticker": [
+    "Foguete sul-coreano SEBIT#2 tem lançamento previsto às 14h30 de hoje em Alcântara (MA), diz o Poder360",
+    "GP do Catar de F1: Bortoleto larga em 13º e Câmara em 18º, segundo o Estadão"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 29/11 · 08h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "*Alerta laranja* no Sudeste e a Espanha vota", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Clima", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Brasil", "icone": "🌧️", "texto": "Inmet emite *alerta laranja* de chuva forte para SP, MG e RJ neste domingo", "sub": "Chuva pode chegar a 50 a 100 mm por dia", "fonte": "Estadão / Folha", "data": "29/11/2026"},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *dizem* os alertas:", "itens": [
+      {"icone": "⚠️", "texto": "Risco de *alagamentos* e deslizamentos"},
+      {"icone": "🏞️", "texto": "Rios podem *transbordar*"},
+      {"icone": "📞", "texto": "Emergência: Defesa Civil *199*, Bombeiros *193*"}
+    ], "fonte": "Estadão / Folha"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Que *fenômeno* é esse?", "texto": "A Climatempo prevê a *primeira ZCAS* da temporada: uma faixa de chuva da Amazônia ao Sudeste.", "fonte": "Folha"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Futebol", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Esportes", "icone": "🏆", "texto": "Palmeiras vai enfrentar o *Boca Juniors* na Recopa Sul-Americana de 2027", "sub": "Jogos de ida e volta, previstos para 17 e 24 de fevereiro; datas ainda serão confirmadas", "fonte": "Estadão / CNN Brasil", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "Quem *manda* na Recopa?", "texto": "O Boca é o maior campeão, com *4 títulos*. Só Grêmio, Inter e São Paulo são bicampeões brasileiros.", "fonte": "Estadão"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Mundo", "icone": "🗳️", "texto": "Espanha vai às urnas neste domingo com a *direita à frente* nas pesquisas", "sub": "Coalizão do PP com o Vox, de ultradireita, seria inédita desde o fim da ditadura de Franco", "fonte": "CNN Brasil / Folha / g1", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quanto *tempo* no poder?", "texto": "Pedro Sánchez governa desde 2018: é o chefe de governo *mais longevo* dos últimos 30 anos.", "fonte": "CNN Brasil"},
+    {"type": "enquete", "pergunta": "Qual notícia mais *chamou* sua atenção?", "opcoes": ["Alerta de chuva no Sudeste", "Palmeiras x Boca na Recopa", "Eleição na Espanha"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

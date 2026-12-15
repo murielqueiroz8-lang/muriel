@@ -1,0 +1,84 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "aberturaPronta": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🚢",
+   "texto": "Balança comercial tem *superávit de US$ 7,66 bi* em novembro, alta de 33%",
+   "sub": "Exportações batem recorde para o mês",
+   "fonte": "Mdic / g1 / Poder360",
+   "data": "04/12/2026",
+   "contador": "1/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números* do mês:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "No ano, o superávit já soma *US$ 78,47 bi*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "TSE forma maioria para aprovar *sem ressalvas* as contas de campanha de Lula e Alckmin",
+   "sub": "Placar está em 4 a 0 no plenário virtual",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "04/12/2026",
+   "contador": "2/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Relator *Toffoli* afastou as irregularidades; julgamento vai até *meia-noite*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌍",
+   "texto": "*Christine Lagarde* é escolhida presidente do Fórum Econômico Mundial",
+   "sub": "Ela deixa o comando do Banco Central Europeu",
+   "fonte": "g1 / InfoMoney / Estadão",
+   "data": "04/12/2026",
+   "contador": "3/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Ela sucede *Klaus Schwab*, que renunciou no ano passado"
+    }
+   ],
+   "fonte": "g1 / InfoMoney"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

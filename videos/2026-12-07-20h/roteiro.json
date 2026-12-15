@@ -1,0 +1,93 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "contador": "1/3",
+   "texto": "Gilmar diz que Lula *não precisa* indicar uma *mulher* ao STF em 2027",
+   "sub": "Ministro reconhece a sub-representação feminina na Corte",
+   "fonte": "Poder360, Folha e Estadão",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "itens": [
+    {
+     "icone": "🗣️",
+     "texto": "Para Gilmar, o tema envolve *confiança* entre as autoridades"
+    },
+    {
+     "icone": "👩‍⚖️",
+     "texto": "Hoje, a única mulher no STF é *Cármen Lúcia*"
+    }
+   ],
+   "fonte": "Poder360 / Folha"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "contador": "2/3",
+   "texto": "Assembleia de Alagoas aprova *Paulo Dantas* para o *Tribunal de Contas*",
+   "sub": "Votação teve 21 votos a favor e 2 contra",
+   "fonte": "g1 e CNN Brasil",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Dantas *renunciou* no domingo (6) e foi indicado pelo novo governador"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "O *PSDB* foi ao STF contra a indicação; o governador eleito, JHC, critica a *manobra*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌍",
+   "contador": "3/3",
+   "texto": "Brasil e *132 países* assinam declaração para defender as *regras de guerra*",
+   "sub": "Israel e Mianmar não assinaram",
+   "fonte": "g1, CNN Brasil e Metrópoles",
+   "data": "07/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "itens": [
+    {
+     "icone": "🤝",
+     "texto": "O Brasil *lançou* a iniciativa com China, França, Jordânia, Cazaquistão e África do Sul"
+    },
+    {
+     "icone": "👥",
+     "texto": "Signatários somam mais de *80%* da população mundial"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

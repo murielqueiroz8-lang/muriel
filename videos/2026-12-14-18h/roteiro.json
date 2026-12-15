@@ -1,0 +1,140 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Putin defende guerra e ataca Europa e sanções na volta ao G20",
+    "Consumidores cobram de Lula redução da tarifa de Itaipu"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 14/12 · 18h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "Salvador vai ganhar um *centro de cirurgia do coração*? E quem *lidera* o ranking sul-americano?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "Salvador",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Salvador, BA",
+      "bandeira": "🇧🇷",
+      "duracao": 2.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "❤️‍🩹",
+      "texto": "Bahia vai criar *centro de cirurgia cardíaca* menos invasiva no Hospital Ana Nery",
+      "sub": "Protocolo de intenções com delegação da China",
+      "fonte": "A Tarde / Sesab",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *está previsto*:",
+      "itens": [
+        {
+          "icone": "🏥",
+          "texto": "Centro no *Hospital Ana Nery*, em Salvador, para atender pelo *SUS*"
+        },
+        {
+          "icone": "🩺",
+          "texto": "Cirurgias com *incisões menores* e *recuperação mais rápida*"
+        },
+        {
+          "icone": "📋",
+          "texto": "Antes, *estudos de viabilidade* técnica e econômica"
+        }
+      ],
+      "fonte": "A Tarde / Sesab"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Esportes",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "⚽",
+      "texto": "*Palmeiras* segue na frente do *Flamengo* no ranking de clubes da Conmebol",
+      "sub": "Lista vale para 2027 e define cabeças de chave",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "O que *mudou*:",
+      "itens": [
+        {
+          "icone": "🥇",
+          "texto": "*Palmeiras* mantém o 1º lugar; *Flamengo* é o 2º"
+        },
+        {
+          "icone": "⭐",
+          "texto": "*Atlético-MG* sobe para o *5º* lugar"
+        }
+      ],
+      "fonte": "CNN Brasil / Estadão"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Tecnologia",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Tecnologia",
+      "icone": "🤖",
+      "texto": "OpenAI lança o *Skydive*, que *controla o computador* por voz",
+      "sub": "Novo recurso do ChatGPT para Mac",
+      "fonte": "g1 / Folha",
+      "data": "14/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Tecnologia",
+      "etiqueta": "Você sabia?",
+      "pergunta": "Quanto ele é mais rápido?",
+      "texto": "Em testes da própria *OpenAI*, tarefas levaram *2 minutos*, contra *11 minutos* do recurso anterior.",
+      "fonte": "g1 (dados da OpenAI)"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais importa* para você?",
+      "opcoes": [
+        "Centro cardíaco na Bahia",
+        "Ranking da Conmebol",
+        "IA que usa o computador"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}

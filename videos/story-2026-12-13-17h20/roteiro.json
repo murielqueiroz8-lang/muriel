@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Posse de Lula será em *5 de janeiro de 2027*, com a cerimônia pela manhã",
+      "sub": "Governo diz que o Congresso atendeu ao pedido; festa terá shows",
+      "fonte": "Estadão / InfoMoney", "data": "13/12/2026", "duracao": 7 }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🚔", "texto": "Congresso promulga hoje a *PEC da Segurança Pública*", "sub": "Alckmin vai comandar o novo Ministério da Segurança", "fonte": "g1 / CNN Brasil", "data": "03/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *muda*:", "itens": [
+    {"icone": "🤝", "texto": "A Constituição passa a prever o *Susp*, que integra União, estados e municípios"},
+    {"icone": "🏛️", "texto": "O novo ministério deve reunir *PF, PRF* e Força Nacional"}], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "Flamengo confirma saída do técnico *Leonardo Jardim* após o título brasileiro", "sub": "O diretor José Boto também deixa o clube", "fonte": "CNN Brasil / Folha", "data": "03/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Segundo o *clube*:", "itens": [
+    {"icone": "📝", "texto": "A saída foi decisão dos *próprios profissionais*, sem multa"},
+    {"icone": "🏆", "texto": "O time fechou o Brasileirão com *84 pontos*"}], "fonte": "CNN Brasil / Folha"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🌡️", "texto": "ONU: El Niño é o *mais forte já registrado* e vai até março de 2027", "sub": "O relatório da OMM inclui o Brasil nas previsões de calor", "fonte": "g1 / Folha / CNN Brasil", "data": "03/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que a *OMM* diz:", "itens": [
+    {"icone": "🔥", "texto": "O pico deve ocorrer entre *dezembro e janeiro*"},
+    {"icone": "🌎", "texto": "Calor acima da média em quase todas as terras do planeta, *inclusive no Brasil*"}], "fonte": "g1 / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ],
+ "aberturaPronta": true
+}

@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Domingo da Política",
+      "icone": "🇧🇷",
+      "texto": "Lula diz que quer elevar o investimento do país para *mais de 20% do PIB*; hoje a taxa está perto de 16%",
+      "sub": "Maior taxa desde 1996 foi 21,5%, em 2013, segundo o Ipea",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "29/11/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons"
+    }
+  ]
+}

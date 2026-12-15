@@ -1,0 +1,145 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerComVoz": true,
+ "ticker": [
+  "Bill Gates prevê ataques cibernéticos toda semana com o avanço da IA"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O STF quer barrar as *pautas-bomba*? E o céu vai *chover* meteoros?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "STF",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O *STF* analisa uma súmula sobre gastos públicos",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "Fachin e Gilmar votam por súmula que *barra leis* que criam gastos sem estimar o impacto",
+   "sub": "Julgamento é virtual e vai até o dia 18",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "11/12/2026",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Supremo Tribunal Federal STF / domínio público / Wikimedia Commons"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *diz* a proposta:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Vale para *União, estados e municípios*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Precisa de *8 votos* para ser aprovada"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Ciência",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌠",
+   "texto": "Chuva de meteoros *Geminídeas* tem pico na madrugada de domingo (13) para segunda (14)",
+   "sub": "Dá para ver do Brasil, a olho nu",
+   "fonte": "CNN Brasil / Correio Braziliense",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Você *sabia*? Como ver:",
+   "itens": [
+    {
+     "icone": "☄️",
+     "texto": "Vêm de um *asteroide*, o 3200 Phaethon, não de um cometa"
+    },
+    {
+     "icone": "🌌",
+     "texto": "Vá a um lugar *escuro*; em céu escuro, a Nasa fala em *40 a 50* por hora"
+    }
+   ],
+   "fonte": "Correio Braziliense / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🚀",
+   "texto": "Japão ativa *mísseis hipersônicos* no norte do país, e Rússia e China protestam",
+   "sub": "O governo japonês diz que o sistema é só de contra-ataque",
+   "fonte": "Folha / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Base de Kamifurano, a *250 km* das ilhas Curilas"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Moscou diz que vai tomar *contramedidas*"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Súmula do STF",
+    "Chuva de meteoros",
+    "Mísseis no Japão"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

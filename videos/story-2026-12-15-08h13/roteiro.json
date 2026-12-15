@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Música",
+      "icone": "🎤",
+      "texto": "Dionne Warwick, aos 86, anuncia *aposentadoria dos palcos*",
+      "sub": "Ela fez shows no Brasil em outubro",
+      "fonte": "Folha / Estadão / Metrópoles",
+      "data": "15/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

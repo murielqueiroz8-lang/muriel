@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é *veto*? Como o presidente barra uma lei e como o Congresso pode derrubar",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "Congresso Nacional / Rádio Senado",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como o veto *funciona*:",
+      "itens": [
+        {
+          "icone": "✍️",
+          "texto": "Aprovado o projeto, o presidente tem *15 dias úteis* para *sancionar* ou *vetar*"
+        },
+        {
+          "icone": "✂️",
+          "texto": "O veto pode ser *total* ou *parcial* (só artigo, parágrafo, inciso ou alínea)"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Se ficar em silêncio, vale a *sanção tácita*: o projeto vira lei"
+        }
+      ],
+      "fonte": "Congresso Nacional (art. 66 da Constituição)",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E depois do veto?",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Deputados e senadores analisam o veto em *sessão conjunta* do Congresso"
+        },
+        {
+          "icone": "🔢",
+          "texto": "Para *derrubar*, são precisos *257* deputados e *41* senadores, contados separadamente"
+        },
+        {
+          "icone": "🛑",
+          "texto": "Se uma das Casas não chegar lá, o veto é *mantido*"
+        }
+      ],
+      "fonte": "Congresso Nacional / Rádio Senado",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerComVoz": true,
+ "ticker": [
+  "Papa Leão XIV pede que a Igreja coopere com autoridades civis em casos de abuso",
+  "Sorteio da Copa do Mundo Feminina é hoje às 13h30, no Rio"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Um *imposto novo* para as big techs? E o que o *Rio* investiga?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "A *Câmara* votou o ajuste fiscal",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💻",
+   "texto": "Câmara aprova a *taxação das big techs*, e o texto vai à sanção de Lula",
+   "sub": "Votação simbólica, na madrugada de sexta (11)",
+   "fonte": "g1 / CNN Brasil / Agência Câmara",
+   "data": "11/12/2026",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "💸",
+     "texto": "*Cide-Digital* de 5% sobre a receita"
+    },
+    {
+     "icone": "🏦",
+     "texto": "CSLL dos bancos sobe de *20% para 25%*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Segurança",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷",
+   "texto": "Operação da *Polícia Civil* do Rio",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🔎",
+   "texto": "Operação mira lavagem de dinheiro do *Comando Vermelho* em *8 estados*",
+   "sub": "Polícia Civil e MPRJ cumprem 8 mandados de prisão e 108 de busca",
+   "fonte": "CNN Brasil / Folha / Poder360",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "MPRJ denunciou *52 pessoas*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Mais de *R$ 14,2 milhões* movimentados"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Doral, Flórida",
+   "bandeira": "🇺🇸",
+   "texto": "O *G20* será em *14 e 15* de dezembro",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌐",
+   "texto": "Xi Jinping confirma ida ao *G20* nos EUA e deve encontrar Trump",
+   "sub": "Pauta: manter a trégua comercial, que vence em janeiro",
+   "fonte": "CNN Brasil / Folha",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "O que *está* em jogo?",
+   "texto": "A trégua comercial entre *EUA e China* vence em *janeiro*. Trump diz que vai prorrogá-la; a China *não confirmou*.",
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Taxação das big techs",
+    "Operação contra o CV",
+    "Xi no G20"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

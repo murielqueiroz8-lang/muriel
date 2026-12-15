@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 07h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "Você sabe quem *faz o quê* no governo?", "sub": "Os 3 Poderes em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Legislativo", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏛️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons", "texto": "O *Legislativo* faz as leis e fiscaliza o governo", "sub": "É o Congresso Nacional: Câmara + Senado", "fonte": "Constituição e Câmara dos Deputados", "data": "Art. 2º"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem está lá:", "itens": [
+    {"icone": "👥", "texto": "*513* deputados, mandato de *4 anos*"},
+    {"icone": "🗳️", "texto": "*81* senadores, *3* por estado, mandato de *8 anos*"}
+   ], "fonte": "Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Executivo", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏢", "texto": "O *Executivo* cuida de saúde, segurança, educação e serviços", "sub": "Chefe: presidente da República, eleito a cada 4 anos", "fonte": "CNN Brasil", "data": "24/01/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Em cada nível:", "itens": [
+    {"icone": "🇧🇷", "texto": "União: *presidente*"},
+    {"icone": "📍", "texto": "Estado: *governador*; cidade: *prefeito*"}
+   ], "fonte": "CNN Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Judiciário", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⚖️", "texto": "O *Judiciário* garante o cumprimento das leis e da Constituição", "sub": "A mais alta instância é o STF, com 11 ministros", "fonte": "CNN Brasil", "data": "24/01/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Também fazem parte:", "itens": [
+    {"icone": "🏛️", "texto": "STJ, TSE, TST e STM"},
+    {"icone": "👩‍⚖️", "texto": "Justiça *estadual* e *federal*"}
+   ], "fonte": "CNN Brasil"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Um Poder manda em outro?", "texto": "Não. A Constituição diz que os Poderes são *independentes e harmônicos*, com *freios e contrapesos* para um vigiar o outro.", "fonte": "Constituição e CNN Brasil"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 13/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 13/12",
+   "texto": "Como *saber* o que seu *deputado* faz?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Na Câmara",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Cada *deputado federal* tem uma *página* no site da *Câmara*",
+   "sub": "Tudo é público e gratuito",
+   "fonte": "Portal da Câmara dos Deputados",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na página você vê:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "As *votações* e a *presença*"
+    },
+    {
+     "icone": "📄",
+     "texto": "Projetos que ele *apresentou*"
+    },
+    {
+     "icone": "🎤",
+     "texto": "*Discursos* no Plenário"
+    }
+   ],
+   "fonte": "Portal da Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os gastos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "💰",
+   "texto": "A *cota parlamentar* é um valor *mensal* para as despesas do mandato",
+   "sub": "O deputado precisa *comprovar* o gasto",
+   "fonte": "Portal da Câmara dos Deputados · Cota Parlamentar",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Sobre a cota:",
+   "itens": [
+    {
+     "icone": "📆",
+     "texto": "O valor é *mensal*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "O gasto precisa de *comprovante*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Dá para *consultar* no portal"
+    }
+   ],
+   "fonte": "Portal da Câmara dos Deputados · Cota Parlamentar"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "No Senado",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Os *senadores* têm informações no *Portal da Transparência* do Senado",
+   "sub": "Acesse senado.leg.br/transparencia e clique em Senadores",
+   "fonte": "Portal da Transparência do Senado Federal",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "No Senado:",
+   "itens": [
+    {
+     "icone": "🧑‍⚖️",
+     "texto": "*Despesas* dos senadores"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "*Votações nominais* em dados abertos"
+    }
+   ],
+   "fonte": "Portal do Senado Federal"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "A cota é igual para todo deputado?",
+   "texto": "Não. O valor muda conforme o *estado*, porque considera o preço das *passagens aéreas* até Brasília.",
+   "fonte": "Portal da Câmara dos Deputados"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Direitos do cidadão"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

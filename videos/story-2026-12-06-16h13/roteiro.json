@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula diz que o ajuste fiscal não terá cortes na *Saúde* e na *Educação*",
+      "sub": "Governo deve apresentar a proposta nesta segunda",
+      "fonte": "InfoMoney / Metrópoles", "data": "06/12/2026", "duracao": 6.5 }
+  ]
+}

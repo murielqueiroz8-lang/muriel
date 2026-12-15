@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎹",
+      "texto": "Chris Martin, do Coldplay, faz show *beneficente* no Theatro da Paz, em Belém, e promete voltar em 2027",
+      "sub": "Show acústico, com fãs convidados para subir ao palco",
+      "fonte": "g1 / Estadão", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

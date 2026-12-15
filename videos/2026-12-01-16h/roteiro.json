@@ -1,0 +1,156 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Cleitinho cobra corte de gastos em estatais de Minas, como a Cemig",
+  "Galípolo diz que escolha de Trabuco sinaliza pragmatismo"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 01/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *Neymar* disse e quem *segue no comando* nos EUA?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Neymar diz que faltou *conversa sincera* de Ancelotti e da direção antes da Copa",
+   "sub": "Fala no programa Os Donos da Bola, da Band, nesta terça (1º)",
+   "fonte": "Folha / Estadão / CNN Brasil",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *ele disse*:",
+   "itens": [
+    {
+     "icone": "💬",
+     "texto": "\"*Ninguém conversava comigo*\", afirmou o atacante do Santos"
+    },
+    {
+     "icone": "📞",
+     "texto": "Contou *duas conversas* com Ancelotti, a última 3 dias antes da convocação"
+    },
+    {
+     "icone": "🧠",
+     "texto": "Acha que jogaria *mais leve* se soubesse que estava convocado"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Na Copa",
+   "pergunta": "E em *campo*?",
+   "texto": "Segundo a Folha, Neymar estreou só na *terceira rodada*, contra a Escócia, e marcou na derrota para a *Noruega*, nas oitavas.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Música",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Música",
+   "icone": "🎤",
+   "texto": "Lionel Richie anuncia show extra na *Sala São Paulo*, um dia depois do Nubank Parque",
+   "sub": "As apresentações são nos dias 19 e 20 de dezembro",
+   "fonte": "Estadão / Folha",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Música",
+   "titulo": "O que *já foi divulgado*:",
+   "itens": [
+    {
+     "icone": "🏟️",
+     "texto": "Nubank Parque: *sábado, 19*, às 21h"
+    },
+    {
+     "icone": "🎻",
+     "texto": "Sala São Paulo: *domingo, 20*, às 20h"
+    },
+    {
+     "icone": "🎟️",
+     "texto": "Venda geral dos ingressos começa em *4 de dezembro*"
+    }
+   ],
+   "fonte": "Estadão / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇺🇸",
+   "texto": "Chuck Schumer é *reeleito* líder dos democratas no Senado dos EUA",
+   "sub": "Ele derrotou o senador Chris Van Hollen por 38 votos a 12",
+   "fonte": "Estadão / Folha",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "Placar de *38 a 12* entre os senadores democratas"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Schumer, de 76 anos, lidera a bancada desde *2017*"
+    },
+    {
+     "icone": "🎯",
+     "texto": "Ele disse que a prioridade será o *custo de vida*"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Fala do Neymar",
+    "Show de Lionel Richie",
+    "Reeleição de Schumer"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

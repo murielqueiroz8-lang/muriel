@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "tickerRotulo": "BRASIL",
+  "ticker": ["Brasil passa a Argentina e lidera ranking de títulos da Libertadores, com 26", "Desfile de Ação de Graças acontece fora da data pela primeira vez nos EUA"],
+  "cenas": [
+    { "type": "vinheta", "texto": "notícia do dia · 28/11" },
+    { "type": "hook", "etiqueta": "o que marcou o Brasil hoje", "texto": "O que *parou* o Brasil neste sábado?", "sub": "Fica até o fim: tem enquete 👀" },
+    { "type": "capitulo", "numero": 1, "total": 3, "titulo": "Esportes" },
+    { "type": "local", "lugar": "Montevidéu, Uruguai", "bandeira": "🇺🇾", "texto": "A final da *Libertadores*" },
+    { "type": "manchete", "categoria": "Esportes", "icone": "🏆", "texto": "*Palmeiras* vence o Estudiantes por 1 a 0 e conquista o tetra da Libertadores", "sub": "Gol de Ramón Sosa, no Estádio Centenário", "fonte": "CNN Brasil / Estadão", "data": "28/11/2026" },
+    { "type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E o *herói* da final?", "texto": "Sosa entrou no lugar de Vitor Roque. Em 2020 foi Breno Lopes e, em 2021, Deyverson: o herói improvável de Abel Ferreira.", "fonte": "CNN Brasil" },
+    { "type": "capitulo", "numero": 2, "total": 3, "titulo": "Justiça" },
+    { "type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "Operação da *Polícia Federal*" },
+    { "type": "manchete", "categoria": "Justiça", "icone": "🚔", "texto": "PF prende *Augusto Lima*, ex-CEO do Banco Master, em Brasília", "sub": "Prisão preventiva foi autorizada pelo presidente do STF, Edson Fachin", "fonte": "g1 / CNN Brasil", "data": "28/11/2026" },
+    { "type": "fatos", "categoria": "Justiça", "titulo": "O que se *sabe*:", "itens": [
+        { "icone": "⚖️", "texto": "Ele descumpriu a medida que o proibia de *gerir empresas* do caso" },
+        { "icone": "🏛️", "texto": "Foi levado ao *Complexo da Papuda*" },
+        { "icone": "🏦", "texto": "Banco Master e Banco Pleno foram *liquidados* pelo BC" } ], "fonte": "g1" },
+    { "type": "capitulo", "numero": 3, "total": 3, "titulo": "Educação" },
+    { "type": "manchete", "categoria": "Educação", "icone": "🎓", "texto": "*Pé-de-Meia Universitário* começa em março, diz ministro da Educação", "sub": "Vale para estudantes de universidades públicas inscritos no CadÚnico", "fonte": "g1 / CNN Brasil", "data": "28/11/2026" },
+    { "type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Palmeiras tetra", "Prisão do ex-CEO do Master", "Pé-de-Meia Universitário"] },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO" }
+  ]
+}

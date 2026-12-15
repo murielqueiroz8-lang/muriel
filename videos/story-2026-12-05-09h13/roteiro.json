@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Mundo",
+      "icone": "🇺🇸",
+      "texto": "Trump escolhe *Michael Waltz* como novo porta-voz da Casa Branca",
+      "sub": "Hoje embaixador na ONU, ele assume em 1º de janeiro de 2027",
+      "fonte": "g1 / CNN Brasil / InfoMoney",
+      "data": "05/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

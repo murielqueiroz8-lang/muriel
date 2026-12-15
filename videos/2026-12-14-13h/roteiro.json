@@ -1,0 +1,157 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "TotalEnergies eleva para 49% a fatia na Casa dos Ventos",
+  "Brasil e França não ficam no hotel de Trump durante o G20"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 14/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A volta dos *Titãs*, R$ 403 bilhões do *BNDES* e uma *trégua* na guerra",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Música",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "Show de estreia em *agosto de 2027*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Música",
+   "icone": "🎸",
+   "texto": "Titãs anunciam turnê de *30 anos do Acústico MTV* com a formação original",
+   "sub": "Primeiro show será em 7 de agosto de 2027",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Música",
+   "titulo": "Como *vai ser*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Estreia no *Nubank Parque*, em São Paulo"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Passa por *Salvador*, Rio, BH, Brasília e mais"
+    },
+    {
+     "icone": "🎟️",
+     "texto": "Venda geral começa *quinta (17)*, às 12h"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏭",
+   "texto": "BNDES diz ter aprovado *R$ 403,4 bilhões* para a indústria em quatro anos",
+   "sub": "Segundo o banco, a meta de R$ 402,5 bi foi superada em novembro",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *informou o banco*:",
+   "itens": [
+    {
+     "icone": "💡",
+     "texto": "*R$ 49,8 bi* para projetos de inovação"
+    },
+    {
+     "icone": "🚜",
+     "texto": "*R$ 102,7 bi* para máquinas e equipamentos"
+    },
+    {
+     "icone": "🚢",
+     "texto": "*R$ 72,8 bi* para exportações"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão (dados do BNDES)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Rússia anuncia *cessar-fogo* na Ucrânia no Natal, no Ano Novo e no Natal ortodoxo",
+   "sub": "Kiev ainda não comentou o anúncio, segundo o g1",
+   "fonte": "g1 / CNN Brasil",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Trégua de *23 a 25/12*, *30/12 a 1º/01* e *5 a 7/01*"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Moscou diz que *responderá* se Kiev violar"
+    },
+    {
+     "icone": "🇺🇸",
+     "texto": "Os *EUA apoiam* as tréguas de fim de ano"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil (horário de Brasília)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais importa* para você?",
+   "opcoes": [
+    "Turnê dos Titãs",
+    "BNDES e a indústria",
+    "Trégua na Ucrânia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

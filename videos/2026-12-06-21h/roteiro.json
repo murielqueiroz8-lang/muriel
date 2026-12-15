@@ -1,0 +1,28 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 21h"},
+  {"type": "hook", "etiqueta": "Resumo da semana política · 06/12", "texto": "O que *mexeu* com a política *hoje*?", "sub": "3 fatos, só o que as fontes confirmam 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "STF e a Dosimetria", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⚖️", "texto": "STF forma *maioria de 6 votos* para validar a *Lei da Dosimetria*", "sub": "Lei pode reduzir penas de condenados do 8 de Janeiro", "fonte": "g1, Folha e Estadão", "data": "06/12/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "O que se sabe:", "itens": [
+    {"icone": "🗳️", "texto": "Faltam *4 ministros*, que podem votar até *15 de dezembro*"},
+    {"icone": "📜", "texto": "A redução *não é automática*: depende de cada caso no Supremo"}
+  ], "fonte": "g1 e Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Regra do STF", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏛️", "texto": "Gilmar Mendes propõe *mudar o regimento* do STF para casos penais", "sub": "Proposta foi enviada ao presidente da Corte, Edson Fachin", "fonte": "g1 e Folha", "data": "06/12/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "A proposta:", "itens": [
+    {"icone": "⚖️", "texto": "Com *2 ministros impedidos* numa Turma, o caso iria ao *plenário*"},
+    {"icone": "📰", "texto": "Segundo a Folha, pode afetar a investigação do *caso Master*"}
+  ], "fonte": "g1 e Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Brasil e Argentina", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🌎", "texto": "Milei volta a *criticar Lula* nas redes sobre Irã e Mercosul", "sub": "Publicação no X neste domingo (6)", "fonte": "g1, Folha e Poder360", "data": "06/12/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "O que foi dito:", "itens": [
+    {"icone": "💬", "texto": "Milei disse que Lula se *aproximou do Irã* e defende política *protecionista*"},
+    {"icone": "🤝", "texto": "Lula se reuniu com o presidente iraniano em *12 de novembro*"}
+  ], "fonte": "Folha e Poder360"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Partidos", "Orçamento", "Eleições"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Domingo da Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Orçamento sem juridiquês: o que são *PPA, LDO e LOA*?",
+      "sub": "As 3 leis que organizam o dinheiro da União",
+      "fonte": "Câmara dos Deputados / Constituição (art. 165)",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Domingo da Política",
+      "titulo": "Cada lei tem um *papel*:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "*PPA*: plano de *4 anos* com diretrizes, objetivos e metas"
+        },
+        {
+          "icone": "🎯",
+          "texto": "*LDO*: define as *prioridades* do ano seguinte, elo entre PPA e LOA"
+        },
+        {
+          "icone": "💰",
+          "texto": "*LOA*: estima a *receita* e fixa as *despesas* do ano"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Domingo da Política",
+      "titulo": "E como *funciona*:",
+      "itens": [
+        {
+          "icone": "📝",
+          "texto": "As três são *propostas pelo Executivo* e votadas pelo *Congresso*"
+        },
+        {
+          "icone": "🏗️",
+          "texto": "Obra que passa de *1 ano* precisa estar *no PPA*"
+        },
+        {
+          "icone": "📅",
+          "texto": "LDO e LOA de *2027*: a meta é votar até *17/12*"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Brasil 247 / Teletime",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

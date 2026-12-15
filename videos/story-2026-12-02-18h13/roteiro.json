@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula escolhe *Rui Costa* para Minas e Energia, dizem aliados",
+      "sub": "PT da Bahia pedia espaço para o ex-chefe da Casa Civil",
+      "fonte": "CNN Brasil / Folha / Estadão", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

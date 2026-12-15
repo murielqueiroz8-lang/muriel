@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Fica ligado", "icone": "🧓", "fake": true,
+      "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "É *falso* que a reeleição de Lula mudou a idade para se aposentar em 2027",
+      "sub": "A regra vem da reforma de 2019, não é nova",
+      "fonte": "g1 Fato ou Fake (checagem) / INSS", "data": "08/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+      "itens": [
+        { "icone": "📜", "texto": "Os ajustes estão na *reforma da Previdência de 2019*" },
+        { "icone": "📅", "texto": "Em 2027: *60 anos* (mulheres) e *65* (homens) na regra de transição" },
+        { "icone": "🏛️", "texto": "Vale para quem já *contribuía* antes de 13/11/2019" }
+      ],
+      "fonte": "g1 Fato ou Fake / gov.br INSS", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

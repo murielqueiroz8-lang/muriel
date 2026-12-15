@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Curiosidade", "icone": "🚗",
+      "texto": "Roberto Carlos *derrapa* com o calhambeque azul no porto de Santos; ninguém se feriu",
+      "sub": "O carro é um Ford 1929 turbinado por Emerson Fittipaldi",
+      "fonte": "g1 / Estadão / Folha", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

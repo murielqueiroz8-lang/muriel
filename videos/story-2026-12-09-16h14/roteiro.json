@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🖥️",
+      "texto": "O Brasil tem *535 data centers* em operação, espalhados por 128 cidades",
+      "sub": "Estudo do Cetic.br achou 291 que não estavam no mapa",
+      "fonte": "g1 / Folha", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}

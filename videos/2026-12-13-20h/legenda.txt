@@ -1,0 +1,18 @@
+🔎 Você sabe como acompanhar o que seu deputado faz? Domingo da Política, sem juridiquês.
+
+🏛️ Cada deputado federal tem uma página no site da Câmara, com votações, presença, projetos e discursos.
+💰 A cota parlamentar é um valor mensal para as despesas do mandato, e o gasto precisa ser comprovado.
+🧑‍⚖️ No Senado, o Portal da Transparência traz as informações dos senadores.
+📚 O valor da cota muda conforme o estado do deputado.
+
+Qual tema você quer ver na semana? Comenta A (Constituição), B (partidos políticos) ou C (direitos do cidadão) 👇
+Segue para notícias todo dia!
+
+#politica #brasil #explica #domingodapolitica #transparencia #deputado #cidadania #sereshu
+
+Fontes (não postar):
+https://www.camara.leg.br/cota-parlamentar (Portal da Câmara, oficial, lido: cota mensal, comprovação, valor varia por estado)
+https://www2.camara.leg.br/deputados/pesquisa/entenda-as-atividades-do-deputado-na-camara (Câmara, oficial; conteúdo da página do deputado conferido por busca, o ler.py não extraiu o texto)
+https://www12.senado.leg.br/transparencia/sen (Portal da Transparência do Senado, oficial; seção Senadores)
+https://www.politize.com.br/fiscalizar-deputados-como-fazer/ (apoio, veículo educativo)
+Checagem: conteúdo cívico sobre serviços públicos oficiais, sem caso atual, pessoa, foto ou meme. Não citei valores da cota nem datas que mudam. Limite: o texto da página do deputado e do Senado foi confirmado por busca, não por leitura integral. Tom neutro.

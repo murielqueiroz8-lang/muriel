@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "📉",
+      "texto": "Estrangeiros retiram *R$ 8,9 bilhões* da Bolsa em novembro, a 3ª maior saída do ano",
+      "sub": "No ano, o saldo segue positivo em cerca de R$ 31 bilhões, segundo a B3",
+      "fonte": "Folha / Poder360", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

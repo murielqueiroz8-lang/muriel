@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Clima",
+      "icone": "⛈️",
+      "texto": "São Paulo tem terça de calor de *33°C* e previsão de chuva forte, raios e ventania",
+      "sub": "Frente fria se aproxima da capital ao longo do dia",
+      "fonte": "Folha / g1 / Metrópoles",
+      "data": "15/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

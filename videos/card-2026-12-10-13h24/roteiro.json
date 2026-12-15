@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Música",
+      "icone": "🎤",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leonef / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Alanis Morissette* anuncia show único em *São Paulo* em *18 de novembro de 2027*",
+      "sub": "Apresentação será no Nubank Parque, com a turnê \"Thank U, Brasil\"",
+      "fonte": "Estadão / Folha",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Música",
+      "titulo": "O que *já se sabe*:",
+      "itens": [
+        { "icone": "🎟️", "texto": "Venda geral em *16/12*, às *10h*, no site da Eventim" },
+        { "icone": "🏦", "texto": "Pré-venda para clientes *Itaú* em *14 e 15/12*" },
+        { "icone": "💵", "texto": "Inteira de *R$ 495* (cadeira superior) a *R$ 995* (pista premium)" }
+      ],
+      "fonte": "Estadão / Folha",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

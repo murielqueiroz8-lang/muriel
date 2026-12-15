@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Brasil",
+   "icone": "🏖️",
+   "texto": "Câmara do Rio aprova em 1ª votação *taxa de até R$ 20* por dia para turistas",
+   "sub": "Brasileiros pagam R$ 10; falta a 2ª votação e a sanção do prefeito",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "09/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

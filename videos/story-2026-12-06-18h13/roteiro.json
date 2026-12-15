@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Lula diz estar *livre* de câncer de pele após remover cinco manchas do corpo",
+      "sub": "Segundo ele, procedimentos foram no sábado (5), em São Paulo",
+      "fonte": "Poder360 / Estadão / Folha",
+      "data": "06/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

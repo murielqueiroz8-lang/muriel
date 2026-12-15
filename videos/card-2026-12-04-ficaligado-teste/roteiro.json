@@ -1,0 +1,18 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Fica ligado", "icone": "🚨", "fake": true,
+      "texto": "É *falso* que a Coca-Cola esteja dando R$ 300 de presente de Natal pelo WhatsApp",
+      "sub": "É golpe: a empresa diz que não faz essa promoção",
+      "fonte": "g1 Fato ou Fake (checagem)", "data": "02/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+      "itens": [
+        { "icone": "🏢", "texto": "A Coca-Cola diz que *não* faz essa promoção" },
+        { "icone": "🔗", "texto": "O link foi registrado em *02/11/2026*, sem CNPJ" },
+        { "icone": "🚫", "texto": "Não clique, não passe dados e *não compartilhe*" }
+      ],
+      "fonte": "g1 Fato ou Fake (checagem)", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5 }
+  ]
+}

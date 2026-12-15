@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "🎨",
+      "texto": "Gravura *A Grande Onda*, de Hokusai, é leiloada por R$ 16 milhões em Paris",
+      "sub": "Recorde para uma gravura japonesa em leilão; estimativa era de até R$ 3,7 mi",
+      "imagem": "foto.jpg", "creditoImagem": "Hokusai / domínio público / Wikimedia Commons",
+      "fonte": "Estadão / InfoMoney", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}

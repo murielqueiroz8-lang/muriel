@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Curiosidades",
+      "icone": "🐒",
+      "texto": "Morre *Punch*, o macaco que viralizou com uma pelúcia",
+      "sub": "Zoológico de Ichikawa (Japão) confirmou a morte",
+      "fonte": "CNN Brasil / Folha / Metrópoles",
+      "data": "11/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

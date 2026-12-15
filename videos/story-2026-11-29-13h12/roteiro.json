@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Educação", "icone": "🇧🇷",
+      "texto": "Vestibular da Unicamp traz *terras raras* e soberania como tema de redação; 13,5 mil disputam 2.523 vagas",
+      "sub": "Segunda proposta pedia uma crônica sobre a universidade pública",
+      "fonte": "g1 / Folha", "data": "29/11/2026",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Priscila Micaroni Lalli / CC BY-SA 2.5", "duracao": 6.5 }
+  ]
+}

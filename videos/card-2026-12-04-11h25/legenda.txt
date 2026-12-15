@@ -1,0 +1,20 @@
+🎹 Chris Martin, vocalista do Coldplay, fez um show acústico beneficente no Theatro da Paz, em Belém, na quinta (3).
+
+🎶 Só piano e violão, com fãs chamados ao palco
+💌 Cartas dos fãs escolheram as músicas
+🌳 Antes, ele visitou comunidades quilombolas no Pará, beneficiadas pelo show
+
+Arrasta pro lado ➡️
+
+Você ia querer ter ido? Comenta aqui 👇
+
+Segue para notícias todo dia!
+
+#brasil #belem #para #chrismartin #coldplay #musica #amazonia #quilombolas #noticias
+
+Foto: Celso Roberto de Abreu Silva from Belém, Brasil / CC BY 2.0 / Wikimedia Commons
+
+Fontes (não postar):
+https://g1.globo.com/pa/para/noticia/2026/12/04/chris-martin-em-belem-cantor-divide-palco-com-fas-e-emociona-publico-veja-como-foi-o-show-no-theatro-da-paz.ghtml
+https://www.estadao.com.br/cultura/musica/chris-martin-faz-role-engajado-em-belem-canta-descalco-e-emociona-publico-veja-videos/
+Checagem: 2 veículos (g1, Estadão) lidos com ler.py; busca "falso/boato" sem desmentido; Estadão cita 4/12 como dia do show, g1 diz quinta (3): usei "quinta (3)" na legenda. Foto só do prédio.

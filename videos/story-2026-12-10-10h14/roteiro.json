@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidades", "icone": "🧳",
+      "texto": "Brasileiros fizeram *20,8 milhões* de viagens dentro do país em 2025, recorde do IBGE",
+      "sub": "Alagoas segue onde mais se gasta: R$ 3.752 por viagem",
+      "fonte": "IBGE / Folha / Metrópoles", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}

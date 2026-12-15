@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Trabuco diz que, na Fazenda, vai *conter despesas* e estabilizar a dívida pública",
+      "sub": "Primeiro discurso após a indicação, no almoço da Febraban",
+      "fonte": "Folha / Estadão / g1", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

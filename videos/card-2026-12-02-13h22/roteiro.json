@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "💳", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Deyvid Setti / Public domain / Wikimedia Commons",
+     "texto": "*Bolsa Família* de dezembro será pago a todos no dia 10",
+     "sub": "Governo unifica o calendário e antecipa o repasse",
+     "fonte": "g1 / Folha", "data": "02/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda* no pagamento:",
+     "itens": [
+      {"icone": "📅", "texto": "*Todos* recebem em 10 de dezembro, sem depender do final do NIS"},
+      {"icone": "🌦️", "texto": "Medida faz parte do plano do governo para o *El Niño*"},
+      {"icone": "💰", "texto": "Os *valores não mudam* e não há impacto extra no orçamento, diz o MDS"}
+     ],
+     "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

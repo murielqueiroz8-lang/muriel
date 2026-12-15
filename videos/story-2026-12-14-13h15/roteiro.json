@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "São Paulo",
+      "icone": "🚒",
+      "texto": "Prédio atingido por incêndio na 25 de Março tem *risco de desabar*",
+      "sub": "20 imóveis interditados; um segurança com queimaduras leves",
+      "fonte": "Agência Brasil / Folha / g1",
+      "data": "14/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

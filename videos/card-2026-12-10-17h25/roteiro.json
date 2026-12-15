@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🍔",
+      "texto": "*Cade* abre inquérito contra o *iFood* por suspeita de venda casada",
+      "sub": "Órgão apura se a plataforma dificulta a vida de concorrentes",
+      "fonte": "Folha / Poder360",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que o Cade *vai apurar*:",
+      "itens": [
+        { "icone": "💳", "texto": "*Pagamentos:* se restaurantes são obrigados a usar o sistema do iFood" },
+        { "icone": "🛵", "texto": "*Entregas:* se benefícios dependem da logística da plataforma" },
+        { "icone": "🔌", "texto": "*Integração:* se há barreiras técnicas para sistemas concorrentes" }
+      ],
+      "fonte": "Folha / Poder360",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *vale saber*:",
+      "itens": [
+        { "icone": "📝", "texto": "A denúncia foi feita pela *Abrasel*, associação de bares e restaurantes" },
+        { "icone": "⚖️", "texto": "Inquérito *não é condenação*: pode ser arquivado ou virar processo" },
+        { "icone": "🗣️", "texto": "O iFood diz que *as práticas são regulares* e nega prejuízo à concorrência" }
+      ],
+      "fonte": "Folha / Poder360",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

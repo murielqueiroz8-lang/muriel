@@ -1,0 +1,156 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "Portais da Câmara e do Senado publicam votações, presenças e gastos dos parlamentares"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 29/11 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 29/11",
+   "texto": "Você sabe o que seu *deputado* faz?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Votações",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗳️",
+   "texto": "Na página de cada *deputado* dá para ver como ele *votou*",
+   "sub": "O Portal da Câmara reúne votações, projetos e discursos",
+   "fonte": "Portal da Câmara dos Deputados",
+   "data": "camara.leg.br"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na página do parlamentar:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Os *projetos* que ele escreveu"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "As *votações* em Plenário"
+    },
+    {
+     "icone": "🎤",
+     "texto": "Os *discursos* que ele fez"
+    }
+   ],
+   "fonte": "Portal da Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Presença e gastos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🧾",
+   "texto": "Presença e *gastos* também são *públicos*",
+   "sub": "A Câmara publica as despesas da cota parlamentar",
+   "fonte": "Portal da Câmara dos Deputados",
+   "data": "camara.leg.br"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Você pode conferir:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "A *presença* em Plenário e comissões"
+    },
+    {
+     "icone": "💰",
+     "texto": "Os gastos da *cota parlamentar*"
+    },
+    {
+     "icone": "📬",
+     "texto": "Um *boletim por e-mail* com a atuação dele"
+    }
+   ],
+   "fonte": "Portal da Câmara / Sispush"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "E os senadores?",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *Senado* também tem um portal de *transparência*",
+   "sub": "Há dados sobre senadores, gastos e votações",
+   "fonte": "Portal do Senado Federal",
+   "data": "senado.leg.br"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "Entre no *site oficial* da Casa"
+    },
+    {
+     "icone": "2️⃣",
+     "texto": "Busque o *nome* do parlamentar"
+    },
+    {
+     "icone": "3️⃣",
+     "texto": "Veja *votos*, presença e gastos"
+    }
+   ],
+   "fonte": "Portais da Câmara e do Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Dá para *acompanhar* ao vivo?",
+   "texto": "Sim: as sessões do Plenário e das comissões são *transmitidas ao vivo* pela TV Câmara e pela TV Senado.",
+   "fonte": "Senado Federal"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Voto obrigatório"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "São Paulo", "icone": "🎭", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Wilfredor / CC0 / Wikimedia Commons",
+     "texto": "*Blocos* pedem que a Prefeitura de SP mude o megashow na Paulista do pré-Carnaval",
+     "sub": "Evento está previsto para 30 de janeiro de 2027",
+     "fonte": "g1 / Folha", "data": "01/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "São Paulo", "titulo": "O que dizem os *blocos*:",
+     "itens": [
+       {"icone": "🎉", "texto": "Mais de *110 desfiles* estão cadastrados para a mesma data"},
+       {"icone": "⚠️", "texto": "Citam *superlotação* e tumulto no pré-Carnaval de 2026"},
+       {"icone": "🏛️", "texto": "Prefeitura diz que *trajetos* ainda podem mudar e que há reuniões marcadas"}
+     ],
+     "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

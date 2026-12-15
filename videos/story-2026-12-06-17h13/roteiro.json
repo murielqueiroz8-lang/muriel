@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️", "imagem": "foto.jpg", "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "STF forma maioria para *validar* a Lei da Dosimetria, que pode reduzir penas de condenados do 8 de Janeiro",
+      "sub": "Julgamento virtual segue até 15/12; aplicação da lei ainda está suspensa",
+      "fonte": "g1 / Estadão / Folha", "data": "06/12/2026", "duracao": 6.5 }
+  ]
+}

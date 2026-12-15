@@ -1,0 +1,125 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 06/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 06/12",
+   "texto": "O que é uma *CPI* e como ela é *aberta*?",
+   "sub": "Entenda em 1 minuto 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que é",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔍",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+   "texto": "A *CPI* é uma comissão do *Congresso* para *investigar* um fato determinado",
+   "sub": "Tem poderes de investigação próprios de autoridades judiciais",
+   "fonte": "Congresso Nacional · Agência Senado",
+   "data": "Glossário legislativo"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quem cria e como:",
+   "itens": [
+    {
+     "icone": "✍️",
+     "texto": "Pedido assinado por *1/3* da Casa: *27 senadores* ou *171 deputados*"
+    },
+    {
+     "icone": "📌",
+     "texto": "Precisa de *fato determinado* e *prazo certo*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O que ela pode fazer",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📑",
+   "texto": "A CPI pode *convocar depoentes*, pedir *documentos* e quebrar *sigilos*",
+   "sub": "Mas não julga, não pune e não pode mandar prender",
+   "fonte": "Agência Senado",
+   "data": "15/04/2021"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O que ela não faz:",
+   "itens": [
+    {
+     "icone": "🚫",
+     "texto": "Não decreta *prisão provisória* nem *busca e apreensão*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Esses atos dependem de *decisão judicial*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "E no fim?",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📬",
+   "texto": "O *relatório final* vai ao *Ministério Público* ou à *AGU*",
+   "sub": "Eles decidem as providências e precisam informar o que fizeram",
+   "fonte": "Agência Senado",
+   "data": "15/04/2021"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Dá para prorrogar?",
+   "texto": "Sim: o prazo pode ser *prorrogado* com novo requerimento assinado por *1/3* dos parlamentares.",
+   "fonte": "Agência Senado · 15/04/2021"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Impeachment",
+    "Ministérios",
+    "Estados e municípios"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

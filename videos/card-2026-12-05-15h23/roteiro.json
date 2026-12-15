@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "🩺",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Jefferson Rudy/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Mais Médicos Especialistas* supera a meta e chega a 2.036 médicos no SUS",
+      "sub": "Programa atua em 425 municípios, em todos os estados e no DF",
+      "fonte": "Agência Brasil / InfoMoney",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que *mostram* os números:",
+      "itens": [
+        {
+          "icone": "📍",
+          "texto": "*730* unidades do SUS em *425* municípios"
+        },
+        {
+          "icone": "🏙️",
+          "texto": "*72%* atuam fora das capitais"
+        },
+        {
+          "icone": "🏥",
+          "texto": "*Minas* (316) e *Ceará* (293) lideram em número de médicos"
+        }
+      ],
+      "fonte": "Agência Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
