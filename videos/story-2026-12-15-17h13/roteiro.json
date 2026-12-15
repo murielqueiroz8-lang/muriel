@@ -1,13 +1,24 @@
 {
   "estilo": "seres",
-  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
   "barraProgresso": false,
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💳",
-      "texto": "Comissão do Congresso aprova o *Desenrola 3.0* e inclui MEIs; texto segue para a Câmara",
-      "sub": "Programa prevê até R$ 15 bi para renegociar dívidas de até R$ 10 mil",
-      "fonte": "g1 / CNN Brasil / InfoMoney", "data": "15/12/2026", "duracao": 6.5 }
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Economia",
+      "icone": "💳",
+      "texto": "Comissão do Congresso aprova o *Desenrola 3.0*, com MEIs; texto vai à Câmara",
+      "sub": "Até R$ 15 bi para renegociar dívidas de até R$ 10 mil",
+      "fonte": "g1 / CNN Brasil / InfoMoney",
+      "data": "15/12/2026",
+      "duracao": 6.5
+    }
   ]
 }
