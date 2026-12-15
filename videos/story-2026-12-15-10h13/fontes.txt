@@ -1,3 +1,4 @@
-https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml
-https://www.estadao.com.br/tecmundo/big-techs/latam-caiu-com-app-e-site-instaveis-passageiros-reclamam-de-voos-cancelados/
-Checagem: g1 e Estadão lidos; nota da Latam confirma instabilidade; busca "boato/falso" sem desmentido (só golpes antigos de passagens). Tema não sensível.
+https://www.cnnbrasil.com.br/agro/ibge-preve-queda-de-2-na-safra-de-2027-para-348-9-milhoes-de-toneladas/
+https://www.infomoney.com.br/economia/nova-estimativa-do-ibge-aponta-queda-de-2-na-safra-de-2027-el-nino-ainda-preocupa/
+https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas
+Checagem: CNN e InfoMoney lidos, números iguais (348,9 mi t, -2,0%, milho 138,4 mi t); fonte oficial IBGE (LSPA) via busca; dado estatístico oficial, sem boato. Trocada da Latam (Reel das 12h59 já cobriu).

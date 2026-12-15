@@ -1,24 +1,13 @@
 {
   "estilo": "seres",
-  "marca": {
-    "handle": "@seres.hu",
-    "nome": "Muriel Queiroz",
-    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
-  },
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
   "barraProgresso": false,
   "trilha": false,
   "enfeites": true,
   "cenas": [
-    {
-      "type": "manchete",
-      "urgente": "PLANTÃO",
-      "categoria": "Brasil",
-      "icone": "✈️",
-      "texto": "Site e app da *Latam* ficam instáveis e empresa pede chegar mais cedo",
-      "sub": "Voos cancelados em Congonhas, sem relação, diz a empresa",
-      "fonte": "g1 / Estadão",
-      "data": "15/12/2026",
-      "duracao": 6.5
-    }
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🌽",
+      "texto": "IBGE prevê safra de grãos *2% menor* em 2027, com *348,9 milhões* de toneladas",
+      "sub": "Queda vem do milho; El Niño é o principal risco",
+      "fonte": "IBGE / CNN Brasil / InfoMoney", "data": "15/12/2026", "duracao": 6.5 }
   ]
 }
