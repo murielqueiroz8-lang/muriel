@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Clima",
+      "icone": "🌡️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+      "texto": "*Rio* está no nível 3 do protocolo de calor e pode chegar a *40°C* hoje",
+      "sub": "Previsão do Climatempo; Alerta Rio prevê 39°C",
+      "fonte": "Folha / CNN Brasil",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {"icone": "🔥", "texto": "Nível 3 desde as *12h35 de segunda* (14), segundo a prefeitura"},
+        {"icone": "📏", "texto": "O nível 3 vale para *36°C a 40°C* por pelo menos 3 dias"},
+        {"icone": "🌧️", "texto": "Frente fria deve chegar *entre quarta e quinta*; quinta cai para ~28°C"}
+      ],
+      "fonte": "Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Os *cuidados* indicados:",
+      "itens": [
+        {"icone": "💧", "texto": "*Beber água* mesmo sem sede"},
+        {"icone": "☀️", "texto": "Evitar o sol *entre 10h e 16h*"},
+        {"icone": "👕", "texto": "Roupas leves e *protetor solar*"}
+      ],
+      "fonte": "Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
