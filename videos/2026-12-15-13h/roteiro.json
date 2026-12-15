@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "João Jorge é eleito presidente da Câmara Municipal de São Paulo",
+  "Rússia e Ucrânia iniciam grande troca de prisioneiros em Belarus"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 15/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *SP* fará com os *trens 8 e 9*? E o que houve na *Caixa*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚆",
+   "texto": "Tarcísio anuncia *intervenção* nas linhas *8-Diamante* e *9-Esmeralda* da ViaMobilidade",
+   "sub": "Após falhas recorrentes nos trens",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Decreto afasta a *administração* da concessionária"
+    },
+    {
+     "icone": "🧑‍💼",
+     "texto": "Presidente da *CPTM* será o interventor"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Artesp: *108* multas e processos em 2026"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏦",
+   "texto": "PF faz operação contra grupo suspeito de *fraudar contas* da *Caixa*",
+   "sub": "Gerentes e terceirizados teriam sido aliciados",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🔑",
+     "texto": "Ao menos *3.168 tokens* gerados sem autorização"
+    },
+    {
+     "icone": "🪪",
+     "texto": "Consultas a dados de *25.839 CPFs*"
+    },
+    {
+     "icone": "🚔",
+     "texto": "*1 prisão preventiva* e *3 buscas*, no RJ e em SP"
+    }
+   ],
+   "fonte": "CNN Brasil / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "✈️",
+   "texto": "Caudas de dois aviões *colidem no solo* do aeroporto *JFK*, em Nova York",
+   "sub": "Três pessoas ficaram levemente feridas",
+   "fonte": "Agência Brasil / g1 / Folha",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🛫",
+     "texto": "Voos da *El Al* e da *Endeavor Air*"
+    },
+    {
+     "icone": "🧍",
+     "texto": "*310 passageiros* nas duas aeronaves"
+    },
+    {
+     "icone": "🛬",
+     "texto": "As operações do aeroporto *não foram interrompidas*"
+    }
+   ],
+   "fonte": "Agência Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Trens de SP",
+    "Fraude na Caixa",
+    "Aviões no JFK"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
