@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🌾",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Roosevelt Pinheiro/ABr / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "IBGE prevê *safra de grãos 2%* menor em 2027, com *348,9 milhões* de toneladas",
+      "sub": "Queda é puxada pelo milho; El Niño é o principal risco",
+      "fonte": "IBGE / CNN Brasil / InfoMoney",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *diz* o IBGE:",
+      "itens": [
+        {"icone": "🌽", "texto": "*Milho:* 138,4 milhões de t, queda de 4,8% frente a 2026"},
+        {"icone": "🫘", "texto": "*Soja:* 175 milhões de t, praticamente estável (-0,1%)"},
+        {"icone": "🌦️", "texto": "*Risco:* um El Niño forte e o custo dos insumos podem pesar"}
+      ],
+      "fonte": "IBGE / CNN Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Contexto *da projeção*:",
+      "itens": [
+        {"icone": "📈", "texto": "A safra de *2026* é recorde: 355,9 milhões de t"},
+        {"icone": "🔄", "texto": "Frente à estimativa de novembro, a previsão *subiu 0,6%*"},
+        {"icone": "🌾", "texto": "O *trigo* deve crescer 14,5% após as perdas deste ano no Sul"}
+      ],
+      "fonte": "IBGE / CNN Brasil / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
