@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "texto": "João Jorge é eleito presidente da Câmara de São Paulo com *46 votos* de 55",
+      "sub": "Candidato único, ele toma posse em 1º de janeiro de 2027, por um ano",
+      "fonte": "g1 / CNN Brasil / Metrópoles",
+      "data": "15/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
