@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🏢",
+      "texto": "Incêndio na *25 de Março*, em SP, é extinto e prédio de sete andares corre risco de desabar",
+      "sub": "Cerca de 400 lojas estavam fechadas na terça; perícia começa hoje",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}
