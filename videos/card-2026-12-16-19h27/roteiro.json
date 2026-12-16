@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🏛️",
+      "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Senado aprova projeto que dá ao *Cade* novos poderes sobre as *big techs*",
+      "sub": "Placar de 39 a 34; texto vai à sanção de Lula",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "16/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "O que o projeto *prevê*:",
+      "itens": [
+        { "icone": "🏢", "texto": "Nova *superintendência* no Cade para mercados digitais" },
+        { "icone": "💰", "texto": "Mira grupos com faturamento acima de *R$ 50 bi* no mundo ou *R$ 5 bi* no Brasil" },
+        { "icone": "⚖️", "texto": "Cade define, caso a caso, as *obrigações* de cada empresa" }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "O que *não* está no texto:",
+      "itens": [
+        { "icone": "💬", "texto": "Regras de *moderação de conteúdo* nas redes" },
+        { "icone": "🏷️", "texto": "Nenhuma empresa é *citada pelo nome* no projeto" },
+        { "icone": "📝", "texto": "Texto da Câmara foi *mantido*, sem volta aos deputados" }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha", "semVisual": true, "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}
