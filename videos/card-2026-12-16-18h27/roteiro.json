@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🏛️",
+      "imagem": "foto1.jpg", "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "Câmara aprova o *Estatuto do Aprendiz*; texto vai à sanção de Lula",
+      "sub": "Médias e grandes empresas terão cota de aprendizes",
+      "fonte": "g1 / Agência Brasil", "data": "16/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* com o estatuto:",
+      "itens": [
+        { "icone": "👥", "texto": "Cota de *5% a 15%* de aprendizes em médias e grandes empresas" },
+        { "icone": "💰", "texto": "Multa a partir de *R$ 1,5 mil* para quem não cumprir a cota" },
+        { "icone": "🎓", "texto": "Prioridade para jovens em *vulnerabilidade* e do CadÚnico" }
+      ],
+      "fonte": "g1 / Agência Brasil", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "Quem pode *ser aprendiz*:",
+      "itens": [
+        { "icone": "🧑", "texto": "Jovens de *14 a 24 anos* incompletos" },
+        { "icone": "♿", "texto": "Pessoas com deficiência, *sem limite* de idade" },
+        { "icone": "📄", "texto": "Contrato de até *2 anos*, registrado na carteira" }
+      ],
+      "fonte": "g1 / Agência Brasil", "semVisual": true, "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}
