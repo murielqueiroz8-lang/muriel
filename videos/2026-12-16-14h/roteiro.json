@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Micron e Apple fecham acordo de US$ 8,5 bi para chips de memória nos EUA",
+  "Ruas anuncia mais três secretários e chega a 21 nomes no governo do RJ"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 16/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *compra* a Medley? E a *BBC* vai cobrar de todo mundo?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O *Cade* decidiu sobre a compra da *Medley*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💊",
+   "texto": "Cade aprova compra da *Medley* pela Novamed, da EMS, com condições",
+   "sub": "Medley é a marca de genéricos da Sanofi",
+   "fonte": "Estadão / Folha",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que o *acordo* prevê:",
+   "itens": [
+    {
+     "icone": "💊",
+     "texto": "Venda dos negócios do *Clomid* e da *naratriptana*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Objetivo: evitar *concentração* de mercado"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cinema",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Filmes",
+   "icone": "🎬",
+   "texto": "*Vingadores: Doutor Destino* estreia hoje nos cinemas do Brasil",
+   "sub": "Robert Downey Jr. vive o vilão Victor von Doom",
+   "fonte": "Estadão / g1",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Vale *esperar* os créditos?",
+   "texto": "Uma das cenas pós-créditos só passa nas salas com o selo *Infinity Vision*.",
+   "fonte": "Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "📺",
+   "texto": "Reino Unido vai cobrar *150 libras* por ano de cada família para financiar a BBC",
+   "sub": "Cobrança começa em 2028",
+   "fonte": "g1 / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🏠",
+     "texto": "Todas as famílias pagam, *assista ou não* à BBC"
+    },
+    {
+     "icone": "📉",
+     "texto": "Motivo: queda da *receita* com a migração para o streaming"
+    },
+    {
+     "icone": "🗣️",
+     "texto": "A oposição chamou de *imposto de TV* sobre todas as famílias"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Cade e a Medley",
+    "Vingadores nos cinemas",
+    "Taxa da BBC"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
