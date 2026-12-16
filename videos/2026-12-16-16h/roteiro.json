@@ -1,0 +1,156 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Defesa de Anderson Torres pede ao STF recálculo da pena após validação da Lei da Dosimetria"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 16/12 · 16h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "O que acontece com os *trens* de SP? E o *CR7* está perto dos *mil gols*?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "São Paulo",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "São Paulo, SP",
+      "bandeira": "🇧🇷",
+      "texto": "O *governo paulista* falou sobre as *linhas 8 e 9*",
+      "duracao": 3.2
+    },
+    {
+      "type": "manchete",
+      "categoria": "Cidades",
+      "icone": "🚆",
+      "texto": "Tarcísio diz que linhas *8 e 9* podem voltar à *CPTM* após intervenção na ViaMobilidade",
+      "sub": "Intervenção estadual vale por até 180 dias",
+      "fonte": "g1 / Poder360 / InfoMoney",
+      "data": "16/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cidades",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "Decreto da intervenção saiu no *Diário Oficial*"
+        },
+        {
+          "icone": "🧑‍💼",
+          "texto": "Interventor é o presidente da *CPTM*"
+        },
+        {
+          "icone": "🔎",
+          "texto": "Diagnóstico preliminar em até *30 dias*"
+        }
+      ],
+      "fonte": "g1 / Poder360"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Saúde",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "🩺",
+      "texto": "SP confirma *segunda morte* por mpox em 2026",
+      "sub": "Homem de 41 anos, de Mogi Guaçu, tinha doença autoimune",
+      "fonte": "SES-SP via g1 / CNN Brasil",
+      "data": "16/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que *informou* a secretaria:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "Ele morreu no *sábado (12)*"
+        },
+        {
+          "icone": "🧬",
+          "texto": "Exames apontaram o *subclado Ib*"
+        },
+        {
+          "icone": "🏥",
+          "texto": "Sintomas pedem *avaliação médica*"
+        }
+      ],
+      "fonte": "CNN Brasil / g1"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Esportes",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "⚽",
+      "texto": "*Cristiano Ronaldo* faz dois e fica a *nove gols* dos mil na carreira",
+      "sub": "Al-Nassr venceu o Al-Fayha por 4 a 2",
+      "fonte": "CNN Brasil / Metrópoles",
+      "data": "16/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "O *jogo*:",
+      "itens": [
+        {
+          "icone": "🏆",
+          "texto": "Liga Saudita, *16ª rodada*"
+        },
+        {
+          "icone": "🥅",
+          "texto": "Gols *990 e 991* da carreira, segundo a CNN"
+        },
+        {
+          "icone": "📈",
+          "texto": "Al-Nassr lidera com *40 pontos*"
+        }
+      ],
+      "fonte": "CNN Brasil / Metrópoles"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+      "opcoes": [
+        "Trens de SP",
+        "Mpox em SP",
+        "CR7 e os mil gols"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}
