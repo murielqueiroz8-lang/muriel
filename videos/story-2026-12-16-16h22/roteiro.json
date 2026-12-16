@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Tecnologia", "icone": "🤖",
+      "texto": "Google vai pagar *US$ 1 bilhão* e deixar escolas dos EUA desligarem a IA nas buscas",
+      "sub": "Acordo encerra caso na FTC sobre o Gemini e dados de crianças",
+      "fonte": "g1 / InfoMoney (Reuters)", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}
