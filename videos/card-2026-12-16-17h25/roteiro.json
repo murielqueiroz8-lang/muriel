@@ -1,0 +1,75 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🎄",
+      "fake": true,
+      "texto": "É *golpe* o \"kit de Natal\" da Sadia para quem responde um quiz",
+      "sub": "Veredito da Lupa: é falso. A empresa nega a campanha",
+      "fonte": "Lupa (checagem)",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        {
+          "icone": "🏢",
+          "texto": "A *Sadia* diz que não tem promoção com quiz ou kits neste período"
+        },
+        {
+          "icone": "🔗",
+          "texto": "O link é de outro site, não do *sadia.com.br*"
+        },
+        {
+          "icone": "💸",
+          "texto": "A página pede *CPF* e cobra frete de R$ 39,90 a R$ 56,90"
+        }
+      ],
+      "fonte": "Lupa (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Como *se proteger*:",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "*Não clique* nem preencha dados no link"
+        },
+        {
+          "icone": "🔍",
+          "texto": "Confira a promoção só nos *canais oficiais* da marca"
+        },
+        {
+          "icone": "📣",
+          "texto": "*Denuncie* o post e avise quem compartilhou"
+        }
+      ],
+      "fonte": "Lupa (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
