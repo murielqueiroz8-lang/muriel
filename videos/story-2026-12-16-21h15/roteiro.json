@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🕊️",
+      "texto": "Ataque de Israel mata *ao menos 2* capacetes azuis da ONU na Síria; Israel diz que foi acidental",
+      "sub": "Militares nepaleses; Israel abriu investigação",
+      "fonte": "Folha / CNN Brasil / Poder360", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}
