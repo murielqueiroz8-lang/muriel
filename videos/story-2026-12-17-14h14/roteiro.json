@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Filmes",
+      "icone": "🎬",
+      "texto": "Diretor de *Vingadores: Doutor Destino* rebate críticas e pede que público decida",
+      "sub": "Filme tem 44% no Rotten Tomatoes",
+      "fonte": "Folha / Estadão",
+      "data": "17/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
