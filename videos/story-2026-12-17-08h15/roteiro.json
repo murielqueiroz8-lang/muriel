@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎭",
+      "texto": "Marina Ruy Barbosa e Janones *negam romance* após fala do deputado",
+      "sub": "Ela diz que não há romance; ele diz que nunca afirmou relacionamento",
+      "fonte": "CNN Brasil / Folha / Metrópoles", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}
