@@ -1,0 +1,142 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Galípolo diz que subir juros não resolve o El Niño",
+  "Alckmin elogia escolha de aliado para o Ministério da Defesa"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quanto vai para as *emendas*? E as *bets* podem *voltar* atrás?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Comissão aprova *Orçamento de 2027* com *R$ 68,7 bilhões* para emendas",
+   "sub": "Texto segue para votação no Congresso",
+   "fonte": "g1 / Poder360 / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Emendas sobem *11,5%* ante 2026"
+    },
+    {
+     "icone": "👨‍👩‍👧",
+     "texto": "*Bolsa Família* vai a *R$ 173,3 bi*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🎰",
+   "texto": "Governo diz que *pode devolver* outorgas das *bets* para aprovar a *proibição*",
+   "sub": "Declaração do ministro Dario Durigan",
+   "fonte": "Agência Brasil / Estadão",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Cada licença custou *R$ 30 milhões*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "A *MP* perde a validade em *4 de março*"
+    },
+    {
+     "icone": "💸",
+     "texto": "Saldo de apostadores caiu a *R$ 60 mi*"
+    }
+   ],
+   "fonte": "Agência Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Paraná",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "texto": "*Sergio Moro* é diplomado *governador* do Paraná pelo TRE-PR",
+   "sub": "Posse está prevista para 6 de janeiro",
+   "fonte": "CNN Brasil / g1",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "*50,11%* dos votos válidos"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Eleito no *primeiro turno*"
+    }
+   ],
+   "fonte": "CNN Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Orçamento de 2027",
+    "Outorgas das bets",
+    "Moro diplomado"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
