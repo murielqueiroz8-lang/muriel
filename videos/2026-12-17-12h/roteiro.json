@@ -1,0 +1,145 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Galípolo diz que novo pacote fiscal do governo traz \"passos na direção correta\"",
+  "Ex-policial militar é preso suspeito de ameaçar deputadas da Assembleia de MG"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O *calor* não dá *trégua* na *Bahia*. E o *Brasil* na *OMC*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Bahia",
+   "bandeira": "🇧🇷",
+   "texto": "O *calor* extremo",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🌡️",
+   "texto": "Inmet *prorroga* alerta *vermelho* de *calor* na *Bahia* até quinta (17)",
+   "sub": "O aviso vale desde 9 de dezembro e atinge mais de 100 cidades baianas",
+   "fonte": "A Tarde / CNN Brasil (Inmet)",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Mais de *100 cidades* baianas sob alerta desde *9 de dezembro*"
+    },
+    {
+     "icone": "📞",
+     "texto": "Em caso de necessidade, ligue para a *Defesa Civil: 199*"
+    }
+   ],
+   "fonte": "A Tarde / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "⚖️",
+   "texto": "OMC aprova *painel* sobre as *tarifas* dos *EUA* contra o *Brasil*",
+   "sub": "É o segundo pedido brasileiro; os EUA tinham bloqueado o primeiro em novembro",
+   "fonte": "g1 / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🧾",
+     "texto": "Os EUA bloquearam o *primeiro pedido*, em novembro"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Abrir o painel *não suspende* as tarifas"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Tecnologia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Tecnologia",
+   "icone": "🪙",
+   "texto": "Roubo de *cripto* passa de *US$ 10 bilhões* em *2026* e bate *recorde*",
+   "sub": "Em 2025, o total foi de US$ 4,34 bilhões, segundo a Chainalysis",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Tecnologia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💥",
+     "texto": "Só a *Binance* perdeu *US$ 6,4 bilhões*"
+    },
+    {
+     "icone": "🔍",
+     "texto": "Foram *mais de 350 ataques* a serviços de cripto"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Calor extremo na Bahia",
+    "Painel da OMC contra os EUA",
+    "Roubo recorde de cripto"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
