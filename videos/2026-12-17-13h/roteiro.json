@@ -1,0 +1,146 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "TSE julga candidatura de Deltan Dallagnol ao Senado",
+  "Ibovespa sobe mais de 1% e dólar cai a R$ 5,72"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O *BRB* preocupa o *sistema*? E por que a *Itália* barrou *redes* para crianças?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "Para Galípolo, *BRB* não é risco ao *sistema*, mas preocupa *órgãos públicos*",
+   "sub": "Presidente do BC falou a jornalistas",
+   "fonte": "g1 / Estadão / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *ele disse*:",
+   "itens": [
+    {
+     "icone": "🛡️",
+     "texto": "A solução deve *priorizar* clientes e credores"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Punir *gestores* é diferente de proteger *correntistas*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Tribunais de Justiça têm *depósitos* no banco"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏥",
+   "texto": "*Sarney* é *reinternado* em São Luís com pneumonia",
+   "sub": "Trata também insuficiência cardíaca; estável, sem previsão de alta",
+   "fonte": "g1 / CNN Brasil / Metrópoles",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Ele tinha recebido *alta* na segunda (14)"
+    },
+    {
+     "icone": "🗣️",
+     "texto": "A filha, Roseana, diz que ele está *melhorando*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "📱",
+   "texto": "Itália aprova lei que *proíbe* menores de *13 anos* nas *redes sociais*",
+   "sub": "Aprovada na quarta (16); falta a Comissão Europeia",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "👨‍👩‍👧",
+     "texto": "Aos *13 e 14 anos*, só com conta ligada à dos pais"
+    },
+    {
+     "icone": "🪪",
+     "texto": "A regra de *idade* sai em até *nove meses*"
+    },
+    {
+     "icone": "🇫🇷",
+     "texto": "A *França* quer barrar menores de *15 anos*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Galípolo e o BRB",
+    "Sarney reinternado",
+    "Itália e as redes"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
