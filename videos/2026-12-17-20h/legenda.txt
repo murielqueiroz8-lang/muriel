@@ -1,0 +1,19 @@
+O que o Congresso mudou na última sessão do ano? E por que as luzes de Natal de SP apagaram? 👀
+
+3 notícias em 1 minuto 👇
+
+🏛️ O Congresso derrubou vetos de Lula e liberou reajustes para servidores do Judiciário, MPU, Senado e TCU, com apoio do governo. Judiciário e MPU terão 8% em 2027 e 8% em 2028.
+🎄 A Justiça mandou a Prefeitura de São Paulo manter desligados os enfeites de Natal com risco de choque elétrico no Centro e na Paulista. Só religam após comprovação técnica de segurança.
+⚽ Vini Jr. marcou, Endrick deu assistência e o Real Madrid venceu o Real Ávila por 3 a 1, avançando às oitavas da Copa do Rei.
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+A) Vetos derrubados  B) Natal sem luz em SP  C) Vini e Endrick
+
+Segue para notícias todo dia!
+
+#brasil #noticias #politica #congresso #saopaulo #natal #futebol #vinijr #sereshu
+
+Fontes (não postar):
+- Vetos: g1 https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml ; Folha https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml ; Metrópoles https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu (as 3 lidas; R$ 2,2 bi em 2027 vem da Metrópoles/estimativas). Política: tom neutro, só fatos. Busca de boato (checagens.py 96h): nada sobre o tema.
+- Enfeites de Natal: g1 https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/justica-atende-pedido-do-mp-e-manda-prefeitura-de-sp-manter-desligados-enfeites-de-natal-com-risco-de-choque.ghtml ; Folha https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prefeitura-de-sp-desligar-enfeites-de-natal-na-paulista-e-no-centro-por-risco-de-choque.shtml (lidas; 210 V, multa R$ 50 mil/dia até R$ 1 mi). Decisão judicial, sem vítimas, sem meme. Busca de boato: nada.
+- Real Madrid: Estadão https://www.estadao.com.br/esportes/futebol/real-madrid-copa-do-rei-vini-marca-endrick-assistencia-desbanca-avila-npres/ (lida) ; Metrópoles https://www.metropoles.com/esportes/vini-jr-marca-real-madrid-vence-real-avila-e-avanca-na-copa-do-rei (no grupo do noticias.py, 2 veículos; página não abriu no ler.py, então placar/gols conferidos no Estadão). Busca de boato: nada.
