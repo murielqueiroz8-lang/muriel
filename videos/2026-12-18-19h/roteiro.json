@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "STF mantém início da reforma tributária em 1º de janeiro, por 7 a 3",
+  "Curitiba reduz tarifa de ônibus a R$ 5,90 em janeiro de 2027"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A Bahiagás foi *vendida à China*? E como fechou o *dólar*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "⛽",
+   "fake": true,
+   "texto": "É *falso* que o governo Lula vendeu a *Bahiagás* à China",
+   "sub": "Veredito do g1 Fato ou Fake: #FAKE",
+   "fonte": "Checagem: g1 Fato ou Fake",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🇯🇵",
+     "texto": "A compradora é a *Mitsui*, grupo do *Japão*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Quem vendeu foi o *governo da Bahia*, não o federal"
+    },
+    {
+     "icone": "📊",
+     "texto": "O estado segue com *51%* e o controle"
+    }
+   ],
+   "fonte": "g1 Fato ou Fake / Bahia Notícias"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "texto": "*Dólar* fecha a *R$ 5,659* com queda de *0,32%*",
+   "sub": "Na semana, a moeda recuou *cerca de 1,6%*",
+   "fonte": "Poder360 / Estadão",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *o mercado olhou*:",
+   "itens": [
+    {
+     "icone": "🧾",
+     "texto": "Contas externas: *déficit de US$ 4,4 bi* em novembro"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Tesouro vê dívida de *R$ 10,9 a 11,5 tri* em 2027"
+    }
+   ],
+   "fonte": "Poder360 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⚖️",
+   "texto": "*Luigi Mangione* é condenado a *mais de 35 anos* de prisão",
+   "sub": "Ele matou o CEO da UnitedHealthcare em dezembro de 2024",
+   "fonte": "g1 / BBC Brasil / Estadão",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🙋",
+     "texto": "Ele *confessou* o crime em agosto"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A promotoria pedia *prisão perpétua*"
+    }
+   ],
+   "fonte": "g1 / BBC Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Bahiagás e a checagem",
+    "Dólar da semana",
+    "Sentença de Mangione"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
