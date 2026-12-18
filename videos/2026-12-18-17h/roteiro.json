@@ -1,0 +1,28 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Sarney, de 96 anos, é transferido para hospital em SP; boletim diz que quadro é estável", "Márcio Canella deixa prisão em Bangu após decisão do STF"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 18/12 · 17h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quanto o Brasil *deve*? E quem pode *perder pontos* no futebol?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💰", "texto": "Tesouro prevê *dívida pública* de até *R$ 11,5 trilhões* no fim de 2027", "sub": "Plano Anual de Financiamento foi divulgado hoje", "fonte": "g1 / InfoMoney", "data": "18/12/2026"},
+  {"type": "curiosidade", "categoria": "Economia", "pergunta": "Tem *colchão*?", "texto": "A reserva de liquidez da dívida somava *R$ 1,216 trilhão* em 11/12, o suficiente para cobrir *6,6 meses* de vencimentos, segundo o Tesouro.", "fonte": "g1"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🌎", "texto": "Lula escolheu *Audo Faleiro* para o *Itamaraty* no lugar de Mauro Vieira, diz a imprensa", "sub": "O governo ainda não se manifestou oficialmente", "fonte": "g1 / Estadão", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🧑‍💼", "texto": "Faleiro é *assessor especial* da Presidência, ligado a Celso Amorim"},
+    {"icone": "🔁", "texto": "Para a *Secretaria-Geral*, o nome mais cotado é *Vanessa Dolce de Faria*"}
+  ], "fonte": "g1 / Estadão"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "CBF quer tirar *9 pontos* de clubes em *recuperação judicial* a partir de 2028", "sub": "Vale só a partir de 2028", "fonte": "Folha / Poder360", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "O que *muda*:", "itens": [
+    {"icone": "⏱️", "texto": "Quem atrasar pagamentos acordados por *60 dias* pode perder *6 pontos* em 2027"},
+    {"icone": "🛡️", "texto": "Botafogo, Coritiba, Cruzeiro e Vasco hoje em recuperação *não são afetados*"}
+  ], "fonte": "Folha / Poder360"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Dívida pública", "Itamaraty", "Pontos na CBF"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
