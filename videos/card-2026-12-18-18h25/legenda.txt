@@ -1,0 +1,21 @@
+🚌 A passagem de ônibus em Curitiba vai ficar mais barata!
+
+💰 Cai de R$ 6 para R$ 5,90 em janeiro de 2027, congelada por 2 anos
+🔋 300 ônibus novos: 150 elétricos e 150 híbridos, segundo a CNN
+🏗️ Mais de R$ 300 milhões em melhorias em estações-tubo e terminais
+🤝 Acordo mediado pelo TJPR renova os contratos das atuais empresas por 15 anos
+
+Arrasta pro lado ➡️
+
+E aí, a passagem na sua cidade está em quanto? Comenta aqui! 👇
+
+Segue para notícias todo dia!
+
+#brasil #curitiba #parana #transportepublico #onibus #mobilidadeurbana #noticias #seresHU
+
+Foto: Mateusmatsuda / CC BY 4.0 / Wikimedia Commons
+
+Fontes (não postar):
+- https://www.cnnbrasil.com.br/infra/curitiba-reduz-tarifa-de-onibus-a-r-590-e-renova-contratos-por-15-anos/
+- https://www.metropoles.com/colunas/bruno-luiz/curitiba-vai-reduzir-a-tarifa-de-onibus-de-r-6-para-r-590-em-2027
+Checagem: 2 veículos (CNN Brasil e Metrópoles) lidos com ler.py, números batem; busca "é falso/boato" sem checagem contrária; anúncio oficial do prefeito em 17/12 reportado também por Ric, Bem Paraná e Folha de Curitiba; os 150 elétricos/150 híbridos só constam na CNN (atribuído).
