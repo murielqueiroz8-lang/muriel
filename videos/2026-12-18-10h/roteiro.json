@@ -1,0 +1,124 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dólar abre em leve alta, com dados do setor externo e quadro fiscal no radar",
+  "EUA tiram sistemas do Departamento de Estado do ar após alerta de segurança"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o *Banco Central* revelou? E quem quer *sair* do Real?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📊",
+   "texto": "Contas externas do Brasil têm *déficit de US$ 4,4 bi* em novembro",
+   "sub": "Dado do Banco Central divulgado nesta sexta (18)",
+   "fonte": "Poder360 / Folha / Metrópoles",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números* do mês:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Em 12 meses, déficit de *US$ 61,8 bi*, ou *2,37% do PIB*"
+    },
+    {
+     "icone": "🚢",
+     "texto": "Balança comercial teve *superávit de US$ 6,9 bi*"
+    },
+    {
+     "icone": "💵",
+     "texto": "Investimento direto: *US$ 11,27 bi*, diz a Folha"
+    }
+   ],
+   "fonte": "Poder360 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Futebol",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "*Endrick* diz que quer *sair do Real Madrid*: \"quero ter minutos e jogar\"",
+   "sub": "Segundo o jornal As, o clube vê um erro de juventude; o Milan é o interessado",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto *Endrick* jogou nesta temporada?",
+   "texto": "Foram *10 jogos*, só *2 como titular* e *260 minutos* em campo, com *1 gol* e 1 assistência.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Ciência",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Tecnologia",
+   "icone": "🧬",
+   "texto": "*Anthropic* divulga centenas de hipóteses de biologia criadas por *IA*",
+   "sub": "Empresa oferece até US$ 100 milhões para cientistas testarem",
+   "fonte": "g1 / Folha",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Essas hipóteses *já são* descobertas?",
+   "texto": "*Não.* A própria empresa diz que algumas *não vão se sustentar*. Faltam os *testes em laboratório*.",
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Contas externas",
+    "Endrick quer sair",
+    "IA e biologia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
