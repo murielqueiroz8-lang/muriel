@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Sobe para 21 o número de mortos em deslizamento nos Andes peruanos",
+  "Dino abre caminho para cassação de chapa de senador eleito pelo Maranhão"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Seu *dinheiro* terá *limite* à noite? E quando abre o *Sisu*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "BC limita a *R$ 7 mil* o uso de dinheiro recebido à *noite* e em *fins de semana*",
+   "sub": "Regra contra golpes vale a partir de março",
+   "fonte": "Agência Brasil / Estadão / InfoMoney",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🌙",
+     "texto": "Vale para o que entrar das *20h às 6h*, em fins de semana e feriados"
+    },
+    {
+     "icone": "💰",
+     "texto": "*R$ 7 mil* para pessoas físicas, *R$ 30 mil* para empresas"
+    },
+    {
+     "icone": "📅",
+     "texto": "Obrigatório a partir de *março de 2027*"
+    }
+   ],
+   "fonte": "Agência Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Educação",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Educação",
+   "icone": "🎓",
+   "texto": "MEC divulga calendário do *Sisu 2027*; inscrições são de *19 a 23 de janeiro*",
+   "sub": "Valem as notas do Enem de 2024 a 2026",
+   "fonte": "Folha / CNN Brasil",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Educação",
+   "titulo": "O que você *precisa saber*:",
+   "itens": [
+    {
+     "icone": "🖥️",
+     "texto": "Inscrição *gratuita*, com conta *Gov.br*"
+    },
+    {
+     "icone": "📝",
+     "texto": "Até *2 opções* de curso"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Resultado em *29 de janeiro*"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Agro",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Agro",
+   "icone": "🌱",
+   "texto": "Área de *soja* no Brasil deve crescer *23,9%* em 10 anos, projeta o governo",
+   "sub": "Estudo do Ministério da Agricultura projeta *60,4 mi de hectares*",
+   "fonte": "Folha (Reuters) / CNN Brasil",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Agro",
+   "titulo": "Os *números* do estudo:",
+   "itens": [
+    {
+     "icone": "🚜",
+     "texto": "Produção deve subir *26,1%*"
+    },
+    {
+     "icone": "🚢",
+     "texto": "Exportação: *147,7 mi de t*"
+    },
+    {
+     "icone": "🐢",
+     "texto": "Ritmo é *menor* que o da última década"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Limite de R$ 7 mil à noite",
+    "Inscrições do Sisu 2027",
+    "Futuro da soja no Brasil"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
