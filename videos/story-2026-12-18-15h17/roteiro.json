@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "fake": true, "categoria": "Fica ligado", "icone": "🎄",
+      "texto": "É *golpe* a promoção de 10 mil kits de Natal da Sadia, e a empresa nega",
+      "sub": "Não pague frete nem passe dados. Denuncie o anúncio",
+      "fonte": "Checagem: g1 Fato ou Fake / Lupa", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}
