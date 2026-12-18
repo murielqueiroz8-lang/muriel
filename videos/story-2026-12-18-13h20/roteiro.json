@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Meio ambiente", "icone": "🇧🇷", "type": "manchete",
+      "texto": "Manchas de *óleo* aparecem em praias de *PE, PB e RN*, e o Ibama investiga a origem",
+      "sub": "Satélites indicam mais duas manchas no mar, perto do litoral sul da Paraíba",
+      "fonte": "Agência Brasil / CNN Brasil", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}
