@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "✈️",
+      "texto": "Brasil fecha acordo para mais *16 caças Gripen* e vai a 52 aviões encomendados",
+      "sub": "Valor de cerca de R$ 12,2 bilhões; entregas vão até 2036",
+      "fonte": "g1 / Folha / Estadão", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}
