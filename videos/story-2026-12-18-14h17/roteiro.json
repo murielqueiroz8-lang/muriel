@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Cultura", "icone": "🎸",
+      "texto": "Mural em homenagem a *Rita Lee* na Vila Mariana, em São Paulo, foi coberto por azulejos",
+      "sub": "Artistas querem refazer a obra, feita em 2023",
+      "fonte": "Folha / Metrópoles", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}
