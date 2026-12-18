@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Casa desaba em São Paulo e *três pessoas da mesma família morrem*, duas crianças",
+      "sub": "Bombeiros investigam as causas; duas pessoas foram socorridas",
+      "fonte": "g1 / Folha / Metrópoles",
+      "data": "18/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
