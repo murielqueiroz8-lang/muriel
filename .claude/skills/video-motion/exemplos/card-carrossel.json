@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "🏆",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Marcelo Campi from Costa de Oro, Uruguay / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "*Palmeiras* vence o Estudiantes por 1 a 0 e conquista o tetra da Libertadores",
+      "sub": "Gol de Ramón Sosa, em Montevidéu",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "28/11/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "O que *marcou* a final:",
+      "itens": [
+        {
+          "icone": "⚽",
+          "texto": "Gol de *Ramón Sosa*, que entrou no lugar de Vitor Roque"
+        },
+        {
+          "icone": "👑",
+          "texto": "*Terceira* Libertadores de Abel Ferreira (2020, 2021 e 2026)"
+        },
+        {
+          "icone": "🌎",
+          "texto": "Brasil chega a *26 títulos* e passa a Argentina"
+        }
+      ],
+      "fonte": "CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
