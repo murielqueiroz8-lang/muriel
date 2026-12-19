@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Show de Shakira em Fortaleza está mantido para 9 de janeiro, diz produtora"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 19/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O Pix *vai* ser taxado em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Tempo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Sul do Brasil",
+   "bandeira": "🇧🇷",
+   "texto": "Alerta vale para *PR, RS, SC, MS e SP*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⛈️",
+   "texto": "Inmet emite *alerta laranja* de tempestade para 5 Estados neste sábado",
+   "sub": "Mais 16 Estados e o DF em alerta amarelo",
+   "fonte": "Estadão / InfoMoney",
+   "data": "19/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que o *Inmet prevê*:",
+   "itens": [
+    {
+     "icone": "🌧️",
+     "texto": "Chuva de *50 a 100 mm* no dia"
+    },
+    {
+     "icone": "💨",
+     "texto": "Rajadas de *60 a 100 km/h* e granizo"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Risco de *alagamentos* e queda de árvores"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💸",
+   "texto": "Pix *não será taxado* pela reforma tributária, dizem Receita e Fazenda",
+   "sub": "Boato volta a circular antes do início da reforma, em 2027",
+   "fonte": "Metrópoles / Aos Fatos",
+   "data": "19/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *é verdade*:",
+   "itens": [
+    {
+     "icone": "💳",
+     "texto": "Pix é só um *meio de pagamento*, diz a Fazenda"
+    },
+    {
+     "icone": "🔁",
+     "texto": "O split payment *só muda a forma* de recolher impostos"
+    },
+    {
+     "icone": "🏢",
+     "texto": "No início, deve valer só *entre empresas*"
+    }
+   ],
+   "fonte": "Metrópoles / Aos Fatos"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏐",
+   "texto": "Liga das Nações de Vôlei chega ao *Ibirapuera* pela 1ª vez, em 2027",
+   "sub": "Haverá uma etapa masculina e uma feminina, entre junho e julho",
+   "fonte": "Governo de SP / Poder360",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem *volta* em 2027?",
+   "texto": "A *Rússia* volta à Liga das Nações em 2027, afastada desde *2022*. Serão *19 seleções* por categoria.",
+   "fonte": "Gazeta Esportiva"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Alerta de tempestade do Inmet",
+    "Pix não será taxado",
+    "Vôlei no Ibirapuera"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
