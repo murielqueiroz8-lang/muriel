@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Clima", "icone": "⛈️",
+      "texto": "Fim de semana em São Paulo terá calor perto de *30°C* e risco de *chuva forte* à tarde",
+      "sub": "Verão começa oficialmente na segunda (21); há alerta do Inmet",
+      "fonte": "Folha / g1", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}
