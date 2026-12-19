@@ -1,0 +1,53 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎰",
+   "texto": "Caixa *antecipa* para este sábado os sorteios de cinco loterias de domingo",
+   "sub": "Resultados a partir das 21h, ao vivo no g1 e no YouTube",
+   "fonte": "Estadão / Metrópoles",
+   "data": "19/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Se você *apostou*, anote:",
+   "itens": [
+    {
+     "icone": "🎟️",
+     "texto": "Valem *Lotofácil, Federal, Quina, Timemania e Dia de Sorte*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Prêmio pode ser retirado em até *90 dias* após o sorteio"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Abaixo de *R$ 2.428,80*, dá para sacar em lotérica"
+    }
+   ],
+   "fonte": "Estadão",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
