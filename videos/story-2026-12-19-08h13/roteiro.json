@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Música", "icone": "🎤",
+      "texto": "Show de *Shakira* no Réveillon de Balneário Camboriú é *cancelado*",
+      "sub": "Produtoras dizem que os shows em Salvador, Fortaleza e Cariacica estão mantidos",
+      "fonte": "Folha / CNN Brasil", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}
