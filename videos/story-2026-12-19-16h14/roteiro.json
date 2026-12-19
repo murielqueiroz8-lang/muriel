@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🏄",
+      "texto": "*Gabriel Medina* é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
+      "sub": "Título veio pelo ranking, após vitória sobre Ewing em Pipeline",
+      "fonte": "CNN Brasil / InfoMoney", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}
