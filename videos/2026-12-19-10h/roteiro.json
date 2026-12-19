@@ -1,0 +1,54 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Caixa antecipa para hoje os sorteios de domingo; resultados a partir das 21h"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 19/12 · 10h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Trabuco *deixou* o Bradesco. Por quê?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "🏦",
+   "texto": "Trabuco *renuncia* ao conselho do Bradesco para assumir a *Fazenda* em 2027",
+   "sub": "Alexandre Glüher assume a presidência do conselho",
+   "fonte": "Estadão / CNN Brasil", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *mudou*:",
+   "itens": [
+    {"icone": "📅", "texto": "Ele presidia o conselho desde *outubro de 2017*"},
+    {"icone": "🔁", "texto": "*Glüher*, vice, assume o lugar dele"},
+    {"icone": "🏛️", "texto": "Trabuco sucede *Dario Durigan* na Fazenda"}
+   ],
+   "fonte": "Estadão / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Justiça", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "Ação na *Justiça Federal do DF*", "duracao": 3.4},
+  {"type": "manchete", "categoria": "Brasil", "icone": "⚖️",
+   "texto": "AGU processa *Meta e TikTok* por lucrar com anúncios de *bets*",
+   "sub": "Meta, notificada antes, diz ter removido os conteúdos, segundo a AGU",
+   "fonte": "Agência Brasil / InfoMoney", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que a AGU *pede*:",
+   "itens": [
+    {"icone": "💰", "texto": "Ao menos *R$ 3,14 milhões* das duas empresas"},
+    {"icone": "📢", "texto": "*1.770* anúncios na Meta e *1.372* no TikTok"},
+    {"icone": "🚫", "texto": "Decisão urgente para *barrar* novos anúncios"}
+   ],
+   "fonte": "Agência Brasil / InfoMoney"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Curiosidade", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🥒",
+   "texto": "Amigas criam marca de picles avaliada em *US$ 8,5 milhões*",
+   "sub": "Ideia veio de tendência do TikTok em 2023",
+   "fonte": "BBC Brasil / g1", "data": "19/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Como *divulgaram*?",
+   "texto": "Sem dinheiro para marketing, elas usaram só as *redes sociais*. Hoje vendem em redes como a *Whole Foods*.",
+   "fonte": "g1"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": ["Trabuco na Fazenda", "AGU contra Meta e TikTok", "Picles de US$ 8,5 milhões"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
