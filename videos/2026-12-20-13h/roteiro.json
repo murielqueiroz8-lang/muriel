@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Deputado ou *senador*: qual é a *diferença*?",
+   "sub": "Os dois em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Deputado federal",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Os *513 deputados federais* representam o *povo* e têm *mandato de 4 anos*",
+   "sub": "Eleitos por voto proporcional",
+   "fonte": "Câmara dos Deputados",
+   "data": "Portal da Câmara"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quantos por estado:",
+   "itens": [
+    {
+     "icone": "⬇️",
+     "texto": "Mínimo de *8* (como o *Acre*)"
+    },
+    {
+     "icone": "⬆️",
+     "texto": "Máximo de *70* (*São Paulo*)"
+    },
+    {
+     "icone": "🎂",
+     "texto": "Idade mínima: *21 anos*"
+    }
+   ],
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Senador",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗺️",
+   "texto": "Os *81 senadores* representam os *estados*: *3 por estado*, com *mandato de 8 anos*",
+   "sub": "Eleitos por voto majoritário",
+   "fonte": "Câmara dos Deputados",
+   "data": "Portal da Câmara"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como é no Senado:",
+   "itens": [
+    {
+     "icone": "🔁",
+     "texto": "Eleição a cada *4 anos*: renova *1/3* ou *2/3*"
+    },
+    {
+     "icone": "🎂",
+     "texto": "Idade mínima: *35 anos*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Julga *presidente* e vice em processos abertos pela Câmara"
+    }
+   ],
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O que fazem juntos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📜",
+   "texto": "Os dois *criam leis*, aprovam o *Orçamento* e *fiscalizam* o governo",
+   "sub": "Juntos formam o Congresso Nacional",
+   "fonte": "Câmara dos Deputados",
+   "data": "Portal da Câmara"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Só os deputados:",
+   "itens": [
+    {
+     "icone": "🎤",
+     "texto": "Podem *convocar ministros*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "Julgam as *contas do presidente*"
+    }
+   ],
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem aprova o *indicado ao STF*?",
+   "texto": "O *Senado*: cabe aos senadores aprovar indicações como ministro do *STF*, presidente do *Banco Central* e embaixadores. Segundo a Câmara.",
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
