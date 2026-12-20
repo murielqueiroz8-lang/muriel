@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula explica por que ficou sentado quando Trump chegou ao G20: \"não gosto de *lambeção*\"",
+      "sub": "Em live com o deputado André Janones, ele disse não ter nada contra Trump",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}
