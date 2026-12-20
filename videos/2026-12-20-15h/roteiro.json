@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Deputado e senador *mandam* no *Orçamento*? O que são *emendas*",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que são",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "💰",
+   "texto": "*Emendas* são o jeito de *deputados* e *senadores* indicarem onde usar parte do *Orçamento*",
+   "sub": "O governo propõe, o Congresso pode mudar",
+   "fonte": "Agência Senado",
+   "data": "01/12/2025"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como funciona:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "O *Executivo* propõe o *Orçamento*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "O *Congresso* aprova"
+    },
+    {
+     "icone": "🏗️",
+     "texto": "Emendas indicam *obras*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os tipos",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📋",
+   "texto": "Há *três tipos* de emenda: *individual*, *bancada* e *comissão*",
+   "sub": "As duas primeiras são de execução obrigatória",
+   "fonte": "Agência Senado",
+   "data": "01/12/2025"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Regras principais:",
+   "itens": [
+    {
+     "icone": "👤",
+     "texto": "*Individuais*: até *2%* da receita líquida"
+    },
+    {
+     "icone": "🏥",
+     "texto": "*Metade* vai para a *saúde*"
+    },
+    {
+     "icone": "🗂️",
+     "texto": "*Comissão*: não é obrigatória"
+    }
+   ],
+   "fonte": "Planalto (EC 126/2022) e Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Transparência",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔎",
+   "texto": "Em *2025*, STF, Congresso e governo fecharam *acordo* por mais *transparência*",
+   "sub": "Painel do Senado mostra beneficiários e valores pagos",
+   "fonte": "Agência Senado",
+   "data": "01/12/2025"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como acompanhar:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "Plataforma *Siga Brasil*, do Senado"
+    },
+    {
+     "icone": "👥",
+     "texto": "Veja *beneficiários* e *valores pagos*"
+    },
+    {
+     "icone": "🏗️",
+     "texto": "Confira as *ações* que foram pagas"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto os *parlamentares* indicam por ano?",
+   "texto": "Em *2025*, os congressistas devem indicar *R$ 50,3 bilhões*, segundo a *Agência Senado*. Toda emenda passa pela *Comissão Mista de Orçamento*.",
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
