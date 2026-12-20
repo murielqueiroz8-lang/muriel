@@ -12,10 +12,10 @@
     {
       "type": "manchete",
       "categoria": "Domingo da Política",
-      "icone": "⚖️",
-      "texto": "Você sabia? Ministro do STF precisa de *41 votos* no Senado",
-      "sub": "O presidente indica; antes, há sabatina na CCJ",
-      "fonte": "Agência Brasil / CNN Brasil",
+      "icone": "📜",
+      "texto": "Você sabia? A Constituição de 1988 é a *sétima* do Brasil desde 1824",
+      "sub": "Promulgada em 5/10/1988, a \"Constituição Cidadã\" veio após 21 anos de ditadura",
+      "fonte": "Agência Brasil / Rádio Senado",
       "data": "20/12/2026",
       "duracao": 6.5
     }
