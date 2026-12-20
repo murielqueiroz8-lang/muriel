@@ -6,7 +6,7 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
-      "texto": "Lula se reuniu em Miami com o sindicato de atores de Hollywood para discutir *proteção contra a IA*",
+      "texto": "Lula discutiu em Miami com o sindicato de atores de Hollywood a *proteção contra a IA*",
       "sub": "Encontro foi à margem do G20; sindicato divulgou no sábado (19)",
       "fonte": "Folha / Poder360", "data": "20/12/2026", "duracao": 6.5 }
   ]
