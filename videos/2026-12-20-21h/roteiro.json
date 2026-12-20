@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Lula confirma Audo Faleiro no Itamaraty e mantém 3 ministros",
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "O que *mexeu* com o *Brasil* neste *fim de semana*?",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Enchentes em SP",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Mogi das Cruzes, SP",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "texto": "*Tarcísio* diz que *não sabe* como resolver as *enchentes* e anuncia *R$ 230 milhões* para as cidades",
+   "sub": "Declaração foi no sábado (19), no Alto Tietê",
+   "fonte": "Estadão · Poder360",
+   "data": "19/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O que o governo anunciou:",
+   "itens": [
+    {
+     "icone": "💳",
+     "texto": "*R$ 100 milhões* em crédito para empresas"
+    },
+    {
+     "icone": "🛣️",
+     "texto": "*R$ 130 milhões* para recuperar as cidades"
+    },
+    {
+     "icone": "🏠",
+     "texto": "*R$ 1 mil* de auxílio às famílias desalojadas"
+    }
+   ],
+   "fonte": "Estadão · Poder360 · nota do governo de SP"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Embrapa",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "texto": "Morre *Eliseu Alves*, um dos fundadores da *Embrapa*, aos *95 anos*",
+   "sub": "Ele morreu no sábado (19), em Brasília",
+   "fonte": "g1 · Estadão · CNN Brasil",
+   "data": "19/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O legado dele:",
+   "itens": [
+    {
+     "icone": "📚",
+     "texto": "Mais de *300* documentos publicados"
+    },
+    {
+     "icone": "🎓",
+     "texto": "Programa que formou *1.600* mestres e doutores"
+    }
+   ],
+   "fonte": "g1 · Embrapa"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Chips nos EUA",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Washington, EUA",
+   "bandeira": "🇺🇸"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "manchete",
+   "icone": "💻",
+   "texto": "*Senado dos EUA* aprova três projetos para endurecer o controle de *chips de IA*",
+   "sub": "A Câmara pode votar na segunda (21)",
+   "fonte": "g1 · Estadão · Folha · InfoMoney",
+   "data": "20/12/2026"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "fatos",
+   "titulo": "O que muda se virar lei:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "*Rastrear* a localização dos chips exportados"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Mais poder de *fiscalização* ao Congresso"
+    }
+   ],
+   "fonte": "g1 · Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Direitos do cidadão"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
