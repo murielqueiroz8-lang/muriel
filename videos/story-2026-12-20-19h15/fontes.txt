@@ -1,0 +1,5 @@
+https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml
+https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/
+https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/
+https://www.metropoles.com/brasil/tse-aciona-flavio-e-prefeito-de-salvador-por-falta-de-onibus-no-2o-turno
+Checagem: Folha e Estadão lidas com ler.py (Metrópoles ilegível); 4 veículos; WebSearch "falso/boato" sem checagem contrária; tema sensível: tom sóbrio, sem foto, sem número de ônibus (Folha 944 x Estadão 994 divergem), sem afirmar culpa.
