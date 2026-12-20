@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Orçamento de 2027 prevê *R$ 68,7 bilhões* em emendas, e Lula critica o valor",
+      "sub": "Congresso aprovou na quinta (17); presidente falou em 'primeira briga' do mandato",
+      "fonte": "g1 / CNN Brasil", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}
