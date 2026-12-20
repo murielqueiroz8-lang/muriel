@@ -6,8 +6,8 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
-      "texto": "Lula explica por que ficou sentado quando Trump chegou ao G20: \"não gosto de *lambeção*\"",
-      "sub": "Em live com o deputado André Janones, ele disse não ter nada contra Trump",
+      "texto": "Lula diz por que não se levantou para Trump: \"não gosto de *lambeção*\"",
+      "sub": "Disse em live que não tem nada contra Trump",
       "fonte": "g1 / CNN Brasil / Folha", "data": "20/12/2026", "duracao": 6.5 }
   ]
 }
