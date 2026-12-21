@@ -1,0 +1,39 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": [
+  "Dólar abre em alta com adiamento da reforma tributária no radar",
+  "Comer e beber demais nas festas faz tão mal quanto parece?"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 21/12 · 10h"},
+  {"type": "hook", "etiqueta": "notícia do dia · 21/12", "texto": "*Inflação* sobe, *PIB* cai e um *banco* é socorrido", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Focus", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"categoria": "Economia", "type": "manchete", "icone": "📊", "texto": "Mercado prevê *inflação* maior e *PIB* menor em *2027*", "sub": "Boletim Focus do Banco Central", "fonte": "CNN Brasil, Poder360 e Metrópoles", "data": "21/12/2026"},
+  {"categoria": "Economia", "type": "fatos", "titulo": "O que o mercado espera:", "itens": [
+    {"icone": "📈", "texto": "Inflação de 2027 sobe para *5,38%*"},
+    {"icone": "📉", "texto": "PIB de 2027 cai para *0,60%*, 10ª revisão seguida"},
+    {"icone": "🏦", "texto": "Selic de 2027 cai para *12,75%*"}
+  ], "fonte": "CNN Brasil e Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "BRB", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"categoria": "Economia", "type": "manchete", "icone": "🏦", "texto": "*5 tribunais* aderem ao acordo de socorro do *BRB*", "sub": "Acordo foi homologado pelo STF na sexta (18)", "fonte": "Estadão e Poder360", "data": "21/12/2026"},
+  {"categoria": "Economia", "type": "fatos", "titulo": "O que muda:", "itens": [
+    {"icone": "🏛️", "texto": "O DF cria uma *estatal* para assumir os depósitos judiciais"},
+    {"icone": "💰", "texto": "Caixa poderá emprestar *R$ 3 bilhões* ao banco"},
+    {"icone": "📜", "texto": "Lula editou a *MP 1.408* no sábado (19)"}
+  ], "fonte": "Estadão e Poder360"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Gaza", "duracao": 1.3},
+  {"type": "local", "lugar": "Faixa de Gaza", "bandeira": "🇵🇸"},
+  {"categoria": "Mundo", "type": "manchete", "icone": "🌍", "texto": "Chanceler da França é o *primeiro* a entrar em *Gaza* desde o início da guerra", "sub": "Ele acompanhou caminhões com ajuda humanitária", "fonte": "g1 e Folha", "data": "21/12/2026"},
+  {"categoria": "Mundo", "type": "fatos", "titulo": "O que se sabe:", "itens": [
+    {"icone": "🚚", "texto": "*7 caminhões* levaram barracas a desabrigados"},
+    {"icone": "📦", "texto": "A França vai enviar mais *90 toneladas* de ajuda"},
+    {"icone": "🚧", "texto": "Israel mantém *restrições* de acesso a Gaza"}
+  ], "fonte": "g1 e Folha"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Previsões do Focus", "Socorro ao BRB", "Chanceler em Gaza"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Música",
+      "icone": "🎤",
+      "texto": "Morre *Frankie Valli*, voz do The Four Seasons e de “Grease”, aos 92 anos",
+      "sub": "Família diz que ele morreu em casa, cercado de entes queridos",
+      "fonte": "CNN Brasil / Folha / Estadão",
+      "data": "21/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

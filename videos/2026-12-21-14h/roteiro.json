@@ -1,0 +1,148 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Fifa abre 3ª fase de venda de ingressos da Copa Feminina, com jogos de R$ 30",
+  "Mercado reduz previsão para juros e vê economia mais fraca em 2027, mostra Focus"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 21/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "notícia do dia · 21/12",
+   "texto": "*Dosimetria* no STF, *Copa* à venda e um museu em *crise*",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Dosimetria",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "*Moraes* reduz mais *27* penas e chega a *134* condenados pela *Lei da Dosimetria*",
+   "sub": "Decisões do STF sobre os atos de 8 de janeiro",
+   "fonte": "g1 e Agência Brasil",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O que se sabe:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "STF *validou* a lei no plenário, em *15/12*"
+    },
+    {
+     "icone": "📝",
+     "texto": "Casos de *presos* e *penas menores* vêm primeiro"
+    },
+    {
+     "icone": "📍",
+     "texto": "Cada condenado precisa *pedir* a revisão"
+    }
+   ],
+   "fonte": "g1 e Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Copa Feminina",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Esportes",
+   "type": "manchete",
+   "icone": "⚽",
+   "texto": "Fifa abre a *3ª fase* de venda de ingressos da *Copa do Mundo Feminina* de 2027",
+   "sub": "Jogos a partir de R$ 30, só no site oficial",
+   "fonte": "CNN Brasil e Folha",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Esportes",
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "etiqueta": "Procura alta",
+   "texto": "Ingressos da *abertura* e da *final*, no Maracanã, esgotaram em *70 minutos* na 1ª fase.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Guggenheim",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Nova York",
+   "bandeira": "🇺🇸"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Museu *Guggenheim* de Nova York demite *14%* da equipe após abrir unidade em *Abu Dhabi*",
+   "sub": "São 36 pessoas",
+   "fonte": "Estadão e InfoMoney",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "fatos",
+   "titulo": "O que se sabe:",
+   "itens": [
+    {
+     "icone": "💵",
+     "texto": "Nova unidade em Abu Dhabi custou *US$ 1 bilhão*"
+    },
+    {
+     "icone": "📉",
+     "texto": "Visitantes: *1,3 milhão* em 2019, *800 mil* em 2025"
+    }
+   ],
+   "fonte": "Estadão e InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Lei da Dosimetria",
+    "Ingressos da Copa",
+    "Crise no Guggenheim"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
