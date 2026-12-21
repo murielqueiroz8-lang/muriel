@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "*Zico* critica veto do *Maracanã* ao Jogo das Estrelas: “Eu fiz 334 gols lá”",
+      "sub": "Partida será dia 27 no Pacaembu; consórcio alega troca do gramado",
+      "fonte": "CNN Brasil / Estadão", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}
