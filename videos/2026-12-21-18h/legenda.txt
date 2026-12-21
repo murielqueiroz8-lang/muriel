@@ -1,0 +1,15 @@
+🚆 Salvador: o governo formalizou um acordo para estudar uma ferrovia entre Salvador e São Luís. Qual notícia mexeu mais com você? 👇
+
+🚆 Bahia: acordo assinado em 18/12 prevê estudos para ligar Salvador a São Luís; as obras ainda não foram autorizadas
+🏋️ Brasil: a Câmara aprovou projeto que exige educador físico e desfibrilador em academias; agora vai ao Senado
+🚌 Minas: motoristas de ônibus de BH aceitam acordo e a greve termina, com reajuste de 5,6%
+
+Comenta A, B ou C com a que mais te chamou atenção!
+Segue para notícias todo dia!
+
+#noticias #brasil #salvador #bahia #academia #belohorizonte #transporte #seresHU
+
+Fontes (não postar):
+1. https://atarde.com.br/bahia/governo-federal-firma-acordo-para-ferrovia-entre-salvador-e-sao-luis-1413376 ; https://aloalobahia.com/noticias/2026/12/21/governo-formaliza-acordo-para-ferrovia-entre-salvador-e-sao-luis-no-maranhao/ (lidas; extrato do ACT nº 51/2026 no Diário Oficial da União, fonte oficial; texto deixa claro que são estudos, sem obra autorizada. Busca de boato só achou checagens antigas (2019) sobre a "Ferrovia do Sol", outro assunto; nada sobre este acordo)
+2. https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras ; https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-obriga-presenca-de-educador-fisico-e-desfibrilador-em-academias/ (lidas; PL 6.059/2026, números iguais nas duas; busca de boato sem checagem de falsidade)
+3. https://g1.globo.com/mg/minas-gerais/noticia/2026/12/21/motoristas-de-onibus-de-bh-aceitam-acordo-salarial-com-empresas-e-trt-encerra-impasse-que-motivou-paralisacoes.ghtml (lida) ; https://www.metropoles.com/minas-gerais/greve-dos-onibus-de-bh-chega-ao-fim-apos-acordo-com-motoristas (lida via WebFetch; mesmos números: 5,6%, VA R$ 1,1 mil, 1.133 a 7)
