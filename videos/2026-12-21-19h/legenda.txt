@@ -1,0 +1,20 @@
+🚨 FICA LIGADO: é golpe a mensagem de WhatsApp que cobra "taxa de embarque" da Gol!
+
+✈️ Golpe da Gol: a empresa não cobra taxa por WhatsApp, SMS ou link. Usam dados reais de voo e pedem Pix de cerca de R$ 50.
+👶 Helena, Cecília e Miguel lideram os nomes de bebês mais registrados em 2026.
+🌐 ONU escolhe a guianesa Catherine Pollard como secretária-geral interina; a Assembleia Geral ainda precisa confirmar.
+
+Qual notícia mais te chamou atenção? Comenta A, B ou C 👇
+A) Golpe da taxa da Gol
+B) Nomes de bebês 2026
+C) Nova chefe interina da ONU
+
+Marca quem costuma cair em golpe no WhatsApp! Segue para notícias todo dia!
+
+#ficaligado #golpe #fakenews #checagem #brasil #noticias #onu #nomesdebebe #seresHU
+
+Fontes (não postar):
+- Gol: https://g1.globo.com/fato-ou-fake/noticia/2026/12/21/e-fake-mensagem-de-whatsapp-cobrando-taxa-de-embarque-da-gol-trata-se-de-golpe.ghtml ; https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/ ; https://www.seudinheiro.com/2026/empresas/gol-sofre-ataque-hacker-e-expoe-dados-de-passageiros-o-que-fazer-agora/ . Checagem do g1 Fato ou Fake (agência) + nota oficial da Gol citada na matéria + Canaltech/Kaspersky e Seu Dinheiro; matérias lidas com ler.py.
+- Nomes: https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/helena-cecilia-e-miguel-foram-os-nomes-mais-registrados-em-2026 ; Estadão e g1 no mesmo grupo (noticias.py). Dados da Arpen-Brasil; Agência Brasil lida; busca por boato/fake: nada encontrado; ranking de 2025 (Helena líder) bate com "3º ano".
+- ONU: https://g1.globo.com/mundo/noticia/2026/12/21/conselho-de-seguranca-da-onu-escolhe-catherine-pollard-como-secretaria-geral-interina-em-meio-a-impasse.ghtml ; https://www1.folha.uol.com.br/mundo/2026/12/conselho-de-seguranca-recomenda-catherine-pollard-para-chefe-interina-da-onu.shtml . g1 e Folha lidas; Reuters (via busca) confirma Pollard como interina; sem boato encontrado.
+- Letreiro: AtlasIntel/governadores (Estadão, Poder360); leilão PPSA (CNN Brasil, Folha), lidos só nos resumos do noticias.py.
