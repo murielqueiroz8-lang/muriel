@@ -1,0 +1,147 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Novo chairman do Bradesco vê 2027 mais desafiador para os bancos",
+  "Câmara aprova criação de 48 cargos de desembargador em tribunal federal"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 21/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "notícia do dia · 21/12",
+   "texto": "*Notas* do Encceja saíram, o *Natal* da Paulista e uma *greve* que parou *voos*",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Educação",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Educação",
+   "type": "manchete",
+   "icone": "🎓",
+   "texto": "*Inep* divulga as *notas* do *Encceja 2026* nesta segunda",
+   "sub": "Consulta com CPF e senha gov.br",
+   "fonte": "Agência Brasil e g1",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Educação",
+   "type": "fatos",
+   "titulo": "Para pedir o certificado:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "*100 pontos* em cada prova objetiva"
+    },
+    {
+     "icone": "✍️",
+     "texto": "Nota *5 ou mais* na redação"
+    }
+   ],
+   "fonte": "Agência Brasil e g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "icone": "🎄",
+   "texto": "Nunes diz que enfeites de *Natal* da *Paulista* foram *corrigidos*, mas parte segue desligada",
+   "sub": "Justiça determinou o desligamento por risco de choque",
+   "fonte": "Estadão e Folha",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O que se sabe:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Liminar de *17/12* pediu o desligamento"
+    },
+    {
+     "icone": "📑",
+     "texto": "Novo *laudo* foi entregue na sexta (18)"
+    }
+   ],
+   "fonte": "Folha e Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Argentina",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Buenos Aires, Argentina",
+   "bandeira": "🇦🇷"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "manchete",
+   "icone": "✈️",
+   "texto": "*Greve* contra o governo *Milei* causa *atrasos* e cancelamentos de voos na Argentina",
+   "sub": "Paralisação de 4 horas da CGT",
+   "fonte": "Poder360, InfoMoney e Folha",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Mundo",
+   "type": "fatos",
+   "titulo": "O que está em jogo:",
+   "itens": [
+    {
+     "icone": "🕙",
+     "texto": "Greve das *10h às 14h*, no horário local"
+    },
+    {
+     "icone": "📉",
+     "texto": "Desemprego em *8,3%*, segundo a Folha"
+    }
+   ],
+   "fonte": "Poder360 e Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Notas do Encceja",
+    "Natal da Paulista",
+    "Greve na Argentina"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
