@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Adiar a *reforma tributária* por dois meses pode ter impacto fiscal de até R$ 11,3 bi, diz o governo",
+      "sub": "Acordo depende do STF; até lá, vale o início em 1º de janeiro",
+      "fonte": "g1 / CNN Brasil", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}
