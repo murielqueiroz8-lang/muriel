@@ -6,8 +6,8 @@
   "enfeites": true,
   "cenas": [
     { "type": "manchete", "categoria": "Cinema", "icone": "🎬",
-      "texto": "Morre *Lance Henriksen*, o androide de “Aliens” e de “O Exterminador do Futuro”, aos 86 anos",
+      "texto": "Morre *Lance Henriksen*, o androide de “Aliens”, aos 86 anos",
       "sub": "Família confirmou; ele morreu na quinta (17), nos EUA",
-      "fonte": "Folha / CNN Brasil / BBC Brasil", "data": "21/12/2026", "duracao": 7 }
+      "fonte": "Folha / CNN Brasil / BBC Brasil", "data": "21/12/2026", "duracao": 6.5 }
   ]
 }
