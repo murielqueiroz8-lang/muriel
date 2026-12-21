@@ -1,0 +1,21 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "ticker": ["Apenas 12 dos 27 governadores são aprovados pela população, aponta AtlasIntel", "Leilão da PPSA vende cerca de 5 milhões de barris de petróleo da União"],
+  "tickerComVoz": true,
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 21/12 · 19h"},
+    {"type": "hook", "etiqueta": "notícia do dia · 21/12", "texto": "Cuidado: *golpe* no *WhatsApp* usa dados de *voo*", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+    {"categoria": "Fica ligado", "type": "manchete", "fake": true, "icone": "✈️", "texto": "É *falso* que a *Gol* cobre *taxa de embarque* por *WhatsApp*: é *golpe*", "sub": "Cobrança de cerca de R$ 50 via Pix usa dados de voos", "fonte": "Checagem: g1 Fato ou Fake", "data": "21/12/2026"},
+    {"categoria": "Fica ligado", "type": "fatos", "titulo": "O que é verdade:", "itens": [{"icone": "🚫", "texto": "A Gol *não cobra* taxas por *WhatsApp* nem por *links*"}, {"icone": "🔓", "texto": "A empresa confirmou *acesso indevido* a dados em *10/12*"}, {"icone": "📲", "texto": "Na dúvida, só no *site* ou *app* oficial"}], "fonte": "g1, Canaltech e Seu Dinheiro"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+    {"categoria": "Brasil", "type": "manchete", "icone": "👶", "texto": "*Helena*, *Cecília* e *Miguel* lideram os *nomes de bebês* mais registrados em 2026", "sub": "Dados da Arpen-Brasil até 15/12", "fonte": "Agência Brasil e Estadão", "data": "21/12/2026"},
+    {"categoria": "Brasil", "type": "fatos", "titulo": "O ranking em números:", "itens": [{"icone": "🥇", "texto": "*Helena*: *28.430* registros, líder pelo *3º ano*"}, {"icone": "📈", "texto": "*Cecília* foi de *5ª* para *2ª* posição"}, {"icone": "🆕", "texto": "*Benício* entra no top 10 pela *1ª vez*"}], "fonte": "Agência Brasil (Arpen-Brasil)"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"categoria": "Mundo", "type": "manchete", "icone": "🌐", "texto": "ONU escolhe a guianesa *Catherine Pollard* como secretária-geral *interina*", "sub": "A Assembleia Geral ainda precisa confirmar", "fonte": "g1 e Folha", "data": "21/12/2026"},
+    {"categoria": "Mundo", "type": "fatos", "titulo": "O que se sabe:", "itens": [{"icone": "🗳️", "texto": "*11 votações* sem acordo por causa de *vetos*"}, {"icone": "📅", "texto": "Interina de *1º/01* a *28/02/2027*"}, {"icone": "👩", "texto": "Seria a *primeira mulher* no comando em *81 anos*"}], "fonte": "g1 e Folha"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Golpe da taxa da Gol", "Nomes de bebês 2026", "Nova chefe interina da ONU"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

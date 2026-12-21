@@ -1,0 +1,132 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "TCE-SP abre investigação sobre repasse de até R$ 24,3 milhões da CPTM à Trivia Trens"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 21/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "notícia do dia · 21/12",
+   "texto": "*STF* em *debate*, Brasil *otimista* e um *campeão* com o Papa",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "STF",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "*Gilmar Mendes* vota para *proibir* que ministros do *STF* suspendam decisões de colegas",
+   "sub": "Julgamento no plenário virtual",
+   "fonte": "g1, CNN Brasil e Metrópoles",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O que se sabe:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "Julgamento vai até *8 de janeiro*, às 12h"
+    },
+    {
+     "icone": "📝",
+     "texto": "Gilmar é *relator* e pediu a sessão na quinta (17)"
+    }
+   ],
+   "fonte": "g1 e CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Otimismo",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "icone": "😊",
+   "texto": "*78%* dos brasileiros acham que *2027* será *melhor* que 2026, diz pesquisa Ipsos",
+   "sub": "Média global: 69%",
+   "fonte": "g1 e Poder360",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "etiqueta": "Ipsos",
+   "texto": "O Brasil ficou em *10º lugar* entre 30 países. Peru lidera, com *89%* de otimismo.",
+   "fonte": "Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "F1 e o Papa",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Vaticano",
+   "bandeira": "🇻🇦"
+  },
+  {
+   "categoria": "Esportes",
+   "type": "manchete",
+   "icone": "🏎️",
+   "texto": "Campeão da *F1*, *Kimi Antonelli* é recebido pelo *Papa Leão XIV* no Vaticano",
+   "sub": "Piloto deu ao Papa um capacete autografado",
+   "fonte": "CNN Brasil e Poder360",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Esportes",
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "etiqueta": "Recorde",
+   "texto": "Aos *20 anos*, Antonelli é o *mais jovem campeão* da história da F1. Superou Vettel, de 23.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Gilmar e o STF",
+    "Otimismo para 2027",
+    "Campeão com o Papa"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
