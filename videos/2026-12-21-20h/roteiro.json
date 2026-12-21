@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "ticker": ["Prefeitura de SP instala cercadinhos em enfeites de Natal na Paulista por risco de choque", "Governo Trump propõe benefício a pais casados que ficam em casa com os filhos"],
+  "tickerComVoz": true,
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 21/12 · 20h"},
+    {"type": "hook", "etiqueta": "notícia do dia · 21/12", "texto": "O *metrô* para, o *banco* avisa e um *foguete* é *agarrado*", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+    {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷"},
+    {"categoria": "Brasil", "type": "manchete", "icone": "🚇", "texto": "*Linha 6-Laranja* do metrô de SP suspende operação a partir de *24/12*", "sub": "A retomada está prevista para 4 de janeiro", "fonte": "g1 e Metrópoles", "data": "21/12/2026"},
+    {"categoria": "Brasil", "type": "fatos", "titulo": "O que muda:", "itens": [{"icone": "🔧", "texto": "Pausa para *obras*, *testes* e *treinamentos*"}, {"icone": "🗓️", "texto": "Sem operação em *24, 28, 29, 30 e 31/12*"}, {"icone": "🚉", "texto": "Duas estações abrem só em *janeiro*"}], "fonte": "g1 (Linha Uni)"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Economia", "duracao": 1.3},
+    {"categoria": "Economia", "type": "manchete", "icone": "🏦", "texto": "Presidente do conselho do *Bradesco* prevê *2027* mais *desafiador*", "sub": "Alexandre Glüher, em Osasco (SP)", "fonte": "CNN Brasil e g1", "data": "21/12/2026"},
+    {"categoria": "Economia", "type": "fatos", "titulo": "Segundo Glüher:", "itens": [{"icone": "📉", "texto": "Crédito deve crescer *mais devagar*"}, {"icone": "⚠️", "texto": "*Inadimplência* ainda deve subir"}, {"icone": "🤝", "texto": "Ele confia em *Trabuco*, futuro ministro da *Fazenda*"}], "fonte": "CNN Brasil e g1"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "local", "lugar": "Starbase, Texas", "bandeira": "🇺🇸"},
+    {"categoria": "Mundo", "type": "manchete", "icone": "🚀", "texto": "*SpaceX* lança a *Starship* no 16º voo de teste e *recupera o propulsor* com braços mecânicos", "sub": "A nave deve voltar nesta terça (22)", "fonte": "g1 e CNN Brasil", "data": "21/12/2026"},
+    {"categoria": "Mundo", "type": "curiosidade", "pergunta": "Quantos satélites foram a bordo?", "texto": "O voo levou *24 satélites Starlink*, liberados um a um pela nave. A SpaceX quer recuperar também a *própria nave*, o que seria a *primeira recuperação completa* de um sistema orbital.", "fonte": "g1"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Pausa na Linha 6-Laranja", "Bradesco e 2027", "Starship e o propulsor"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}
