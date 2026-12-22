@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Clima",
+   "icone": "🌧️",
+   "texto": "Semana de Natal terá *muita chuva* no Sul e *calor e tempo seco* em boa parte do Nordeste",
+   "sub": "Em pontos do sudeste gaúcho, o volume pode chegar a 300 mm, segundo o Inmet",
+   "fonte": "Inmet / Agência Brasil / CNN Brasil",
+   "data": "22/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
