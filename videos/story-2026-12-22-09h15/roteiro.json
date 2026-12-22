@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "⛪",
+      "texto": "Papa nomeia o cardeal de *Salvador*, dom Sergio da Rocha, como arcebispo de *São Paulo*",
+      "sub": "Ele sucede dom Odilo Scherer; posse prevista para 13/02/2027",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Webysther Nunes / CC BY-SA 4.0 / Wikimedia Commons",
+      "fonte": "g1 / Folha / Metrópoles", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}
