@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "BC diz que dados de 471.843 chaves Pix de clientes da Neon foram expostos; senhas e saldos não foram afetados",
+  "Trabuco deve anunciar a equipe da Fazenda nesta quarta (23), segundo g1 e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *EUA e Brasil* acertaram e o que muda na *Petrobras*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🤝",
+   "texto": "EUA e Brasil fecham acordo para *encerrar o impasse* sobre embaixadores",
+   "sub": "Rubio e Mauro Vieira conversaram nesta terça",
+   "fonte": "g1 / CNN Brasil",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *foi acertado*:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "Brasil dá o *agrément* ao embaixador americano Daniel Perez"
+    },
+    {
+     "icone": "🛂",
+     "texto": "EUA *restauram o visto* da embaixadora Maria Luiza Viotti"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "⛽",
+   "texto": "Petrobras *estende o prazo* de avaliação da política de preços de combustíveis",
+   "sub": "Apuração de 2026 pode ir até 30 de junho de 2027",
+   "fonte": "Poder360 / InfoMoney",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que a *estatal informou*:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "Prazo pode ir até *30 de junho de 2027*"
+    },
+    {
+     "icone": "⛽",
+     "texto": "*Sem mudança imediata* no preço da gasolina e do diesel"
+    }
+   ],
+   "fonte": "Poder360 / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Rio de Janeiro",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎥",
+   "texto": "Quatro PMs do Bope viram réus por *obstruir câmeras corporais* na Operação Contenção",
+   "sub": "A denúncia é do Ministério Público do Rio",
+   "fonte": "Agência Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *diz a denúncia*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Acusação: *desobedecer* ordens superiores"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "A PM diz que *não compactua* com desvios"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Acordo EUA e Brasil",
+    "Petrobras e os preços",
+    "PMs do Bope réus"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
