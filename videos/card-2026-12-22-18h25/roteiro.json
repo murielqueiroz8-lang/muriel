@@ -1,0 +1,78 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Clima",
+   "icone": "🌡️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: David Berkowitz / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Semana do Natal terá *calor de até 40°C* no Rio e muita chuva no Sul",
+   "sub": "É o que prevê o Inmet",
+   "fonte": "Inmet / Agência Brasil / Poder360",
+   "data": "22/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Clima",
+   "icone": "☀️",
+   "titulo": "Onde o *calor* aperta:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Rio: até *40°C* entre os dias 23 e 25"
+    },
+    {
+     "icone": "🌡️",
+     "texto": "Cuiabá e Teresina: até *39°C*"
+    },
+    {
+     "icone": "🏙️",
+     "texto": "São Paulo pode chegar a *38°C*"
+    }
+   ],
+   "fonte": "Inmet / Poder360",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Clima",
+   "icone": "🌧️",
+   "titulo": "E onde vem *chuva*:",
+   "itens": [
+    {
+     "icone": "🌧️",
+     "texto": "Centro-sul do RS pode passar de *200 mm* até o dia 28"
+    },
+    {
+     "icone": "⛈️",
+     "texto": "Sudeste gaúcho: até *300 mm* em pontos isolados"
+    },
+    {
+     "icone": "🏜️",
+     "texto": "Sertão do Nordeste: *sem chuva* em grande parte"
+    }
+   ],
+   "fonte": "Inmet / Agência Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
