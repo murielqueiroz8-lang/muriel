@@ -1,0 +1,63 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "🏆",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Arne Müseler / CC BY-SA 3.0 de / Wikimedia Commons",
+      "texto": "*Flamengo x Palmeiras*: a Supercopa Rei 2027 será em *Brasília*",
+      "sub": "CBF confirmou o Mané Garrincha como sede",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "O que *saber* sobre o jogo:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "*24 de janeiro*, às *16h* de Brasília, em jogo único"
+        },
+        {
+          "icone": "⚽",
+          "texto": "Campeão *Brasileiro* (Flamengo) contra campeão da *Copa do Brasil* (Palmeiras)"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Na Supercopa, em Brasília: *Flamengo* levou em 2021 e *Palmeiras* em 2023"
+        }
+      ],
+      "fonte": "CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Esportes",
+      "pergunta": "Você sabia?",
+      "texto": "O Mané Garrincha terá *7 jogos* da Copa do Mundo Feminina 2027. O Brasil joga lá em *4 de julho*.",
+      "fonte": "CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
