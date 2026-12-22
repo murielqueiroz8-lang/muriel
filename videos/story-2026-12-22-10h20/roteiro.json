@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidades", "icone": "🏛️",
+      "texto": "Mosaico enorme surge na escola onde Aristóteles teria ensinado *Alexandre*",
+      "sub": "Obra de cerca de 2,3 mil anos, na Grécia, foi anunciada pelo governo grego",
+      "fonte": "g1 / AP", "data": "21–22/12/2026", "duracao": 6.5 }
+  ]
+}
