@@ -1,0 +1,136 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Moraes já aplicou a Lei da Dosimetria para reduzir penas de 220 condenados pelo 8 de Janeiro, segundo o Estadão"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o *TSE* decidiu e o que a *SpaceX* conseguiu?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "TSE aceita ação de *Flávio Bolsonaro* contra a chapa de *Lula e Alckmin*",
+   "sub": "Corregedor deu cinco dias para a defesa",
+   "fonte": "Folha / InfoMoney",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Flávio pede *cassação* e inelegibilidade por *8 anos*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Corregedor: aceitar a ação *não reconhece* abuso de poder"
+    },
+    {
+     "icone": "🕒",
+     "texto": "Lula e Alckmin têm *5 dias* para se defender"
+    }
+   ],
+   "fonte": "Folha / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🏥",
+   "texto": "Goiás confirma a *primeira morte por mpox* no estado",
+   "sub": "Brasil soma seis mortes pela doença em 2026",
+   "fonte": "Agência Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *informou* a Secretaria:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "*41 casos* confirmados e *26* em investigação"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Quem vive com *imunidade baixa* tem mais risco de forma grave"
+    },
+    {
+     "icone": "💉",
+     "texto": "Vacina em *duas doses* para grupos prioritários"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🚀",
+   "texto": "SpaceX faz a *primeira recuperação completa* do megafoguete *Starship*",
+   "sub": "Nave e propulsor foram capturados na mesma missão",
+   "fonte": "g1 / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quão *grande* é essa coisa?",
+   "texto": "O conjunto tem *124 metros* de altura: o propulsor tem 72 m e a nave, 52 m. Este foi o *16º voo* de teste.",
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "TSE e a ação de Flávio",
+    "Morte por mpox em Goiás",
+    "Starship recuperado"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
