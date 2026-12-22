@@ -1,0 +1,21 @@
+🔐 Tem conta na Neon? O Banco Central comunicou uma exposição de dados ligados a chaves Pix.
+
+📌 São 471.843 chaves Pix de clientes da Neon Pagamentos.
+🪪 Ficaram expostos dados de cadastro, como nome, CPF, agência, conta e chave Pix, entre 1º de agosto e 27 de novembro.
+🔒 Segundo o BC, senhas, saldos e movimentações não foram expostos.
+📱 O aviso aos afetados vem só pelo app ou internet banking. Desconfie de ligação, SMS, e-mail ou WhatsApp.
+
+Arrasta pro lado ➡️
+Você já recebeu contato suspeito falando do seu Pix? Comenta aqui 👇
+Segue para notícias todo dia!
+
+#brasil #pix #bancocentral #neon #segurancadigital #golpe #economia #noticias
+
+Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons
+
+---
+Fontes (não postar)
+https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix
+https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml
+https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/
+Checagem: comunicado do BC noticiado por Agência Brasil, g1 e InfoMoney (matérias lidas) e também por Metrópoles; busca por "falso/boato/checagem" não achou desmentido; o período da exposição vem da Agência Brasil.

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🔐",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "BC comunica exposição de dados de *471 mil chaves Pix* de clientes da Neon",
+      "sub": "Senhas e saldos não foram expostos, diz o Banco Central",
+      "fonte": "Banco Central / Agência Brasil / g1",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que ficou *exposto*:",
+      "itens": [
+        {
+          "icone": "🪪",
+          "texto": "Nome, *CPF* e chave Pix"
+        },
+        {
+          "icone": "🏦",
+          "texto": "Instituição, agência, número e tipo da *conta*"
+        },
+        {
+          "icone": "📅",
+          "texto": "De *1º de agosto a 27 de novembro*, segundo o BC"
+        }
+      ],
+      "fonte": "Banco Central / Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Atenção ao *golpe*:",
+      "itens": [
+        {
+          "icone": "📱",
+          "texto": "Aviso só pelo *app ou internet banking* da sua instituição"
+        },
+        {
+          "icone": "🚫",
+          "texto": "Desconfie de *ligação, SMS, e-mail* ou WhatsApp sobre o caso"
+        },
+        {
+          "icone": "💰",
+          "texto": "Os dados expostos *não permitem movimentar* dinheiro"
+        }
+      ],
+      "fonte": "Banco Central / Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
