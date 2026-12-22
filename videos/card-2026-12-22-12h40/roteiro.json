@@ -1,0 +1,22 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Saúde", "imagem": "foto1.jpg", "creditoImagem": "Foto: Jefferson Rudy/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Brasil registra *3.379 casos* de mpox em 2026, diz Ministério da Saúde", "sub": "São 5 mortes no ano; números ainda preliminares", "fonte": "CNN Brasil / Folha / Metrópoles", "data": "22/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Saúde", "titulo": "Onde *cai* e onde *sobe*:", "itens": [
+      {"icone": "📉", "texto": "*Queda* em SP, RJ, CE, MG e DF, os locais com mais registros"},
+      {"icone": "📈", "texto": "*Alta* em PB, MA, BA, PE e RS, com menos casos no total"},
+      {"icone": "📊", "texto": "Casos do ano são *68% menos* que em 2022"}], "fonte": "CNN Brasil / Folha", "duracao": 5},
+    {"type": "fatos", "categoria": "Saúde", "titulo": "O que *saber*:", "itens": [
+      {"icone": "🩺", "texto": "Notou *lesões na pele*? Procure uma unidade de saúde"},
+      {"icone": "🤝", "texto": "A transmissão é principalmente por *contato próximo*"},
+      {"icone": "💉", "texto": "Vacina é para *grupos prioritários*, não há vacinação em massa"}], "fonte": "Metrópoles / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
