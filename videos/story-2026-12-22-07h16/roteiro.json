@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "São Paulo", "icone": "🚆",
+      "texto": "Deslizamento de terra faz Linha 7-Rubi operar em *via única* na Grande São Paulo",
+      "sub": "Após o pico desta manhã, o trecho Francisco Morato–Campo Limpo volta a ser interditado",
+      "fonte": "g1 / Folha", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}
