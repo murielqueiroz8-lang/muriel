@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fernando Hidalgo Molina / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Saiu o *sorteio* dos Colégios da PM da Bahia para 2027",
+      "sub": "Quase 54 mil inscritos disputaram 2.610 vagas",
+      "fonte": "Correio 24h / A Tarde",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "📝",
+      "titulo": "Foi *sorteado*? Anote:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "Matrícula de *28 a 30/12*, das 8h às 12h e das 13h às 17h"
+        },
+        {
+          "icone": "🏫",
+          "texto": "Vá à *unidade do CPM* escolhida na inscrição"
+        },
+        {
+          "icone": "🎒",
+          "texto": "Aulas dos novatos previstas para *25/01*, com adaptação"
+        }
+      ],
+      "fonte": "Correio 24h / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🔎",
+      "titulo": "Não saiu na *primeira lista*?",
+      "itens": [
+        {
+          "icone": "📋",
+          "texto": "Convocação de *suplentes* em *04/01*"
+        },
+        {
+          "icone": "✍️",
+          "texto": "Matrícula dos suplentes de *5 a 7/01*"
+        },
+        {
+          "icone": "🌐",
+          "texto": "Confira a lista no *site oficial* da PM da Bahia"
+        }
+      ],
+      "fonte": "Correio 24h / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
