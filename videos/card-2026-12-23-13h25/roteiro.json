@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Ajmcbarreto / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Metrô de *Salvador* vai ganhar *10 trens novos*",
+      "sub": "Contratos para os trens e sistemas do novo trecho somam R$ 674,4 milhões",
+      "fonte": "Bahia Notícias / Alô Alô Bahia",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que foi *contratado*:",
+      "itens": [
+        { "icone": "🚇", "texto": "*10 trens* para as Linhas 1 e 2, por R$ 632,7 milhões" },
+        { "icone": "👥", "texto": "Cada um com *4 carros* e até *1.250 passageiros*" },
+        { "icone": "📶", "texto": "Sistemas do novo trecho, com *wi-fi grátis*: R$ 41,7 milhões" }
+      ],
+      "fonte": "Bahia Notícias / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Até o *Campo Grande*:",
+      "itens": [
+        { "icone": "📍", "texto": "Novo trecho vai ligar a *Lapa* ao *Campo Grande*" },
+        { "icone": "⛏️", "texto": "Serão *1,06 km*, totalmente *subterrâneos*" },
+        { "icone": "🚧", "texto": "No Campo Grande, as *demolições* já foram concluídas" }
+      ],
+      "fonte": "Bahia Notícias / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Salvador · Bahia · Brasil · Mundo",
+      "duracao": 5
+    }
+  ]
+}
