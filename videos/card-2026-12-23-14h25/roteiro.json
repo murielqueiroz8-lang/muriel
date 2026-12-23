@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚡",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Lula anuncia *Rui Costa* como ministro de Minas e Energia no próximo mandato",
+      "sub": "Anúncio saiu em nota do Palácio do Planalto",
+      "fonte": "g1 / Folha / CNN Brasil",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "icone": "⚡",
+      "titulo": "O que *muda* na pasta:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "Rui Costa assume o ministério a partir de *janeiro de 2027*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Ele substitui *Alexandre Silveira*, atual ministro"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Foi *governador da Bahia* e ministro da Casa Civil; em 2026, se elegeu senador"
+        }
+      ],
+      "fonte": "g1 / Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "titulo": "É o *9º ministro* anunciado. Alguns dos outros:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Fazenda: *Luiz Carlos Trabuco*"
+        },
+        {
+          "icone": "🛡️",
+          "texto": "Segurança Pública: *Geraldo Alckmin*"
+        },
+        {
+          "icone": "🩺",
+          "texto": "Saúde: *Alexandre Padilha*"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
