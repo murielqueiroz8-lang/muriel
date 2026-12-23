@@ -1,0 +1,65 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🚗",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto ilustrativa (Taubaté, SP): Themium / CC0 / Wikimedia Commons",
+      "texto": "Brasil passa de *3 milhões* de veículos novos no ano, marca que não vinha desde 2014",
+      "sub": "Número foi alcançado na terça (22)",
+      "fonte": "g1 / Folha",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os *números* do ano:",
+      "itens": [
+        {
+          "icone": "📈",
+          "texto": "Anfavea espera fechar 2026 com *3,1 milhões* de emplacamentos"
+        },
+        {
+          "icone": "🚚",
+          "texto": "A conta inclui carros, comerciais leves, *caminhões e ônibus*"
+        },
+        {
+          "icone": "🏆",
+          "texto": "Mais vendido até novembro: *Fiat Strada*, com 155.845 unidades"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🚢",
+      "texto": "*Importados* chegam a 20,6% dos veículos emplacados no país",
+      "sub": "576 mil de janeiro a novembro, alta de 29,8% sobre 2025",
+      "fonte": "Anfavea, via g1",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
