@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Ciência",
+      "icone": "🌕",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (Suíça): Giles Laurent / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Hoje tem *superlua*: a maior desde 2019, segundo o Observatório Nacional",
+      "sub": "Dá para ver a olho nu em todo o Brasil",
+      "fonte": "Agência Brasil / g1",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Ciência",
+      "titulo": "Como *ver*:",
+      "itens": [
+        {
+          "icone": "🧭",
+          "texto": "Olhe para o *leste* logo após o pôr do sol"
+        },
+        {
+          "icone": "👀",
+          "texto": "Não precisa de *telescópio* nem binóculo"
+        },
+        {
+          "icone": "🕙",
+          "texto": "A Lua fica cheia às *22h28* (horário de Brasília)"
+        }
+      ],
+      "fonte": "Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Ciência",
+      "icone": "🔭",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto de arquivo: Gregory H. Revera / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "Ela pode parecer até *14% maior* e *30% mais brilhante*",
+      "sub": "Comparada à Lua cheia no ponto mais distante da Terra",
+      "fonte": "Observatório Nacional, via Agência Brasil",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
