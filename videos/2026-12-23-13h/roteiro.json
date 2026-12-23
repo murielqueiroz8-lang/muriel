@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump põe em dúvida sanção de lei que restringe chips de IA, segundo Folha e g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Como o Brasil *avalia* o governo e quem *disputa* o Senado?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Datafolha: *38%* avaliam o governo Lula como ruim ou péssimo e *36%* como ótimo ou bom",
+   "sub": "Outros 25% avaliam como regular",
+   "fonte": "Folha / CNN Brasil",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *a pesquisa* mostra:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "*50%* aprovam o trabalho de Lula; *47%* desaprovam"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "*2.002* ouvidos em *16 e 17/12*, margem de *2 pontos*"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "E nos outros mandatos?",
+   "texto": "Ao fim do 1º mandato, o ótimo/bom era *52%*; ao fim do 2º, *83%*, segundo o Datafolha.",
+   "etiqueta": "Você sabia?",
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Senado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "PSB declara apoio à *reeleição de Alcolumbre* na presidência do Senado",
+   "sub": "Eleição será em 1º de fevereiro de 2027",
+   "fonte": "CNN Brasil / Poder360",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como está *a disputa*:",
+   "itens": [
+    {
+     "icone": "🤝",
+     "texto": "*Cinco siglas* apoiam, somando *33 senadores*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "São necessários *41 dos 81 votos*"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌊",
+   "texto": "Paraguai declara *catástrofe climática* em todo o país por causa das enchentes do El Niño",
+   "sub": "Forças Armadas serão mobilizadas",
+   "fonte": "g1 / Agência Brasil",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏠",
+     "texto": "Mais de *200 mil* pessoas deixaram suas casas"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "No *Mato Grosso do Sul*, cerca de *40 municípios* decretaram emergência"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Pesquisa Datafolha",
+    "Disputa no Senado",
+    "El Niño no Paraguai"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
