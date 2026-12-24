@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Mila Cordeiro/ AGECOM / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Aeroporto de *Salvador* terá oferta *recorde* de 1,6 milhão de assentos neste verão",
+      "sub": "Alta temporada: de 15 de dezembro a 31 de janeiro",
+      "fonte": "A Tarde / Alô Alô Bahia",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Nas *festas* (21/12 a 4/1):",
+      "itens": [
+        {
+          "icone": "💺",
+          "texto": "Quase *500 mil* assentos em voos"
+        },
+        {
+          "icone": "🛫",
+          "texto": "*2.760* pousos e decolagens previstos"
+        },
+        {
+          "icone": "📈",
+          "texto": "*33 mil* assentos por dia: *23%* a mais que num dia comum"
+        }
+      ],
+      "fonte": "A Tarde / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📅",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: PT-AVJ / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "O dia de *pico* será *4 de janeiro*, com quase 38 mil assentos",
+      "sub": "218 pousos e decolagens previstos, segundo a concessionária",
+      "fonte": "A Tarde / Alô Alô Bahia",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
