@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esporte", "icone": "⚽",
+      "texto": "Fifa retira *6 punições* ao Corinthians e afasta risco de o clube *perder pontos*",
+      "sub": "Ainda há 2 bloqueios: o clube segue sem poder registrar jogadores",
+      "fonte": "CNN Brasil / Poder360", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}
