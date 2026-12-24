@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Gramado, conhecida pelo frio, tem máxima de 35ºC no Natal, segundo g1 e CNN Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que os *EUA* disseram sobre barrar a *Simone Mendes*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Simone Mendes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "✈️",
+   "texto": "*EUA* citam *deportação acelerada* ao barrar *Simone Mendes*",
+   "sub": "Kaká Diniz nega que tenham sido deportados",
+   "fonte": "g1 / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *as matérias* relatam:",
+   "itens": [
+    {
+     "icone": "🛂",
+     "texto": "A cantora disse que os *vistos foram suspensos* temporariamente"
+    },
+    {
+     "icone": "📣",
+     "texto": "O CBP diz que *quem der informações falsas* pode ser deportado de forma acelerada"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Mpox",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🏥",
+   "texto": "Anvisa orienta *isolar suspeitos de mpox* nos serviços de saúde antes do resultado do exame",
+   "sub": "A nota substitui a de 2022 e vale para hospitais e postos",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *a nota* e o painel mostram:",
+   "itens": [
+    {
+     "icone": "📋",
+     "texto": "*3.408 casos* confirmados no Brasil em 2026"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Casos suspeitos devem ser *notificados em até 24 horas*"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Natal",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⭐",
+   "texto": "A *gruta* onde Jesus teria nascido passa pela *primeira reforma em 600 anos*",
+   "sub": "O trabalho acontece na Basílica da Natividade, em Belém",
+   "fonte": "Folha / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Dado",
+   "pergunta": "O que a *restauração* descobriu?",
+   "texto": "Os *degraus de entrada*, que se pensava serem do século 7, foram datados do *século 4*.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "EUA e Simone Mendes",
+    "Orientação da Anvisa sobre mpox",
+    "Reforma da gruta de Belém"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
