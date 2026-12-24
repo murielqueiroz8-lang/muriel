@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "Trabalhadores presos em mina inundada são resgatados na Bolívia, segundo g1 e Folha"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Qual foi a *maior Lua* vista desde *2019*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Superlua",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Belo Horizonte, MG",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌕",
+   "texto": "A *maior Superlua desde 2019* iluminou o céu do Brasil na véspera de Natal",
+   "sub": "Visto de quarta (23) para quinta (24)",
+   "fonte": "g1 / BBC Brasil",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quando tem *Lua cheia* no Natal de novo?",
+   "texto": "Só em *2034*, no dia *25 de dezembro*. Hoje a Lua parecia até *14% maior*.",
+   "fonte": "g1 / Observatório Nacional"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil e Cuba",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📜",
+   "texto": "Itamaraty *repudia* declarações dos EUA sobre uso da força contra *Cuba*",
+   "sub": "Nota foi divulgada na quarta (23)",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que diz a *nota*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Cita *não intervenção* e *autodeterminação*"
+    },
+    {
+     "icone": "🪖",
+     "texto": "Diz que ação militar *agravaria* a crise humanitária"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Guerra na Ucrânia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Zelenski pede *prorrogar a trégua de Natal* com a Rússia por *duas semanas*",
+   "sub": "A pausa atual é de 48 horas",
+   "fonte": "Folha / Estadão",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Pedido vai até o *Natal ortodoxo*, em *7 de janeiro*"
+    },
+    {
+     "icone": "🇪🇺",
+     "texto": "*Cinco países* e a *UE* pedem o mesmo"
+    }
+   ],
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Superlua de Natal",
+    "Nota do Itamaraty",
+    "Trégua na Ucrânia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
