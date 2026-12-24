@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "⛴️",
+      "texto": "Véspera de Natal: fila do *ferry-boat* chega a *3 horas* de Salvador para Itaparica",
+      "sub": "Espera medida na manhã desta quinta. Confira o Filômetro antes de sair",
+      "fonte": "Aratu On / BNews", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}
