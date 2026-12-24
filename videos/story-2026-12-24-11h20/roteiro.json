@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "Nenhum brasileiro entra no *Top 10* dos melhores do mundo do jornal The Guardian",
+      "fala": "Nenhum brasileiro entra no top dez dos melhores do mundo do jornal The Guardian",
+      "sub": "Raphinha é o 12º, melhor do Brasil; Harry Kane lidera",
+      "fonte": "Estadão / ge", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}
