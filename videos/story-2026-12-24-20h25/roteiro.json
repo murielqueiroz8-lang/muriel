@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎁",
+      "texto": "*Zeca Pagodinho* mantém a tradição e distribui brinquedos de Natal em *Xerém*",
+      "sub": "Ação solidária reúne amigos do cantor na Baixada Fluminense",
+      "fonte": "Folha / Metrópoles / O Tempo", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}
