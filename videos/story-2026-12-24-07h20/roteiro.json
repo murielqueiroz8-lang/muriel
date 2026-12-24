@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Desabamento em Franco da Rocha, na Grande São Paulo, deixa *três mortos* da mesma família",
+      "sub": "Jovem de 17 anos foi resgatada com vida; causas ainda dependem de perícia",
+      "fonte": "Folha / g1 / CNN Brasil",
+      "data": "24/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
