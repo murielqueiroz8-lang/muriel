@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Mundo",
+   "icone": "🇧🇷",
+   "texto": "Brasil diz que exercícios militares dos *EUA* perto de *Cuba* são *ameaça à paz* na região",
+   "sub": "Comando Sul dos EUA confirmou as manobras no Caribe",
+   "fonte": "g1 / Gazeta do Povo",
+   "data": "23/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
