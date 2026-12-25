@@ -1,0 +1,16 @@
+Como vai ser o seu verão com El Niño? 🌦️ 3 notícias em 1 minuto 👇
+
+🌦️ A Defesa Civil alerta para calor e temporais no verão sob efeito do El Niño, segundo previsão de Inmet, Inpe e Funceme para janeiro a março de 2027
+🦃 Família pagou R$ 150 para assar perus em uma panificadora de Boa Vista (RR), recebeu as carnes queimadas e teve o dinheiro devolvido
+🛰️ Pesquisador diz que foto da Apollo 8, de 27/12/1968, flagrou um teste nuclear chinês
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+Segue para notícias todo dia!
+
+#brasil #noticias #elnino #clima #verao #apollo8 #espaco #natal #defesacivil #sereshu
+
+Fontes (não postar):
+- El Niño: CNN Brasil https://www.cnnbrasil.com.br/nacional/brasil/el-nino-defesa-civil-orienta-como-se-proteger-do-calor-e-dos-temporais-no-verao-veja-a-previsao-para-cada-regiao/ (lida; Defesa Civil Nacional/MIDR e prognóstico Inmet/Inpe/Funceme) + BBC Brasil https://www.bbc.com/portuguese/articles/cw8r78y4z331o (lida; origem do nome e El Niño forte). Busca web confirmou o verão sob El Niño forte; sem checagem de falsidade.
+- Perus: g1 RR https://g1.globo.com/rr/roraima/noticia/2026/12/25/familia-que-recebeu-perus-e-pernil-torrados-de-panificadora-tem-dinheiro-devolvido-e-faz-churrasco-de-natal-em-roraima.ghtml (lida) + Metrópoles (no grupo do noticias.py; página não abriu no ler.py, fatos usados só os do g1). Assunto leve, sem acusação além do relato.
+- Apollo 8: Folha https://www1.folha.uol.com.br/ciencia/2026/12/ia-identifica-clarao-de-teste-nuclear-em-foto-da-missao-apollo-8-em-1968.shtml (lida) + Poder360 https://www.poder360.com.br/poder-tech/ia-identifica-clarao-de-teste-nuclear-em-foto-da-apollo-8/ (lida). Texto atribui ao pesquisador ("diz"); o pesquisador é da Anthropic. Sem checagem de falsidade encontrada.
+- Descartadas: Sarney na UTI (só 2 veículos, tema de saúde), Franco da Rocha e Conanda (sensíveis, 2 fontes), Richarlison (fofoca).
