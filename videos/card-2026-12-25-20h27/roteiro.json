@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto ilustrativa: Mariordo (Mario Roberto Duran Ortiz) / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*Mpox:* aeroportos vão ter avisos de prevenção nas festas e no *Carnaval*",
+      "sub": "Ainda não há data de início nem lista de aeroportos",
+      "fonte": "Agência Gov / CNN Brasil",
+      "data": "25/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Fique *atento* aos sinais:",
+      "itens": [
+        { "icone": "🩺", "texto": "Lesões na pele, *febre* e gânglios inchados" },
+        { "icone": "🤝", "texto": "Transmissão principalmente por *contato próximo* com lesões" },
+        { "icone": "📅", "texto": "Sintomas podem aparecer até *21 dias* depois" }
+      ],
+      "fonte": "CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Como se *cuidar*:",
+      "itens": [
+        { "icone": "🚫", "texto": "Evite contato íntimo com quem tem *lesões na pele*" },
+        { "icone": "🧼", "texto": "Higienize as mãos e *não divida* copos, talheres ou itens pessoais" },
+        { "icone": "🏥", "texto": "Suspeitou? Procure uma *unidade de saúde*" }
+      ],
+      "fonte": "CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
