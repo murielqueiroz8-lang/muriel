@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Deslizamento atinge casa em SP e deixa duas pessoas feridas, segundo CNN Brasil, Estadão e Folha",
+  "'Divórcio do século' na Coreia do Sul termina em acordo de US$ 700 milhões, segundo Folha e g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "*Fachin*, calor de *44°C* e *Bridgerton*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⚖️",
+   "texto": "Fachin diz que vai *analisar* o pedido da PGR no caso *Master*",
+   "sub": "Gonet quer que ele reassuma a supervisão do caso ou que haja novo sorteio",
+   "fonte": "g1 / Metrópoles",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "A PGR pede decisão *imediata*"
+    },
+    {
+     "icone": "🗣️",
+     "texto": "Fachin: análise com *rigor jurídico*"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Rio chega ao *nível máximo* de calor, com *40,5°C*",
+   "sub": "Cruz Alta (RS) marcou 44,3°C, a maior do país",
+   "fonte": "Estadão / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Sensação de *44,8°C* no Rio"
+    },
+    {
+     "icone": "📍",
+     "texto": "Correntina (BA): *41,7°C*"
+    }
+   ],
+   "fonte": "Alerta Rio / Inmet / g1"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "E a cidade de São Paulo?",
+   "texto": "Chegou a *36,9°C*, a *maior do ano*. O recorde de 2025 foi *37,2°C*.",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Séries",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Entretenimento",
+   "icone": "💌",
+   "texto": "*Bridgerton* ganha data: 5ª temporada em *13 de maio* de 2027",
+   "sub": "A Netflix divulgou o teaser e as primeiras imagens",
+   "fonte": "Folha / CNN Brasil / Metrópoles",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Entretenimento",
+   "titulo": "O que *vem aí*:",
+   "itens": [
+    {
+     "icone": "📺",
+     "texto": "*Oito episódios* de uma só vez"
+    },
+    {
+     "icone": "💑",
+     "texto": "Foco em *Francesca* e Michaela"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Fachin e o caso Master",
+    "Calor recorde no Rio",
+    "Bridgerton em maio"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
