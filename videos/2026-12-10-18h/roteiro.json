@@ -1,0 +1,32 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": ["Dólar fecha a R$ 5,78 após PEC fiscal e Copom, diz Poder360"],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 10/12 · 18h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Uma *virada* em Israel e um *prêmio* na Bahia", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Salvador e Bahia", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Bahia", "icone": "💰", "texto": "Moradora de *Salvador* leva *R$ 100 mil* na Nota Premiada Bahia", "sub": "Outros 90 participantes ganharam R$ 10 mil cada", "fonte": "Correio / A Tarde", "data": "10/12/2026"},
+    {"type": "fatos", "categoria": "Bahia", "titulo": "Quem *ganhou*:", "itens": [
+      {"icone": "📍", "texto": "*53* dos 90 premiados moram em *Salvador*"},
+      {"icone": "🏙️", "texto": "*Lauro de Freitas* teve *5* ganhadores"},
+      {"icone": "📅", "texto": "Próximo sorteio: *28 de janeiro*"}
+    ], "fonte": "Correio / A Tarde"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Cultura", "duracao": 1.3},
+    {"type": "local", "lugar": "Rio de Janeiro, RJ", "bandeira": "🇧🇷", "texto": "A *Academia de Letras* tem novo presidente", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Cultura", "icone": "📚", "texto": "ABL elege o poeta *Antonio Carlos Secchin* como novo presidente", "sub": "Ele sucede Merval Pereira e toma posse em 18 de dezembro", "fonte": "Folha / g1", "data": "10/12/2026", "imagem": "foto1.jpg", "creditoImagem": "Foto: Halley Pacheco de Oliveira / CC BY-SA 3.0 / Wikimedia Commons"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Qual o *número* dele?", "texto": "Secchin será o *54º presidente* da ABL, fundada em *1897*.", "fonte": "g1"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "local", "lugar": "Jerusalém, Israel", "bandeira": "🇮🇱", "texto": "O *Parlamento* trocou o governo", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Mundo", "icone": "🗳️", "texto": "*Eisenkot* é eleito primeiro-ministro de Israel e encerra a era *Netanyahu*", "sub": "Votação no Parlamento: 58 a favor e 50 contra", "fonte": "g1 / Estadão / CNN Brasil", "data": "10/12/2026"},
+    {"type": "fatos", "categoria": "Mundo", "titulo": "O que *muda*:", "itens": [
+      {"icone": "⏳", "texto": "Netanyahu governava Israel desde *1996*, em três mandatos"},
+      {"icone": "🤝", "texto": "Eisenkot lidera um *governo de minoria*"},
+      {"icone": "🪖", "texto": "Ele é *ex-chefe* do Estado-Maior do Exército"}
+    ], "fonte": "Estadão / CNN Brasil"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Nota Premiada Bahia", "Novo presidente da ABL", "Eisenkot em Israel"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

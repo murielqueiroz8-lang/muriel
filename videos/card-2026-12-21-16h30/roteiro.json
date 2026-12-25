@@ -1,0 +1,74 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "📱",
+   "texto": "*Câmara* aprova projeto contra a obsolescência programada de celulares e outros eletrônicos",
+   "sub": "Texto agora segue para a sanção do presidente Lula",
+   "fonte": "g1 / Metrópoles",
+   "data": "21/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que o projeto *prevê*:",
+   "itens": [
+    {
+     "icone": "🔧",
+     "texto": "Fabricantes não poderão *recusar* ferramentas de reparo nem conserto feito fora da rede autorizada"
+    },
+    {
+     "icone": "🧰",
+     "texto": "Peças e ferramentas disponíveis por *no mínimo 5 anos*"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Proibido *reduzir de propósito* a durabilidade do aparelho"
+    }
+   ],
+   "fonte": "g1",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *mudou* na Câmara:",
+   "itens": [
+    {
+     "icone": "💸",
+     "texto": "Multa por negar reparo caiu de *R$ 50 milhões* para *R$ 10 mil a R$ 50 mil*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "A lei só vale *6 meses depois* da sanção"
+    },
+    {
+     "icone": "📲",
+     "texto": "Saiu a regra de serialização, por causa do programa *Celular Seguro*"
+    }
+   ],
+   "fonte": "g1",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Educação",
+      "icone": "🎓",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Photograph by Mike Peel ( www.mikepeel.net ). / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*USP* abre inscrições para *1.500 vagas* usando só a nota do *Enem*",
+      "sub": "Prazo vai até 8 de janeiro, pelo site da Fuvest",
+      "fonte": "CNN Brasil / Folha",
+      "data": "08/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Educação",
+      "titulo": "O que você *precisa saber*:",
+      "itens": [
+        {
+          "icone": "📝",
+          "texto": "Vale a nota do *Enem 2026*; inscrição de *R$ 50*"
+        },
+        {
+          "icone": "🎯",
+          "texto": "*684* vagas na ampla concorrência e *816* em cotas"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Escolha *1 área* e até *3 cursos*; paga até *11/1*"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

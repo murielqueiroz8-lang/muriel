@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dólar sobe a R$ 5,66 e Ibovespa cai mais de 1% com adiamento da reforma tributária",
+  "Recesso parlamentar começa nesta quarta-feira (23)"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o *Rio* prepara para *2,5 milhões* de pessoas?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasília",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "GDF envia projeto para criar *empresa pública* que cuidará de depósitos judiciais do BRB",
+   "sub": "Acordo com a União foi homologado pelo STF em 18/12",
+   "fonte": "CNN Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que o *projeto prevê*:",
+   "itens": [
+    {
+     "icone": "🏢",
+     "texto": "Nova empresa *não financeira* fica com depósitos e precatórios"
+    },
+    {
+     "icone": "🏦",
+     "texto": "A Caixa terá *linha de liquidez* de R$ 3 bilhões para o BRB"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Rio de Janeiro",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎆",
+   "texto": "Réveillon de Copacabana deve reunir *2,5 milhões* de pessoas",
+   "sub": "Prefeitura prevê 13 palcos e mais de 70 atrações na cidade",
+   "fonte": "g1 / Prefeitura do Rio",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O plano da *Prefeitura*:",
+   "itens": [
+    {
+     "icone": "🎤",
+     "texto": "*Encontro de Natal* no sábado (26), com Zeca Pagodinho e Alcione"
+    },
+    {
+     "icone": "🧳",
+     "texto": "Previsão de *1,1 milhão* de turistas e R$ 4 bi"
+    }
+   ],
+   "fonte": "g1 / Prefeitura do Rio"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Filmes",
+   "icone": "🗡️",
+   "texto": "*A Lenda de Zelda* ganha o primeiro trailer do filme live-action",
+   "sub": "Estreia no Brasil prevista para o fim de abril de 2027",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "categoria": "Filmes",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem faz o pai da princesa?",
+   "texto": "O ator *Sam Neill*, que morreu em julho, aparece em papel póstumo como o *rei Rhoam*, pai de Zelda.",
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Projeto sobre o BRB",
+    "Réveillon em Copacabana",
+    "Trailer de Zelda"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

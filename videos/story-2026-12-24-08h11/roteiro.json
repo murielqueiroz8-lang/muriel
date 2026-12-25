@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "texto": "Salvador anuncia *R$ 1 milhão* para o Instituto de Cegos não fechar",
+      "sub": "Prefeitura fará repasse em parcela única.",
+      "fonte": "Correio / BNews",
+      "data": "23/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

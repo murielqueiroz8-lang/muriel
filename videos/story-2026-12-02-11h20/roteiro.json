@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "Última rodada do Brasileirão é hoje, às 21h30: cinco clubes ainda correm risco de *rebaixamento*",
+      "sub": "Remo e Chapecoense já caíram; restam duas vagas na Série B",
+      "fonte": "Folha / Estadão / CNN Brasil", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

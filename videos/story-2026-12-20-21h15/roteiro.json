@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Você sabia?",
+      "icone": "🗳️",
+      "texto": "Você sabia? O voto é *facultativo* aos 16, 17 e depois dos 70 anos",
+      "sub": "Entre 18 e 70 anos, votar é obrigatório",
+      "fonte": "TSE / TRE-SP",
+      "data": "20/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

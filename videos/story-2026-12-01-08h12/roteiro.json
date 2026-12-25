@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "💧",
+      "texto": "Conta de água da Sabesp vai subir *6,2%* em São Paulo a partir de 1º de janeiro",
+      "sub": "Reajuste foi autorizado pela Arsesp e vale para 371 municípios",
+      "fonte": "g1 / CNN Brasil / Estadão", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

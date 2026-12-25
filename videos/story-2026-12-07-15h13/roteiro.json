@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Cinema", "icone": "🇧🇷",
+      "texto": "Brasil fica *fora* das indicações do Globo de Ouro 2027, e Feito Pipa não entrou",
+      "sub": "A Odisseia lidera com nove indicações; cerimônia será em 10 de janeiro",
+      "fonte": "CNN Brasil / Estadão / Folha", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

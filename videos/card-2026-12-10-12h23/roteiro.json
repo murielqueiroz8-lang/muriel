@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💰",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Deyvid Setti / Public domain / Wikimedia Commons",
+      "texto": "*Abono salarial 2027* começa a ser pago em *15 de fevereiro*",
+      "sub": "Calendário do PIS/Pasep foi divulgado pelo Ministério do Trabalho",
+      "fonte": "Agência Brasil / Folha / g1",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Quem *recebe* e quando:",
+      "itens": [
+        { "icone": "👥", "texto": "*25,4 milhões* de trabalhadores, com renda média de até *R$ 2.874* em 2025" },
+        { "icone": "🗓️", "texto": "Nascidos em *janeiro*: 15/2 · *fevereiro*: 15/3 · *mar. e abr.*: 15/4" },
+        { "icone": "📲", "texto": "Consulta a partir de *5/2* no app Carteira de Trabalho Digital ou no Gov.br" }
+      ],
+      "fonte": "Agência Brasil / Folha / g1",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os *outros* meses:",
+      "itens": [
+        { "icone": "🗓️", "texto": "*Maio e junho*: 17/5" },
+        { "icone": "🗓️", "texto": "*Julho e agosto*: 15/6 · *Setembro e outubro*: 15/7" },
+        { "icone": "🗓️", "texto": "*Novembro e dezembro*: 16/8 · Saque até *30/12/2027*" }
+      ],
+      "fonte": "Agência Brasil / Folha / g1",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

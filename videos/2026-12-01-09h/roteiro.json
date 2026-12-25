@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Brasil sobe uma posição no ranking de desenvolvimento humano da ONU",
+  "China prorroga isenção de visto para brasileiros até o fim de 2028"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 01/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que vai *pesar* no seu bolso?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "Conta de água *sobe* em janeiro",
+   "duracao": 3.6
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💧",
+   "texto": "Conta de água da Sabesp terá *reajuste de 6,2%* em janeiro",
+   "sub": "Autorização da Arsesp foi publicada nesta terça-feira",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *já* se sabe:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Vale a partir de *1º de janeiro de 2027*"
+    },
+    {
+     "icone": "📊",
+     "texto": "A inflação do período foi de *4,6%*"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Governo usa *R$ 4 bilhões* de fundo para limitar a alta"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Ingressos da *Copa Feminina 2027* começam a ser vendidos hoje",
+   "sub": "Pacote com os 3 jogos do Brasil parte de R$ 205",
+   "fonte": "Poder360 / BBC Brasil",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "Como *comprar*:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "Só pelo *site oficial* da Fifa"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Primeira fase vai até *8 de dezembro*"
+    },
+    {
+     "icone": "🎟️",
+     "texto": "Ingresso por jogo a partir de *R$ 30*, em pacotes"
+    }
+   ],
+   "fonte": "Poder360 / BBC Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Música",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Música",
+   "icone": "🎸",
+   "texto": "Bon Jovi é *confirmado* no The Town 2027, em São Paulo",
+   "sub": "Show único no Brasil será em 5 de setembro, em Interlagos",
+   "fonte": "g1 / Estadão",
+   "data": "01/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Há quanto *tempo*?",
+   "texto": "A banda não toca no Brasil desde o *Rock in Rio de 2019*.",
+   "fonte": "Estadão"
+  },
+  {
+   "type": "meme",
+   "emoji": "🎤",
+   "topo": "Eu quando começar",
+   "base": "Livin' on a Prayer",
+   "som": "shine"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Conta de água",
+    "Copa Feminina",
+    "Bon Jovi no The Town"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

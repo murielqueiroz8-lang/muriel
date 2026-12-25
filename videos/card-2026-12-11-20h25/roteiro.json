@@ -1,0 +1,55 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+   "texto": "*CMN* amplia em R$ 1 bi o limite de crédito de estados e municípios",
+   "sub": "Teto anual sobe para R$ 32,625 bilhões; reunião extraordinária",
+   "fonte": "Agência Brasil / Poder360",
+   "data": "11/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Entenda a *decisão*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Teto global vai de *R$ 31,625 bi* para *R$ 32,625 bi*"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Crédito com *garantia da União* passa de R$ 11 bi para *R$ 12 bi*"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Não é dinheiro novo: é *remanejamento* de espaço fiscal já previsto"
+    }
+   ],
+   "fonte": "Agência Brasil / Poder360",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

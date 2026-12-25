@@ -1,0 +1,96 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "aberturaPronta": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏭",
+   "texto": "Produção industrial *cai 0,2%* em outubro, diz o IBGE",
+   "sub": "Resultado ficou abaixo do esperado pelo mercado",
+   "fonte": "Agência Brasil / CNN Brasil",
+   "data": "03/12/2026",
+   "contador": "1/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *mostram* os dados:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Queda *desde maio*, acumula 4,5%"
+    },
+    {
+     "icone": "🏭",
+     "texto": "15 de 25 ramos *tiveram queda*"
+    }
+   ],
+   "fonte": "Agência Brasil / IBGE"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🌎",
+   "texto": "Cúpula do *Mercosul* começa em Montevidéu em meio à tensão entre Brasil e Argentina",
+   "sub": "Presidência do bloco passa para a Argentina",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "03/12/2026",
+   "contador": "2/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *está em jogo*:",
+   "itens": [
+    {
+     "icone": "🤝",
+     "texto": "Negociar acordos *em bloco* ou separado"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "Itamaraty diz que *não haverá* bilateral Lula e Milei"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cultura",
+   "icone": "🎬",
+   "texto": "*O Agente Secreto* fica em 23º na lista de melhores filmes de 2026 da Sight and Sound",
+   "sub": "Revista britânica ouviu 132 críticos",
+   "fonte": "Estadão / Metrópoles",
+   "data": "03/12/2026",
+   "contador": "3/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cultura",
+   "titulo": "Você *sabia*?",
+   "itens": [
+    {
+     "icone": "📺",
+     "texto": "O filme de Kleber Mendonça Filho *está na Netflix*"
+    },
+    {
+     "icone": "🎥",
+     "texto": "Próximo projeto: *O Correspondente Estrangeiro*"
+    }
+   ],
+   "fonte": "Estadão"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

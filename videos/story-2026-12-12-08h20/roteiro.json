@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💡",
+      "texto": "Aneel aprova a *Tarifa Hora Certa*: luz varia por horário a partir de 2028",
+      "sub": "Vale para quem usa mais de 500 kWh por mês; casa média fica de fora",
+      "fonte": "g1 / Folha / Agência Brasil", "data": "11/12/2026", "duracao": 7 }
+  ]
+}

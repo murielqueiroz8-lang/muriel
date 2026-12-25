@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 20h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "Como saber o que *seu deputado* faz?", "sub": "3 passos nos sites oficiais 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Ache o deputado", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🔎", "texto": "O *Portal da Câmara* tem uma página para *cada deputado*", "sub": "No site camara.leg.br, em Deputados", "fonte": "Câmara dos Deputados", "data": "camara.leg.br"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Na página do deputado:", "itens": [
+    {"icone": "💡", "texto": "Veja as *emendas ao Orçamento* que ele indicou"},
+    {"icone": "🏛️", "texto": "Senadores ficam na lista *Senadores em Exercício*, no site do Senado"}
+  ], "fonte": "Câmara dos Deputados e Senado Federal"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Veja os gastos", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🧾", "texto": "A *Cota Parlamentar* é um valor *mensal* para pagar despesas do mandato", "sub": "O deputado precisa *comprovar* o gasto para receber", "fonte": "Câmara dos Deputados", "data": "camara.leg.br/cota-parlamentar"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Como funciona:", "itens": [
+    {"icone": "✈️", "texto": "O valor *varia por estado*, pelo preço das passagens até Brasília"},
+    {"icone": "📅", "texto": "O saldo não usado *fica acumulado* e pode ser usado no ano"}
+  ], "fonte": "Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Use os dados abertos", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📊", "texto": "O *Dados Abertos* da Câmara mostra *votações*, tramitação e *gastos*", "sub": "Serve para acompanhar o deputado em que você votou", "fonte": "Câmara dos Deputados", "data": "dadosabertos.camara.leg.br"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Dá para ver:", "itens": [
+    {"icone": "🗳️", "texto": "Como as *propostas* andam e como foram as *votações*"},
+    {"icone": "🏢", "texto": "O que fazem as *comissões* e as *CPIs*"}
+  ], "fonte": "Dados Abertos da Câmara"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Os dados são livres?", "texto": "O *Dados Abertos* permite usar as informações em *planilha* do Excel, app de celular ou programa de estatística.", "fonte": "Dados Abertos da Câmara"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Partidos", "Tribunal de Contas", "Voto em branco x nulo"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

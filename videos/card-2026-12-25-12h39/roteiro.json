@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "✈️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Wilfredor / CC0 / Wikimedia Commons",
+   "texto": "Tumulto em *Guarulhos* na véspera de Natal: saiba seus *direitos* se o voo falhar",
+   "sub": "Companhias atribuem cancelamentos ao mau tempo",
+   "fonte": "Estadão / Folha / Agência Brasil",
+   "data": "25/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🌧️",
+     "texto": "Mau tempo na noite de *quarta (23)* afetou os voos, dizem as empresas"
+    },
+    {
+     "icone": "🧳",
+     "texto": "Na quinta (24), houve *filas* e passageiros à espera de remarcação"
+    },
+    {
+     "icone": "🛫",
+     "texto": "Nesta manhã (25), *Gol, Latam e Azul* disseram não ter cancelamentos"
+    }
+   ],
+   "fonte": "Estadão / Folha / Agência Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que a empresa *deve* oferecer:",
+   "itens": [
+    {
+     "icone": "🍽️",
+     "texto": "*Alimentação* após 2 horas de espera"
+    },
+    {
+     "icone": "🏨",
+     "texto": "*Hospedagem e transporte* após 4 horas, se precisar passar a noite"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Cancelamento ou atraso acima de 4 h: *reacomodação* ou *reembolso*"
+    }
+   ],
+   "fonte": "Anac (Agência Gov) / Folha",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

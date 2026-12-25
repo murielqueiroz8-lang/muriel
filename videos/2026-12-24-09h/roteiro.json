@@ -1,0 +1,28 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "MUNDO",
+ "ticker": ["ONU: Catherine Pollard assume como 1ª mulher no comando, por 2 meses, segundo Estadão e InfoMoney"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 24/12 · 09h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quanto o *Brasil* cobra sobre o *petróleo* que exporta?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Petróleo", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Economia", "icone": "🛢️", "texto": "Governo prorroga por *60 dias* o imposto de *12%* sobre exportação de petróleo", "sub": "Resolução saiu no Diário Oficial", "fonte": "CNN Brasil / Poder360 / InfoMoney", "data": "24/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda*:", "itens": [
+    {"icone": "📅", "texto": "Vale a partir de *1º de janeiro de 2027*"},
+    {"icone": "⛽", "texto": "Governo diz que visa o *abastecimento de diesel*"},
+    {"icone": "⚖️", "texto": "Associação do setor *contesta* na Justiça"}], "fonte": "Poder360 / InfoMoney"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Calor no Natal", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌡️", "texto": "Natal com *onda de calor* em várias regiões: Rio pode chegar a *39°C* e SP a *36°C*", "sub": "Previsão da Climatempo e da prefeitura de SP", "fonte": "Folha / g1 / Metrópoles", "data": "24/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Dica de saúde", "pergunta": "Por que *hidratar* tanto nesse calor?", "texto": "Com umidade *abaixo de 60%*, o ar já faz mal, diz a *OMS*. Em SP ela pode cair a *30%*.", "fonte": "Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "EUA e China", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🤝", "texto": "EUA e China *prorrogam a trégua comercial* até *julho de 2027*", "sub": "Acordo de Busan venceria em 10 de janeiro", "fonte": "CNN Brasil / Poder360", "data": "24/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📆", "texto": "Nova data: *10 de julho de 2027*"},
+    {"icone": "💻", "texto": "Seguem as *divergências* sobre chips"}], "fonte": "CNN Brasil / Poder360"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais chamou* sua atenção?", "opcoes": ["Imposto do petróleo", "Calor no Natal", "Trégua EUA-China"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Fica ligado", "icone": "🍫", "fake": true,
+      "texto": "É *golpe* o *presente de Natal* da Cacau Show no WhatsApp",
+      "sub": "Não responda, não repasse o link nem passe seus dados",
+      "fonte": "Lupa (checagem) / Boatos.org", "data": "25/11/2026", "duracao": 7 }
+  ]
+}

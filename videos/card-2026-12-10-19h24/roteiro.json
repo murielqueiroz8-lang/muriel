@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Cultura", "icone": "📚", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Halley Pacheco de Oliveira / CC BY-SA 3.0 / Wikimedia Commons",
+     "texto": "*Antonio Carlos Secchin* é eleito o novo presidente da *Academia Brasileira de Letras*",
+     "sub": "Chapa única; posse em 18 de dezembro, no lugar de Merval Pereira",
+     "fonte": "g1 / Folha", "data": "10/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Cultura", "titulo": "O que *você precisa saber*:",
+     "itens": [
+       {"icone": "🖋️", "texto": "Secchin tem *74 anos*, é poeta e crítico literário"},
+       {"icone": "📜", "texto": "Será o *54º presidente* da ABL, fundada em 1897"},
+       {"icone": "🔤", "texto": "A ABL escolheu *“juventude”* como palavra do ano de 2026"}
+     ], "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

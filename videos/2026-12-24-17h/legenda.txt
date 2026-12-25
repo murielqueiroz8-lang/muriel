@@ -1,0 +1,17 @@
+Qual variante da covid já é a mais comum no Brasil? 🦠 E tem mais 2 notícias em 1 minuto 👇
+
+🦠 A variante PJ.2.1 respondeu por 66% das amostras analisadas pela Fiocruz entre 15/11 e 12/12; segundo a pesquisadora, não há evidência de maior gravidade
+⚖️ Moraes reduziu a pena de mais 57 condenados do 8 de Janeiro; já são 336 beneficiados pela Lei da Dosimetria
+🕶️ A Justiça da Holanda suspendeu a venda dos óculos inteligentes da Meta; a empresa diz que vai recorrer
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+
+Segue para notícias todo dia!
+
+#brasil #noticias #covid #stf #meta #tecnologia #saude #seresHU
+
+Fontes (não postar):
+1. Covid PJ.2.1: https://g1.globo.com/saude/noticia/2026/12/24/nova-variante-da-covid-19-se-espalha-por-todo-o-brasil-e-ja-e-a-mais-frequente-aponta-fiocruz.ghtml | https://www.estadao.com.br/brasil/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais/ — g1 e Estadão lidos (dados da Fiocruz/IOC iguais); checagens.py sem boato sobre a PJ.2.1 (só um boato antigo sobre Ômicron, outro assunto).
+2. Dosimetria: https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml | https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram/ — Folha e InfoMoney lidos (57 novos, 336 total; InfoMoney cita o gabinete de Moraes); sem checagem de falsidade encontrada; texto neutro, sem nomes de condenados.
+3. Óculos Meta: https://www.poder360.com.br/poder-internacional/justica-da-holanda-suspende-venda-de-oculos-inteligentes-da-meta/ | https://www1.folha.uol.com.br/tec/2026/12/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta.shtml — Poder360 e Folha lidos (Reuters; multa €100 mil/dia, teto €10 mi, a partir de 18/01); sem checagem de falsidade.
+Letreiro: Folha e CNN Brasil (Equatorial/Itaú, R$ 3,2 bi).

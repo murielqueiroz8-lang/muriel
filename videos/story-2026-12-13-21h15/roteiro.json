@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Domingo da Política", "icone": "🏛️",
+      "texto": "Você sabia? Cada estado tem no *mínimo 8* e no *máximo 70* deputados federais",
+      "sub": "Art. 45 da Constituição: vagas proporcionais à população",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Eurico Zimbres / CC BY-SA 2.5 / Wikimedia Commons",
+      "fonte": "Senado / Câmara dos Deputados", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

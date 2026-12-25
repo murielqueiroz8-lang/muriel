@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Trabalho", "icone": "🇧🇷",
+      "texto": "Fim da escala 6x1 começa *amanhã*; quase metade dos acordos ainda não se adaptou",
+      "sub": "Jornada cai de 44 para 42 horas, segundo o MTE",
+      "fonte": "g1 / CNN Brasil / Agência Brasil", "data": "15/12/2026", "duracao": 6.5 }
+  ]
+}

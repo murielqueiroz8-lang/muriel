@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Gilmar Mendes pede *sessão extraordinária* do STF para barrar decisões individuais que derrubam as de colegas",
+      "sub": "Pedido vai ao presidente Edson Fachin após o embate entre Fux e Dino",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "17/12/2026", "duracao": 7 }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🛡️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "O que é o *mandado de segurança*? A ação contra ato ilegal de autoridade",
+      "sub": "Política sem juridiquês: art. 5º da Constituição",
+      "fonte": "Constituição Federal / Lei 12.016/2009 / Politize",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quando o *mandado* vale:",
+      "itens": [
+        {
+          "icone": "📌",
+          "texto": "Protege *direito líquido e certo*, ou seja, que dá para provar com documentos"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Vale contra *ato ilegal* ou abuso de *autoridade pública*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "É *residual*: só cabe quando *habeas corpus* e *habeas data* não se aplicam"
+        }
+      ],
+      "fonte": "Constituição Federal, art. 5º, LXIX / Politize",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E o mandado *coletivo*?",
+      "itens": [
+        {
+          "icone": "🏳️",
+          "texto": "Pode ser pedido por *partido político* com representação no Congresso"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Ou por *sindicato*, entidade de classe ou associação com *1 ano* de existência"
+        },
+        {
+          "icone": "📜",
+          "texto": "A regra está na *Lei 12.016*, de 7 de agosto de 2009"
+        }
+      ],
+      "fonte": "Constituição Federal, art. 5º, LXX / Lei 12.016/2009 / Politize",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

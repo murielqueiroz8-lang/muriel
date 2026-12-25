@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Famosos",
+      "icone": "🎤",
+      "texto": "Procon e MP dão *48 horas* para empresas explicarem a crise de Shakira",
+      "sub": "Show de Réveillon em Balneário Camboriú foi cancelado",
+      "fonte": "g1 / Estadão / CNN Brasil",
+      "data": "18/12/2026",
+      "duracao": 7
+    }
+  ]
+}

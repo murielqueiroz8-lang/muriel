@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "*Xuxa* se emociona ao cantar com *Sasha*, grávida, no *Maracanã*",
+      "sub": "As duas cantaram “Lua de Cristal” no domingo (20)",
+      "fonte": "CNN Brasil e Terra", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}

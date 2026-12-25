@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🌎", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Judison Godinho de Sousa / CC BY 4.0 / Wikimedia Commons",
+     "texto": "*El Niño* deve ser o mais intenso desde 1950 e durar até março, prevê a OMM",
+     "sub": "Pico esperado entre dezembro e janeiro",
+     "fonte": "CNN Brasil / Folha", "data": "03/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* na América do Sul:",
+     "itens": [
+       {"icone": "🌳", "texto": "Chuva *abaixo da média* na Bacia Amazônica, com mais incêndios"},
+       {"icone": "🌧️", "texto": "Chuva *acima da média* no Sudeste da América do Sul"},
+       {"icone": "🌡️", "texto": "Calor acima da média em *quase todos* os continentes"}
+     ],
+     "fonte": "CNN Brasil / Folha", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Os *números* da OMM:",
+     "itens": [
+       {"icone": "🌊", "texto": "Pacífico *3,6°C* acima do normal de dez. a fev."},
+       {"icone": "📅", "texto": "Chance *próxima de 100%* de seguir até março"},
+       {"icone": "⚠️", "texto": "Impactos devem ser sentidos por *boa parte de 2027*"}
+     ],
+     "fonte": "CNN Brasil / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

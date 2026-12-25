@@ -1,0 +1,3 @@
+https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes
+https://www1.folha.uol.com.br/equilibrioesaude/2026/12/brasil-registra-primeira-queda-de-hiv-aids-e-mortes-em-40-anos-mas-infeccao-cresce-entre-mulheres.shtml
+Checagem: matérias lidas (ler.py); números batem (39.198→39.051; 37.343→37.082; 3,7→3,4); fonte oficial Ministério da Saúde; WebSearch por boato/fake sem desmentido.

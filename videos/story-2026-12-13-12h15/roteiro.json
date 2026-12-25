@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "texto": "Congresso prevê votar o *Orçamento de 2027* até 17 de dezembro",
+      "sub": "Prazo limite é 23/12; antes, passa pela CMO",
+      "fonte": "Agência Senado / Agência Brasil",
+      "data": "26/11/2026",
+      "duracao": 6.5
+    }
+  ]
+}

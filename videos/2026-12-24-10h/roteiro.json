@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Polícia prende segundo investigado pela morte do prefeito de Rio Bonito (RJ), segundo g1 e CNN Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *os brasileiros* esperam do *próximo governo*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Datafolha",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasil",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Datafolha: *35%* esperam um quarto mandato de Lula *ruim ou péssimo*",
+   "sub": "43% esperam um governo ótimo ou bom",
+   "fonte": "Estadão / InfoMoney",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que a *pesquisa* mostra:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "É o *maior pessimismo* da série, que começou com Collor"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Confiança: *57%* no Nordeste e *37%* no Sul"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Trens de São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚆",
+   "texto": "Queda de *balão* provoca incêndio e afeta a *Linha 7-Rubi* na véspera de Natal",
+   "sub": "Trens operam em via única entre Lapa e Jaraguá",
+   "fonte": "g1 / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "O balão atingiu a *rede elétrica* por volta das 8h41"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Soltar balão é *crime*, lembra a concessionária"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Papai Noel",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🎅",
+   "texto": "O *Norad* acompanha a viagem do *Papai Noel* pelo mundo nesta véspera de Natal",
+   "sub": "A tradição começou em 1955",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Como começou *essa tradição*?",
+   "texto": "Em *1955*, uma criança ligou para o Norad achando que falava com o *Papai Noel*.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Pesquisa Datafolha",
+    "Balão na Linha 7",
+    "Papai Noel e o Norad"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

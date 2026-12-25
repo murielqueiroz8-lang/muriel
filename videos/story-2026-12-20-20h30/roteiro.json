@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Saúde", "icone": "💉",
+      "texto": "Lula descarta *pandemia de mpox* e promete vacina para todo o grupo de risco",
+      "sub": "Brasil tem 2.932 casos confirmados em 2026, diz balanço de 15/12",
+      "fonte": "Estadão / InfoMoney", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}

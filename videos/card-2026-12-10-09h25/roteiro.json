@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Termina *hoje* o prazo para receber em casa o *adesivo* de veículo do Carnaval de Salvador",
+      "sub": "Cadastro é pelo site da Transalvador",
+      "fonte": "A Tarde / Bahia Notícias",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *saber* antes de cadastrar:",
+      "itens": [
+        { "icone": "🚗", "texto": "Até *2 veículos* por imóvel, em *5 áreas* de restrição" },
+        { "icone": "🔐", "texto": "Cadastro com conta *Gov.br* prata ou ouro" },
+        { "icone": "⚠️", "texto": "Sem credencial: multa de *R$ 130,16* e *4 pontos* na CNH" }
+      ],
+      "fonte": "A Tarde / Bahia Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Perdeu o *prazo*?",
+      "itens": [
+        { "icone": "💻", "texto": "Ainda dá para cadastrar o veículo *pela internet*" },
+        { "icone": "📮", "texto": "O adesivo será *retirado em posto* da Transalvador" },
+        { "icone": "🚫", "texto": "Não haverá *cadastro presencial*" }
+      ],
+      "fonte": "A Tarde / Bahia Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

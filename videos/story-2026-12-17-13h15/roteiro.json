@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🚆",
+      "texto": "Consórcio leva *ferrovia* entre Minas e Rio no primeiro *leilão* do setor em cinco anos",
+      "sub": "Lote de 626 km, 99 anos de autorização e lance de R$ 300 mil",
+      "fonte": "Folha / Poder360", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

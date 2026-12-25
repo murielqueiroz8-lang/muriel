@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Salvador", "icone": "🎆", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "*Festival Virada Salvador* terá Zona Azul a *R$ 20* e mudanças no trânsito",
+     "sub": "Esquema vale de 30/12 a 3/1 na Boca do Rio",
+     "fonte": "A Tarde / Aratu On", "data": "22/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Salvador", "titulo": "Vai *de carro*?",
+     "itens": [
+       {"icone": "🅿️", "texto": "Zona Azul especial: *R$ 20* por até 12 horas"},
+       {"icone": "🕒", "texto": "Funciona das *15h às 7h* do dia seguinte"},
+       {"icone": "🚫", "texto": "Proibido estacionar na *Octávio Mangabeira*, do Jardim de Alah à Av. Jorge Amado"}
+     ],
+     "fonte": "A Tarde / Aratu On", "duracao": 5},
+    {"type": "fatos", "categoria": "Salvador", "titulo": "Onde *embarcar e descer*:",
+     "itens": [
+       {"icone": "📱", "texto": "*Aplicativo e carro*: Octávio Mangabeira, sentido Pituba, após o Imeja"},
+       {"icone": "🚕", "texto": "*Táxi e mototáxi*: sentido Itapuã, perto do retorno do Imeja"},
+       {"icone": "♿", "texto": "*PCD*: via marginal da orla, sentido Itapuã, com sinalização"}
+     ],
+     "fonte": "Aratu On (Portaria 258/2026)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

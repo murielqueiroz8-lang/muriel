@@ -1,0 +1,26 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🦗", "fake": true,
+   "texto": "É *falso* que o governo vai trocar carne por insetos na merenda escolar",
+   "sub": "Checagem: o plano só incentiva a agricultura familiar",
+   "fonte": "Aos Fatos / Boatos.org (checagem)", "data": "05/12/2026", "contador": "1/2"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+   "itens": [
+    {"icone": "📄", "texto": "O Plano Clima apoia *720 empreendimentos* da agricultura familiar com proteínas alternativas"},
+    {"icone": "🥗", "texto": "Entram também *leguminosas, fungos e pesca artesanal*. Não há ordem de consumo nas escolas"}
+   ], "fonte": "Aos Fatos / Boatos.org"},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🎁", "fake": true,
+   "texto": "Cartão de Natal de *R$ 1 mil* do Assaí no WhatsApp é *golpe*",
+   "sub": "O Assaí diz que não distribui vouchers por links",
+   "fonte": "g1 Fato ou Fake (checagem)", "data": "04/12/2026", "contador": "2/2"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "Como *se proteger*:",
+   "itens": [
+    {"icone": "🚫", "texto": "*Não clique* no link nem passe dados. Bloqueie o contato"},
+    {"icone": "📢", "texto": "Se acessou, *registre um boletim de ocorrência*"}
+   ], "fonte": "g1 Fato ou Fake / Assaí"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

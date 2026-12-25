@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump diz que vai aprovar projeto que restringe exportação de chips",
+  "LeBron James entra em quadra no 21º jogo de Natal da carreira"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Você vai *apostar* no maior prêmio da história?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "O sorteio será na *Avenida Paulista*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🍀",
+   "texto": "*Mega da Virada* promete R$ 1 bilhão, o maior prêmio já oferecido pela Caixa",
+   "sub": "Sorteio será em 1º de janeiro de 2027, às 11h",
+   "fonte": "CNN Brasil",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Como *apostar*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Apostas até *22h de 31/12*"
+    },
+    {
+     "icone": "💵",
+     "texto": "Jogo simples custa *R$ 6*"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "E se *ninguém* acertar?",
+   "texto": "A Mega da Virada *não acumula*: o prêmio passa para quem acertou cinco números. A chance de acertar seis é de *1 em 50 milhões*.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "🗼",
+   "texto": "Nove pessoas ficam *presas* em elevador da Torre de TV de Brasília",
+   "sub": "Foram cerca de 1h10 de espera, um dia após a reabertura do mirante",
+   "fonte": "g1 DF / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    {
+     "icone": "🚒",
+     "texto": "Os *bombeiros* foram chamados pelo grupo"
+    },
+    {
+     "icone": "🔧",
+     "texto": "Obra nos elevadores custou *R$ 2,67 milhões*"
+    }
+   ],
+   "fonte": "g1 DF"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Papa Leão XIV faz *alerta* sobre inteligência artificial no sermão de Natal",
+   "sub": "Ele também pediu atenção ao sofrimento em Gaza, na Ucrânia e no Sudão",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Desde *quando* ele fala disso?",
+   "texto": "Leão XIV abordou a *inteligência artificial* já no terceiro dia de mandato, há 19 meses.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Mega da Virada de R$ 1 bi",
+    "Presos na Torre de TV",
+    "Alerta do papa sobre IA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

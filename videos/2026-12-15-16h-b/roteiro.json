@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Brasil, Canadá e México anunciam parceria trilateral no G20",
+  "Empresas da B3 perdem R$ 179 bilhões em valor de mercado em 2026"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 15/12 · 16h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *muda* no *Desenrola 3.0*? E que *macaco novo* é esse?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💳", "texto": "Comissão do Congresso aprova *MP do Desenrola 3.0* e inclui os *MEIs*", "sub": "Texto segue para Câmara e Senado", "fonte": "CNN Brasil / Folha", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "💳", "texto": "Dívidas de até *R$ 10 mil*, com *90%* de desconto"},
+    {"icone": "🧑‍💼", "texto": "Relatório estende o programa aos *MEIs*"},
+    {"icone": "⛽", "texto": "Multa por *aumento abusivo* de combustível"}
+  ], "fonte": "CNN Brasil / Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Ciência", "duracao": 1.3},
+  {"type": "local", "lugar": "Alta Floresta, MT", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Ciência", "icone": "🐒", "texto": "Nova espécie: o *bugio-vermelho-do-Mato-Grosso*", "sub": "Estudo saiu no fim de outubro", "fonte": "BBC News Brasil / g1", "data": "15/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Como ele foi *flagrado*?", "texto": "Por câmeras em *pontes suspensas* feitas para os macacos atravessarem a rodovia.", "fonte": "BBC News Brasil / g1"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "*Messi* é eleito *MVP da MLS* pelo *terceiro ano seguido*", "sub": "Recorde: antes, dividia dois prêmios com Preki", "fonte": "Folha / Metrópoles", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Os *números*:", "itens": [
+    {"icone": "🗳️", "texto": "*79,11%* dos votos do painel"},
+    {"icone": "🇧🇷", "texto": "O brasileiro *Evander* ficou em *3º*"}
+  ], "fonte": "Folha"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Desenrola 3.0", "Macaco novo no MT", "Messi MVP"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

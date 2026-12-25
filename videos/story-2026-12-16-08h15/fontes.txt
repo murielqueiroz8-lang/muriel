@@ -1,0 +1,4 @@
+https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/bombeiros-extinguem-incendio-na-regiao-da-25-de-marco-apos-44-horas-de-trabalho-pericia-deve-comecar-nesta-quarta.ghtml
+https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-em-predio-na-25-de-marco-e-extinto-apos-56-horas-de-combate/
+https://www.metropoles.com/sao-paulo/apos-quase-48h-incendio-na-25-de-marco-e-extinto-pelo-corpo-de-bombeiros
+Checagem: 3 veiculos no grupo do noticias.py; g1 lida com ler.py; busca de boato/checagem sem resultados; duracao do incendio omitida (veiculos divergem).

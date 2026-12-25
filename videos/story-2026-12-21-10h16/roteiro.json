@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidades",
+      "icone": "👶",
+      "texto": "*Helena* é o nome mais registrado do país pelo 3º ano seguido; *Miguel* lidera entre os meninos",
+      "sub": "Cecília e Aurora também estão no top 5",
+      "fonte": "CNN Brasil / Folha",
+      "data": "21/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

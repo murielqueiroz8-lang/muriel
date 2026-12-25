@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Senado aprova *48 novos cargos* de desembargador na *Justiça Federal*",
+      "sub": "Texto vai à sanção de Lula, que pode vetar",
+      "fonte": "Agência Senado, CNN Brasil e Folha", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}

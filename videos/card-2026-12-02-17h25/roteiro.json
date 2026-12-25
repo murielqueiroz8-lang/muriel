@@ -1,0 +1,53 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "Receita publica regulamento da *reforma tributária* e lista do IPI para 2027",
+   "sub": "Empresas que errarem de boa-fé não serão multadas em 2027",
+   "fonte": "Agência Brasil / Folha",
+   "data": "02/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *sai* do papel:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Nova versão do *regulamento* do IBS e da CBS"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Programa de *conformidade*: sem multa por erro de boa-fé em 2027"
+    },
+    {
+     "icone": "🏭",
+     "texto": "Lista do *IPI* em consulta pública até *9/12*; Zona Franca mantém isenções"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

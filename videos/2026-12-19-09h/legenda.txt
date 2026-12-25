@@ -1,0 +1,19 @@
+O Pix vai ser taxado em 2027? E o Inmet fez um alerta de tempestade para 5 Estados. Você viu? 👀
+
+3 notícias em 1 minuto 👇
+
+⛈️ A) Inmet emite alerta laranja de tempestade para PR, RS, SC, MS e SP neste sábado (19)
+💸 B) Pix não será taxado pela reforma tributária, dizem Receita e Fazenda
+🏐 C) Liga das Nações de Vôlei chega ao Ginásio do Ibirapuera, em SP, em 2027
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+
+Segue para notícias todo dia!
+
+#noticias #brasil #pix #inmet #previsaodotempo #volei #ligadasnacoes #reforma #seresHU
+
+Fontes (não postar):
+A) https://www.estadao.com.br/brasil/inmet-emite-alerta-de-perigo-de-tempestade-para-cinco-estados-neste-sabado-veja-previsao-npr/ | https://www.infomoney.com.br/brasil/inmet-emite-alerta-de-perigo-para-tempestades-em-5-estados-neste-sabado-veja-onde/ — lidas as duas (ler.py); números e Estados batem; alerta oficial do Inmet; sem checagem negativa (aviso meteorológico).
+B) https://www.metropoles.com/brasil/pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma-tributaria (19/12, lida via WebFetch; cita Receita e Fazenda) | https://www.aosfatos.org/noticias/reforma-tributaria-nao-cria-imposto-sobre-pix/ (checagem da agência, lida; texto mais antigo, usado só no consenso: Pix é meio de pagamento, split payment não cria tributo; nota da Fazenda) | nota da Receita de 14/01/2026 via Agência Brasil. Checagem de boato: agência e fontes oficiais concordam que é falso.
+C) https://www.poder360.com.br/poder-brasil/sp-tera-liga-das-nacoes-de-volei-pela-1a-vez-no-ibirapuera-em-2027/ (Agência SP, 15/12, Volleyball World confirmou) | https://www.gazetaesportiva.com/?p=3893578 (FIVB, 25/11: 4 etapas no Brasil, jun-jul 2027) | Metrópoles: Rússia retorna à VNL 2027 (curiosidade, Gazeta Esportiva leu). Foto não usada (única livre mostrava atletas).
+Ticker: g1 (19/12) show de Shakira em Fortaleza mantido para 9/1/2027, diz a produtora Fenix.

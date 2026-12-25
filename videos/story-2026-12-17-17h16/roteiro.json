@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🏠",
+      "texto": "FGTS reduz juros do *Minha Casa, Minha Vida* para parte da *classe média*",
+      "sub": "Taxa cai de 10% para 9% ao ano para renda de R$ 9,6 mil a R$ 11 mil",
+      "fonte": "CNN Brasil / Folha / Metrópoles", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

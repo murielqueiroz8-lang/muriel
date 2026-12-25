@@ -1,0 +1,35 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "ticker": [
+    "Fortaleza vence o Criciúma por 2 a 0 e volta à Série A",
+    "Palmeiras enfrenta o Boca Juniors na Recopa de 2027"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 28/11 · 23h"},
+    {"type": "hook", "etiqueta": "notícia do dia · 28/11", "texto": "Novo *presidente*, Xuxa e um *tremor*", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+    {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "texto": "Eleição no *Parque São Jorge*", "duracao": 3.2},
+    {"type": "manchete", "categoria": "Esportes", "icone": "⚫", "texto": "*Sergio Janikian* é eleito o novo presidente do Corinthians", "sub": "Empresário de 58 anos comanda o clube de 2027 a 2029", "fonte": "CNN Brasil / Estadão / Folha", "data": "28/11/2026", "imagem": "foto1.jpg", "creditoImagem": "Foto: Jorge Morales Piderit / CC0 / Wikimedia Commons"},
+    {"type": "fatos", "categoria": "Esportes", "titulo": "O que *ele* defende:", "itens": [
+      {"icone": "🤝", "texto": "Modelo *associativo*, contra a SAF"},
+      {"icone": "✂️", "texto": "Redução de custos e *teto de gastos*"},
+      {"icone": "📅", "texto": "Assume depois de *31 de dezembro*"}
+    ], "fonte": "CNN Brasil"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Famosos", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Famosos", "icone": "🛸", "texto": "*Xuxa* assina com a Telefe e volta à TV argentina após 33 anos", "sub": "Apresentação da turnê O Último Voo da Nave será exibida em 2027", "fonte": "Folha / Estadão", "data": "28/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Ela já *foi* de casa lá", "texto": "Entre *1991 e 1993*, Xuxa comandou o *Show de Xuxa* na Argentina.", "fonte": "Estadão"},
+    {"type": "meme", "formato": "pov", "texto": "POV: a nave da Xuxa volta pra Buenos Aires", "reacoes": ["😴","😳","🤩"], "base": "Argentina, aí vamos nós!"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "local", "lugar": "Los Angeles, EUA", "bandeira": "🇺🇸", "texto": "Um *terremoto* na Califórnia", "duracao": 3.2},
+    {"type": "manchete", "categoria": "Mundo", "icone": "✈️", "texto": "Avião *arremete* em Los Angeles no exato momento de terremoto", "sub": "Tremor de magnitude preliminar 5; sem relatos de feridos", "fonte": "Estadão / InfoMoney / Poder360", "data": "28/11/2026"},
+    {"type": "fatos", "categoria": "Mundo", "titulo": "O que *aconteceu*:", "itens": [
+      {"icone": "🎙️", "texto": "Controle avisou: *arremeta*, é terremoto"},
+      {"icone": "🛬", "texto": "O voo da Delta *pousou* na sequência"},
+      {"icone": "🔥", "texto": "Fumaça numa *refinaria* em El Segundo"}
+    ], "fonte": "Estadão / Los Angeles Times"},
+    {"type": "enquete", "pergunta": "Qual notícia te *chamou* mais atenção?", "opcoes": ["Novo presidente do Corinthians", "Xuxa na Argentina", "Terremoto e o avião"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

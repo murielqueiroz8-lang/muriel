@@ -1,0 +1,26 @@
+O que a polícia descobriu sobre planos de ataque em Brasília e o que aconteceu com a mpox em Goiás? 👀
+
+🚨 A Polícia Civil do DF fez operação contra grupo suspeito de planejar ações violentas em Brasília: 15 mandados em 8 estados e 2 presos em flagrante.
+🩺 Goiás confirmou a primeira morte por mpox de 2026; o paciente vivia com HIV e não era vacinado. A vacina está no SUS para grupos prioritários.
+⛏️ Enchentes ligadas ao El Niño deixaram 35 mineiros presos em uma mina de ouro na Bolívia, segundo o governo do país.
+
+Qual notícia mais chamou sua atenção? Comenta A, B ou C 👇
+A) Operação em Brasília  B) Mpox em Goiás  C) Mineiros na Bolívia
+
+Segue para notícias todo dia!
+
+#brasil #noticias #brasilia #mpox #saude #bolivia #elnino #sereshu #noticiasdodia
+
+Fontes (não postar):
+1) https://g1.globo.com/df/distrito-federal/noticia/2026/12/23/operacao-grupo-acoes-violentas-brasilia.ghtml
+   https://www.poder360.com.br/poder-seguranca-publica/policia-faz-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia/
+   https://www.infomoney.com.br/politica/policia-civil-do-df-mira-suspeitos-de-planejar-ataques-antes-da-posse-presidencial/
+   Checagem: g1 e Poder360 lidos (15 mandados, 8 estados, 2 presos em flagrante); Metrópoles e InfoMoney no grupo; informações atribuídas à PCDF (fonte oficial); sem nomes de suspeitos, sem foto; sem checagem de boato encontrada (checagens.py).
+2) https://www.cnnbrasil.com.br/saude/goias-confirma-a-primeira-morte-por-mpox-e-brasil-ja-chega-a-6-obitos/
+   https://g1.globo.com/go/goias/noticia/2026/12/23/morte-por-mpox-em-goias-homem-vivia-com-hiv-e-nao-tinha-se-vacinado-contra-doenca-diz-superintendente.ghtml
+   https://www1.folha.uol.com.br/equilibrioesaude/2026/12/goias-registra-primeira-morte-por-mpox-em-2026.shtml
+   Checagem: 3 veículos lidos + SES-GO (oficial); 41 casos confirmados batem; omiti o total nacional de mortes (Folha 5, CNN 6); busca por boato/falso sem resultado.
+3) https://g1.globo.com/mundo/noticia/2026/12/23/enchentes-associadas-ao-el-nino-deixam-35-trabalhadores-presos-em-mina-na-bolivia.ghtml
+   https://www.estadao.com.br/internacional/novas-enxurradas-provocadas-pelo-el-nino-na-bolivia-deixam-35-trabalhadores-presos-em-mina-de-ouro-npr/
+   Checagem: g1 e Estadão lidos (AFP), dados do vice-ministro da Defesa Civil da Bolívia (oficial): 35 presos, 6 mortos; omiti desaparecidos.
+Ticker: Petrobras prazo até junho de 2027 (Folha, Estadão no grupo do noticias.py).

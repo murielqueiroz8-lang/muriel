@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "🏦", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+     "texto": "*Banco Central* limita a R$ 7 mil o uso de dinheiro recebido à noite e em fins de semana",
+     "sub": "Medida busca dificultar a movimentação rápida de dinheiro de golpes",
+     "fonte": "Agência Brasil / Estadão / InfoMoney", "data": "18/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "Como a regra *funciona*:",
+     "itens": [
+       {"icone": "💸", "texto": "Limite de *R$ 7 mil* (pessoa física) e *R$ 30 mil* (empresas não financeiras)"},
+       {"icone": "🌙", "texto": "Vale para o que entra entre *20h e 6h*, fins de semana e feriados"},
+       {"icone": "📅", "texto": "Obrigatória a partir de *1º de março de 2027*; o excedente é liberado às 6h do dia útil seguinte"}
+     ],
+     "fonte": "Agência Brasil / Estadão / InfoMoney", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *não* muda:",
+     "itens": [
+       {"icone": "✅", "texto": "O limite vale só para o dinheiro *recebido* nesses períodos; o saldo que já estava na conta segue livre"},
+       {"icone": "🏧", "texto": "Quem precisar de mais pode *pedir aumento* ao banco, que fará análise de risco"},
+       {"icone": "ℹ️", "texto": "O limite de *R$ 1 mil* para enviar transferências à noite continua valendo"}
+     ],
+     "fonte": "Agência Brasil / InfoMoney", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "BRASIL",
+  "ticker": [
+    "Brasil e Venezuela falam em dialogar sobre dívida pendente de quase US$ 2 bilhões",
+    "Dívida pública federal sobe 1,25% em outubro e chega a R$ 9,5 trilhões"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 01/12"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "O que *mudou* no Brasil e no mundo?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "Política",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Brasília, DF",
+      "bandeira": "🇧🇷",
+      "texto": "Lula anunciou *Alckmin* para a Segurança Pública",
+      "duracao": 3.6
+    },
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🛡️",
+      "texto": "Lula anuncia *Geraldo Alckmin* como ministro da Segurança Pública",
+      "sub": "Vice-presidente acumularia as duas funções",
+      "fonte": "g1 / Agência Brasil / Folha",
+      "data": "30/11/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "Ministério vem após a *PEC da Segurança*"
+        },
+        {
+          "icone": "⏳",
+          "texto": "PEC ainda *não foi promulgada*"
+        }
+      ],
+      "fonte": "g1 / Agência Brasil"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Você sabia?",
+      "pergunta": "E o *currículo*?",
+      "texto": "Alckmin foi *governador de São Paulo* por quatro mandatos e prefeito de Pindamonhangaba.",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Esportes",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "🏀",
+      "texto": "Brasil vence o México e *garante vaga* na Copa do Mundo de Basquete",
+      "sub": "Placar de 85 a 71, no Ibirapuera",
+      "fonte": "CNN Brasil / Folha",
+      "data": "30/11/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "Como foi o *jogo*:",
+      "itens": [
+        {
+          "icone": "🔥",
+          "texto": "*Lucas Dias* foi o cestinha, com 20 pontos"
+        },
+        {
+          "icone": "✅",
+          "texto": "Vaga *antecipada*, com duas rodadas de folga"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Curiosidade",
+      "pergunta": "Já foi *campeão*?",
+      "texto": "O Brasil é *bicampeão* mundial de basquete, em 1959 e 1963.",
+      "fonte": "CNN Brasil"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Mundo",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "🚆",
+      "texto": "*Kim Jong-un* chega a Pequim para visita de Estado",
+      "sub": "Encontro com Xi Jinping está previsto para esta semana",
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "data": "01/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Você sabia?",
+      "pergunta": "Isso é *raro*?",
+      "texto": "É a *primeira visita de Estado* de um líder norte-coreano à China desde 1982, com o avô de Kim.",
+      "fonte": "g1 / CNN Brasil"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais* te chamou atenção?",
+      "opcoes": [
+        "Alckmin na Segurança",
+        "Brasil na Copa de Basquete",
+        "Kim Jong-un na China"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Curiosidades · Coisas anormais · Política",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}

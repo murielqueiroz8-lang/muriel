@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Marinha do Brasil / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "Brasil assina acordo para comprar mais *16 caças Gripen*",
+      "sub": "Encomenda total da FAB sobe para 52 aeronaves",
+      "fonte": "g1 / Folha / InfoMoney",
+      "data": "18/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que se sabe até agora:",
+      "itens": [
+        {"icone": "💰", "texto": "Valor de *22,6 bi de coroas suecas* (cerca de US$ 2,15 bi), segundo a Saab"},
+        {"icone": "📅", "texto": "Entregas previstas até *2036*"},
+        {"icone": "🏭", "texto": "Parte dos caças é *montada em Gavião Peixoto (SP)*, com a Embraer"}
+      ],
+      "fonte": "g1 / Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

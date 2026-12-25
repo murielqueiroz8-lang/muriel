@@ -1,0 +1,125 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 06/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 06/12",
+   "texto": "O que são as *emendas parlamentares*?",
+   "sub": "Entenda em 1 minuto 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que são",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "💰",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Arley da Cruz / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "*Emendas* são o jeito de *deputados* e *senadores* indicarem onde gastar o *Orçamento*",
+   "sub": "O Executivo propõe o Orçamento e o Congresso pode alterá-lo",
+   "fonte": "Agência Senado",
+   "data": "01/12/2025"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Quem pode propor:",
+   "itens": [
+    {
+     "icone": "🧑‍💼",
+     "texto": "*Individuais*: cada deputado ou senador"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "*Bancadas estaduais* e *comissões permanentes*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quais são obrigatórias",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "✅",
+   "texto": "As emendas *individuais* e de *bancada* são de *execução obrigatória*",
+   "sub": "Salvo impedimento técnico; as de comissão não são obrigatórias",
+   "fonte": "Agência Senado · Congresso Nacional",
+   "data": "Glossário orçamentário"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Desde quando:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "*Individuais*: desde a *EC 86/2015* (até *1,2%* da receita)"
+    },
+    {
+     "icone": "📅",
+     "texto": "*Bancada*: desde a *EC 100/2019* (até *1%*)"
+    }
+   ],
+   "fonte": "Congresso Nacional"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Como acompanhar",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔎",
+   "texto": "Em 2025, *STF*, *Congresso* e *governo* firmaram acordo por mais *transparência*",
+   "sub": "Dados no painel de emendas do Siga Brasil, do Senado",
+   "fonte": "Agência Senado",
+   "data": "01/12/2025"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto é isso?",
+   "texto": "Em *2025*, os congressistas ficaram responsáveis por alocar *R$ 50,3 bilhões* por meio das emendas, segundo a *Agência Senado*.",
+   "fonte": "Agência Senado · 01/12/2025"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "CPI",
+    "Impeachment",
+    "Ministérios"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

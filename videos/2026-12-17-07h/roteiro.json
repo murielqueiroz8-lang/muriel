@@ -1,0 +1,37 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Meninas no Paraná com doença rara voltam a andar após tratamento com vitaminas",
+  "Filipinas: vice-presidente Sara Duterte sofre impeachment"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 17/12 · 07h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O *Desenrola 3.0* vai valer? E o que a *chuva* fez em SP?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "O Congresso *concluiu a votação*", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Economia", "icone": "💳", "texto": "MP do *Desenrola 3.0* vai à *sanção* de Lula após votação do Congresso", "sub": "A Câmara manteve o texto original, na madrugada desta quinta", "fonte": "g1 / CNN Brasil", "data": "17/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *prevê* a MP:", "itens": [
+    {"icone": "💰", "texto": "Até *R$ 15 bilhões* para comprar até *R$ 150 bilhões* em dívidas"},
+    {"icone": "🧑‍🔧", "texto": "*MEIs* entram na renegociação"},
+    {"icone": "🔥", "texto": "*Gás do Povo* prorrogado até *2031*"}], "fonte": "g1 / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "texto": "A cidade *parou* com o temporal", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌧️", "texto": "Chuva causa *mais de 50 alagamentos* e para o trânsito de *SP*", "sub": "Tietê transbordou e o rodízio foi suspenso", "fonte": "CNN Brasil / Estadão", "data": "16/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "💧", "texto": "*123 mm* em 72 horas, o esperado para *20 dias*"},
+    {"icone": "🚗", "texto": "Mais de *mil km* de congestionamento"},
+    {"icone": "⚠️", "texto": "A Defesa Civil emitiu *3 alertas* no dia"}], "fonte": "CNN Brasil / Estadão"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Washington, EUA", "bandeira": "🇺🇸", "texto": "Um veto de *Trump* agita o Congresso", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🏛️", "texto": "Trump *veta* projeto que obrigaria a divulgar mais documentos do *caso Epstein*", "sub": "O Congresso ainda pode derrubar o veto", "fonte": "g1 / Estadão", "data": "16/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📄", "texto": "O texto passou com *ampla maioria* no Congresso"},
+    {"icone": "🗳️", "texto": "A Câmara deve votar a *derrubada* nesta quinta"},
+    {"icone": "⚖️", "texto": "Trump diz que o *Departamento de Justiça* já divulgou o que podia"}], "fonte": "g1 / Estadão"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Desenrola 3.0", "Chuva em SP", "Veto de Trump"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

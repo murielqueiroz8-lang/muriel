@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "📜",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "Lei *complementar* x lei *ordinária*: qual a diferença?",
+      "sub": "Política sem juridiquês: tudo começa no art. 69 da Constituição",
+      "fonte": "Constituição Federal / Senado",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *muda* na votação:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "*Complementar*: exige maioria absoluta, *257* deputados e *41* senadores"
+        },
+        {
+          "icone": "🙋",
+          "texto": "*Ordinária*: maioria dos votos, com a maioria dos membros presente"
+        },
+        {
+          "icone": "📌",
+          "texto": "A complementar só vale para temas que a *Constituição* reserva a ela"
+        }
+      ],
+      "fonte": "Constituição (art. 47 e 69) / STF / Senado",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Exemplos de *lei complementar*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "*Lei de Responsabilidade Fiscal* (LC 101/2000)"
+        },
+        {
+          "icone": "📊",
+          "texto": "*Arcabouço fiscal* (LC 200/2023), que alterou a LRF"
+        },
+        {
+          "icone": "✅",
+          "texto": "Mesmo Congresso, *mesmas Casas*; muda o quórum e o tema"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Presidência da República",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Política · Brasil · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

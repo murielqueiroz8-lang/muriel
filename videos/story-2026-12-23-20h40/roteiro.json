@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "Show de *Shakira* no Espírito Santo, marcado para 3 de janeiro, é *cancelado*",
+      "sub": "Ingressos serão reembolsados; Salvador e Fortaleza seguem mantidos",
+      "fonte": "Folha / A Gazeta", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

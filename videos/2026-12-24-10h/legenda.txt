@@ -1,0 +1,18 @@
+O que os brasileiros esperam do próximo governo? 🤔 E tem mais 2 notícias em 1 minuto 👇
+
+📊 Datafolha: 35% esperam um quarto mandato de Lula ruim ou péssimo; 43% esperam ótimo ou bom
+🚆 Queda de balão provoca incêndio e afeta a Linha 7-Rubi, em SP, na véspera de Natal
+🎅 O Norad acompanha a viagem do Papai Noel pelo mundo; a tradição começou em 1955
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+Segue para notícias todo dia!
+
+#noticias #brasil #datafolha #natal #saopaulo #papainoel #sereshu #reels
+
+Fontes (não postar)
+https://www.estadao.com.br/politica/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-um-recorde-negativo/
+https://www.infomoney.com.br/politica/datafolha-35-dos-brasileiros-esperam-governo-lula-4-ruim-pessimo-recorde-negativo/
+https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/queda-de-balao-causa-incendio-em-fiacao-e-afeta-circulacao-de-trens-da-linha-7-rubi-na-vespera-de-natal-em-sp.ghtml
+https://www1.folha.uol.com.br/cotidiano/2026/12/linha-7-rubi-tem-operacao-parcial-apos-queda-de-balao-em-sao-paulo.shtml
+https://www.cnnbrasil.com.br/internacional/papai-noel-dristribui-presentes-ao-redor-do-mundo-acompanhe-ao-vivo-onde-ele-esta-2026/
+Checagem: 1) Estadão e InfoMoney leram, números idênticos; sem checagem de boato no checagens.py. 2) g1 e Folha leram (3 veículos com Metrópoles); fatos batem. 3) CNN Brasil lida; Metrópoles no feed; sem checagem de boato.

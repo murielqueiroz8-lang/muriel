@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Rio tem previsão de 40°C e sensação de 44°C nesta véspera de Natal, segundo g1 e Estadão"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quanto *Minas* quer *abater* da dívida com a União?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Dívida de Minas",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "💰",
+   "texto": "Cleitinho anuncia *articulação* para abater quase *R$ 19 bilhões* da dívida de Minas",
+   "sub": "AGU diz que os termos saem no início de 2027",
+   "fonte": "Poder360 / g1",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📚",
+     "texto": "Valores vêm de créditos do *Fundef* e da *Comprev*"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Dívida de Minas com a União: cerca de *R$ 189 bilhões*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Ônibus de SP",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚌",
+   "texto": "Prefeitura de SP tira *cobradores* de parte dos ônibus aos *sábados* e de *todos* aos domingos",
+   "sub": "Mudança vale a partir de 26 de dezembro",
+   "fonte": "Estadão / InfoMoney",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🚍",
+     "texto": "*340 linhas* rodam sem cobrador aos sábados"
+    },
+    {
+     "icone": "🆓",
+     "texto": "Aos domingos a tarifa já é *gratuita*"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Natal pelo mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🎄",
+   "texto": "No *México*, a cor da *roupa íntima* na virada do ano promete *amor* ou *dinheiro*",
+   "sub": "Tradições curiosas de Natal e Ano Novo",
+   "fonte": "BBC Brasil / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Qual cabra *vive perigo* todo Natal?",
+   "texto": "A *cabra de Natal* de *Gavle*, na Suécia, foi *destruída 43 vezes* em *60 edições*, 30 delas *incendiada*.",
+   "fonte": "BBC Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Acordo da dívida de Minas",
+    "Ônibus sem cobrador em SP",
+    "Tradições de Natal no mundo"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

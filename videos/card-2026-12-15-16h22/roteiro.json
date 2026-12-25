@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "São Paulo",
+      "icone": "🚆",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Rogério Cassimiro/Governo do Estado de SP / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Governo de SP anuncia *intervenção* na ViaMobilidade, das linhas *8 e 9* de trem",
+      "sub": "Após falhas seguidas na segunda (14) e na terça (15)",
+      "fonte": "CNN Brasil / Estadão / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "São Paulo",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        { "icone": "🏛️", "texto": "A atual *diretoria* será afastada e o presidente da *CPTM* será o interventor" },
+        { "icone": "📑", "texto": "A *Artesp* abriu *108* processos e notificações contra a empresa em 2026, contra 27 em 2025" },
+        { "icone": "🔎", "texto": "O *Ministério Público* vai pedir *vistoria urgente* nas duas linhas" }
+      ],
+      "fonte": "CNN Brasil / Estadão / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "São Paulo",
+      "titulo": "Os *próximos passos*:",
+      "itens": [
+        { "icone": "🛠️", "texto": "A intervenção vai fazer um *diagnóstico* e implementar *medidas corretivas*, segundo o governo" },
+        { "icone": "🚉", "texto": "A *operação* das linhas *não* será transferida para a estatal" },
+        { "icone": "💬", "texto": "A ViaMobilidade diz estar *aberta ao diálogo* e ter feito investimentos" }
+      ],
+      "fonte": "Estadão / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

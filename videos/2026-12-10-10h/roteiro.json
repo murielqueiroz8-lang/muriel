@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🗓️", "contador": "1/3",
+   "texto": "Relator *retira da PEC* o trecho que mudava a folga da escala *5x2*",
+   "sub": "Camilo Santana (PT-CE) recuou após críticas; no STF, Fux também retirou um pedido",
+   "fonte": "Folha e g1", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Política",
+   "itens": [
+    {"icone": "⚖️", "texto": "Fux cancelou o destaque; o julgamento pode voltar ao *plenário virtual*"},
+    {"icone": "📅", "texto": "Jornada cai para *42 horas* semanais em *16/12*"}],
+   "fonte": "Folha / g1"},
+  {"type": "manchete", "categoria": "Política", "icone": "🔎", "contador": "2/3",
+   "texto": "PF faz *nova fase* da operação sobre venda de sentenças; *servidor do STF* é alvo",
+   "sub": "Nove mandados de busca e apreensão no Distrito Federal nesta quinta",
+   "fonte": "Folha e CNN Brasil", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Política",
+   "itens": [
+    {"icone": "📄", "texto": "Servidor já estava *afastado* e é *suspeito* de lavagem de dinheiro"},
+    {"icone": "🏛️", "texto": "Mandados foram expedidos pelo *STF*, segundo a CNN Brasil"}],
+   "fonte": "Folha / CNN Brasil"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "💶", "contador": "3/3",
+   "texto": "União Europeia fecha acordo para criar o *euro digital*, previsto para *2029*",
+   "sub": "Objetivo é reduzir a dependência de sistemas de pagamento dos EUA",
+   "fonte": "g1 e Poder360", "data": "10/12/2026"},
+  {"type": "fatos", "categoria": "Mundo",
+   "itens": [
+    {"icone": "💳", "texto": "Saldo limitado a cerca de *3 mil euros* por pessoa"},
+    {"icone": "✅", "texto": "Textos ainda precisam de *aprovação formal*"}],
+   "fonte": "g1 / Poder360"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

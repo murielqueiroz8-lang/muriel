@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Polícia do Rio faz a *Operação Véu de Ouro* contra lavagem de R$ 50 milhões do CV",
+      "sub": "25 mandados de busca no RJ, AM, PR e DF, segundo a polícia",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

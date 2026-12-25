@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🛒",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: DAR7 / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Inflação* sobe a 0,36% em novembro e comida tem a maior alta desde 2022",
+      "sub": "IPCA acumula 4,82% em 12 meses, segundo o IBGE",
+      "fonte": "g1 / Folha / Estadão",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *pesou* no bolso:",
+      "itens": [
+        { "icone": "🍽️", "texto": "Alimentos e bebidas: *+1,70%*, maior alta desde abril de 2022" },
+        { "icone": "🍅", "texto": "*Tomate* sobe 43,36% no mês e 172,04% em 2026" },
+        { "icone": "📈", "texto": "12 meses em *4,82%*, acima do teto da meta (4,5%)" }
+      ],
+      "fonte": "IBGE / Poder360 / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type":"manchete","categoria":"Ciência","icone":"🌊","imagem":"foto1.jpg","creditoImagem":"Foto: Roberto Costa Pinto / CC BY-SA 4.0 / Wikimedia Commons","texto":"Estudo revela a maior *floresta marinha* tropical do mundo, em Abrolhos, na Bahia","sub":"Pesquisa foi publicada na revista Current Biology","fonte":"CNN Brasil / Folha","data":"08/12/2026","duracao":5},
+    {"type":"fatos","categoria":"Ciência","titulo":"O que o estudo *mostra*:","itens":[
+      {"icone":"📏","texto":"Cerca de *14.500 km²* de algas, 12 vezes o município do Rio"},
+      {"icone":"🌿","texto":"Formada por *sargaços* e algas pardas, que chegam a 1 metro"},
+      {"icone":"🌍","texto":"Produz cerca de *500 mil toneladas* de carbono por ano"}],"fonte":"CNN Brasil / Folha","duracao":5},
+    {"type":"fatos","categoria":"Ciência","titulo":"Quem fez e *como*:","itens":[
+      {"icone":"🔬","texto":"Liderado pela *UFRJ*, com PUC-Rio e Ufes"},
+      {"icone":"📡","texto":"Sonares e *81 estações* até 60 m de profundidade"},
+      {"icone":"🗺️","texto":"Área pode chegar a *20 mil km²*, segundo os cientistas"}],"fonte":"CNN Brasil / Folha","duracao":5},
+    {"type":"cta","texto":"Segue o *Seres HU* para notícias todo dia","botao":"Seguir","sub":"Brasil · Política · Famosos · Mundo","duracao":5}
+  ]
+}

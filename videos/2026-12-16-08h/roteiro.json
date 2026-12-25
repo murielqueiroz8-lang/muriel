@@ -1,0 +1,153 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Incêndio atinge dez embarcações em marina de Caraguatatuba (SP)"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 16/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Metrô *parado* e protesto: o que houve na *Zona Leste*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚇",
+   "texto": "Falha na *Linha 15-Prata* do Metrô de SP lota ônibus e leva a protesto",
+   "sub": "Estações ficaram fechadas até por volta das 7h",
+   "fonte": "g1 / Folha / Metrópoles",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔧",
+     "texto": "Falha em equipamento de via, entre *Oratório e São Lucas*"
+    },
+    {
+     "icone": "🚌",
+     "texto": "*30 ônibus* do plano Paese foram acionados"
+    },
+    {
+     "icone": "✅",
+     "texto": "Depois das *7h*, os trens voltaram a circular"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Que *linha* é essa?",
+   "texto": "A Linha 15-Prata é um *monotrilho* e foi a *sexta* linha do Metrô de São Paulo a entrar em operação.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🔥",
+   "texto": "Fio energizado cai em válvula de gás e causa incêndio no *Parque da Aclimação*",
+   "sub": "Bombeiros não registraram feridos",
+   "fonte": "Folha / Estadão",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *informaram*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Chamado às *18h49* de terça (15)"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Enel diz que as *causas são apuradas*"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Leste da Índia",
+   "bandeira": "🇮🇳"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⛏️",
+   "texto": "Explosão em mina de carvão na Índia já deixa *18 mortos*",
+   "sub": "Dezenas de trabalhadores seguem desaparecidos",
+   "fonte": "CNN Brasil / Estadão / Metrópoles",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *dizem* as autoridades:",
+   "itens": [
+    {
+     "icone": "🆘",
+     "texto": "Resgate enfrenta *gases tóxicos* e escombros"
+    },
+    {
+     "icone": "🔬",
+     "texto": "Prévia aponta *acúmulo de metano*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Falha na Linha 15-Prata",
+    "Incêndio na Aclimação",
+    "Mina na Índia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

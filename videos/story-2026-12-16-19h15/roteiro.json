@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🌧️",
+      "texto": "Chuva faz o *Tietê transbordar*, alaga mais de 50 vias em São Paulo e rodízio é suspenso",
+      "sub": "Marginal bloqueada e mais de mil km de lentidão; alerta de temporais segue",
+      "fonte": "Estadão / CNN Brasil / Folha", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

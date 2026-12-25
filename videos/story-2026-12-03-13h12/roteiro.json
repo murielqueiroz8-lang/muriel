@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Novo app da *Caixa* mostra saldos esquecidos, mas o banco diz que não é dinheiro novo",
+      "sub": "Valores já eram dos clientes; ver o saldo não garante saque imediato",
+      "fonte": "Agência Brasil / Estadão", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

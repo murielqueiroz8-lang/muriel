@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🚨",
+      "texto": "Explosão em fábrica de explosivos na *Sérvia* deixa mortos e centenas de feridos",
+      "sub": "Cidade de Baric foi evacuada; causa está sob investigação",
+      "fonte": "Folha / Estadão / CNN Brasil", "data": "12/12/2026", "duracao": 7 }
+  ]
+}

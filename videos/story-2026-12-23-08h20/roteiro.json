@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Salvador",
+      "icone": "🩸",
+      "texto": "Estoque de sangue está *crítico* na Bahia e a Hemoba pede *doações* neste fim de ano",
+      "sub": "7 dos 8 tipos em nível crítico. Doadores: 16 a 69 anos, mais de 50 kg, documento com foto",
+      "fonte": "Hemoba (Gov. da Bahia) / A Tarde",
+      "data": "22/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

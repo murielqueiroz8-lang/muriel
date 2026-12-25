@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎭",
+      "texto": "Carlos Alberto de Nóbrega diz que *faltou diálogo* com o SBT no fim de A Praça É Nossa",
+      "sub": "Em carta aberta, o humorista, de 90 anos, agradece à família Abravanel",
+      "fonte": "Folha / Estadão", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

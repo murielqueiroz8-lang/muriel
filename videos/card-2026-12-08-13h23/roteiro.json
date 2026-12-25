@@ -1,0 +1,53 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Educação",
+   "icone": "🎓",
+   "texto": "Dois professores brasileiros são finalistas do *\"Nobel da Educação\"*",
+   "sub": "Global Teacher Prize 2027 tem 50 finalistas de 36 países",
+   "fonte": "CNN Brasil / Poder360 / Estadão",
+   "data": "08/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Educação",
+   "titulo": "Quem são os *brasileiros*:",
+   "itens": [
+    {
+     "icone": "🧪",
+     "texto": "*Rodrigo da Vitória Gomes* dá aulas de química em escola dentro de unidade prisional em Linhares (ES)"
+    },
+    {
+     "icone": "🧬",
+     "texto": "*Paulo Roberto Jubilut*, de biologia, tem aulas gratuitas no YouTube"
+    },
+    {
+     "icone": "💰",
+     "texto": "O vencedor leva *US$ 1 milhão*"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360 / Estadão",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

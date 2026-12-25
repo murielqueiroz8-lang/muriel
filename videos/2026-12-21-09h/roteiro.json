@@ -1,0 +1,37 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": [
+  "Falso mecânico é preso suspeito de golpes em idosos no Rio",
+  "Papa Leão XIV cobra ação firme do Vaticano contra abusos sexuais na Igreja"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 21/12 · 09h"},
+  {"type": "hook", "etiqueta": "notícia do dia · 21/12", "texto": "Um *tiro* no carro de uma *prefeita* e um *rombo* de R$ 4,5 bi", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Aracaju", "duracao": 1.3},
+  {"type": "local", "lugar": "Aracaju, SE", "bandeira": "🇧🇷"},
+  {"categoria": "Brasil", "type": "manchete", "icone": "🚓", "texto": "Suspeito de atirar contra o carro da *prefeita de Aracaju* é preso", "sub": "Emília Corrêa não ficou ferida", "fonte": "g1, Poder360 e Metrópoles", "data": "21/12/2026"},
+  {"categoria": "Brasil", "type": "fatos", "titulo": "O que se sabe:", "itens": [
+    {"icone": "📅", "texto": "O tiro atingiu o carro no *domingo (20)*"},
+    {"icone": "🛡️", "texto": "Segundo a polícia, ela *não era o alvo*"},
+    {"icone": "🔎", "texto": "A *investigação* segue em andamento"}
+  ], "fonte": "g1 e Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Casas Bahia", "duracao": 1.3},
+  {"categoria": "Economia", "type": "manchete", "icone": "🏬", "texto": "*Casas Bahia* tem prejuízo de quase *R$ 4,5 bilhões* no 3º trimestre", "sub": "Empresa está em recuperação judicial", "fonte": "g1 e Folha", "data": "21/12/2026"},
+  {"categoria": "Economia", "type": "fatos", "titulo": "Os números:", "itens": [
+    {"icone": "📉", "texto": "Receita caiu quase *38%*, para R$ 4,28 bi"},
+    {"icone": "🏪", "texto": "*299 lojas* fechadas no trimestre"},
+    {"icone": "🏢", "texto": "Restam *735 lojas* em setembro"}
+  ], "fonte": "g1 e Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Concurso", "duracao": 1.3},
+  {"categoria": "Brasil", "type": "manchete", "icone": "💼", "texto": "*ANPD* publica edital do *primeiro concurso* da sua história, com *50 vagas*", "sub": "Salário inicial de R$ 17,7 mil", "fonte": "g1 e Poder360", "data": "21/12/2026"},
+  {"categoria": "Brasil", "type": "fatos", "titulo": "Como participar:", "itens": [
+    {"icone": "📝", "texto": "Inscrições de *28/12 a 25/01*, no Cebraspe"},
+    {"icone": "💰", "texto": "Taxa de *R$ 160*"},
+    {"icone": "📆", "texto": "Provas em *18 de abril*, nas capitais"}
+  ], "fonte": "g1 e Poder360"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Prefeita de Aracaju", "Casas Bahia", "Concurso da ANPD"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

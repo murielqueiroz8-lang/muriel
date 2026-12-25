@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": ["Domingo da Política: toda semana um tema explicado de forma simples"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 20/12 · 11h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 20/12", "texto": "Quem escolhe os *ministros do STF*?", "sub": "O Supremo em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que faz", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⚖️", "texto": "O *STF* é a última palavra sobre o que diz a *Constituição*", "sub": "A corte tem 11 ministros", "fonte": "CNN Brasil / Senado Federal", "data": "Constituição, art. 101"},
+  {"categoria": "Política", "type": "fatos", "titulo": "No dia a dia:", "itens": [
+    {"icone": "📖", "texto": "Garante que a *Constituição* seja respeitada"},
+    {"icone": "🔎", "texto": "Julga questões *constitucionais*"},
+    {"icone": "🏛️", "texto": "Fiscaliza atos do *Executivo* e do *Legislativo*"}
+   ], "fonte": "CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Como entra", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "✍️", "texto": "O *presidente* indica e o *Senado* aprova o ministro", "sub": "Escolha por maioria absoluta: 41 dos 81 senadores", "fonte": "Senado Federal", "data": "Constituição, art. 101"},
+  {"categoria": "Política", "type": "fatos", "titulo": "O passo a passo:", "itens": [
+    {"icone": "1️⃣", "texto": "O presidente *indica* um nome"},
+    {"icone": "🎤", "texto": "*Sabatina* na CCJ do Senado"},
+    {"icone": "🗳️", "texto": "Votação no *plenário*, depois nomeação"}
+   ], "fonte": "Senado Federal / CNN Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Quem pode", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📋", "texto": "O ministro precisa ter *notável saber jurídico* e *reputação ilibada*", "sub": "Mais de 35 anos de idade; brasileiro nato", "fonte": "Senado Federal / CNN Brasil", "data": "Constituição, art. 101"},
+  {"categoria": "Política", "type": "fatos", "titulo": "E até quando?", "itens": [
+    {"icone": "⏳", "texto": "Fica no cargo até a *aposentadoria compulsória*"},
+    {"icone": "🎂", "texto": "Ela vem aos *75 anos*"},
+    {"icone": "🚪", "texto": "A vaga só abre com *saída* do ministro"}
+   ], "fonte": "Correio Braziliense / STF"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "O Senado já *barrou* um indicado?", "texto": "Sim: em *1894* o Senado rejeitou *5 indicações* ao STF. Segundo o Senado, não houve outras desde então.", "fonte": "Senado Federal"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

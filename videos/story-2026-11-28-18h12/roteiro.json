@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula defende *Trabuco* na Fazenda e diz que o futuro ministro é de *confiança*",
+      "sub": "Presidente afirma que não vai trabalhar contra os mais pobres",
+      "fonte": "Seu Dinheiro / Jornal do Tocantins", "data": "28/11/2026", "duracao": 6.5 }
+  ]
+}

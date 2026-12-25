@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "💍",
+      "texto": "Camila Pitanga se casa com o dramaturgo *Patrick Pessoa* em cerimônia no Rio de Janeiro",
+      "sub": "Festa reuniu amigos e família no domingo",
+      "fonte": "Folha / Metrópoles", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

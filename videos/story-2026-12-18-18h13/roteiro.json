@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "📍",
+      "texto": "Jorge e Mateus cancelam show no *Festival Virada Salvador* 2027",
+      "sub": "Prefeitura diz que a dupla alegou ajustes de agenda e vai anunciar substituto na próxima semana",
+      "fonte": "Correio / A Tarde", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

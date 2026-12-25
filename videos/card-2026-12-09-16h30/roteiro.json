@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Justiça",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Supremo Tribunal Federal STF / Public domain / Wikimedia Commons",
+      "texto": "*STF* decide por unanimidade que consulta prévia a *indígenas* sobre obras é constitucional",
+      "sub": "Corte rejeitou ação de Roraima contra a Convenção 169 da OIT",
+      "fonte": "g1 / Poder360",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Justiça",
+      "titulo": "O que o STF *decidiu*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Decisão *unânime*: ação de Roraima (ADI 5905) foi *negada*"
+        },
+        {
+          "icone": "📜",
+          "texto": "Consulta vale para obras e projetos que afetem *territórios indígenas*"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "A consulta *não tem poder de veto*: o governo precisa ouvir, não obter aprovação"
+        }
+      ],
+      "fonte": "g1 / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

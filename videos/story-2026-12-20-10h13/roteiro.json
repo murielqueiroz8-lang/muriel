@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "texto": "Governo publica *MP* para executar acordo do BRB, homologado por Fux no STF",
+      "sub": "Caixa fará os pagamentos; União não assume as obrigações",
+      "fonte": "g1 / Folha / Estadão / CNN Brasil",
+      "data": "19/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

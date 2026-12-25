@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏭",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paulo JC Nogueira / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*Gerdau* suspende contratos de mais de 100 trabalhadores em Divinópolis (MG)",
+      "sub": "Medida vale para o setor de laminação a partir de janeiro",
+      "fonte": "g1 / Metrópoles",
+      "data": "11/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {"icone": "📅", "texto": "Suspensão de *3 meses*, a partir de janeiro de 2027"},
+        {"icone": "⛏️", "texto": "Empresa cita *falta de minério* a custo competitivo"},
+        {"icone": "📚", "texto": "Segundo o sindicato, os trabalhadores farão *curso de qualificação*"}
+      ],
+      "fonte": "g1 / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como *chegou* até aqui:",
+      "itens": [
+        {"icone": "🔥", "texto": "Em *novembro*, a Gerdau encerrou a produção de aço na cidade"},
+        {"icone": "👷", "texto": "Foram *278 desligados*, segundo o Metrópoles"},
+        {"icone": "🔢", "texto": "Número de afetados: *118* (sindicato) ou *140* (Metrópoles)"}
+      ],
+      "fonte": "g1 / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

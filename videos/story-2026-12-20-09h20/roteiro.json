@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Você sabia?",
+      "icone": "📜",
+      "texto": "O presidente *não pode vetar* uma PEC: ela é promulgada pelo Congresso",
+      "sub": "Precisa de 3/5 em dois turnos nas duas Casas",
+      "fonte": "Câmara dos Deputados / Band",
+      "data": "Constituição, art. 60",
+      "duracao": 6.5
+    }
+  ]
+}

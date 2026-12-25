@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "O que é uma *súmula vinculante* e por que ela vale para todo o Judiciário?",
+      "sub": "Domingo da Política · sem juridiquês",
+      "fonte": "Senado Federal / Constituição (art. 103-A)",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "Só o *STF* edita, com voto de *2/3* dos ministros (8 de 11)"
+        },
+        {
+          "icone": "📜",
+          "texto": "Vem de *decisões repetidas* sobre a Constituição e muitos processos iguais"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Vale para *todos os juízes* e para a *administração pública*"
+        }
+      ],
+      "fonte": "Senado Federal / Constituição (art. 103-A)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

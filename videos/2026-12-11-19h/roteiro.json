@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Aneel aprova tarifa de energia com preços diferentes por horário",
+  "São Paulo entra em estado de atenção para alagamentos após chuva forte"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Fica ligado: o que *circula* e o que é *verdade*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "🧾",
+   "fake": true,
+   "texto": "É *falso* que todo autônomo terá de ter o *CNPJ técnico* em 2027",
+   "sub": "Lupa: quem fatura até R$ 55 mil por ano está dispensado",
+   "fonte": "Lupa (checagem)",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Vale para *parte* dos autônomos, desde 1º/01/2027"
+    },
+    {
+     "icone": "✅",
+     "texto": "Quem fatura *até R$ 55 mil* por ano é dispensado"
+    },
+    {
+     "icone": "📝",
+     "texto": "É só *cadastro*: não cria imposto"
+    }
+   ],
+   "fonte": "Lupa / Band / InvestNews"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "💸",
+   "fake": true,
+   "texto": "É *falso* que Lula anunciou salário mínimo de *R$ 2.500* em 2027",
+   "sub": "Aos Fatos: o vídeo é deepfake, feito com inteligência artificial",
+   "fonte": "Aos Fatos (checagem)",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🤖",
+     "texto": "Vídeo feito com *IA* sobre imagem de outubro"
+    },
+    {
+     "icone": "💰",
+     "texto": "Piso de 2027 deve ficar em *R$ 1.743*"
+    },
+    {
+     "icone": "📜",
+     "texto": "Falta o *decreto* oficial"
+    }
+   ],
+   "fonte": "Aos Fatos / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "🖼️",
+   "fake": true,
+   "texto": "É *falsa* a foto de *Milei rindo de Lula* em reunião do Mercosul",
+   "sub": "g1 e Lupa: a imagem foi gerada por inteligência artificial",
+   "fonte": "g1 Fato ou Fake / Lupa",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Fica ligado",
+   "pergunta": "Como *descobriram*?",
+   "texto": "Fotos oficiais mostram *Lula e Milei em lados opostos* da mesa. Na foto falsa, estão lado a lado.",
+   "fonte": "Lupa"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual checagem *mais* te surpreendeu?",
+   "opcoes": [
+    "CNPJ técnico",
+    "Salário mínimo",
+    "Foto do Mercosul"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

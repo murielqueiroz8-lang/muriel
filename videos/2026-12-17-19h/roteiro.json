@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+  "Brasil faz primeiro leilão de ferrovia de cargas em mais de cinco anos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Fica ligado · 17/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Será que *isso* é verdade? *3 boatos* que circulam hoje",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "🖐️",
+   "fake": true,
+   "texto": "É *falso* que vídeo mostre *Lula* com cinco dedos na mão esquerda",
+   "sub": "O vídeo foi espelhado: a mão que aparece é a direita",
+   "fonte": "Lupa / Aos Fatos (checagem)",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🪞",
+     "texto": "A imagem foi *espelhada* no vídeo"
+    },
+    {
+     "icone": "🎥",
+     "texto": "O original é de *28 de novembro*, numa live"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Em fotos recentes, a *mão esquerda* segue sem o mindinho"
+    }
+   ],
+   "fonte": "Lupa / Aos Fatos"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "🎤",
+   "fake": true,
+   "texto": "É *falso* que *Roberto Carlos* vá escolher fãs para ajudar com dinheiro",
+   "sub": "A voz do vídeo foi gerada por inteligência artificial",
+   "fonte": "Lupa / Boatos.org (checagem)",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Não há *nenhum anúncio* nos canais oficiais do cantor"
+    },
+    {
+     "icone": "🤖",
+     "texto": "A *narração* foi feita com *IA*"
+    },
+    {
+     "icone": "📣",
+     "texto": "Em julho, a *assessoria* já alertou sobre vídeos falsos"
+    }
+   ],
+   "fonte": "Lupa"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "🎬",
+   "fake": true,
+   "texto": "É *falso* que vídeo mostre o líder de *Cuba* desafiando *Trump*",
+   "sub": "Trata-se de uma deepfake feita a partir de um discurso de Maduro",
+   "fonte": "Aos Fatos / AFP (checagem)",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "texto": "O vídeo usa um discurso de *Nicolás Maduro* de *30 de julho de 2024*, em que ele falava de um *adversário eleitoral*, e *não de Trump*.",
+   "etiqueta": "O que é verdade",
+   "fonte": "Aos Fatos"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual boato você *já recebeu* no zap?",
+   "opcoes": [
+    "Lula com 5 dedos",
+    "Roberto Carlos",
+    "Cuba e Trump"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

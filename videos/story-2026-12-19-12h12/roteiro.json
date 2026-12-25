@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "⚖️",
+      "texto": "Primeira Turma do *STF condena* ex-assessor do TSE a 11 anos e 4 meses de prisão",
+      "sub": "Cármen Lúcia divergiu em um dos crimes; Tagliaferro está na Itália",
+      "fonte": "Folha / Poder360", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

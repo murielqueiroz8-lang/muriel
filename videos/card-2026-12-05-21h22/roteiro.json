@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🌫️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Nayaniteixeira / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "*Santarém* (PA) soma 434 casos de intoxicação por fumaça em 2026",
+     "sub": "Só nas últimas 24 horas foram 42 atendimentos, diz a prefeitura",
+     "fonte": "Agência Brasil / g1", "data": "05/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que se *sabe*:",
+     "itens": [
+       {"icone": "🏫", "texto": "Aulas presenciais da rede municipal *suspensas de 4 a 11/12*"},
+       {"icone": "🌡️", "texto": "Qualidade do ar *ruim* (índice 99), após *216* na quinta (3)"},
+       {"icone": "🔥", "texto": "Pará tem *9 das 10* cidades com mais queimadas, segundo o Inpe"}
+     ],
+     "fonte": "Agência Brasil / g1", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {"type": "manchete", "categoria": "Política", "icone": "🔎",
+     "texto": "Você sabia? O Senado tem painel *aberto* para ver onde vão as *emendas*",
+     "sub": "O Siga Brasil mostra beneficiários e valores pagos",
+     "fonte": "Agência Senado", "data": "01/12/2025", "duracao": 6.5, "etiqueta": "Domingo da Política"}
+  ]
+}

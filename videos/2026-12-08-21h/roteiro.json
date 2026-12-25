@@ -1,0 +1,93 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "contador": "1/3",
+   "texto": "Congresso e governo acertam *corte menor* nas emendas: cerca de *R$ 11 bi*, não *R$ 17 bi*",
+   "sub": "Votação do pacote fiscal está prevista para quarta (9)",
+   "fonte": "Folha, Estadão e g1",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "itens": [
+    {
+     "icone": "✂️",
+     "texto": "O governo propôs cortar *30%* das emendas, o que daria *R$ 17,2 bilhões*"
+    },
+    {
+     "icone": "📋",
+     "texto": "O corte menor atingiria as *emendas de bancada*, não as individuais"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mídia",
+   "icone": "📰",
+   "contador": "2/3",
+   "texto": "Editora Globo *encerra o jornal Extra* após 28 anos; última edição sai no *domingo (13)*",
+   "sub": "O conteúdo passa a integrar o jornal *O Globo*",
+   "fonte": "Agência Brasil e Folha",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mídia",
+   "itens": [
+    {
+     "icone": "🗞️",
+     "texto": "Os jornais de *bairro* do O Globo também deixam de circular"
+    },
+    {
+     "icone": "👥",
+     "texto": "O sindicato fala em cerca de *30 demissões*"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🧸",
+   "contador": "3/3",
+   "texto": "*Messi* é o primeiro jogador de futebol a ganhar um boneco *Ken*, da Mattel",
+   "sub": "Lançamento foi nesta terça (8)",
+   "fonte": "CNN Brasil e Folha",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "itens": [
+    {
+     "icone": "🏀",
+     "texto": "Na coleção já estão *LeBron James*, *Lenny Kravitz* e *Shaun White*"
+    },
+    {
+     "icone": "👟",
+     "texto": "O boneco tem as *tatuagens* de Messi e tênis da parceria com a *adidas*"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

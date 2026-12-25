@@ -1,0 +1,4 @@
+https://www.bbc.com/portuguese/articles/c38x0kxl87lro
+https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml
+https://www.gazetadopovo.com.br/mundo/g20-lula-abre-negociacoes-mexico-canada-acordo-comercial-seguranca/
+Checagem: 3 veículos lidos com ler.py (BBC, g1, Gazeta); busca por boato/falso sem checagem contrária; início de negociação (sem acordo assinado).

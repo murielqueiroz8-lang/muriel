@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Governo lança o site *Fim da 6x1* com regras, perguntas e assistente virtual para tirar dúvidas",
+      "sub": "Acesso gratuito em fimda6por1.trabalho.gov.br",
+      "fonte": "g1 / Estadão / gov.br", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

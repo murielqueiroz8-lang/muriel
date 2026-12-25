@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🐼",
+      "texto": "Brasil faz a *primeira emissão* de títulos em iuanes na China e capta *4,5 bilhões*",
+      "sub": "Os chamados \"panda bonds\", anunciados pelo Tesouro Nacional",
+      "fonte": "g1 / InfoMoney (Reuters)",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os *números* da emissão:",
+      "itens": [
+        { "icone": "⏳", "texto": "*3,9 bi* de iuanes vencem em *2029*, com juros de *2,60%* ao ano" },
+        { "icone": "⌛", "texto": "*600 milhões* vencem em *2031*, com juros de *2,99%* ao ano" },
+        { "icone": "🇨🇳", "texto": "Venda no *mercado doméstico da China*, em iuanes" }
+      ],
+      "fonte": "g1 / InfoMoney (Reuters)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Por que o Tesouro *fez isso*:",
+      "itens": [
+        { "icone": "🌍", "texto": "*Diversificar* investidores e moedas de captação" },
+        { "icone": "🏭", "texto": "Criar *referência de juros* para empresas brasileiras na China" },
+        { "icone": "💶", "texto": "Em abril, o Brasil captou *5 bi de euros* em títulos" }
+      ],
+      "fonte": "g1 / InfoMoney (Reuters)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

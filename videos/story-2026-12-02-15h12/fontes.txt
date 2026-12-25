@@ -1,0 +1,4 @@
+https://g1.globo.com/mundo/noticia/2026/12/02/ex-primeira-dama-do-paraguai-esposa-de-santiago-pena-e-acusada-de-enriquecimento-ilicito-e-lavagem-de-dinheiro.ghtml
+https://www.estadao.com.br/internacional/ex-primeira-dama-do-paraguai-indiciada-por-lavagem-de-dinheiro-e-enriquecimento-ilicito-npr/
+https://www.infomoney.com.br/mundo/mp-do-paraguai-acusa-ex-primeira-dama-de-enriquecimento-ilicito-e-lavagem-de-dinheiro/
+Checagem: 3 veículos lidos com ler.py (acusação formal em 02/12, Procuradoria); WebSearch "boato/falso" sem nenhuma checagem contrária; fontes extras em espanhol (La Jornada, El Universal) confirmam. Tema sensível: tom sóbrio, sem selo, sem foto, "é acusada".

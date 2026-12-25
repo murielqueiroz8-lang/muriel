@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Clima",
+      "icone": "⛈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Lgjunior / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Defesa Civil alerta para *temporais* em todo o estado de SP até domingo (13)",
+      "sub": "Raios, ventos fortes e até granizo; chuva de 40 a 60 mm em várias regiões",
+      "fonte": "Agência Brasil / g1",
+      "data": "12/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "O que a Defesa Civil *prevê*:",
+      "itens": [
+        {
+          "icone": "🌧️",
+          "texto": "Acumulados de *40 a 60 mm* na capital, Grande SP, Baixada e várias regiões do interior"
+        },
+        {
+          "icone": "⚡",
+          "texto": "No domingo, risco maior de *raios, rajadas de vento e granizo*"
+        },
+        {
+          "icone": "🌊",
+          "texto": "Em *Campinas*, atenção a transbordamento de rios e deslizamentos"
+        }
+      ],
+      "fonte": "Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "Como *se proteger*:",
+      "itens": [
+        {
+          "icone": "🚗",
+          "texto": "Não atravesse *ruas alagadas*, nem de carro"
+        },
+        {
+          "icone": "🏠",
+          "texto": "Rachaduras ou água barrenta? *Saia* do local e acione a Defesa Civil: *199*"
+        },
+        {
+          "icone": "📲",
+          "texto": "Alertas grátis por SMS: envie o *CEP* para *40199*"
+        }
+      ],
+      "fonte": "g1 / Defesa Civil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

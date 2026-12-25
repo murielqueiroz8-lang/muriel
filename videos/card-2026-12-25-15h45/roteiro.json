@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Eurico Zimbres / CC BY-SA 2.5 / Wikimedia Commons",
+   "texto": "*Congresso* chega ao fim da legislatura com *32%* de ruim ou péssimo",
+   "sub": "Em setembro eram 37%; em dezembro de 2022, 26%",
+   "fonte": "Datafolha, via Folha e CNN Brasil",
+   "data": "25/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como o país *avalia*:",
+   "itens": [
+    {
+     "icone": "😐",
+     "texto": "*43%* consideram o trabalho regular"
+    },
+    {
+     "icone": "👍",
+     "texto": "*20%* consideram ótimo ou bom"
+    },
+    {
+     "icone": "📊",
+     "texto": "Recorde negativo em fim de legislatura: *48%*, em 2018"
+    }
+   ],
+   "fonte": "Datafolha: 2.002 pessoas, 16 e 17/12, margem de 2 pontos",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "E o *novo* Congresso?",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "*46%* esperam desempenho ótimo ou bom"
+    },
+    {
+     "icone": "➖",
+     "texto": "*31%* esperam desempenho regular"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "*15%* esperam ruim ou péssimo"
+    }
+   ],
+   "fonte": "Datafolha, via Folha e CNN Brasil · posse em fevereiro de 2027",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

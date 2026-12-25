@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🌬️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: sede da Petrobras (RJ) · Marinelson Almeida / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Cinco anos depois, *Petrobras* volta à *energia eólica* com usina na Bahia",
+      "sub": "Parceria com a francesa EDF power solutions",
+      "fonte": "CNN Brasil / Folha",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como vai *funcionar*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Cerca de *R$ 1,2 bilhão* em investimento; Petrobras terá *50%*"
+        },
+        {
+          "icone": "⚡",
+          "texto": "*167,4 MW* de capacidade, com operação prevista para *2029*"
+        },
+        {
+          "icone": "🚢",
+          "texto": "Energia para consumo da *Transpetro*, subsidiária de logística"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "E o que *aconteceu* antes?",
+      "itens": [
+        {
+          "icone": "📤",
+          "texto": "Em *2021*, a estatal saiu da eólica ao vender as fatias em Mangue Seco (RN)"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Agora pagará *R$ 82 milhões* à EDF pelo projeto já desenvolvido (valor sujeito a ajuste)"
+        },
+        {
+          "icone": "📋",
+          "texto": "O negócio ainda depende do aval de *órgãos reguladores*"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

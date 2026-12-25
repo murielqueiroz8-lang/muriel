@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🏆",
+      "texto": "Palmeiras desembarca com o *quarto título* da Libertadores e é recebido por multidão no CT",
+      "sub": "Elenco chegou a Guarulhos às 3h e festejou em trio elétrico",
+      "fonte": "CNN Brasil / g1", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

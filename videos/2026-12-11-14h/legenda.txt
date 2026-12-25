@@ -1,0 +1,19 @@
+A PEC do ajuste fiscal passou de vez na Câmara? E o André fica no Corinthians? 👀
+
+🏛️ A Câmara aprovou em 2º turno a PEC do ajuste fiscal, por 362 votos a 121.
+⚽ O Corinthians suspendeu na Justiça a rescisão do contrato do volante André; o clube diz que o vínculo foi preservado.
+🕯️ Ataques a ônibus no sul da Ucrânia deixam ao menos 20 mortos, segundo autoridades locais.
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+A) PEC do ajuste fiscal  B) André no Corinthians  C) Ataques na Ucrânia
+
+Segue para notícias todo dia!
+
+#noticias #brasil #noticiadodia #politica #economia #corinthians #ucrania #ajustefiscal #sereshu
+
+---
+Fontes (não postar)
+1. PEC 2º turno: https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml ; https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/ ; https://www.cnnbrasil.com.br/politica/camara-retoma-analise-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo/ . Lidas g1, Estadão, CNN; placar 362x121 igual em g1/Estadão e em outros veículos; sem checagem de boato. Fato novo (2º turno) em relação ao vídeo das 7h e das 12h.
+2. Corinthians/André: https://www.estadao.com.br/esportes/futebol/corinthians-obtem-liminar-para-suspender-rescisao-de-contrato-de-andre-npres/ ; https://www.metropoles.com/esportes/corinthians-consegue-suspender-rescisao-de-contrato-de-andre . Estadão lida; Metrópoles conferida via WebFetch (decisão TRT-2, vínculo preservado segundo o clube); sem boato achado.
+3. Ucrânia: https://www1.folha.uol.com.br/mundo/2026/12/ataques-a-onibus-deixam-25-mortos-no-sul-da-ucrania.shtml ; https://www.estadao.com.br/internacional/ataque-russo-a-onibus-deixa-mortos-feridos-na-ucrania-npr/ ; g1 (grupo do noticias.py). Folha e Estadão lidas; usado o consenso (ao menos 20 mortos, segundo autoridades locais; Rússia sem comentar); tom sóbrio, sem meme nem foto.
+Ticker: Gaviões (CNN Brasil + Estadão, noticias.py).

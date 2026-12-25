@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 14h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "Como *funciona* uma *eleição* no Brasil?", "sub": "Entenda em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Quem pode votar", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "imagem": "foto1.jpg", "creditoImagem": "Foto: TSE - Tribunal Superior Eleitoral / Public domain / Wikimedia Commons", "texto": "O voto é *obrigatório* a partir dos *18 anos*", "sub": "Segundo a Constituição, é facultativo aos 16 e 17 anos", "fonte": "Constituição Federal, art. 14", "data": "Planalto"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Voto facultativo:", "itens": [
+    {"icone": "🧑", "texto": "Maiores de *16* e menores de *18 anos*"},
+    {"icone": "👴", "texto": "Maiores de *70 anos* e analfabetos"}
+   ], "fonte": "Constituição Federal, art. 14"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Majoritário", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏆", "texto": "Para *presidente*, *governador*, *senador* e *prefeito*, vence quem tem *mais votos*", "sub": "É o sistema majoritário", "fonte": "Câmara dos Deputados", "data": "Portal da Câmara"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Segundo turno:", "itens": [
+    {"icone": "🔁", "texto": "Se ninguém tem *mais da metade* dos votos válidos, os 2 mais votados disputam"},
+    {"icone": "🏙️", "texto": "Prefeito: só em cidades com *mais de 200 mil eleitores*"}
+   ], "fonte": "Constituição · Agência Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Proporcional", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📊", "texto": "*Deputados* e *vereadores* são eleitos pelo sistema *proporcional*", "sub": "O voto no candidato também conta para o partido", "fonte": "Câmara dos Deputados", "data": "Portal da Câmara"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Como funciona:", "itens": [
+    {"icone": "➗", "texto": "Votos válidos ÷ vagas = *quociente eleitoral*"},
+    {"icone": "🎟️", "texto": "Cada partido ganha vagas conforme seus votos"}
+   ], "fonte": "Câmara dos Deputados"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Voto em branco conta?", "texto": "Não. *Brancos* e *nulos* não entram no cálculo dos *votos válidos*, que decide quem vence.", "fonte": "Câmara dos Deputados · Agência Brasil"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Emendas", "CPI", "Impeachment"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

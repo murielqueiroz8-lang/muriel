@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Wilfredo Rodríguez (Wilfredor) / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Voos cancelados causam *tumulto em Guarulhos* na véspera de Natal",
+      "sub": "Problemas começaram na quarta (23) e ainda eram sentidos nesta quinta",
+      "fonte": "Estadão / CNN Brasil / InfoMoney",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "🛫",
+          "texto": "*19 voos* afetados na quarta, *5 cancelados*, diz a GRU Airport"
+        },
+        {
+          "icone": "🌧️",
+          "texto": "Gol aponta o *mau tempo*; Latam cita razões *técnicas e operacionais*, incluindo o clima"
+        },
+        {
+          "icone": "👮",
+          "texto": "Polícia Federal foi ao terminal para *conter a situação*"
+        }
+      ],
+      "fonte": "Estadão / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seus direitos",
+      "titulo": "Seu voo *atrasou* ou foi *cancelado*?",
+      "itens": [
+        {
+          "icone": "🍽️",
+          "texto": "Espera de *2 horas*: a empresa deve oferecer *alimentação*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Cancelamento ou mais de *4 horas*: você escolhe *reacomodação, reembolso* ou outro transporte"
+        },
+        {
+          "icone": "🏨",
+          "texto": "Após 4 horas, se for preciso pernoitar: *hotel e transporte*. Vale mesmo com mau tempo"
+        }
+      ],
+      "fonte": "Anac / Ministério de Portos e Aeroportos",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

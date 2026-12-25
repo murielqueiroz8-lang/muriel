@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Mundo",
+      "icone": "🇩🇪",
+      "texto": "Candidato da *AfD*, de extrema direita, é eleito premiê de estado alemão",
+      "sub": "Primeira vez desde a 2ª Guerra",
+      "fonte": "g1 / BBC News Brasil",
+      "data": "08/12/2026",
+      "duracao": 7
+    }
+  ]
+}

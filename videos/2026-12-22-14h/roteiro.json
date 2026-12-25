@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Ferrari inicia conversas com Christian Horner para chefiar a equipe, diz site italiano"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 22/12 · 14h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem *recusou* ser ministro de *Lula*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasília", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "texto": "Marcos Pereira diz que *recusou convite* para ser ministro de Lula", "sub": "O presidente do Republicanos cita respeito ao eleitor de centro-direita", "fonte": "g1 / CNN Brasil", "data": "22/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *ele disse*:", "itens": [{"icone": "🗣️", "texto": "\"Fui convidado, mas *não pude aceitar*\""}, {"icone": "🤝", "texto": "Diz que *não foi por pressão* e torce para o governo ir bem"}, {"icone": "📋", "texto": "Governo já confirmou *8 ministros*, segundo o g1"}], "fonte": "g1 / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasília", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🚔", "texto": "PF faz operação com *buscas no escritório* do senador Flávio Bolsonaro", "sub": "Caso apura suspeita de lavagem de dinheiro com apostas", "fonte": "g1 / CNN Brasil / Folha", "data": "22/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:", "itens": [{"icone": "⚖️", "texto": "Flávio e o advogado Willer Tomaz são *investigados no STF*"}, {"icone": "🎰", "texto": "A PF apura *empresas e plataformas de apostas*"}, {"icone": "🛡️", "texto": "Os dois reconhecem *amizade* e dizem não ter negócios"}], "fonte": "g1 / CNN Brasil / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "San Isidro, Argentina", "bandeira": "🇦🇷"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "⚖️", "texto": "Justiça argentina condena equipe médica de *Maradona* pela morte do craque", "sub": "Neurocirurgião pegou 10 anos de prisão", "fonte": "Folha / Estadão / g1 / CNN Brasil", "data": "22/12/2026"},
+  {"type": "curiosidade", "categoria": "Mundo", "etiqueta": "Você sabia?", "pergunta": "E agora, eles vão presos?", "texto": "Os condenados *não serão presos* até se esgotarem todos os recursos, segundo a Folha.", "fonte": "Folha"},
+  {"type": "enquete", "pergunta": "Qual notícia mais te *chamou atenção*?", "opcoes": ["Ministério de Lula", "Operação da PF", "Caso Maradona"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

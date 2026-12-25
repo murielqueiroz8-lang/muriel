@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Clima",
+      "icone": "🌧️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Donatas Dabravolskas / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Frente fria* traz chuva forte ao Sudeste e ao Centro-Oeste nesta sexta",
+      "sub": "Inmet prevê grandes acumulados no litoral paulista, no sudeste de Minas e no Rio",
+      "fonte": "Agência Brasil / CNN Brasil / InfoMoney",
+      "data": "04/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Clima",
+      "titulo": "O que *diz* o Inmet:",
+      "itens": [
+        {"icone": "⚠️", "texto": "*Aviso amarelo* de tempestades em SP, RJ, sul do ES e partes de MG"},
+        {"icone": "🏙️", "texto": "São Paulo tem mínima de *15 °C* e a chuva segue no sábado (5)"},
+        {"icone": "🌳", "texto": "No Norte, a chuva pode *reduzir* as condições para queimadas"}
+      ],
+      "fonte": "Agência Brasil / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

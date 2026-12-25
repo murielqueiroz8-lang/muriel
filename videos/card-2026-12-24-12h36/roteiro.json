@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💵",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: O Tribunal da Democracia / Public domain / Wikimedia Commons",
+      "texto": "Salário mínimo de *R$ 1.743*: o que muda *além do salário* em 2027",
+      "sub": "Decreto publicado; valor vale a partir de 1º de janeiro",
+      "fonte": "Folha / CNN Brasil / Poder360 / Estadão",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Também *mexe* com:",
+      "itens": [
+        {
+          "icone": "👵",
+          "texto": "Piso do *INSS* e *BPC*: passam a *R$ 1.743*"
+        },
+        {
+          "icone": "🧾",
+          "texto": "*MEI*: a parte do INSS vai de R$ 81,05 para *R$ 87,15*"
+        },
+        {
+          "icone": "🤝",
+          "texto": "*Seguro-desemprego*: a parcela mínima vira *R$ 1.743*"
+        }
+      ],
+      "fonte": "Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "A *conta* do reajuste:",
+      "itens": [
+        {
+          "icone": "📈",
+          "texto": "Sai de R$ 1.621: mais *R$ 122*, alta de *7,5%*"
+        },
+        {
+          "icone": "🧮",
+          "texto": "Inflação (INPC) de *4,89%* mais ganho real de *2,5%*"
+        },
+        {
+          "icone": "⏱️",
+          "texto": "Em janeiro, o dia vale *R$ 58,10* e a hora, *R$ 8,30*"
+        }
+      ],
+      "fonte": "Folha / CNN Brasil / Poder360 / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

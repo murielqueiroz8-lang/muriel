@@ -1,0 +1,133 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump sanciona verba e evita paralisação do governo dos EUA, dizem CNN Brasil e Agência Brasil",
+  "Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual, dizem g1 e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A *Covid* voltou a subir e a Bahia ganhou *selo azul*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🦠",
+   "texto": "*Covid-19* responde por *58%* das mortes por síndromes respiratórias no Brasil",
+   "sub": "Dado das últimas 4 semanas, no boletim InfoGripe da Fiocruz",
+   "fonte": "Fiocruz / Estadão / InfoMoney",
+   "data": "11-12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Casos graves *sobem* em 11 estados e no DF"
+    },
+    {
+     "icone": "🩺",
+     "texto": "Ministro diz que *não indica* nova pandemia"
+    },
+    {
+     "icone": "💉",
+     "texto": "Ministério pede *vacina em dia*"
+    }
+   ],
+   "fonte": "Fiocruz / Estadão / A Tarde"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Isso é *pior* que 2023?",
+   "texto": "Não. Até novembro de 2026 foram *494 mortes* por Covid grave, contra *4.086* no mesmo período de 2023.",
+   "fonte": "Estadão / A Tarde"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Camaçari, BA",
+   "bandeira": "🇧🇷",
+   "texto": "Praias da *Bahia* recebem o selo *Bandeira Azul*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🏖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Delta82 / domínio público / Wikimedia Commons",
+   "texto": "Camaçari tem *quatro praias* com a *Bandeira Azul*, selo internacional",
+   "sub": "Caribinho e Genipabu ganharam pela primeira vez; Paraíso e Espera renovaram",
+   "fonte": "A Tarde / Alô Alô Bahia",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Maryland, EUA",
+   "bandeira": "🇺🇸",
+   "texto": "Um estado americano declarou *emergência*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🛡️",
+   "texto": "Maryland declara *emergência* após ataques cibernéticos que o governador ligou à *IA*",
+   "sub": "Ao menos 12 estados tiveram sistemas de benefícios fora do ar; o governo federal investiga",
+   "fonte": "CNN Brasil / Poder360",
+   "data": "11-12/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Covid em alta",
+    "Selo azul na Bahia",
+    "Emergência cibernética"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

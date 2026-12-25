@@ -1,0 +1,146 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerComVoz": true,
+ "ticker": [
+  "Polícia investiga ex-presidente da Gaviões por vídeo de ameaça a jogadores do Corinthians"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A *PEC do ajuste fiscal* passou de vez? E o *André* fica no Corinthians?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Câmara aprova em *2º turno* a PEC do ajuste fiscal por *362 votos* a 121",
+   "sub": "Sem mudança que exija nova votação, o texto vai à promulgação",
+   "fonte": "g1 / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *prevê* a PEC:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Se a dívida subir, entram *gatilhos* de contenção de gastos"
+    },
+    {
+     "icone": "📏",
+     "texto": "Despesas passam a crescer no máximo *1,8%* acima da inflação"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3,
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Se a dívida subir, entram *gatilhos* de contenção de gastos"
+    },
+    {
+     "icone": "💰",
+     "texto": "Governo estima *R$ 92 bilhões* em 2027 com o pacote"
+    }
+   ]
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Corinthians *suspende* na Justiça a rescisão do contrato do volante André",
+   "sub": "O clube diz que o vínculo foi preservado",
+   "fonte": "Estadão / Metrópoles",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "A decisão é do *TRT da 2ª Região*"
+    },
+    {
+     "icone": "💶",
+     "texto": "André tem proposta de *15 milhões* do Napoli"
+    }
+   ],
+   "fonte": "Estadão / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕯️",
+   "texto": "Ataques a ônibus no sul da Ucrânia deixam *ao menos 20 mortos*, dizem autoridades locais",
+   "sub": "A Rússia ainda não se manifestou sobre o ataque",
+   "fonte": "Estadão / Folha",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "A cidade fica a menos de *30 km* da frente de batalha"
+    },
+    {
+     "icone": "🚌",
+     "texto": "Um *microônibus* foi atingido de manhã e um *ônibus* à tarde"
+    }
+   ],
+   "fonte": "Estadão / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "PEC do ajuste fiscal",
+    "André no Corinthians",
+    "Ataques na Ucrânia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

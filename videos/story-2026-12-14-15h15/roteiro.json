@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Fica ligado",
+      "icone": "🔐",
+      "texto": "Figurinha com áudio do WhatsApp *não tem falha comprovada*, diz Meta",
+      "sub": "Cuidado: golpe pede o código de 6 dígitos",
+      "fonte": "g1 Fato ou Fake (checagem)",
+      "data": "11/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

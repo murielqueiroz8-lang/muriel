@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": ["Domingo da Política: toda semana um tema explicado de forma simples"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 13/12 · 21h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 13/12", "texto": "O que *mexeu* com o *Brasil* nesta *semana*?", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "G20", "duracao": 1.3},
+  {"type": "local", "lugar": "Miami, EUA", "bandeira": "🇺🇸"},
+  {"categoria": "Política", "type": "manchete", "icone": "🌎", "texto": "*Lula* chega a *Miami* para a cúpula do *G20*", "sub": "A cúpula é na segunda (14) e na terça (15)", "fonte": "g1 · Folha · CNN Brasil · Estadão", "data": "13/12/2026"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Na agenda de Lula:", "itens": [
+    {"icone": "🇨🇳", "texto": "Reunião com *Xi Jinping*"},
+    {"icone": "🤝", "texto": "Encontro com *México* e *Canadá*"},
+    {"icone": "⚠️", "texto": "Sem reunião com *Trump* marcada"}
+   ], "fonte": "g1 · Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Cade e Meta", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"categoria": "Economia", "type": "manchete", "icone": "⚖️", "texto": "*Cade* abre processo contra a *Meta* por barrar *IAs* rivais no *WhatsApp*", "sub": "A Meta nega e vai apresentar defesa", "fonte": "CNN Brasil · Estadão", "data": "11/12/2026"},
+  {"categoria": "Economia", "type": "fatos", "titulo": "O que acontece agora:", "itens": [
+    {"icone": "📝", "texto": "A Meta tem *30 dias* para se defender"},
+    {"icone": "🏛️", "texto": "A decisão final é do *Tribunal do Cade*"},
+    {"icone": "💬", "texto": "A Meta diz que *não há motivo* para o Cade intervir"}
+   ], "fonte": "Estadão · CNN Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Carnes", "duracao": 1.3},
+  {"categoria": "Economia", "type": "manchete", "icone": "🥩", "texto": "*China* habilita mais *sete frigoríficos* brasileiros para exportar *carnes*", "sub": "Já são 11 unidades habilitadas", "fonte": "Agência Brasil · InfoMoney · g1", "data": "11/12/2026"},
+  {"categoria": "Economia", "type": "fatos", "titulo": "As novas unidades:", "itens": [
+    {"icone": "🐂", "texto": "*3* de carne bovina"},
+    {"icone": "🐔", "texto": "*3* de carne de aves"},
+    {"icone": "🐖", "texto": "*1* de carne suína"}
+   ], "fonte": "Agência Brasil · Min. da Agricultura"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quanto a China compra do agro brasileiro?", "texto": "De janeiro a novembro de 2026, a *China* respondeu por *31,2%* das vendas externas do *agronegócio* do Brasil.", "fonte": "Min. da Agricultura · Agência Brasil"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Direitos do cidadão"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

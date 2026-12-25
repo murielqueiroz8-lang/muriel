@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏭",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: LeonaardoG / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Indústria vai precisar *qualificar 20,3 milhões* de trabalhadores até 2030",
+      "sub": "Estudo do Senai projeta a demanda de 2027 a 2030",
+      "fonte": "Agência Brasil / Metrópoles",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *mostra* o estudo:",
+      "itens": [
+        {
+          "icone": "👷",
+          "texto": "*17,3 milhões* já empregados precisam se atualizar; *3 milhões* terão formação inicial"
+        },
+        {
+          "icone": "🚚",
+          "texto": "*Logística e Transporte* lidera: cerca de *5,2 milhões* de trabalhadores"
+        },
+        {
+          "icone": "📈",
+          "texto": "Projeção de *1,1 milhão* de empregos formais a mais na indústria até 2030"
+        }
+      ],
+      "fonte": "Agência Brasil (Mapa do Trabalho Industrial 2027–2030, Senai/CNI)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Onde *está* a demanda:",
+      "itens": [
+        {
+          "icone": "🗺️",
+          "texto": "*Sudeste e Sul* concentram *70,4%* da necessidade de qualificação"
+        },
+        {
+          "icone": "🏙️",
+          "texto": "Sudeste: cerca de *10,1 milhões* de trabalhadores"
+        },
+        {
+          "icone": "🎓",
+          "texto": "*85%* da demanda é treinamento de quem já trabalha; *15%*, formação inicial"
+        }
+      ],
+      "fonte": "Agência Brasil (Mapa do Trabalho Industrial 2027–2030, Senai/CNI)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

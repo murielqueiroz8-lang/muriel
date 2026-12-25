@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🚂",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Matt9019 / CC0 / Wikimedia Commons",
+      "texto": "*Cosan* vende 10% da ferrovia *Rumo* para a chinesa *Cofco* por R$ 3,42 bilhões",
+      "sub": "Negócio foi comunicado à CVM nesta quarta",
+      "fonte": "Estadão / CNN Brasil / Folha",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como o *negócio* funciona:",
+      "itens": [
+        { "icone": "💰", "texto": "*R$ 1,67 bi* à vista por 4,99% das ações, a R$ 18 cada" },
+        { "icone": "⚖️", "texto": "Outros *5,01%* dependem de aprovação do *Cade*" },
+        { "icone": "🚂", "texto": "A Cosan segue *controladora* da Rumo e usa o dinheiro para reduzir dívida" }
+      ],
+      "fonte": "Estadão / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

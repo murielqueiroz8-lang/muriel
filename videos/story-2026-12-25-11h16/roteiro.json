@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "*Corinthians* recebe *R$ 40 milhões* da XP e paga parte das dívidas, incluindo o 13º",
+      "sub": "Adiantamento de direitos de TV; outras pendências seguem em aberto",
+      "fonte": "Estadão / Placar", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

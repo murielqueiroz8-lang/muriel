@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "texto": "AGU pede ao STF que *mantenha em 16 de dezembro* o início da nova jornada de trabalho",
+      "sub": "PGR pediu adiamento; julgamento virtual no STF começa nesta segunda (14)",
+      "fonte": "InfoMoney / Metrópoles",
+      "data": "13/12/2026",
+      "duracao": 6.5,
+      "etiqueta": "Domingo da Política",
+      "urgente": "PLANTÃO"
+    }
+  ]
+}

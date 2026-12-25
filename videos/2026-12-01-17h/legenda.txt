@@ -1,0 +1,23 @@
+Quem paga a conta das baterias e quem deve à Fifa? 3 notícias em 1 minuto 👇
+
+🔋 O primeiro leilão de baterias do Brasil acontece quarta (2) e sexta (4), com 6.091 projetos cadastrados. Pela lei, a conta fica com os geradores de energia.
+⚽ O Corinthians sofreu seis novos transfer bans da Fifa e tem 30 dias para pagar cerca de 1 milhão de euros em dívidas.
+⛈️ Uma pesquisadora da USP criou uma IA que prevê a evolução de tempestades até 30 minutos à frente e pode ajudar a antecipar alagamentos.
+
+Qual chamou mais sua atenção? Comenta A (leilão de baterias), B (Corinthians) ou C (IA das tempestades) 👇
+
+Segue para notícias todo dia!
+
+#brasil #noticias #noticiasdodia #energia #corinthians #fifa #ciencia #usp #seresHU
+
+Fontes (não postar):
+1) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-como-o-leilao-de-baterias-pode-beneficiar-energia-renovavel
+   https://c-level.folha.uol.com.br/negocios/2026/12/leilao-de-baterias-acontece-sob-judicializacao-e-com-expectativa-de-mais-acoes-entenda-como-sera.shtml
+   Checagem: Agência Brasil e Folha lidas; datas (2 e 4/12), 6.091 projetos, contrato de 15 anos e custeio pelos geradores batem; busca de boato sem desmentido.
+2) https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-sofre-seis-novos-transfer-bans-da-fifa-entenda/
+   https://www.estadao.com.br/esportes/futebol/corinthians/corinthians-tem-mais-seis-transfer-bans-registrados-na-fifa-npres/ (só título/resumo no feed; ler.py deu 404)
+   Checagem: CNN lida; Estadão confirma "seis novos transfer bans" no feed; busca de boato sem desmentido; "cerca de 1 milhão de euros" e 30 dias segundo a CNN.
+3) https://g1.globo.com/meio-ambiente/noticia/2026/12/01/a-cientista-que-criou-modelo-de-ia-para-prever-evolucao-de-tempestades-e-que-pode-ajudar-a-antecipar-alagamentos-no-brasil.ghtml
+   https://www.bbc.com/portuguese/articles/cve873054j5po
+   Checagem: g1 e BBC lidas (mesma reportagem da BBC); fatos do TITAN-LSTM (30 min, ~1 min por previsão) conforme o texto.
+Ticker: Cleitinho/estatais (Estadão, g1); Trump/Eisenkot (CNN Brasil, Estadão).

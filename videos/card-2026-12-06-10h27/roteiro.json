@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Domínio público / Wikimedia Commons",
+      "texto": "Quem pode *propor uma lei* no Brasil? Até você",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "Câmara dos Deputados / Constituição (art. 61)",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quem pode *propor* um projeto de lei:",
+      "itens": [
+        {
+          "icone": "🧑‍⚖️",
+          "texto": "*Deputados e senadores*, sozinhos ou em grupo, e as comissões do Congresso"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "*Presidente da República*, STF, tribunais superiores e Procurador-Geral da República"
+        },
+        {
+          "icone": "🧍",
+          "texto": "*Cidadãos*, por iniciativa popular"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição Federal",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como o *povo* propõe uma lei:",
+      "itens": [
+        {
+          "icone": "✍️",
+          "texto": "Assinaturas de *1%* dos eleitores do país"
+        },
+        {
+          "icone": "🗺️",
+          "texto": "Em pelo menos *5 estados*, com no mínimo *0,3%* dos eleitores de cada um"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "O projeto é *votado em Plenário* e tem tramitação prioritária"
+        }
+      ],
+      "fonte": "Câmara dos Deputados",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

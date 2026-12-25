@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Morre aos 94 anos o cacique *Raoni Metuktire*, uma das maiores lideranças indígenas do Brasil",
+      "sub": "Ele tratava um câncer; Ministério dos Povos Indígenas lamentou a morte",
+      "fonte": "CNN Brasil / Estadão / Folha / g1", "data": "14/12/2026", "duracao": 6.5 }
+  ]
+}

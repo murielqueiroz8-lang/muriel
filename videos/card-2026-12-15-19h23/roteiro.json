@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Boaventuravinicius / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Senado pode votar nesta semana PEC que *acaba com a reeleição* para o Executivo",
+      "sub": "Alcolumbre indicou a votação antes do recesso",
+      "fonte": "Folha / Estadão / Poder360",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que a PEC *prevê*:",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "*Fim da reeleição* para presidente, governadores e prefeitos"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Mandatos de *5 anos* e eleições unificadas a partir de *2034*"
+        },
+        {
+          "icone": "✅",
+          "texto": "Precisa de *49 dos 81* votos, em 2 turnos, e depois passa pela Câmara"
+        }
+      ],
+      "fonte": "Folha / Estadão / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

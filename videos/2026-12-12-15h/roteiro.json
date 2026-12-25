@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Segundo réu é condenado a mais de 44 anos de prisão no caso Jeff Machado, dizem CNN Brasil e g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *muda* na jornada e na carne que vai para a China?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🥩",
+   "texto": "China habilita *mais sete* frigoríficos brasileiros para exportar carnes",
+   "sub": "Anúncio do Ministério da Agricultura, nesta sexta (11)",
+   "fonte": "g1 / Folha",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏭",
+     "texto": "*3* de carne bovina, *3* de aves e *1* de suína"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Fábricas em *cinco Estados*"
+    },
+    {
+     "icone": "📈",
+     "texto": "A China compra *31,2%* do agro brasileiro"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Trabalho",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "Escala *5x2* vai ao plenário do STF na segunda (14)",
+   "sub": "PGR pede mais prazo; AGU defende as regras",
+   "fonte": "g1 / Estadão",
+   "data": "12/12/2026",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *está em jogo*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "Já há *4 votos* para manter a liminar de Dino"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "A PGR diz que dois meses são *pouco prazo*"
+    },
+    {
+     "icone": "📅",
+     "texto": "As novas regras começam em *16/12*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Curiosidade",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Lourdes, França",
+   "bandeira": "🇫🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⛪",
+   "texto": "A médica que *investiga* curas sem explicação em Lourdes",
+   "sub": "Giana Monami trabalha no Escritório de Constatações Médicas",
+   "fonte": "BBC Brasil / Folha / g1",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantos casos *viraram* milagre?",
+   "texto": "Mais de *7.000* pessoas disseram ter se curado em Lourdes. Só *72* casos foram reconhecidos pela Igreja.",
+   "fonte": "Folha / BBC Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Carne para a China",
+    "Escala 5x2 no STF",
+    "Médica de Lourdes"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

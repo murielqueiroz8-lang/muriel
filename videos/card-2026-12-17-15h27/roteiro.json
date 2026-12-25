@@ -1,0 +1,62 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💰",
+      "texto": "Governo deve fechar 2026 com *déficit* de até *R$ 60 bilhões*, estima Durigan",
+      "sub": "Ministro da Fazenda atribui o resultado aos subsídios aos combustíveis",
+      "fonte": "g1 / Canal Rural",
+      "data": "17/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *disse* o ministro:",
+      "itens": [
+        {
+          "icone": "📉",
+          "texto": "Déficit primário entre *R$ 50 bi e R$ 60 bi*, cerca de *0,4% do PIB*"
+        },
+        {
+          "icone": "⛽",
+          "texto": "Subvenções aos combustíveis somam *cerca de R$ 60 bi* em 2026"
+        },
+        {
+          "icone": "📈",
+          "texto": "Expectativa de resultados *positivos* a partir de *2027*"
+        }
+      ],
+      "fonte": "g1 / Canal Rural",
+      "duracao": 5
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Economia",
+      "etiqueta": "VOCÊ SABIA?",
+      "pergunta": "O que é resultado primário?",
+      "texto": "É a diferença entre *receitas e despesas* do governo, *sem* contar o pagamento dos juros da dívida pública.",
+      "fonte": "g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

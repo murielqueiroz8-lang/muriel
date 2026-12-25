@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Fachin pede que ministros do STF evitem decisões individuais após caso Deltan",
+  "Bombeiros encerram, após 94 horas, operação no incêndio da 25 de Março, em SP"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Seu *13º* cai *hoje*? E quem ganhou *R$ 2 milhões*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Seu bolso",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "Prazo da *2ª parcela do 13º salário* termina *hoje* (18)",
+   "sub": "O limite legal é 20/12, mas a data cai em um domingo",
+   "fonte": "Folha / CNN Brasil / g1",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que você *precisa saber*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Pagamento *antecipado* para sexta (18)"
+    },
+    {
+     "icone": "🧾",
+     "texto": "Desconta *INSS* e *Imposto de Renda*, se houver"
+    },
+    {
+     "icone": "💸",
+     "texto": "Segundo a CNC, vão *R$ 176,6 bi* à economia"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil"
+  },
+  {
+   "type": "meme",
+   "formato": "pov",
+   "texto": "POV: o 13º cai na conta",
+   "reacoes": [
+    "😴",
+    "😳",
+    "🤩"
+   ],
+   "base": "e some em 2 dias",
+   "duracao": 3
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Entretenimento",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🏆",
+   "texto": "*Serginho Hondjakoff* vence \"A Fazenda 18\" com *73,72%* dos votos",
+   "sub": "Ele leva R$ 2 milhões e um carro",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "A *final* em números:",
+   "itens": [
+    {
+     "icone": "🥈",
+     "texto": "*Eduarda Braum* ficou em 2º, com *10,92%*"
+    },
+    {
+     "icone": "🥉",
+     "texto": "*Maíra Charken* foi a 3ª, com *7,82%*"
+    },
+    {
+     "icone": "🚙",
+     "texto": "Prêmio inclui um *BYD Mako*, diz o Estadão"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Tóquio, Japão",
+   "bandeira": "🇯🇵"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇯🇵",
+   "texto": "Banco do Japão eleva os juros a *1,5%*, o maior nível em *31 anos*",
+   "sub": "É a terceira alta do ano no país",
+   "fonte": "g1 / Folha / InfoMoney",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Por que o *Japão* subiu os juros?",
+   "texto": "A inflação japonesa chegou a *2,6%* em novembro, e o banco diz que o *iene fraco* encarece as importações.",
+   "fonte": "g1 / InfoMoney (Reuters)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "13º salário",
+    "Final de A Fazenda",
+    "Juros no Japão"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

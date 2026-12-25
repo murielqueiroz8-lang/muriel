@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Famosos",
+      "icone": "💍",
+      "texto": "Irmã de *Shawn Mendes* é pedida em casamento durante viagem ao *Rio de Janeiro*",
+      "sub": "Aaliyah Mendes anunciou o noivado com Beau Bennett nas redes sociais",
+      "fonte": "Metrópoles / Folha (F5)",
+      "data": "24/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

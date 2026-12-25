@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Política sem juridiquês", "icone": "⚖️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons", "texto": "O que é *pedido de vista* no STF e por que ele para um julgamento?", "sub": "Domingo da Política · explicado sem juridiquês", "fonte": "STF / Band / Terra", "data": "06/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "Como *funciona*:", "itens": [
+      {"icone": "🔎", "texto": "Um ministro pede *mais tempo* para estudar o processo antes de votar"},
+      {"icone": "⏸️", "texto": "O julgamento fica *interrompido* até o voto-vista ser devolvido"},
+      {"icone": "📅", "texto": "Prazo de *90 dias*: depois, o processo é liberado automaticamente"}
+    ], "fonte": "STF (Emenda Regimental 58/2022) / Band", "duracao": 5},
+    {"type": "fatos", "categoria": "Política sem juridiquês", "titulo": "Vale *saber*:", "itens": [
+      {"icone": "🗳️", "texto": "Votos já dados *não são anulados*; ministros podem mudar de posição"},
+      {"icone": "↩️", "texto": "O ministro pode *devolver antes* dos 90 dias"},
+      {"icone": "📜", "texto": "O prazo está no art. 134 do Regimento Interno, em regra *aprovada em 2022*"}
+    ], "fonte": "STF / Band / Terra", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

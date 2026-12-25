@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Zeca Pagodinho distribui brinquedos a crianças em Xerém, segundo Folha e Metrópoles"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Janja *comprou* uma casa de luxo na *praia*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "fake": true,
+   "icone": "🏖️",
+   "texto": "É *falso* que Janja comprou uma *casa de luxo* à beira-mar",
+   "sub": "O vídeo é uma montagem, segundo o Aos Fatos",
+   "fonte": "Checagem: Aos Fatos",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🎬",
+     "texto": "O vídeo é uma *montagem* com imagens antigas"
+    },
+    {
+     "icone": "📣",
+     "texto": "A *Secom* negou a compra do imóvel"
+    }
+   ],
+   "fonte": "Aos Fatos"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Amazônia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌳",
+   "texto": "Seca e *El Niño* fazem lagos da Amazônia *encolherem* até *70%*",
+   "sub": "A Lagoa Salina, no Pará, secou por completo",
+   "fonte": "g1 / InfoMoney (Reuters)",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *as matérias* relatam:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Estudo com *572 lagos*: mais de *um quinto* encolheu *50% ou mais*"
+    },
+    {
+     "icone": "🔥",
+     "texto": "Novembro teve *21.638 focos* de incêndio, o *maior* em 20 anos"
+    }
+   ],
+   "fonte": "g1 / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Trump diz que *decidirá em semanas* sobre ação militar contra *Cuba*",
+   "sub": "A fala foi dada por telefone à NBC News",
+   "fonte": "Poder360 / Estadão / CNN Brasil / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *as matérias* relatam:",
+   "itens": [
+    {
+     "icone": "🗣️",
+     "texto": "\"*Não sabemos*, mas nas próximas semanas vamos decidir\""
+    },
+    {
+     "icone": "🚫",
+     "texto": "*É falso* que a Força Delta entrou em Cuba, diz o Boatos.org"
+    }
+   ],
+   "fonte": "Poder360 / Boatos.org"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Boato da casa da Janja",
+    "Lagos secando na Amazônia",
+    "Trump e Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

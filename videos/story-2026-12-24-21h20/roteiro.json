@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Meio ambiente",
+   "icone": "🇧🇷",
+   "texto": "Fumaça de queimadas volta a encobrir *Santarém*, no Pará, e deixa o ar em nível *péssimo*",
+   "sub": "Mais de mil pessoas já precisaram de atendimento médico",
+   "fonte": "Agência Brasil / Folha / g1",
+   "data": "24/12/2026",
+   "duracao": 9
+  }
+ ]
+}

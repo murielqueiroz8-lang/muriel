@@ -1,0 +1,159 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Marinha suspende buscas por 15 desaparecidos após naufrágio no litoral do Rio Grande do Sul",
+  "Senado aprova projeto sobre catadores com R$ 1,54 bi em benefícios fiscais"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Sua *conta de luz* pode subir? E o *petróleo* segue taxado?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "A Câmara aprovou o projeto das *baterias*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🔋",
+   "texto": "Câmara aprova projeto que pode fazer o *consumidor* pagar por *baterias* do setor elétrico",
+   "sub": "Placar de 245 a 206; o texto segue para o Senado",
+   "fonte": "CNN Brasil / Estadão / Folha",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "⚡",
+     "texto": "Hoje o custo das baterias é dividido só entre os *geradores*"
+    },
+    {
+     "icone": "📊",
+     "texto": "Entidade de consumidores estima até *R$ 6,26 bi por ano*"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O governo *manteve* o imposto",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🛢️",
+   "texto": "Governo *prorroga* por até *60 dias* o imposto de *12%* sobre exportação de petróleo",
+   "sub": "O tributo acabaria em 31 de dezembro",
+   "fonte": "Agência Brasil / g1 / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🌍",
+     "texto": "Motivo: tensão entre *EUA e Irã* e no *Estreito de Ormuz*"
+    },
+    {
+     "icone": "📈",
+     "texto": "O barril *Brent* fechou a *US$ 86,18*, alta de *3,62%*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Washington, EUA",
+   "bandeira": "🇺🇸",
+   "texto": "O Senado votou sobre *carros chineses*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🚗",
+   "texto": "Senado dos EUA aprova *proibição* de carros chineses no país até pelo menos *2042*",
+   "sub": "A votação foi unânime; o texto ainda passa pela Câmara",
+   "fonte": "g1 / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏭",
+     "texto": "Montadoras como *Toyota, GM e Volkswagen* pressionaram pela lei"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "O argumento é de *segurança nacional*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Baterias na conta",
+    "Imposto do petróleo",
+    "Carros chineses"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

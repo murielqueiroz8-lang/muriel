@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "📍",
+      "texto": "Show de *Shakira* em Salvador está mantido e a venda de ingressos volta na *segunda (21)*",
+      "sub": "Será em 6 de janeiro de 2027, na Arena Fonte Nova",
+      "fonte": "g1 / InfoMoney", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

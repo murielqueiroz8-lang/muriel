@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎬",
+      "texto": "*Letitia Wright*, de Pantera Negra, critica brasileiros ao chegar à CCXP",
+      "sub": "Atriz vai ao painel de Vingadores: Doutor Destino",
+      "fonte": "g1 / Folha", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Licença-paternidade aumenta pela 1ª vez em 40 anos, segundo Folha e g1"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem foi *indiciado* e onde sai a *Copa*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "PF *indicia* o ex-ministro Paulo Guedes em inquérito sobre criptomoedas",
+   "sub": "A defesa nega irregularidades e contesta o relatório",
+   "fonte": "Poder360 / CNN Brasil / Folha / Estadão",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "A PF indiciou *15 pessoas* por crime contra o sistema financeiro"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "A defesa diz que o contrato é *regular*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Indiciar *não é condenar*: o MPF decide se denuncia"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rabat, Marrocos",
+   "bandeira": "🇲🇦",
+   "texto": "Aqui saem as *últimas vagas* da Copa",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Fifa define *Rabat* como sede da repescagem da Copa Feminina de 2027",
+   "sub": "Três vagas em jogo; a Copa será no Brasil",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Uma *estreia* histórica:",
+   "texto": "Será a *primeira* Copa Feminina disputada na *América do Sul*, de 24 de junho a 25 de julho de 2027.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏀",
+   "texto": "NBA aprova *nova franquia em Las Vegas* para a temporada 2029-30",
+   "sub": "Liga passa a ter 31 times",
+   "fonte": "Folha / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Há quanto tempo?",
+   "texto": "A última expansão da NBA foi em *2004-05*, com o Charlotte Bobcats. O plano é chegar a *32 times*, com Seattle.",
+   "fonte": "Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Guedes indiciado pela PF",
+    "Repescagem da Copa Feminina",
+    "Novo time da NBA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+🏆 A venda geral de ingressos da Copa do Mundo Feminina 2027 abre hoje, às 10h, a partir de R$ 30!
+
+🕙 Venda geral às 10h (Brasília), só no site oficial da Fifa
+🎟️ Ingressos a partir de R$ 30, com meia-entrada
+🏟️ Abertura e final, no Maracanã, tiveram a maior procura
+📈 Mais de 1 milhão de ingressos já foram vendidos nas duas primeiras fases
+
+Arrasta pro lado ➡️
+
+Você vai tentar garantir o seu? Comenta aqui! 👇
+
+Segue para notícias todo dia!
+
+#brasil #copadomundofeminina #copa2027 #futebolfeminino #fifa #esportes #noticias #seleçãobrasileira
+
+Fontes (não postar):
+- https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-abre-venda-geral-de-ingressos-para-copa-do-mundo-feminina-2027/
+- https://www.metropoles.com/esportes/venda-geral-de-ingressos-para-copa-do-mundo-feminina-abre-nesta-segunda
+- https://www.terra.com.br/esportes/futebol/copa-feminina/venda-de-ingressos-da-copa-do-mundo-feminina-2027-e-retomada-hoje-veja-como-comprar,b86841de5783f1c96333909e65a7543evj056kh4.html
+Checagem: CNN Brasil lida com ler.py; Metrópoles e Terra lidas via WebFetch (horário 10h, R$ 30 e site da Fifa batem); WebSearch por golpe/boato/falso sem checagem contrária; "esgotado" omitido porque Terra e CNN divergem. Card sem foto (Wikimedia respondeu 429).

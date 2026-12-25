@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌏",
+      "texto": "Trump ameaça *retirar as tropas dos EUA* da Coreia do Sul se Seul não pagar mais",
+      "sub": "Ele também disse que espera se reunir com Kim Jong Un em 2027",
+      "fonte": "CNN Brasil / InfoMoney", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

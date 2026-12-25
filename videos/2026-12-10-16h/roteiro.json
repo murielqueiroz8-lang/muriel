@@ -1,0 +1,135 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "DeepSeek mira IPO de US$ 250 bilhões em Xangai, diz a Reuters"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 10/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Por que a *Raízen* virou *notícia* e o que o mercado prevê para *2027*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "⛽",
+   "texto": "*Raízen* recebe subscrições de *R$ 32,4 bilhões* em aumento de capital",
+   "sub": "Números são preliminares e fazem parte da recuperação extrajudicial",
+   "fonte": "Estadão e CNN Brasil",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "🛢️",
+     "texto": "A *Shell* aportou *R$ 3,5 bilhões* em dinheiro"
+    },
+    {
+     "icone": "🔄",
+     "texto": "*R$ 28,7 bilhões* são dívidas convertidas em ações"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Economista do *Bank of America* diz que *2027* deve ser um *ano perdido* para o Brasil",
+   "sub": "Segundo David Beker, o banco projeta PIB de 0,3% e inflação de 5,2%",
+   "fonte": "Folha e Estadão",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "⚠️",
+     "texto": "Ele cita *El Niño*, reforma tributária e *câmbio* como riscos"
+    },
+    {
+     "icone": "📈",
+     "texto": "O banco vê o *Ibovespa* em *190 mil pontos* no fim de 2027"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🏦",
+   "texto": "*Milei* promulga lei que muda as regras do *Banco Central* argentino",
+   "sub": "A missão principal passa a ser preservar o valor do peso",
+   "fonte": "g1 e Poder360",
+   "data": "09/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "itens": [
+    {
+     "icone": "🚫",
+     "texto": "O BC *não poderá mais emprestar* ao governo"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Diretores precisam de aval da *maioria do Senado*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia te chamou mais atenção?",
+   "opcoes": [
+    "A: Raízen",
+    "B: 2027 segundo o BofA",
+    "C: BC argentino"
+   ],
+   "sub": "Comente A, B ou C 👇"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

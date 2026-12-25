@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (Pelourinho): Matti Blume / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Natal em *Salvador*: tarde desta sexta tem *axé e samba*",
+      "sub": "Do Pelourinho ao Comércio: veja 3 opções para hoje",
+      "fonte": "A Tarde / Aratu On / Bahia Notícias",
+      "data": "25/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "titulo": "Para curtir *hoje (25)*:",
+      "itens": [
+        {
+          "icone": "🎤",
+          "texto": "*15h:* Filhos de Jorge na Chácara Baluarte, no Santo Antônio"
+        },
+        {
+          "icone": "🎉",
+          "texto": "*A partir das 16h:* Axézin com Alexandre Peixe, no Comércio"
+        },
+        {
+          "icone": "🥁",
+          "texto": "*17h30:* Ilê Aiyê no Herança de Batuque, no Pelourinho"
+        }
+      ],
+      "fonte": "A Tarde / Aratu On / Bahia Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

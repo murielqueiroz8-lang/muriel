@@ -1,0 +1,3 @@
+https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml
+https://c-level.folha.uol.com.br/infraestrutura/2026/12/estudo-inedito-mostra-535-data-centers-ativos-no-brasil-291-estavam-fora-do-mapa.shtml
+Checagem: g1 e Folha (leitas) concordam em 535 data centers, 71% Sul/Sudeste, 17% Nordeste; fonte primária Cetic.br; busca por boato/checagem sem resultado contrário.
