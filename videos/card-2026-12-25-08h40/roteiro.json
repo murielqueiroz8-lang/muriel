@@ -1,0 +1,27 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Saúde", "icone": "⚠️",
+     "texto": "*Anvisa* manda tirar de circulação alvejante, esmaltes e produto para cabelo",
+     "sub": "Confira se você tem algum em casa", "fonte": "Anvisa / Agência Brasil", "data": "24/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Saúde", "titulo": "Quais são os *produtos*:",
+     "itens": [
+       {"icone": "1️⃣", "texto": "Alvejante *Persódio Bella Donna* (Royal Marck): sem registro"},
+       {"icone": "2️⃣", "texto": "Esmaltes *Ki-Beleza* (Bonatto), todos os lotes: rótulo irregular"},
+       {"icone": "3️⃣", "texto": "Leave-in *Glow Day Nuance* (Século): conservante não permitido"}
+     ], "fonte": "Anvisa", "duracao": 5},
+    {"type": "fatos", "categoria": "Saúde", "titulo": "O que a *Anvisa* orienta:",
+     "itens": [
+       {"icone": "🚫", "texto": "Os esmaltes e o leave-in *não devem ser usados*"},
+       {"icone": "🧺", "texto": "O alvejante também teve o *uso proibido* e deve ser recolhido"},
+       {"icone": "🔎", "texto": "Confira o *nome e o fabricante* no rótulo"}
+     ], "fonte": "Anvisa", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
