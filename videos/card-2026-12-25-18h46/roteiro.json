@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "São Paulo tem o *Natal mais quente* desde o início das medições, em 1943",
+   "sub": "36,6°C no Mirante de Santana (foto de arquivo da cidade)",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "25/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os *números* do recorde:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "*36,6°C* até as 15h desta sexta (25)"
+    },
+    {
+     "icone": "🎄",
+     "texto": "O recorde anterior de Natal era de *35,9°C*, em 2025"
+    },
+    {
+     "icone": "📈",
+     "texto": "É a *2ª maior* marca da estação em um mês de dezembro"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Folha",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "E o *calor* continua:",
+   "itens": [
+    {
+     "icone": "☀️",
+     "texto": "Sábado (26) segue com temperaturas *elevadas* e chance de pancadas de chuva"
+    },
+    {
+     "icone": "💧",
+     "texto": "Beba *água* e evite o sol nos horários mais quentes"
+    },
+    {
+     "icone": "🚗",
+     "texto": "*Nunca* deixe crianças ou animais dentro de carro parado"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil (Defesa Civil)",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
