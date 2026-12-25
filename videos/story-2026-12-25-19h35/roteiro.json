@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🌧️",
+      "texto": "Temporais no *Rio Grande do Sul* deixam uma morte e danos em *44 cidades*",
+      "sub": "Mulher de 66 anos foi arrastada pela enxurrada em Rosário do Sul",
+      "fonte": "Estadão / CNN Brasil / Folha · Defesa Civil do RS", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}
