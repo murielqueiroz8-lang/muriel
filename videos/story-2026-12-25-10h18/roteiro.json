@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🍗",
+      "texto": "Afinal, o que é *Chester*? É *frango*, desenvolvido no Brasil para disputar a ceia com o *peru*",
+      "sub": "O tamanho vem de seleção genética, não de hormônio",
+      "fonte": "BBC Brasil / Band", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}
