@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "São Paulo tem o Natal mais quente da história: 36,6°C, segundo g1, CNN Brasil e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "*Bonfim*, Bolsa Família e uma *variante* da Covid",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Salvador",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "🚌",
+   "texto": "Lavagem do Bonfim 2027 terá *ônibus especial* do *Salvador Shopping* até o *Comércio*",
+   "sub": "A festa será em 14 de janeiro; linha foi autorizada pela Semob",
+   "fonte": "g1 Bahia / Diário Oficial do Município",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Funciona das *4h30 às 15h*; embarque até *9h*"
+    },
+    {
+     "icone": "💸",
+     "texto": "*R$ 26* por trecho ou *R$ 52* ida e volta"
+    }
+   ],
+   "fonte": "g1 Bahia / Diário Oficial do Município"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💳",
+   "texto": "Bolsa Família passa a pagar em *4 dias úteis* a partir de *março de 2027*",
+   "sub": "Hoje, os pagamentos se espalham por 10 dias úteis",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Pagamentos em *4 dias seguidos*, na 3ª semana do mês"
+    },
+    {
+     "icone": "🔢",
+     "texto": "A ordem segue o *último dígito do NIS*"
+    }
+   ],
+   "fonte": "g1 / Folha / CNN Brasil (MDS)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🦠",
+   "texto": "Variante *PJ.2.1* da Covid já circula em *17 estados* e no DF, incluindo a *Bahia*",
+   "sub": "Fiocruz: não há evidência de que cause quadros mais graves",
+   "fonte": "Agência Brasil / A Tarde",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que a *Fiocruz* diz:",
+   "itens": [
+    {
+     "icone": "🧬",
+     "texto": "*66%* das amostras sequenciadas entre 15/11 e 12/12"
+    },
+    {
+     "icone": "💉",
+     "texto": "Vacinas e testes atuais *seguem eficazes*"
+    }
+   ],
+   "fonte": "Agência Brasil / A Tarde / Band"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Ônibus pro Bonfim",
+    "Bolsa Família",
+    "Variante da Covid"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
