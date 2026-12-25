@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Meio ambiente",
+      "icone": "🌳",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Redbaobab / CC BY 4.0 / Wikimedia Commons",
+      "texto": "*Santarém* amanhece coberta por fumaça de queimadas na véspera de Natal",
+      "sub": "Ar chegou ao nível *péssimo* no oeste do Pará",
+      "fonte": "Agência Brasil / Folha / g1",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Meio ambiente",
+      "titulo": "O que foi *medido*:",
+      "itens": [
+        { "icone": "📈", "texto": "Índice da Ufopa passou de *300 pontos* (acima de 200 é péssimo)" },
+        { "icone": "🔥", "texto": "Vento traz fumaça de queimadas de *municípios vizinhos*" },
+        { "icone": "🏥", "texto": "*Mais de mil* atendimentos por intoxicação pela fumaça" }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        { "icone": "🏠", "texto": "Evite sair e mantenha *portas e janelas fechadas*" },
+        { "icone": "🫁", "texto": "Grupos sensíveis: ao sentir *falta de ar*, procure atendimento" },
+        { "icone": "📲", "texto": "Saúde de Santarém no WhatsApp *(93) 99155-0192*, das 8h às 20h" }
+      ],
+      "fonte": "Folha (Ufopa) / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
