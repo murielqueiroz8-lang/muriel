@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "⚡",
+      "texto": "Série de *Harry Potter* já está no ar, mas o terceiro episódio só sai em *2027*",
+      "sub": "HBO Max liberou 2 episódios; o próximo chega em 3 de janeiro",
+      "fonte": "Folha / CNN Brasil / Rolling Stone", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

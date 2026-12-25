@@ -1,0 +1,6 @@
+https://f5.folha.uol.com.br/cinema-e-series/2026/12/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.shtml
+https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml
+https://www.cnnbrasil.com.br/pop/streaming/mcgonagall-beberia-uisque-puro-elenco-de-harry-potter-revela-bastidores-da-serie/
+https://rollingstone.com.br/entretenimento/harry-potter-estreia-no-natal-mas-proximo-episodio-so-chega-em-2027/
+https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226
+Checagem: estreia em 25/12 com 2 episódios (Folha, CNN) e 3º em 03/01/2027 (Rolling Stone, Correio) lidos com ler.py; busca por boato/desmentido sem resultado contrário.
