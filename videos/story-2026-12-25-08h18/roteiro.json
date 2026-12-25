@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "🥁",
+      "texto": "Natal no *Pelourinho*: *Ilê Aiyê* faz show hoje e é homenageado em festa",
+      "sub": "A partir das 17h30, no Pátio Ordem Terceira · ingressos pela Ingresso Simples",
+      "fonte": "A Tarde / Aratu On", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}
