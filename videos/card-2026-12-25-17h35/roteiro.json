@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🔎",
+      "fake": true,
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Sintegrity / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "É *falso* que Reuters e Bloomberg noticiaram que Trump avalia uma operação no Brasil",
+      "sub": "Não há reportagens com esse teor nas duas agências",
+      "fonte": "Aos Fatos (checagem)",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "Em 17/12, a defesa de *Maduro* pediu em Nova York o arquivamento do processo, alegando imunidade"
+        },
+        {
+          "icone": "📰",
+          "texto": "A Reuters noticiou a audiência *sem citar* revelações sobre o Brasil"
+        },
+        {
+          "icone": "🌎",
+          "texto": "Entre Brasil e EUA, as agências vinham tratando de *divergências comerciais e diplomáticas*"
+        }
+      ],
+      "fonte": "Aos Fatos / O Tempo",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
