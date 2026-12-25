@@ -1,0 +1,15 @@
+Você vai apostar no maior prêmio da história da Mega da Virada? 🍀 3 notícias em 1 minuto 👇
+
+🍀 Mega da Virada promete R$ 1 bilhão; apostas vão até as 22h de 31/12 e o sorteio é em 1º/01, às 11h
+🗼 Nove pessoas ficaram presas por cerca de 1h10 em elevador da Torre de TV de Brasília, um dia após a reabertura do mirante
+🕊️ Papa Leão XIV faz alerta sobre inteligência artificial no sermão de Natal
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+Segue para notícias todo dia!
+
+#brasil #noticias #megadavirada #brasilia #papaleao #inteligenciaartificial #natal #sereshu
+
+Fontes (não postar):
+- Mega da Virada: https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sorteia-maior-premio-da-historia-em-uma-semana-veja-como-apostar/ (lida) + Folha PE, O Tempo, Correio (busca web) confirmam estimativa de R$ 1 bi; sem checagem de boato encontrada.
+- Torre de TV: https://g1.globo.com/df/distrito-federal/noticia/2026/12/25/turistas-ficam-presos-em-elevador-da-torre-de-tv-de-brasilia-um-dia-apos-reabertura-do-mirante.ghtml (lida) + Metrópoles (no grupo do noticias.py; página não legível pelo ler.py). Busca web não achou segunda cobertura do incidente além do grupo.
+- Papa: g1 e CNN Brasil (lidas), Estadão, Folha, InfoMoney (grupo do noticias.py, 5 veículos).
