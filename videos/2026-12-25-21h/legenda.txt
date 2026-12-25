@@ -1,0 +1,16 @@
+Você sabia que o El Niño tem nome de Natal? 🎄🌊
+
+🌊 O El Niño ganhou o nome por causa do Natal (o "menino" é Jesus) e hoje ajuda a esquentar o Brasil, que está sob alerta vermelho de calor do Inmet até 28/12.
+⚗️ O Nicolas Flamel de Harry Potter existiu de verdade, mas nunca foi alquimista. A série da HBO estreou nesta sexta (25).
+
+Qual notícia chamou mais sua atenção? Comenta A (El Niño) ou B (Flamel) 👇
+Segue para notícias todo dia!
+
+#seresHU #noticias #brasil #elnino #clima #harrypotter #curiosidades #natal
+
+Fontes (não postar):
+- https://www.bbc.com/portuguese/articles/cw8r78y4z331o
+- https://www1.folha.uol.com.br/ambiente/2026/12/a-ligacao-historica-entre-o-el-nino-e-o-natal.shtml
+- https://www.bbc.com/portuguese/articles/cm899xx08d03o
+- https://www1.folha.uol.com.br/ilustrada/2026/12/de-lenda-medieval-a-harry-potter-a-verdadeira-historia-de-nicolas-flamel-e-da-pedra-filosofal.shtml
+Checagem: as duas matérias foram lidas com ler.py; o texto da Folha é o mesmo da BBC Brasil (republicação), então na prática é 1 fonte por assunto. Sem boato/fake encontrado. NÃO publicado automaticamente: foco Brasil não cumprido (só 1 de 2 com impacto no Brasil) e fonte única de fato.
