@@ -1,0 +1,17 @@
+Você passou o Natal sem luz? 🕯️ 3 notícias em 1 minuto 👇
+
+🕯️ Apagão na véspera de Natal deixa cerca de 157 mil imóveis sem energia na Grande São Paulo; a Enel diz que 90% já voltaram e cerca de 40 mil seguiam sem luz na sexta (25)
+🏦 A governadora do DF sancionou a lei que cria uma empresa temporária para reestruturar obrigações do BRB; a Câmara Legislativa aprovou por 17 votos a 7
+🌍 Tumulto na Nigéria deixa 19 mortos após boato sobre distribuição de arroz no Natal; a polícia diz que não havia distribuição e investiga as causas
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+
+Segue para notícias todo dia!
+
+#brasil #noticias #apagao #saopaulo #brb #nigeria #natal #seresHU #noticiasdodia
+
+Fontes (não postar):
+- g1 https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/video-157-mil-imoveis-ficam-sem-energia-em-sp-e-familias-fazem-ceia-de-natal-a-luz-de-velas-e-celulares.ghtml ; Estadão https://www.estadao.com.br/brasil/cerca-de-40-mil-imoveis-seguem-sem-energia-em-sp-apos-apagao-na-vespera-de-natal/ — ambas lidas (ler.py); 157 mil, 90% restabelecido e ~40 mil sem luz batem (dados da Enel, atualização das 11h25); checagens.py sem boato sobre o tema.
+- Agência Brasil https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb ; InfoMoney https://www.infomoney.com.br/politica/brb-df-sanciona-lei-criacao-estatal-reestruturacao/ — lidas; lei sancionada em 24/12 (quinta; a Agência Brasil escreveu "quarta", usei o consenso de InfoMoney), votação 17 a 7 e empresa temporária não financeira vêm do InfoMoney e batem com a Agência Brasil; fonte oficial: GDF/DODF citados pelas duas. Tom neutro, sem acusar pessoas.
+- Nigéria (tema sensível, 3 veículos): g1 https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml ; Agência Brasil https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida ; Poder360 https://www.poder360.com.br/poder-internacional/tumulto-mata-19-na-nigeria-por-noticia-falsa-de-distribuicao-de-arroz/ (Reuters) — lidas; 19 mortos, 12 feridos, porta-voz da polícia de Cross River; sem foto, sem meme, tom sóbrio.
+- Letreiro: CNN Brasil https://www.cnnbrasil.com.br/internacional/rei-charles-diz-em/ (lida) e InfoMoney (grupo do noticias.py).
