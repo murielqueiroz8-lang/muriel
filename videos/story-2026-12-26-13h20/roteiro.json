@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌡️", "imagem": "foto.jpg", "creditoImagem": "Foto: Wilfredo Rodríguez / CC0 / Wikimedia Commons",
+      "texto": "Rio entra no quarto dia em *Calor 5*, o nível máximo da escala da prefeitura",
+      "sub": "Máxima prevista de 41°C neste sábado. Beba água e evite o sol das 10h às 16h",
+      "fonte": "Agência Brasil / O Fluminense", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
