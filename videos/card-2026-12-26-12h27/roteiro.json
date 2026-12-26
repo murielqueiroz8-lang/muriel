@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "💡",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Donatas Dabravolskas / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "Justiça manda a *Light* religar a energia no Rio em até *24 horas*",
+   "sub": "Liminar atende a pedido da Defensoria, em meio ao calor extremo",
+   "fonte": "Agência Brasil / g1 / InfoMoney",
+   "data": "26/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que a *liminar* determina:",
+   "itens": [
+    {
+     "icone": "⚡",
+     "texto": "Religar a energia em até *24 horas*"
+    },
+    {
+     "icone": "📢",
+     "texto": "Informar a *previsão de volta*, no mesmo prazo"
+    },
+    {
+     "icone": "💰",
+     "texto": "Multa de *R$ 500 mil por dia* se descumprir"
+    }
+   ],
+   "fonte": "Agência Brasil / g1 / InfoMoney",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os números *citados na ação*:",
+   "itens": [
+    {
+     "icone": "🏠",
+     "texto": "Mais de *44 mil* unidades sem luz na véspera de Natal"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Na manhã de sexta (25), *22.074* ainda sem energia"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Há casos de mais de *4 dias* sem o serviço"
+    }
+   ],
+   "fonte": "Agência Brasil / g1 / InfoMoney",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
