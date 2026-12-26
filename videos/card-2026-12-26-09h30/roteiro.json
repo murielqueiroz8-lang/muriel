@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto de arquivo (Farol da Barra): Ruy Carvalho / CC BY-SA 3.0 / Wikimedia Commons",
+   "texto": "*Salvador* tem fim de semana de calor e sol em nível *extremo*",
+   "sub": "Sábado (26) e domingo (27): pouca chance de chuva",
+   "fonte": "Codesal / Correio / A Tarde / Aratu On",
+   "data": "26/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "A *previsão* da Codesal:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "Entre *24°C e 34°C* no sábado e no domingo"
+    },
+    {
+     "icone": "☀️",
+     "texto": "Índice UV *11 ou mais*, faixa extrema"
+    },
+    {
+     "icone": "🌦️",
+     "texto": "Chance de chuva: *30%* no sábado e *20%* no domingo"
+    }
+   ],
+   "fonte": "Codesal / Correio / A Tarde / Aratu On",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "Como se *proteger*:",
+   "itens": [
+    {
+     "icone": "⛱️",
+     "texto": "Evite sol direto nos horários *mais fortes*"
+    },
+    {
+     "icone": "🧴",
+     "texto": "Use *protetor solar* e roupas que cubram a pele"
+    },
+    {
+     "icone": "💧",
+     "texto": "Beba água. Emergência: Codesal, *199*"
+    }
+   ],
+   "fonte": "Codesal / Correio / A Tarde / Aratu On",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Salvador · Bahia · Brasil · Mundo",
+   "duracao": 5
+  }
+ ]
+}
