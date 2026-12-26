@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💰",
+      "texto": "*Mega da Virada* tem prêmio estimado em *R$ 1 bilhão* e sorteio em 1º de janeiro",
+      "sub": "Apostas até 22h do dia 31; jogo simples custa R$ 6",
+      "fonte": "CNN Brasil / Forbes Brasil", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
