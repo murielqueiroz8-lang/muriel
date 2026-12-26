@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "📵", "fake": true,
+     "imagem": "foto1.jpg", "creditoImagem": "Foto: Eduardo P / CC BY-SA 3.0 / Wikimedia Commons (recorte)",
+     "texto": "*Linha suspensa?* Mensagem que cobra por link é *golpe*",
+     "sub": "O texto usa o nome da Vivo e ameaça cancelar o número",
+     "fonte": "Boatos.org (checagem)", "data": "26/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "icone": "🛡️", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🔗", "texto": "O site *regularizavivo.com* não é o endereço oficial da Vivo"},
+       {"icone": "📲", "texto": "Confira sua fatura no *app* ou no *site oficial* da operadora"},
+       {"icone": "🚫", "texto": "*Não clique* no link, não pague e não informe seus dados"}
+     ],
+     "fonte": "Boatos.org (checagem) / Vivo", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO", "duracao": 5}
+  ]
+}
