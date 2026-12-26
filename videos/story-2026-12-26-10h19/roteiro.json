@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Rio de Janeiro", "icone": "🥜",
+      "texto": "Amendoim de *20 reais* sai por quase *80 mil* para turista em Copacabana",
+      "sub": "Homem foi preso em flagrante; polícia investiga golpe da maquininha",
+      "fonte": "g1 / Metrópoles / Super Rádio Tupi", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}
