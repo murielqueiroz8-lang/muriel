@@ -1,0 +1,49 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Grupo apoiado pelo Irã alerta moradores a se afastarem da embaixada dos EUA no Iraque, diz CNN Brasil"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 26/12 · 12h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Vai à praia em *Salvador*? Veja antes", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "local", "lugar": "Porto Belo, SC", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🕯️",
+   "texto": "Após incêndio, Lula quer *vistoriar casas de repouso* do país",
+   "sub": "Em live; incêndio em SC deixou 14 mortos",
+   "fonte": "g1 / Poder360", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *Lula disse*:",
+   "itens": [
+    {"icone": "🔎", "texto": "Vistoria para checar *Estatuto do Idoso* e Anvisa"},
+    {"icone": "🏥", "texto": "Equipe da *Força Nacional do SUS* irá a Porto Belo"},
+    {"icone": "⏳", "texto": "*Causas* do incêndio ainda são apuradas"}
+   ], "fonte": "g1 / Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Salvador", "duracao": 1.3},
+  {"type": "local", "lugar": "Salvador, BA", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Salvador", "icone": "🏖️",
+   "texto": "Boletim do Inema: *13 dos 38 pontos* de praia de Salvador estão próprios para banho",
+   "sub": "Boletim nº 44/2026, emitido em 25/12",
+   "fonte": "Inema / A Tarde", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Salvador", "titulo": "Antes de *entrar no mar*:",
+   "itens": [
+    {"icone": "⚠️", "texto": "*Farol* e *Porto da Barra* estão impróprios"},
+    {"icone": "🚫", "texto": "Evite água perto de *esgoto e canais*"},
+    {"icone": "📱", "texto": "Confira o *boletim* do Inema toda semana"}
+   ], "fonte": "Inema / A Tarde"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Costa de Cuba", "bandeira": "🇨🇺", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🚢",
+   "texto": "Navio dos EUA é *avistado perto de Cuba*, diz Reuters",
+   "sub": "Vídeo de passageiros de cruzeiro, em 24/12",
+   "fonte": "CNN Brasil / Estadão", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📍", "texto": "Navio a *12 km* da costa cubana"},
+    {"icone": "🇺🇸", "texto": "EUA fazem *exercícios* no Caribe"},
+    {"icone": "🛡️", "texto": "Cuba diz que reforça *planos de defesa*"}
+   ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "enquete", "pergunta": "Qual notícia você *quer acompanhar*?", "opcoes": ["Vistoria em lares de idosos", "Praias de Salvador", "Navio dos EUA em Cuba"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
