@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Música", "icone": "🎤",
+      "texto": "*Roupa Nova* anuncia que vai *encerrar a jornada nos palcos* depois de 46 anos",
+      "sub": "“As músicas continuam. O legado fica”, diz a carta da banda",
+      "fonte": "g1 / Folha", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
