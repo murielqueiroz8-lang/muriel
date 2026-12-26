@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Rússia ataca Kiev uma hora após o fim da trégua de Natal; 1 morto e 13 feridos, diz g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 26/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Calor de *43°C* e presente *errado*: e agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "São Paulo pode ter o *dia mais quente do ano* neste sábado",
+   "sub": "Previsão de até 37°C; recorde do ano é 36,9°C",
+   "fonte": "Estadão / Folha",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *dizem os órgãos*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Rio pode chegar a *43°C*, prevê o Inmet"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Aviso de *grande perigo* em 15 estados e no DF"
+    },
+    {
+     "icone": "💧",
+     "texto": "Evite o sol das *11h às 15h*"
+    }
+   ],
+   "fonte": "Poder360 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Consumo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Consumo",
+   "icone": "🎁",
+   "texto": "Presente que não serviu? A loja *nem sempre* é obrigada a trocar",
+   "sub": "Sem defeito, a troca depende da política da loja",
+   "fonte": "g1 / Folha",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Consumo",
+   "titulo": "O que diz o *CDC*:",
+   "itens": [
+    {
+     "icone": "🛠️",
+     "texto": "Com *defeito*: até 30 dias para resolver"
+    },
+    {
+     "icone": "🛒",
+     "texto": "Compra online: *7 dias* para desistir"
+    },
+    {
+     "icone": "🪧",
+     "texto": "Se a loja *prometeu*, tem que cumprir"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Boxing Day: Premier League tem *7 jogos* neste sábado",
+   "sub": "Destaques: Hull x Liverpool e Newcastle x Man City",
+   "fonte": "Estadão / Metrópoles",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "Horários de *Brasília*:",
+   "itens": [
+    {
+     "icone": "🔴",
+     "texto": "Hull City x Liverpool, às *14h30*"
+    },
+    {
+     "icone": "🔵",
+     "texto": "Newcastle x Manchester City, às *17h*"
+    },
+    {
+     "icone": "📜",
+     "texto": "Tradição *desde 1871*"
+    }
+   ],
+   "fonte": "Estadão / Metrópoles"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia você *quer acompanhar*?",
+   "opcoes": [
+    "Calor em SP e no Rio",
+    "Troca de presentes",
+    "Boxing Day na Premier League"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
