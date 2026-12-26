@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Chuva de granizo de até 3 cm cai em São Paulo horas após recorde de calor",
+  "China ameaça retaliar EUA após apoio de Trump a restrição de chips de IA"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 26/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *você precisa saber* neste sábado",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "Perdão das dívidas do *MEI* com o INSS começa em *1º de janeiro*",
+   "sub": "Cancelamento é automático e gratuito; cerca de 4 milhões de MEIs",
+   "fonte": "Agência Brasil / Poder360",
+   "data": "25–26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *vale saber*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Zera débitos do INSS *vencidos até 13/10/2026*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Consulte *a partir de 10 de janeiro* no Regularize"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Sem taxa e sem advogado: *cuidado com golpes*"
+    }
+   ],
+   "fonte": "Agência Brasil / PGFN"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🕯️",
+   "texto": "Incêndio em casa de repouso deixa *ao menos 14 mortos* em Porto Belo",
+   "sub": "Governo de SC decretou luto oficial; Polícia Civil investiga as causas",
+   "fonte": "CNN Brasil / Estadão / Folha",
+   "data": "25–26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🕖",
+     "texto": "Fogo começou *às 19h24* de sexta (25)"
+    },
+    {
+     "icone": "🏠",
+     "texto": "*23 pessoas* estavam no local, 7 feridas"
+    },
+    {
+     "icone": "📄",
+     "texto": "Prefeitura diz que o *alvará estava em ordem*"
+    }
+   ],
+   "fonte": "Corpo de Bombeiros de SC via Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌍",
+   "texto": "Rússia ataca Kiev com mísseis *horas após* o fim da trégua de Natal",
+   "sub": "Ataque deixou 1 morto e interrompeu o abastecimento de água",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🚀",
+     "texto": "*73 drones* e mísseis balísticos foram lançados"
+    },
+    {
+     "icone": "🏥",
+     "texto": "*13 feridos* foram hospitalizados"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Ainda *há mais 2 tréguas* previstas: Ano-Novo e Natal ortodoxo"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia você *quer acompanhar*?",
+   "opcoes": [
+    "Perdão das dívidas do MEI",
+    "Incêndio em Porto Belo",
+    "Ataque a Kiev"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
