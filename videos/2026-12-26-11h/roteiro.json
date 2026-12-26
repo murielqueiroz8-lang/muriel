@@ -1,0 +1,48 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Rússia ataca Kiev após o fim da trégua de Natal, diz g1"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 26/12 · 11h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O calor *não cede* e *Harry Potter* chegou à TV", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Calor", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌡️",
+   "texto": "Calor continua, mas cidades em *nível extremo* caem de 30 para 4 neste sábado",
+   "sub": "Previsão do painel do Ministério da Saúde; Inmet mantém aviso até segunda (28)",
+   "fonte": "CNN Brasil / Poder360", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *dizem os órgãos*:",
+   "itens": [
+    {"icone": "🌡️", "texto": "Rio pode chegar a *43°C*, prevê o Inmet"},
+    {"icone": "⚠️", "texto": "Aviso de *grande perigo* vai até segunda (28)"},
+    {"icone": "💧", "texto": "Ministério pede: *beba água* mesmo sem sede"}
+   ], "fonte": "CNN Brasil / Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "local", "lugar": "Porto Belo, SC", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🕯️",
+   "texto": "Bombeiros: *cilindros de oxigênio* e madeira ajudaram o fogo a se espalhar em lar de idosos",
+   "sub": "Incêndio deixou 14 mortos; as causas ainda são apuradas",
+   "fonte": "g1 / Metrópoles", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🕖", "texto": "O fogo começou *às 19h30* de sexta (25)"},
+    {"icone": "🚑", "texto": "*Dez pessoas* foram resgatadas com vida"},
+    {"icone": "🔎", "texto": "A *perícia* investiga as causas"}
+   ], "fonte": "g1 / Metrópoles"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Séries", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Séries", "icone": "🪄",
+   "texto": "Série de *Harry Potter* estreia com elogios de fãs e reação mista da crítica",
+   "sub": "Dois episódios foram lançados na HBO Max; primeira temporada tem oito",
+   "fonte": "BBC Brasil / Metrópoles", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Séries", "titulo": "O que *dizem as reações*:",
+   "itens": [
+    {"icone": "😍", "texto": "Fãs falam em *adaptação maravilhosa*"},
+    {"icone": "🌑", "texto": "Para fãs, está *mais sombria e engraçada*"},
+    {"icone": "😕", "texto": "Uma crítica diz que *falta a magia* dos filmes"}
+   ], "fonte": "BBC Brasil"},
+  {"type": "meme", "formato": "pov", "texto": "POV: você viu os *dois primeiros* episódios", "reacoes": ["🤩", "🥹", "🪄"], "base": "E agora, esperar o resto", "som": "tada"},
+  {"type": "enquete", "pergunta": "Qual notícia você *quer acompanhar*?", "opcoes": ["Calor sem trégua", "Incêndio em Porto Belo", "Série de Harry Potter"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
