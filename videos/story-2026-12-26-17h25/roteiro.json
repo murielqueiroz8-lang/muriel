@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "Dupla do *Palmeiras* disputa com *Messi* o prêmio de *Rei da América* 2026",
+      "sub": "Flaco López e Gustavo Gómez são finalistas; vencedor sai dia 31",
+      "fonte": "Agência Brasil / CNN Brasil / Folha", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
