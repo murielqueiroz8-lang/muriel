@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "fake": true, "categoria": "Fica ligado", "icone": "🗳️",
+      "texto": "É *falso* que o segundo turno das eleições de 2026 foi *anulado*",
+      "sub": "O resultado vale: Lula foi diplomado pelo TSE em 10/12",
+      "fonte": "Checagem: Boatos.org · Agência Brasil", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
