@@ -1,0 +1,22 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "💼", "imagem": "foto1.jpg", "creditoImagem": "Foto: Fronteira / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "*MEI:* perdão das dívidas com o *INSS* começa em 1º de janeiro", "sub": "Cancelamento será automático e gratuito, diz a PGFN", "fonte": "CNN Brasil / InfoMoney", "data": "26/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que será *perdoado*:", "itens": [
+      {"icone": "📅", "texto": "Dívidas com o INSS vencidas até *13/10/2026*"},
+      {"icone": "💸", "texto": "*Juros e multas* também entram no cancelamento"},
+      {"icone": "👥", "texto": "Cerca de *4 milhões* de contribuintes beneficiados"}], "fonte": "CNN Brasil / InfoMoney", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "*Atenção* para não perder:", "itens": [
+      {"icone": "🧾", "texto": "MEI ativo: pagar em dia o DAS de *janeiro a junho de 2027*"},
+      {"icone": "⚖️", "texto": "Dívida na Justiça: é preciso *desistir do processo*"},
+      {"icone": "🚫", "texto": "*Não pague taxa*: cuidado com golpes em nome do órgão"}], "fonte": "PGFN, via CNN Brasil / InfoMoney", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
