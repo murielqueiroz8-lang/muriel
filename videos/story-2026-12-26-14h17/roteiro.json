@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Música",
+      "icone": "🎤",
+      "texto": "Copacabana tem *show de graça* hoje com Zeca Pagodinho, Alcione e Jorge Aragão",
+      "sub": "Começa às 17h; o trio sobe ao palco a partir das 19h30",
+      "fonte": "Riotur / CNN Brasil",
+      "data": "26/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
