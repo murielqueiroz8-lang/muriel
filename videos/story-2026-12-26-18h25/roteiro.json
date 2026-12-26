@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Justiça dá *72 horas* para a *EBC* explicar papel no show de *Roger Waters* na posse de Lula",
+      "sub": "Decisão não suspende o show, marcado para 5 de janeiro",
+      "fonte": "Folha / Poder360",
+      "data": "26/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
