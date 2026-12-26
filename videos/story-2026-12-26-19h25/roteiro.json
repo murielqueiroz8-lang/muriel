@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Clima", "icone": "⛈️",
+      "texto": "Mulher morre em temporal em *Passo Fundo* e chuvas já causaram *2 mortes* no RS",
+      "sub": "Na cidade, 85 casas foram destelhadas, segundo a Defesa Civil",
+      "fonte": "g1 / Agora RS / Rádio Planalto", "data": "26/12/2026", "duracao": 9 }
+  ]
+}
