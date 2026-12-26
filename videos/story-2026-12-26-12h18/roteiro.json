@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "⛵",
+      "texto": "Festa do *Bom Jesus dos Navegantes* começa neste *domingo* em Salvador",
+      "sub": "Abertura às 6h na Boa Viagem; procissão no mar em 1º de janeiro",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "fonte": "A Tarde / Alô Alô Bahia / Portal Salvador FM", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}
