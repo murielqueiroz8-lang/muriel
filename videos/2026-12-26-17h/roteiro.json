@@ -1,0 +1,146 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Navio de guerra dos EUA é avistado perto da costa de Cuba, diz g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 26/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Sem luz no *calor extremo*: o que a Justiça mandou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷",
+   "duracao": 2.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "💡",
+   "texto": "Justiça manda a *Light* restabelecer a energia no Rio em até *24 horas*",
+   "sub": "Multa diária de R$ 500 mil se a ordem não for cumprida",
+   "fonte": "Poder360 / Metrópoles",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Liminar atende a pedido da *Defensoria Pública*"
+    },
+    {
+     "icone": "📊",
+     "texto": "Painel da Light: *33 mil* unidades sem luz às 15h40"
+    }
+   ],
+   "fonte": "Poder360 / Metrópoles"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "etiqueta": "Curiosidade",
+   "texto": "O *nível de calor 5* do Rio foi acionado na quarta (23) pela *primeira vez* na história do protocolo.",
+   "fonte": "Metrópoles / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Madri, Espanha",
+   "bandeira": "🇪🇸",
+   "duracao": 2.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Zagueiro do Real Madrid aconselha *Endrick* a ficar e defende *Vini Jr.*",
+   "sub": "Raúl Asencio falou ao jornal espanhol AS",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *ele disse*:",
+   "itens": [
+    {
+     "icone": "💬",
+     "texto": "\"Se Mourinho pede para ficar, *não dá para ignorar*\""
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Endrick jogou *262 minutos* em 11 jogos"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Reino Unido",
+   "bandeira": "🇬🇧",
+   "duracao": 2.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🚫",
+   "texto": "Bets *sem licença* serão proibidas de patrocinar clubes da *Premier League*",
+   "sub": "A regra vale a partir de agosto de 2027",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia você *quer acompanhar*?",
+   "opcoes": [
+    "Energia no Rio",
+    "Endrick",
+    "Bets na Premier"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
