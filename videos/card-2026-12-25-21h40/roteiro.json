@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🔬",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Econt / CC BY 3.0 / Wikimedia Commons",
+   "texto": "Variante *PJ.2.1* já é a mais frequente nas amostras de Covid no Brasil",
+   "sub": "Foi 66% das amostras entre 15/11 e 12/12, diz a Fiocruz",
+   "fonte": "IOC/Fiocruz · Agência Brasil",
+   "data": "25/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    {
+     "icone": "🗺️",
+     "texto": "Detectada em *17 unidades* da federação, nas 5 regiões"
+    },
+    {
+     "icone": "🩺",
+     "texto": "*Sem evidência* de que cause doença mais grave"
+    },
+    {
+     "icone": "💉",
+     "texto": "Testes e *vacinas atuais* seguem eficazes"
+    }
+   ],
+   "fonte": "IOC/Fiocruz · Agência Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "Como se *proteger*:",
+   "itens": [
+    {
+     "icone": "🧼",
+     "texto": "Lavar as *mãos* com frequência"
+    },
+    {
+     "icone": "😷",
+     "texto": "Com sintomas de gripe, usar *máscara* e evitar contatos"
+    },
+    {
+     "icone": "📅",
+     "texto": "*Reforço anual* para idosos, gestantes e grupos especiais"
+    }
+   ],
+   "fonte": "IOC/Fiocruz",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
