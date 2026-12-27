@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Cayambe / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "Aumentaram um imposto: já pode *cobrar na hora*? Em regra, *não*",
+      "sub": "Entenda a anterioridade e a noventena",
+      "fonte": "Constituição Federal (Planalto / Câmara)",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "icone": "🗓️",
+      "titulo": "Duas *travas*:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "*Anterioridade:* não se cobra no mesmo ano em que a lei foi publicada"
+        },
+        {
+          "icone": "⏳",
+          "texto": "*Noventena:* é preciso esperar *90 dias* da publicação"
+        },
+        {
+          "icone": "🔒",
+          "texto": "Em regra, valem *as duas juntas*: lei de dezembro, cobrança só de março em diante"
+        }
+      ],
+      "fonte": "Constituição, art. 150, III",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "icone": "🔎",
+      "titulo": "Mas há *exceções*:",
+      "itens": [
+        {
+          "icone": "⚡",
+          "texto": "*IOF* e impostos de *importação* e *exportação* ficam fora das duas travas"
+        },
+        {
+          "icone": "🏭",
+          "texto": "*IPI:* pode subir no mesmo ano, mas espera os 90 dias"
+        },
+        {
+          "icone": "🏠",
+          "texto": "*IR* e a base de cálculo de *IPTU* e *IPVA*: sem os 90 dias, mas só no ano seguinte"
+        }
+      ],
+      "fonte": "Constituição, art. 150, § 1º",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
