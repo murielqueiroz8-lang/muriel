@@ -11,12 +11,12 @@
  "cenas": [
   {
    "type": "manchete",
-   "categoria": "Política",
-   "icone": "🇧🇷",
-   "texto": "PF *prende* investigado por *incitar atentado* contra Lula na posse",
-   "sub": "Preso no sábado (26), em Minas",
-   "fonte": "Agência Brasil / Folha / Estadão",
-   "data": "26/12/2026",
+   "categoria": "Você sabia?",
+   "icone": "🗳️",
+   "texto": "Com *15 anos* já dá para tirar o *título*, mas o voto só a partir dos *16*",
+   "sub": "Aos 16 e 17, votar é facultativo",
+   "fonte": "Agência Brasil / Câmara",
+   "data": "27/12/2026",
    "duracao": 6.5
   }
  ]
