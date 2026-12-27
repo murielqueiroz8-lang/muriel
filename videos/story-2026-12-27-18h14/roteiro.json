@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Senado faz *ensaio geral* da posse de Lula e simula cerimônia com *sol* e com *chuva*",
+      "sub": "Posse será em 5 de janeiro, às 9h30; organização espera de 500 mil a 1 milhão de pessoas",
+      "fonte": "Agência Senado / Poder360",
+      "data": "27/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons"
+    }
+  ]
+}
