@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "MP vale por 60 dias, prorrogáveis por mais 60, se não for votada",
+  "Depois de 45 dias sem votação, a MP tranca a pauta da Casa"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "O que é *medida provisória*? E quanto tempo ela *vale*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que é",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📝",
+   "texto": "Medida provisória é uma norma do *Presidente* com *força de lei* e efeito imediato",
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *precisa* ter:",
+   "itens": [
+    {
+     "icone": "⚡",
+     "texto": "Só em caso de *relevância e urgência*"
+    },
+    {
+     "icone": "🚀",
+     "texto": "Vale *assim que* é publicada"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Só vira lei se o *Congresso* aprovar"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quanto tempo vale",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⏳",
+   "texto": "A MP vale *60 dias*, prorrogáveis por *mais 60* se não for votada",
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O *relógio* da MP:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "*60 dias* + *60 dias* de prorrogação"
+    },
+    {
+     "icone": "🏖️",
+     "texto": "O prazo *para* no recesso do Congresso"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Sem votação, ela *perde a eficácia*"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem decide",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "texto": "A MP começa na *Câmara*, passa por *comissão mista* e vai ao *Senado*",
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *acontece* depois:",
+   "itens": [
+    {
+     "icone": "🔒",
+     "texto": "Com *45 dias* sem votação, tranca a pauta da Casa"
+    },
+    {
+     "icone": "🧾",
+     "texto": "A comissão mista tem *12 deputados* e *12 senadores*"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Congresso Nacional / Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Dá para *repetir* uma MP que caiu?",
+   "texto": "Não na mesma sessão legislativa: a *reedição* de MP rejeitada ou que perdeu a eficácia por prazo é *vedada*.",
+   "fonte": "Câmara dos Deputados (guia para jornalistas)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "O que faz o STF",
+    "Emendas parlamentares",
+    "Como funciona uma CPI"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
