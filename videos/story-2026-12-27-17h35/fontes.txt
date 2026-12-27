@@ -1,0 +1,4 @@
+https://www.cnnbrasil.com.br/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-dinheiro-publico-em-festival-da-posse-de-lula/
+https://www.metropoles.com/brasil/justica-nega-pedido-do-novo-para-suspender-uso-de-verbas-publicas-na-posse
+Checagem: CNN Brasil (ler.py) e Metrópoles (WebFetch, resumo) lidas e coincidentes; busca por boato/checagem sem desmentido; liminar, com os dois lados; sem repetição no dia.
+Foto: https://commons.wikimedia.org/wiki/File:Esplanada_dos_Minist%C3%A9rios_(48205132557).jpg
