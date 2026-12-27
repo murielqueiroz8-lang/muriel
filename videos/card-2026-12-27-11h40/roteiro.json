@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Senador virou *ministro*: quem fica com a *cadeira*?",
+   "sub": "Política sem juridiquês: o que é o suplente",
+   "fonte": "Constituição / Rádio Senado",
+   "data": "27/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Quando o *suplente* assume:",
+   "itens": [
+    {
+     "icone": "💼",
+     "texto": "Titular vira *ministro* ou secretário de Estado, por exemplo"
+    },
+    {
+     "icone": "📅",
+     "texto": "Titular tira licença de *mais de 120 dias*"
+    },
+    {
+     "icone": "🪑",
+     "texto": "A vaga fica *aberta* de vez, como em morte ou cassação"
+    }
+   ],
+   "fonte": "Constituição / Rádio Senado",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "De onde *vem* o suplente:",
+   "itens": [
+    {
+     "icone": "✌️",
+     "texto": "*Senador*: já é eleito com dois suplentes, na mesma chapa"
+    },
+    {
+     "icone": "📋",
+     "texto": "*Deputado*: assume o próximo mais votado do partido ou federação"
+    },
+    {
+     "icone": "↩️",
+     "texto": "Quem vira ministro *não perde* o mandato e pode voltar"
+    }
+   ],
+   "fonte": "Constituição / Rádio Senado",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
