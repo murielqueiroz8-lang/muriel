@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Por que a posse do presidente agora é em *5 de janeiro*?",
+      "sub": "Política sem juridiquês: a nova data",
+      "fonte": "Planalto (EC 111/2021) / Rádio Senado",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "As *novas datas*:",
+      "itens": [
+        {
+          "icone": "🇧🇷",
+          "texto": "Presidente e vice: *5 de janeiro* de 2027 (antes, a posse era em 1º)"
+        },
+        {
+          "icone": "🗺️",
+          "texto": "Governadores e vices: *6 de janeiro*"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Deputados federais e senadores: seguem em *1º de fevereiro*"
+        }
+      ],
+      "fonte": "Rádio Senado / EC 111/2021",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Entenda a *regra*:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "Uma emenda de *2021* mudou a Constituição e tirou a posse do feriado de Ano-Novo"
+        },
+        {
+          "icone": "✋",
+          "texto": "Presidente e vice tomam posse em sessão do *Congresso Nacional*"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Quem não assumir em *10 dias*, salvo força maior, tem o cargo declarado vago"
+        }
+      ],
+      "fonte": "Constituição (arts. 78 e 82) / Senado",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
