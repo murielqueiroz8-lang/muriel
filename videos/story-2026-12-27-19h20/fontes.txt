@@ -1,0 +1,3 @@
+https://www.estadao.com.br/politica/lula-4-deve-chegar-a-41-ministerios-e-caminha-para-bater-recorde-da-gestao-dilma-rousseff/
+https://www.diariodepernambuco.com.br/brasil/2026/12/11732433-lula-4-pode-chegar-a-41-ministerios-mas-despesas-administrativas-somam-025-do-gasto-federal.html
+Checagem: duas matérias lidas (ler.py), números iguais (41 x recorde de 39); busca por boato/checagem sem desmentido; tratado como projeção ("pode chegar"), tom neutro.

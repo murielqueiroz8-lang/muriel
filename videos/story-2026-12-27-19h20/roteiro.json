@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🏛️",
+      "texto": "Quarto mandato de Lula pode chegar a *41 ministérios*, recorde desde a redemocratização",
+      "sub": "Recorde anterior: 39 pastas. Total depende da montagem do governo",
+      "fonte": "Estadão / Diario de Pernambuco", "data": "27/12/2026", "duracao": 6.5 }
+  ]
+}
