@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Portal da Câmara mostra gastos e emendas de cada deputado",
+  "Dados Abertos da Câmara permitem acompanhar votações e propostas"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Como saber o que seu *deputado* faz de verdade?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "A página do deputado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🔎",
+   "texto": "Cada *deputado federal* tem página no *portal da Câmara*, com *emendas* ao Orçamento",
+   "fonte": "Portal da Câmara dos Deputados (camara.leg.br)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Na página:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "*Emendas* ao Orçamento da União"
+    },
+    {
+     "icone": "💳",
+     "texto": "Uso da *cota parlamentar*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Busque em *camara.leg.br/deputados*"
+    }
+   ],
+   "fonte": "Portal da Câmara dos Deputados (camara.leg.br)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Dados abertos",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Os *Dados Abertos da Câmara* mostram *votações*, *tramitação* e *gastos*",
+   "fonte": "Portal da Câmara dos Deputados (camara.leg.br)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Dá para ver:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "*Votações* e *projetos* em andamento"
+    },
+    {
+     "icone": "🧾",
+     "texto": "*Gastos* do deputado"
+    },
+    {
+     "icone": "🗂️",
+     "texto": "Acesso *livre* em tabelas e gráficos"
+    }
+   ],
+   "fonte": "Dados Abertos da Câmara (dadosabertos.camara.leg.br)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "E o Senado?",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "O *Senado* também mantém um *portal de transparência* aberto ao público",
+   "fonte": "Portal do Senado Federal (senado.leg.br)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Para acompanhar:",
+   "itens": [
+    {
+     "icone": "🔗",
+     "texto": "Site oficial: *senado.leg.br*"
+    },
+    {
+     "icone": "👀",
+     "texto": "Veja os *senadores em exercício*"
+    },
+    {
+     "icone": "📢",
+     "texto": "Compare com o que foi *prometido*"
+    }
+   ],
+   "fonte": "Portal do Senado Federal (senado.leg.br)"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "A *cota parlamentar* é igual para todo *deputado*?",
+   "texto": "Não: o valor *muda conforme o estado*, porque considera o preço das *passagens aéreas* até *Brasília*. E o deputado precisa *comprovar* o gasto.",
+   "fonte": "Portal da Câmara dos Deputados"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "O que é foro privilegiado",
+    "Voto em branco x nulo",
+    "Quem pode propor uma lei"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
