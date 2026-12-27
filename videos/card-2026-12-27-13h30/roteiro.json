@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🔎",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Ascom/CGU / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Você pode *pedir informação* a um órgão público sem dizer o motivo",
+      "sub": "É a Lei de Acesso à Informação · na foto, a sede da CGU",
+      "fonte": "Lei 12.527/2011 (Planalto) / gov.br",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Como *pedir*:",
+      "itens": [
+        {
+          "icone": "🙋",
+          "texto": "*Qualquer pessoa* pode pedir: basta se identificar e dizer o que quer saber"
+        },
+        {
+          "icone": "💻",
+          "texto": "No governo federal, o pedido é feito pelo *Informa.BR*; estados e cidades têm canais próprios"
+        },
+        {
+          "icone": "🆓",
+          "texto": "É *de graça*; pode haver cobrança só pelo custo de cópias"
+        }
+      ],
+      "fonte": "Lei 12.527/2011 (Planalto) / gov.br",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "E os *prazos*?",
+      "itens": [
+        {
+          "icone": "⏳",
+          "texto": "Se não der para entregar na hora: até *20 dias*"
+        },
+        {
+          "icone": "➕",
+          "texto": "Pode ser prorrogado por mais *10 dias*, com justificativa"
+        },
+        {
+          "icone": "↩️",
+          "texto": "Pedido negado? Você tem *10 dias* para recorrer"
+        }
+      ],
+      "fonte": "Lei 12.527/2011 (Planalto) / gov.br",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
