@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Brasil *extradita* à Rússia o russo *Sergei Cherkasov*, após decisão definitiva do *STF*",
+      "sub": "Ele é apontado como espião; Moscou o acusa de tráfico de drogas",
+      "fonte": "g1 / Estadão",
+      "data": "27/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "STF: Agência Senado / Wikimedia Commons, CC BY 2.0"
+    }
+  ]
+}
