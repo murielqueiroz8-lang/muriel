@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política sem juridiquês",
+   "icone": "📜",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+   "texto": "*Decreto* x *lei*: o presidente pode criar regra sozinho?",
+   "sub": "Entenda a diferença · foto: Palácio do Planalto",
+   "fonte": "Constituição Federal (planalto.gov.br)",
+   "data": "27/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política sem juridiquês",
+   "titulo": "Cada um no seu *papel*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Lei:* em regra, é aprovada pelo *Congresso* e vai à sanção"
+    },
+    {
+     "icone": "✍️",
+     "texto": "*Decreto:* ato assinado pelo *presidente*"
+    },
+    {
+     "icone": "⚙️",
+     "texto": "O decreto regulamentar detalha como a lei será *cumprida*"
+    }
+   ],
+   "fonte": "Constituição, art. 84 · Agência Senado",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política sem juridiquês",
+   "titulo": "E qual é o *limite*?",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Ninguém é obrigado a nada senão em virtude de *lei*"
+    },
+    {
+     "icone": "🚧",
+     "texto": "O decreto não pode *ir além* do que a lei permite"
+    },
+    {
+     "icone": "✋",
+     "texto": "Se passar do limite, o *Congresso* pode *suspender*"
+    }
+   ],
+   "fonte": "Constituição, arts. 5º (II) e 49 (V)",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para entender a política sem complicação",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "duracao": 5
+  }
+ ]
+}
