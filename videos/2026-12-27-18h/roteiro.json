@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "O Executivo é exercido pelo presidente, auxiliado pelos ministros de Estado",
+  "O presidente nomeia e exonera os ministros de Estado"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "O que o *presidente* decide? E o que fazem os *ministros*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Quem comanda",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "O *Poder Executivo* é exercido pelo *presidente*, auxiliado pelos *ministros*",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O *presidente*:",
+   "itens": [
+    {
+     "icone": "🧑‍💼",
+     "texto": "Chefia o *Executivo* federal"
+    },
+    {
+     "icone": "📜",
+     "texto": "*Sanciona* ou *veta* leis"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Comanda as *Forças Armadas*"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os ministros",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🧩",
+   "texto": "O presidente *nomeia* e *exonera* os *ministros de Estado*",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O *ministro*:",
+   "itens": [
+    {
+     "icone": "🎯",
+     "texto": "*Coordena* os órgãos da sua área"
+    },
+    {
+     "icone": "✍️",
+     "texto": "*Assina* atos do presidente"
+    },
+    {
+     "icone": "📊",
+     "texto": "Entrega *relatório* anual ao presidente"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem escolhe quem",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Há cargos que o presidente *indica*, mas o *Senado* precisa *aprovar*",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Com *aval* do Senado:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "*Ministros* do STF"
+    },
+    {
+     "icone": "🏦",
+     "texto": "*Presidente* e diretores do *Banco Central*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "*Procurador-Geral* da República"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem pode ser *ministro* de Estado?",
+   "texto": "Basta ser *brasileiro*, ter *mais de 21 anos* e estar com os *direitos políticos* em dia, segundo a Constituição.",
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "O que é foro privilegiado",
+    "Voto em branco x nulo",
+    "Quem pode propor uma lei"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
