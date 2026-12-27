@@ -19,7 +19,7 @@
   {
    "type": "hook",
    "etiqueta": "3 notícias em 1 minuto",
-   "texto": "Quem foi *preso* por ameaçar a posse e onde o calor *passou de 44°C*?",
+   "texto": "Quem foi *preso* por ameaçar a posse e por que *Milton Leite* está no hospital?",
    "sub": "Fica até o fim: tem enquete 👀"
   },
   {
@@ -64,39 +64,39 @@
    "type": "capitulo",
    "numero": 2,
    "total": 3,
-   "titulo": "Clima",
+   "titulo": "Brasil",
    "duracao": 1.3
   },
   {
    "type": "local",
-   "lugar": "Rio Grande do Sul",
+   "lugar": "São Paulo, SP",
    "bandeira": "🇧🇷",
    "duracao": 2.4
   },
   {
    "type": "manchete",
    "categoria": "Brasil",
-   "icone": "🌡️",
-   "texto": "RS tem as *maiores temperaturas do País* por 2 dias seguidos",
-   "sub": "Cruz Alta chegou a *44,3°C* na quinta (24)",
-   "fonte": "Estadão / InfoMoney",
+   "icone": "🏥",
+   "texto": "Milton Leite, *preso desde setembro*, está *internado* em hospital de SP",
+   "sub": "Ex-presidente da Câmara Municipal está sob custódia de policiais penais",
+   "fonte": "CNN Brasil / g1 / Poder360",
    "data": "26/12/2026"
   },
   {
    "type": "fatos",
    "categoria": "Brasil",
-   "titulo": "Dados do *Inmet*:",
+   "titulo": "O que *se sabe*:",
    "itens": [
     {
-     "icone": "🔥",
-     "texto": "Esperança do Sul marcou *42,5°C* na sexta (25)"
+     "icone": "📅",
+     "texto": "Internado desde *23/12*, a pedido da defesa"
     },
     {
-     "icone": "⚠️",
-     "texto": "Alerta de *grande perigo* vale até *18h de segunda (28)*"
+     "icone": "⚖️",
+     "texto": "A *prisão preventiva* não mudou; *diagnóstico não divulgado*"
     }
    ],
-   "fonte": "Estadão / InfoMoney"
+   "fonte": "CNN Brasil / g1 / Poder360"
   },
   {
    "type": "capitulo",
@@ -141,7 +141,7 @@
    "pergunta": "Qual notícia você *quer acompanhar*?",
    "opcoes": [
     "Advogado preso",
-    "Calor no RS",
+    "Milton Leite",
     "Diesel para Cuba"
    ]
   },
