@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🇧🇷",
+   "texto": "PF *prende* investigado por *incitar atentado* contra Lula na posse",
+   "sub": "Preso no sábado (26), em Minas",
+   "fonte": "Agência Brasil / Folha / Estadão",
+   "data": "26/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
