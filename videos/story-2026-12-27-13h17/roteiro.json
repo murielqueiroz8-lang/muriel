@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "EBC diz que *não vai gerar o sinal* dos shows da posse e avalia exibi-los na TV Brasil",
+      "sub": "Estatal vai responder à Justiça sobre o show de Roger Waters",
+      "fonte": "CNN Brasil / Poder360", "data": "27/12/2026", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Dasfour2022 / CC BY-SA 4.0 / Wikimedia Commons" }
+  ]
+}
