@@ -1,0 +1,38 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Impeachment: a Câmara autoriza com 342 votos e o Senado julga",
+  "Para condenar, são necessários 54 dos 81 senadores"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 27/12 · 17h"},
+  {"type": "hook", "etiqueta": "Domingo da Política", "texto": "Como funciona o *impeachment*? Quem *decide*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Como começa", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "📝", "texto": "O processo começa com uma *denúncia* por *crime de responsabilidade*", "fonte": "Câmara dos Deputados / Senado", "data": "regra em vigor"},
+  {"type": "fatos", "categoria": "Política", "titulo": "Na *Câmara*:", "itens": [
+    {"icone": "🏛️", "texto": "A Câmara *autoriza* o processo"},
+    {"icone": "🗳️", "texto": "Precisa de *342* dos 513 votos"},
+    {"icone": "⚖️", "texto": "Não é *crime comum*"}
+  ], "fonte": "Agência Senado / Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Quem julga", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "⚖️", "texto": "Quem *julga* o presidente é o *Senado Federal*", "fonte": "Agência Senado / Câmara dos Deputados", "data": "regra em vigor"},
+  {"type": "fatos", "categoria": "Política", "titulo": "No *Senado*:", "itens": [
+    {"icone": "⏸️", "texto": "O presidente é *afastado* por até *180 dias*"},
+    {"icone": "👨‍⚖️", "texto": "O presidente do *STF* comanda o julgamento"},
+    {"icone": "🗳️", "texto": "A condenação exige *54* dos 81 votos"}
+  ], "fonte": "Câmara dos Deputados / Agência Senado"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Como termina", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🚫", "texto": "Se for condenado, o presidente *perde o cargo*", "fonte": "Agência Senado", "data": "regra em vigor"},
+  {"type": "fatos", "categoria": "Política", "titulo": "A *pena*:", "itens": [
+    {"icone": "📤", "texto": "*Perda* do cargo"},
+    {"icone": "⏳", "texto": "*8 anos* sem função pública"},
+    {"icone": "🧭", "texto": "Regras na *Lei 1.079*, de 1950"}
+  ], "fonte": "Agência Senado / Câmara dos Deputados"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quem foi o *primeiro* presidente julgado por impeachment?", "texto": "*Fernando Collor*, em *1992*. Ele ficou *8 anos* inelegível, segundo a Câmara dos Deputados.", "fonte": "Câmara dos Deputados"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["O que é foro privilegiado", "Voto em branco x nulo", "Como funciona a CPI"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
