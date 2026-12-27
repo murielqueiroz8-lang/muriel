@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Domingo da Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+      "texto": "*Ação popular:* o eleitor pode pedir à Justiça que anule um ato lesivo",
+      "sub": "Política sem juridiquês",
+      "fonte": "TJDFT / Planalto",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Domingo da Política",
+      "icone": "🛡️",
+      "titulo": "O que ela pode *proteger*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "O *patrimônio público*"
+        },
+        {
+          "icone": "🌳",
+          "texto": "O *meio ambiente* e a moralidade administrativa"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "O patrimônio *histórico e cultural*"
+        }
+      ],
+      "fonte": "Constituição, art. 5º, LXXIII",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Domingo da Política",
+      "icone": "🗳️",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {
+          "icone": "🪪",
+          "texto": "A lei pede o *título de eleitor* (ou documento equivalente)"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "O *Ministério Público* acompanha a ação"
+        },
+        {
+          "icone": "🆓",
+          "texto": "Sem custas para o autor, *salvo má-fé* comprovada"
+        }
+      ],
+      "fonte": "Lei 4.717/1965 / Constituição",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
