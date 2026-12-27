@@ -1,0 +1,74 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "texto": "Não pode pagar *advogado*? Conheça a *Defensoria Pública*",
+      "sub": "Política sem juridiquês: atendimento jurídico gratuito",
+      "fonte": "DPU / CNJ / Constituição",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que ela *faz*:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "A Constituição garante assistência *gratuita* a quem comprova falta de recursos"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Orienta e defende, *na Justiça* ou em acordo, sem processo"
+        },
+        {
+          "icone": "💰",
+          "texto": "Cada Defensoria avalia *renda* e situação de quem pede ajuda"
+        }
+      ],
+      "fonte": "DPU / CNJ / Constituição",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "*Qual* procurar?",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "*Da União (DPU):* INSS, Caixa e outros casos federais"
+        },
+        {
+          "icone": "🏠",
+          "texto": "*Do Estado ou DF:* família, pensão, consumidor, imóveis"
+        },
+        {
+          "icone": "📍",
+          "texto": "Procure *direto* a instituição: não há intermediários na DPU"
+        }
+      ],
+      "fonte": "DPU",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
