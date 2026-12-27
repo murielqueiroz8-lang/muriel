@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto de arquivo: Jorge Luiz Castro / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "O que é *repercussão geral*? O filtro que decide o que o *STF* vai julgar",
+   "sub": "Política sem juridiquês · na foto, a sede do STF",
+   "fonte": "Constituição, art. 102 · CPC, art. 1.035",
+   "data": "27/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como passa no *filtro*:",
+   "itens": [
+    {
+     "icone": "🌎",
+     "texto": "O tema tem de ser *relevante* e ir além do interesse das partes"
+    },
+    {
+     "icone": "📝",
+     "texto": "Quem recorre precisa *demonstrar* essa relevância"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Para recusar por esse motivo, são *8 dos 11* ministros (dois terços)"
+    }
+   ],
+   "fonte": "Constituição, art. 102, § 3º · CPC, art. 1.035",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "E *depois*?",
+   "itens": [
+    {
+     "icone": "⏸️",
+     "texto": "Processos sobre o *mesmo tema* podem ficar parados à espera do STF"
+    },
+    {
+     "icone": "📌",
+     "texto": "A *tese* fixada no julgamento vale para os casos iguais"
+    },
+    {
+     "icone": "⏳",
+     "texto": "A lei prevê julgamento em até *1 ano*, com prioridade (há exceções)"
+    }
+   ],
+   "fonte": "CPC, arts. 1.035, 1.039 e 1.040",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "duracao": 5
+  }
+ ]
+}
