@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "O STF tem 11 ministros, nomeados pelo Presidente após aprovação do Senado",
+  "Ministro do STF precisa ter entre 35 e 70 anos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "O que faz o *STF*? E como entra um *ministro*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que faz",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "O STF é o guardião da *Constituição*: analisa se leis e atos a *respeitam*",
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O *Supremo* em resumo:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Tem *onze ministros*"
+    },
+    {
+     "icone": "📜",
+     "texto": "Cabe a ele a *guarda da Constituição*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Decide se uma lei *vale* ou não"
+    }
+   ],
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quem entra",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🖊️",
+   "texto": "Quem *indica* o ministro é o *Presidente da República*",
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *requisitos*:",
+   "itens": [
+    {
+     "icone": "🎂",
+     "texto": "Mais de *35* e menos de *70 anos*"
+    },
+    {
+     "icone": "📚",
+     "texto": "*Notável saber jurídico*"
+    },
+    {
+     "icone": "✅",
+     "texto": "*Reputação ilibada*"
+    }
+   ],
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem aprova",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "texto": "O indicado passa por *sabatina* e precisa da *maioria absoluta* do Senado",
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O *caminho*:",
+   "itens": [
+    {
+     "icone": "🎤",
+     "texto": "Sabatina na *CCJ* do Senado"
+    },
+    {
+     "icone": "🔢",
+     "texto": "Plenário: ao menos *41 de 81 votos*"
+    },
+    {
+     "icone": "🖊️",
+     "texto": "Só então o Presidente *nomeia*"
+    }
+   ],
+   "fonte": "Constituição (art. 101 e 102) / Senado Federal"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "O Senado pode *recusar* um nome?",
+   "texto": "Pode. Em *29/04/2026* o Senado rejeitou Jorge Messias, por *42 votos contrários*: a primeira rejeição de indicado ao STF desde *1894*.",
+   "fonte": "CNN Brasil / InfoMoney / Agência Senado"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Emendas parlamentares",
+    "Como funciona uma CPI",
+    "Impeachment"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
