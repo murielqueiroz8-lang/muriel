@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Você sabia?", "icone": "🖋️",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Presidente que *não sanciona nem veta* no prazo deixa o projeto *virar lei*",
+      "sub": "Sanção tácita: o silêncio após 15 dias vale como sim",
+      "fonte": "Constituição, art. 66 / Agência Senado", "data": "27/12/2026", "duracao": 8 }
+  ]
+}
