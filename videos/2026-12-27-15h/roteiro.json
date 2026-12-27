@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Emendas ao Orçamento precisam ser aprovadas pela Comissão Mista de Orçamento e pelo Plenário do Congresso",
+  "Painel de emendas no Siga Brasil, do Senado, mostra valores e beneficiários"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Deputado manda no *dinheiro*? Entenda as *emendas*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que são",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📝",
+   "texto": "*Emendas* são propostas de *deputados* e *senadores* para mudar o *Orçamento*",
+   "fonte": "Agência Senado / Politize, 2025",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como *funciona*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "O *governo* propõe o Orçamento"
+    },
+    {
+     "icone": "✍️",
+     "texto": "O *Congresso* pode apresentar *emendas*"
+    },
+    {
+     "icone": "✅",
+     "texto": "*Comissão de Orçamento* e *Plenário* votam"
+    }
+   ],
+   "fonte": "Agência Senado / Politize, 2025"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quem apresenta",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "👥",
+   "texto": "Há emendas *individuais*, de *bancada estadual* e de *comissão*",
+   "fonte": "Agência Senado / Politize, 2025",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Quais são *obrigatórias*:",
+   "itens": [
+    {
+     "icone": "👤",
+     "texto": "*Individuais*: governo deve pagar"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "*Bancada*: também obrigatória"
+    },
+    {
+     "icone": "📋",
+     "texto": "*Comissão*: pode ser *contingenciada*"
+    }
+   ],
+   "fonte": "Agência Senado / Politize, 2025"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Como acompanhar",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🔎",
+   "texto": "Em 2025, o Congresso indicou *R$ 50,3 bilhões* em emendas",
+   "fonte": "Agência Senado / Politize, 2025",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Para *fiscalizar*:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "Painel de emendas no *Siga Brasil*"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Em 2025, *STF*, *Congresso* e *governo* firmaram acordo por *transparência*"
+    }
+   ],
+   "fonte": "Agência Senado / Politize, 2025"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Desde quando emenda *individual* é *obrigatória*?",
+   "texto": "Desde a *Emenda Constitucional 86*, de *2015*: o governo deve pagar, salvo impedimento técnico.",
+   "fonte": "Agência Senado / Politize, 2025"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como funciona uma CPI",
+    "Como funciona o impeachment",
+    "O que é foro privilegiado"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
