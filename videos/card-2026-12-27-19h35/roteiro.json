@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "categoria": "Política sem juridiquês",
+      "type": "manchete",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Alex Pereira / Public domain / Wikimedia Commons",
+      "texto": "Juiz também é *fiscalizado*? Entenda o que faz o *CNJ*",
+      "sub": "Conselho Nacional de Justiça · na foto, o STF, cujo presidente comanda o conselho",
+      "fonte": "CNJ / Constituição (art. 103-B)",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "categoria": "Política sem juridiquês",
+      "type": "fatos",
+      "titulo": "O que o CNJ *faz*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Controla a gestão e as *finanças* do Judiciário"
+        },
+        {
+          "icone": "🔎",
+          "texto": "Fiscaliza os *deveres* dos juízes"
+        },
+        {
+          "icone": "📩",
+          "texto": "Recebe *reclamações* contra magistrados e serviços da Justiça"
+        }
+      ],
+      "fonte": "Constituição (art. 103-B) / CNJ",
+      "duracao": 5
+    },
+    {
+      "categoria": "Política sem juridiquês",
+      "type": "fatos",
+      "titulo": "E o que ele *não* faz:",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "*Não* revê nem muda decisão judicial"
+        },
+        {
+          "icone": "↩️",
+          "texto": "Discordou da sentença? O caminho é o *recurso*"
+        },
+        {
+          "icone": "👥",
+          "texto": "São *15* conselheiros, com mandato de *2 anos*"
+        }
+      ],
+      "fonte": "CNJ (Ouvidoria e composição)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
