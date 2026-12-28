@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "fake": true, "categoria": "Fica ligado", "icone": "💸",
+      "texto": "É *golpe*: não existe robô que multiplica o dinheiro que você manda por *Pix*",
+      "sub": "Não deposite. Se já caiu, peça ao banco a devolução pelo MED",
+      "fonte": "Boatos.org (checagem) / Polícia Civil de MG", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}
