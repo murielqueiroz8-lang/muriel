@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "texto": "Festa da Boa Viagem vai *mudar o trânsito* na Cidade Baixa nos dias *31* e *1º*",
+      "sub": "Ruas da Boa Viagem fecham das 12h do dia 31 às 23h30 do dia 1º",
+      "fonte": "A Tarde / bahia.ba / Aratu On",
+      "data": "28/12/2026",
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "duracao": 6.5
+    }
+  ]
+}
