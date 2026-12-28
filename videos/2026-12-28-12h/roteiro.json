@@ -1,0 +1,145 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dólar e Ibovespa operam em baixa após o ataque dos EUA a Cuba",
+  "Morre a 2ª idosa vítima de incêndio em casa de repouso em SP"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Bahia, São Silvestre e Cuba: o que *mudou* agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Salvador, BA",
+   "bandeira": "🇧🇷",
+   "texto": "O *Bahia* mexeu com o rival ao anunciar um reforço",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "⚽",
+   "texto": "Bahia anuncia o zagueiro *Wagner Leonardo*, ex-capitão do Vitória",
+   "sub": "Clube publicou provocações ao rival nas redes sociais",
+   "fonte": "BNews / UOL / Terra",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🆓",
+     "texto": "Ele deixou o Grêmio e chega *sem custo*"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Pelo Vitória: *97 jogos* e 11 gols (2023–2025)"
+    }
+   ],
+   "fonte": "BNews"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏃",
+   "texto": "CBAt pede que a *São Silvestre* largue duas horas mais cedo por causa do calor",
+   "sub": "Organização diz que vai se manifestar hoje, às 18h",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O pedido da *CBAt*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Pelotão geral sairia às *6h08*, e não às 8h08"
+    },
+    {
+     "icone": "🌡️",
+     "texto": "Previsão para a prova: *32°C* em São Paulo"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "✈️",
+   "texto": "Companhias aéreas *cancelam voos* para Cuba após o ataque dos EUA",
+   "sub": "Embaixada americana pediu que cidadãos fiquem abrigados",
+   "fonte": "Folha / g1 / CNN Brasil",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🛫",
+     "texto": "Lufthansa suspende voos sobre Cuba por *24 h*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Embaixada dos EUA suspendeu serviços *consulares*"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Wagner Leonardo no Bahia",
+    "Horário da São Silvestre",
+    "Voos para Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
