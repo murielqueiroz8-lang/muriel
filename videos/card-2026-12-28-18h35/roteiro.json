@@ -1,0 +1,72 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💵",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+      "texto": "Dólar fecha em *alta*, a R$ 5,68, no dia do ataque dos EUA a Cuba",
+      "sub": "Ibovespa terminou a segunda-feira estável",
+      "fonte": "Folha / InfoMoney",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como foi o *dia*:",
+      "itens": [
+        {
+          "icone": "💵",
+          "texto": "Dólar subiu cerca de *0,5%* e fechou perto de *R$ 5,68*"
+        },
+        {
+          "icone": "📊",
+          "texto": "Ibovespa ficou *estável*, aos 166.996 pontos"
+        },
+        {
+          "icone": "🛢️",
+          "texto": "Ações da *Petrobras* subiram mais de 1% e limitaram as perdas do índice"
+        }
+      ],
+      "fonte": "Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que Cuba tem a ver com o *seu bolso*?",
+      "itens": [
+        {
+          "icone": "🌎",
+          "texto": "Em momentos de tensão, investidores buscam ativos *mais seguros*"
+        },
+        {
+          "icone": "⛽",
+          "texto": "Segundo analista ouvido, se o conflito escalar, *petróleo e dólar* podem pressionar a inflação"
+        }
+      ],
+      "fonte": "Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
