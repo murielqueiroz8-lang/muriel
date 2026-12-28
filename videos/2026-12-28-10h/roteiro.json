@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Suspeito de integrar a 'Gangue do Ouro' é preso em praia de Niterói, no RJ",
+  "Tiroteio em templo sikh na Califórnia deixa seis hospitalizados; suspeito é preso"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Inflação, juros e *Corinthians*: o que mudou hoje?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O Banco Central divulgou o último *Focus* de 2026",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📈",
+   "texto": "Mercado *eleva* projeção de inflação de 2026 para 5,21%",
+   "sub": "A meta do Banco Central é de 4,50%",
+   "fonte": "InfoMoney / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *diz o Focus*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "IPCA de 2027 segue em *5,38%*"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Selic de 2027 projetada em *12,75%*"
+    }
+   ],
+   "fonte": "InfoMoney / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "O Corinthians *encaminha* a venda de um jogador",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Corinthians encaminha venda do volante *André* ao Napoli, da Itália",
+   "sub": "Valor em torno de 11 milhões de euros, cerca de R$ 66,5 milhões",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💶",
+     "texto": "O clube fica com *50%* do valor"
+    },
+    {
+     "icone": "📝",
+     "texto": "O Corinthians aguarda a *documentação* do Napoli"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🏦",
+   "texto": "Trump diz que o *Fed* é o maior inimigo dos EUA e pede juros menores",
+   "sub": "Publicação foi feita no domingo (27), na rede Truth Social",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "27/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "Entenda o *contexto*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "O Fed subiu os juros duas vezes em 2026, até *4,25%*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "O motivo apontado foi a *inflação* persistente"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Inflação no Focus",
+    "André e o Napoli",
+    "Trump contra o Fed"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
