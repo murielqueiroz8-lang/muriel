@@ -1,0 +1,16 @@
+Pesquisa, carne suína e América Latina: o que mudou agora? 👀
+
+📊 Pesquisa Nexus: governo Lula tem 49% de aprovação e 47% de desaprovação (empate técnico; o método mudou desde novembro).
+🐖 Filipinas, principal cliente da carne suína do Brasil, prorrogam até 25/2 a suspensão das importações.
+🌎 América Latina se divide após o ataque dos EUA a Cuba: Brasil e México condenam; Argentina e Colômbia apoiam.
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+
+Segue para notícias todo dia!
+
+#noticias #brasil #politica #economia #mundo #agro #americalatina #sereshu
+
+Fontes (não postar):
+- Nexus: https://www.estadao.com.br/politica/pesquisa-nexus-terceiro-governo-lula-chega-a-reta-final-com-49-de-aprovacao-e-47-de-desaprovacao-nprp/ ; https://www.poder360.com.br/poder-governo/governo-lula-tem-49-de-aprovacao-e-47-de-desaprovacao-diz-nexus/ (lidas; números iguais; ressalva de método citada; checagens.py sem alerta)
+- Filipinas: https://www.cnnbrasil.com.br/agro/apos-dialogo-com-brasil-e-eua-filipinas-voltam-a-prorrogar-embargo-a-carne-suina/ ; https://www.infomoney.com.br/mundo/filipinas-prorrogam-restricao-a-carne-suina-e-libera-isencoes-limitadas/ (lidas; prorrogação até 25/2 confere; checagens.py sem alerta)
+- América Latina: https://www.bbc.com/portuguese/articles/cqx22m7ne741o ; https://www.cnnbrasil.com.br/politica/lula-teme-que-escalada-do-conflito-entre-cuba-e-eua-contamine-a-america-latina/ (lidas; posição do Brasil é nota oficial do Itamaraty; checagem g1 Fato ou Fake sobre Cuba trata só de vídeo falso, não dos fatos usados; tom sóbrio, sem meme)
