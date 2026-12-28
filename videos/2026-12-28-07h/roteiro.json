@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dois bombeiros morrem em incêndio em loja na zona norte do Rio",
+  "Trump diz que não vai assinar lei sobre chips, mas deixa que ela entre em vigor"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *mudou* desde ontem à noite?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Havana, Cuba",
+   "bandeira": "🇨🇺",
+   "texto": "Os Estados Unidos anunciaram um *ataque* a Cuba",
+   "duracao": 3.6
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Trump diz que os EUA *atacaram Cuba*, em Havana",
+   "sub": "Segundo ele, alvo era um programa de drones",
+   "fonte": "g1 / CNN Brasil / Estadão / Poder360",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "✈️",
+     "texto": "Segundo Hegseth, caças *F-35* fizeram o ataque"
+    },
+    {
+     "icone": "🇷🇺",
+     "texto": "A Rússia chamou de *agressão* não provocada"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "✈️",
+   "texto": "*Lelê Villar*, presa na Rússia desde 2025, volta ao Brasil",
+   "sub": "Outros 5 brasileiros detidos no país também retornaram",
+   "fonte": "CNN Brasil / Estadão / g1",
+   "data": "27/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Segundo o *governo*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "Retorno veio após medidas de *expulsão* russas"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Houve *conversas* entre as diplomacias dos dois países"
+    }
+   ],
+   "fonte": "nota do Itamaraty via CNN Brasil / Estadão"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem é *Lelê*?",
+   "texto": "A capixaba de 33 anos joga *futebol de areia* e foi indicada em 2017 ao prêmio de *melhor jogadora do mundo*.",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Clima",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Alerta vermelho de *calor extremo* vale para 10 estados até terça",
+   "sub": "Cerca de 1.940 cidades estão em alerta",
+   "fonte": "Inmet via CNN Brasil / Folha",
+   "data": "27–28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Calor *até o fim do ano*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Temperaturas até *7°C acima* da média"
+    },
+    {
+     "icone": "📍",
+     "texto": "No Rio e em Goiás, *todas* as cidades estão em alerta"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Ataque dos EUA a Cuba",
+    "Lelê Villar volta ao Brasil",
+    "Calor extremo no país"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
