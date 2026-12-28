@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "📝",
+      "texto": "Agência de Proteção de Dados abre concurso com *50 vagas* e salário de *R$ 17,7 mil*",
+      "sub": "Nível superior. Inscrições até 25/01/2027 no site do Cebraspe",
+      "fonte": "gov.br/ANPD / Folha", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}
