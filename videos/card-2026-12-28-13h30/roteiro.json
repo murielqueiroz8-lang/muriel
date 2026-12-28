@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Catedral Basílica de Salvador vai ganhar *memorial* com acervo histórico",
+      "sub": "Visitação pública começa em 6 de janeiro de 2027",
+      "fonte": "Correio 24 Horas / Alô Alô Bahia",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que vai *ter* lá:",
+      "itens": [
+        {
+          "icone": "🖼️",
+          "texto": "A mostra de estreia é *A Corte Celestial*"
+        },
+        {
+          "icone": "⛪",
+          "texto": "*Arte sacra*, prataria, paramentos e pinturas"
+        },
+        {
+          "icone": "📜",
+          "texto": "Sala sobre a *antiga Sé*, demolida em 1933"
+        }
+      ],
+      "fonte": "Correio 24 Horas / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "O percurso vai da *cripta* à antiga biblioteca dos jesuítas",
+      "sub": "Catedral fica no Terreiro de Jesus, no Centro Histórico",
+      "fonte": "Correio 24 Horas / Alô Alô Bahia",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Salvador · Bahia · Brasil",
+      "duracao": 5
+    }
+  ]
+}
