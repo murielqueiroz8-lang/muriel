@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🔬",
+      "texto": "Inseto descoberto na Mata Atlântica ganha o apelido de *Milton Nascimento*",
+      "sub": "Massartella bituca é uma efêmera de riacho; estudo da UFV saiu em novembro",
+      "fonte": "g1 / UFV", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}
