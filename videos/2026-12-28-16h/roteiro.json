@@ -8,7 +8,6 @@
  "tickerRotulo": "AGORA",
  "tickerComVoz": true,
  "ticker": [
-  "Díaz-Canel diz em pronunciamento que os EUA querem 'exterminar' Cuba",
   "Manifestantes queimam bandeira dos EUA em frente à embaixada em Brasília"
  ],
  "cenas": [
@@ -19,47 +18,47 @@
   {
    "type": "hook",
    "etiqueta": "3 notícias em 1 minuto",
-   "texto": "Carta à ONU, São Silvestre e alerta *vermelho*: o que muda?",
+   "texto": "Cuba, São Silvestre e alerta *vermelho*: o que muda?",
    "sub": "Fica até o fim: tem enquete 👀"
   },
   {
    "type": "capitulo",
    "numero": 1,
    "total": 3,
-   "titulo": "Política",
+   "titulo": "Mundo",
    "duracao": 1.3
   },
   {
    "type": "local",
-   "lugar": "Brasília, DF",
-   "bandeira": "🇧🇷",
-   "texto": "Governo Lula e o *Conselho de Segurança* da ONU",
+   "lugar": "Havana, Cuba",
+   "bandeira": "🇨🇺",
+   "texto": "Pronunciamento na *TV estatal* cubana",
    "duracao": 3.4
   },
   {
    "type": "manchete",
-   "categoria": "Política",
-   "icone": "✉️",
-   "texto": "Lula vai divulgar *carta aberta* ao Conselho de Segurança da ONU sobre Cuba",
-   "sub": "Anúncio de Celso Amorim, assessor de Lula",
-   "fonte": "Poder360 / InfoMoney",
+   "categoria": "Mundo",
+   "icone": "🇨🇺",
+   "texto": "Díaz-Canel diz que os EUA *buscam exterminar* Cuba",
+   "sub": "Presidente cubano falou na TV após o bombardeio",
+   "fonte": "g1 / Folha / CNN Brasil",
    "data": "28/12/2026"
   },
   {
    "type": "fatos",
-   "categoria": "Política",
-   "titulo": "O que *disse Amorim*:",
+   "categoria": "Mundo",
+   "titulo": "O que *ele disse*:",
    "itens": [
     {
-     "icone": "📞",
-     "texto": "Lula falou com o presidente do *Uruguai*, que preside a Celac"
+     "icone": "🛡️",
+     "texto": "Cuba *nunca atacará* os EUA, mas vai se defender"
     },
     {
-     "icone": "🗣️",
-     "texto": "Chamou o ataque dos EUA de *violação total*"
+     "icone": "🤝",
+     "texto": "Reafirmou *disposição de dialogar* com Washington"
     }
    ],
-   "fonte": "Poder360 / InfoMoney"
+   "fonte": "g1 / Folha"
   },
   {
    "type": "capitulo",
@@ -133,7 +132,7 @@
    "type": "enquete",
    "pergunta": "Qual notícia *mais* chamou sua atenção?",
    "opcoes": [
-    "Carta de Lula à ONU",
+    "Díaz-Canel e os EUA",
     "São Silvestre mais cedo",
     "Alerta vermelho de calor"
    ]
