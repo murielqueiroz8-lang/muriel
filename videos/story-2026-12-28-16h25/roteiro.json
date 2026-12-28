@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Curiosidade",
+   "icone": "✈️",
+   "texto": "Primeiro voo comercial para o Campo de Marte em *90 anos* é *desviado* pelo mau tempo",
+   "sub": "Avião saiu de Angra e desceu em Jundiaí no domingo (27)",
+   "fonte": "Estadão / Metrópoles",
+   "data": "28/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
