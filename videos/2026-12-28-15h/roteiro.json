@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Moraes reduz pena de mais 47 condenados pelo 8/1; mais de 380 já foram beneficiados",
+  "B3 dá prazo até junho de 2027 para a CVC regularizar a cotação das ações"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Visita barrada, ONU e CR7: o que *mudou* agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "Decisão do *STF* sobre visita a Bolsonaro",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "Moraes *veta* visita do pastor Silas Malafaia a Bolsonaro",
+   "sub": "Ministro viu finalidade política no encontro",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *diz a decisão*:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Direitos políticos de Bolsonaro estão *suspensos* pela condenação"
+    },
+    {
+     "icone": "🙏",
+     "texto": "Padre *Paulo Marcelo* pode visitar *terça (29)*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil e Cuba",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🇧🇷",
+   "texto": "Brasil *apoia* reunião de emergência da ONU sobre o ataque dos EUA a Cuba",
+   "sub": "Governo não fará pedido próprio, segundo o Poder360",
+   "fonte": "Poder360 / CNN Brasil / g1",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Cuba pediu *Conselho de Segurança* e Assembleia Geral"
+    },
+    {
+     "icone": "⏳",
+     "texto": "A reunião *ainda não tem data*"
+    }
+   ],
+   "fonte": "Poder360 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Futebol",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Cristiano Ronaldo diz que *Mbappé merecia* a Bola de Ouro",
+   "sub": "Fala foi dada no Globe Soccer Awards",
+   "fonte": "Metrópoles / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "categoria": "Esportes",
+   "texto": "Mbappé tinha *pôsteres de Cristiano* no quarto quando era criança",
+   "fonte": "Metrópoles",
+   "pergunta": "Você *sabia*?",
+   "etiqueta": "Curiosidade"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *Cristiano disse*:",
+   "itens": [
+    {
+     "icone": "🎯",
+     "texto": "Está com *992 gols* e ansioso pelo milésimo"
+    }
+   ],
+   "fonte": "Metrópoles / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Visita de Malafaia vetada",
+    "Brasil e a ONU sobre Cuba",
+    "CR7 defende Mbappé"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
