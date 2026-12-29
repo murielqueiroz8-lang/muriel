@@ -1,0 +1,77 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏦",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Banco Central cria novas regras para *empréstimo no Pix*",
+      "sub": "Mudanças valem a partir de 1º de julho de 2027",
+      "fonte": "Agência Brasil / Folha",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Antes de *oferecer*:",
+      "itens": [
+        {
+          "icone": "✅",
+          "texto": "Oferta durante o Pix só com *autorização prévia* do cliente"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Primeira oferta só após *24 horas* da autorização"
+        },
+        {
+          "icone": "💡",
+          "texto": "Tem que ficar claro que é um *empréstimo*"
+        }
+      ],
+      "fonte": "Agência Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Antes de *contratar*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Valor do crédito, *parcelas* e condições de pagamento"
+        },
+        {
+          "icone": "🧾",
+          "texto": "*Custo total* em reais e o CET (juros e encargos)"
+        },
+        {
+          "icone": "📱",
+          "texto": "App terá área *Empréstimo no Pix*, para simular e acompanhar"
+        }
+      ],
+      "fonte": "Agência Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO",
+      "duracao": 5
+    }
+  ]
+}
