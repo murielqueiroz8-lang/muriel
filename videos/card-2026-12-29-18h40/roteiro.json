@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Edilson Rodrigues/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Posse presidencial *muda de data*: desta vez será em *5 de janeiro*",
+      "sub": "Lula toma posse para o quarto mandato na próxima terça",
+      "fonte": "Rádio Senado / O Tempo / CNN Brasil",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Por que *não é* dia 1º?",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "A *Emenda Constitucional 111*, de 2021, mudou a data"
+        },
+        {
+          "icone": "🎆",
+          "texto": "A ideia é não coincidir com as *festas de Ano-Novo*"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Governadores tomam posse no *dia seguinte*, 6 de janeiro"
+        }
+      ],
+      "fonte": "Rádio Senado / O Tempo",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O *roteiro* do dia 5:",
+      "itens": [
+        {
+          "icone": "⛪",
+          "texto": "Por volta das *8h30*, ida à Catedral de Brasília"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "*9h30*: compromisso no Congresso e depois a rampa do Planalto"
+        },
+        {
+          "icone": "🎤",
+          "texto": "Shows na Esplanada com *mais de 70 artistas*"
+        }
+      ],
+      "fonte": "CNN Brasil, 29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
