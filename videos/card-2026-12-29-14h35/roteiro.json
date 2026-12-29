@@ -1,0 +1,21 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "💧", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Nacional de Vigilância Sanitária / CC0 / Wikimedia Commons",
+     "texto": "Anvisa manda recolher *um lote* de água mineral *Indaiá*",
+     "sub": "Garrafas de 500 ml, sem gás", "fonte": "Agência Brasil / CNN Brasil / Estadão", "data": "29/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "icone": "🔎", "titulo": "Confira a *garrafa*:", "itens": [
+       {"icone": "🏷️", "texto": "Lote *260718*, água mineral natural *sem gás*, 500 ml"},
+       {"icone": "🏭", "texto": "Fabricante: *Carmo Mineração* (Água Salute)"},
+       {"icone": "🚫", "texto": "Esse lote *não pode* ser vendido, distribuído nem usado"}
+     ], "fonte": "Agência Brasil / CNN Brasil / Estadão", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "icone": "🧫", "titulo": "Qual foi o *motivo*?", "itens": [
+       {"icone": "🔬", "texto": "Laboratório público do DF achou a bactéria *Pseudomonas aeruginosa* em uma amostra"},
+       {"icone": "⚠️", "texto": "O risco é maior para pessoas *vulneráveis*, como imunossuprimidos e idosos"},
+       {"icone": "📌", "texto": "A medida *não se estende* aos outros lotes da marca"}
+     ], "fonte": "Agência Brasil / Estadão", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
