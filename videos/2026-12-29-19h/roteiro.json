@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula já anunciou 20 nomes do primeiro escalão e faltam pelo menos 21, diz o g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem vai *cuidar* das cidades, até quando o *calor* fica e quem pode *governar* a Espanha?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏙️",
+   "texto": "Kassab anuncia *primeiros nomes* da equipe do Ministério das Cidades",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *os veículos* apontam:",
+   "itens": [
+    {
+     "icone": "🏠",
+     "texto": "*Marcos Penido* comanda a Habitação"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Kassab assume o ministério em *6 de janeiro*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Clima",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Onda de calor deve durar até *7 de janeiro*, estima a Climatempo",
+   "fonte": "Estadão / InfoMoney",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Máximas *5°C a 7°C* acima da média"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Centro-Oeste, Sudeste e Nordeste são os mais afetados"
+    }
+   ],
+   "fonte": "InfoMoney / Climatempo"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Madri, Espanha",
+   "bandeira": "🇪🇸"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇪🇸",
+   "texto": "Rei da Espanha indica *Feijóo* para tentar formar governo",
+   "fonte": "g1 / Folha",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *os veículos* apontam:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "O PP tem *134 de 350* cadeiras"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Precisa do apoio do *Vox*, que tem 52"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Equipe das Cidades",
+    "Calor até 7 de janeiro",
+    "Governo na Espanha"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
