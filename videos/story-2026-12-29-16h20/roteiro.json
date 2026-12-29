@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidades",
+      "icone": "🇧🇷",
+      "texto": "Quatro *caixas enormes* aparecem em praia de Natal, e o mistério já foi *resolvido*",
+      "sub": "Segundo a Capitania dos Portos, são partes de um barco que encalhou ali perto",
+      "fonte": "Tribuna do Norte / Estadão",
+      "data": "29/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Beraldo Leal / CC BY 2.0 / Wikimedia Commons"
+    }
+  ]
+}
