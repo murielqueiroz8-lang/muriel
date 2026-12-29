@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "⏳",
+      "texto": "*Mega da Virada*: apostas comuns terminam *quinta-feira*, dia 31, às *22h*",
+      "sub": "Prêmio estimado em R$ 1 bilhão. Aposte só pelos canais oficiais",
+      "fonte": "g1 / CNN Brasil", "data": "29/12/2026", "duracao": 6.5 }
+  ]
+}
