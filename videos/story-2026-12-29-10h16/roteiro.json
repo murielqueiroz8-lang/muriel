@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌡️",
+      "texto": "Janeiro de 2027 deve ser *mais quente que o normal* na maior parte do Brasil",
+      "sub": "Inmet: em áreas do Norte e Nordeste, a média pode ficar mais de 2 °C acima",
+      "fonte": "Inmet, via g1 / Terra", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}
