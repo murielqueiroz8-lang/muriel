@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Brasil · Saúde",
+      "icone": "🇧🇷",
+      "texto": "Anvisa manda recolher alimentos e suplementos da marca *Amazon Struthio*",
+      "sub": "Inspeção achou falhas na fabricação. Itens da filial de São Paulo ficam fora.",
+      "fonte": "Diário Oficial da União / g1",
+      "data": "29/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
