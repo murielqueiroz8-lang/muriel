@@ -1,0 +1,141 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "STJ: 78 desembargadores disputam 3 vagas de ministro; escolha final é de Lula"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Concurso de *R$ 20 mil*, ONU e bruxos: o que rolou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏦",
+   "texto": "Banco Central abre concurso com *150 vagas* e salários de até R$ 20 mil",
+   "sub": "Editais foram publicados na segunda (28); inscrições começam em 4 de janeiro",
+   "fonte": "CNN Brasil / Poder360",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *você precisa saber*:",
+   "itens": [
+    {
+     "icone": "👔",
+     "texto": "*100 vagas* de auditor (R$ 20 mil) e *50* de técnico (R$ 8,3 mil)"
+    },
+    {
+     "icone": "📝",
+     "texto": "Inscrições na *FGV*, de 4 de janeiro a 4 de fevereiro"
+    },
+    {
+     "icone": "📅",
+     "texto": "Prova prevista para *11 de abril de 2027*"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇺🇳",
+   "texto": "ONU faz reunião de emergência *hoje* sobre ataque dos EUA a Cuba",
+   "sub": "Sessão às 12h (de Brasília), a pedido de China e Rússia",
+   "fonte": "CNN Brasil / Folha / g1",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "✉️",
+     "texto": "Lula enviou *carta* ao Conselho de Segurança e chamou o ataque de *inaceitável*"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "O Brasil *pediu para participar* da reunião"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Séries",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Filmes",
+   "icone": "⚡",
+   "texto": "*Harry Potter*: série soma 46,8 milhões de espectadores",
+   "sub": "Número reúne TV e streaming em 3 dias",
+   "fonte": "CNN Brasil / Folha",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Filmes",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📺",
+     "texto": "Estreia no *Natal*, com 2 episódios"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Novos episódios *todo domingo*, às 22h"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Concurso do Banco Central",
+    "ONU e Cuba",
+    "Série de Harry Potter"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
