@@ -1,0 +1,21 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🛂", "fake": true, "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+     "texto": "É *enganoso* que o passaporte pelo gov.br vai deixar o governo saber onde você passará as *férias*",
+     "sub": "Histórico de viagens não vai para o gov.br", "fonte": "Estadão Verifica (checagem)", "data": "21/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:", "itens": [
+       {"icone": "🖥️", "texto": "Desde 14/12, o pedido usa a conta *gov.br*, inclusive para crianças"},
+       {"icone": "🔒", "texto": "A PF diz que os registros de *entrada e saída* do país não serão compartilhados com o gov.br"},
+       {"icone": "✈️", "texto": "Dá para pedir o passaporte *sem viagem marcada*"}
+     ], "fonte": "Estadão Verifica / O POVO", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
