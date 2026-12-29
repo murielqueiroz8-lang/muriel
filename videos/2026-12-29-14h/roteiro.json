@@ -1,0 +1,141 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Grande BH: moradores de Esmeraldas protestam após cerca de 9 dias sem água, diz g1; Copasa fala em reparos no Taquaril"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Lula quer *trocar* o comando do BB, a Seleção tem data na Europa e o STF cobra um tribunal?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "Lula decidiu trocar a *presidente do Banco do Brasil*, segundo Folha e Reuters",
+   "sub": "Rossano Maranhão seria o novo nome; o BB não comentou",
+   "fonte": "Folha / g1 / Estadão",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔁",
+     "texto": "Ele seria o substituto de *Tarciana Medeiros*"
+    },
+    {
+     "icone": "📉",
+     "texto": "O lucro do BB caiu *66,5%* no 3º trimestre"
+    },
+    {
+     "icone": "📈",
+     "texto": "As ações subiam *1,37%* ao meio-dia"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esporte",
+   "icone": "⚽",
+   "texto": "Seleção vai enfrentar *Polônia e Suécia* em amistosos na Europa, em março",
+   "sub": "CBF confirmou os jogos da equipe de Ancelotti",
+   "fonte": "CNN Brasil / Estadão / CBF",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esporte",
+   "titulo": "O que *foi confirmado*:",
+   "itens": [
+    {
+     "icone": "🇵🇱",
+     "texto": "*26/03*, 16h45: Brasil x Polônia, na Inglaterra"
+    },
+    {
+     "icone": "🇸🇪",
+     "texto": "*30/03*, 15h45: Brasil x Suécia, na Suécia"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Justiça",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Justiça",
+   "icone": "⚖️",
+   "texto": "Gilmar Mendes dá *15 dias* para o TCDF explicar gratificações de conselheiros",
+   "sub": "Ministro quer saber se elas respeitam a regra do STF",
+   "fonte": "Agência Brasil / Poder360",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Justiça",
+   "titulo": "O que *ele pediu*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "Contracheques dos *últimos 3 meses*, sob sigilo"
+    },
+    {
+     "icone": "📏",
+     "texto": "Gratificação limitada a *35%* do salário, diz decisão do STF"
+    }
+   ],
+   "fonte": "Agência Brasil / Poder360"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Troca no Banco do Brasil",
+    "Seleção na Europa",
+    "STF e o TCDF"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
