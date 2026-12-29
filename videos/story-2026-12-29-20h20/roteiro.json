@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Entretenimento",
+   "icone": "📺",
+   "texto": "Brasileira *Rauls* é a série em língua não inglesa mais vista da Netflix pela *terceira semana*",
+   "sub": "Foram 3,6 milhões de visualizações de 21 a 27/12",
+   "fonte": "Netflix (Top 10) / Folha",
+   "data": "29/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
