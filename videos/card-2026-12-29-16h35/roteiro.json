@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "🇺🇳",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto (arquivo): Patrick Gruban / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "Na ONU, Brasil diz que justificativa dos EUA para atacar *Cuba* parece *ficção*",
+      "sub": "Reunião de emergência do Conselho de Segurança",
+      "fonte": "g1 / CNN Brasil / Folha / Poder360",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Mundo",
+      "titulo": "O que o *Brasil* disse:",
+      "itens": [
+        {
+          "icone": "🗣️",
+          "texto": "O ataque é uma *afronta* à soberania cubana"
+        },
+        {
+          "icone": "📜",
+          "texto": "Alegar ameaça *não justifica* agressão militar"
+        },
+        {
+          "icone": "✉️",
+          "texto": "Lula, em carta, criticou a *paralisia* do Conselho"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Mundo",
+      "titulo": "O que *dizem os EUA*:",
+      "itens": [
+        {
+          "icone": "🛰️",
+          "texto": "Que *drones* de Cuba seriam uma ameaça à segurança do país"
+        },
+        {
+          "icone": "🇨🇺",
+          "texto": "*Cuba nega* ser uma ameaça"
+        },
+        {
+          "icone": "📅",
+          "texto": "O ataque a Havana foi na *segunda-feira (28)*"
+        }
+      ],
+      "fonte": "g1 / Folha / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
