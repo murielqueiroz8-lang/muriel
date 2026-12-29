@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💰",
+      "texto": "Promulgados os *reajustes* de servidores do *Judiciário*, do Ministério Público, do Senado e do TCU",
+      "sub": "Judiciário e MPU: 8% em julho de 2027 e 8% em julho de 2028. Vetos de Lula foram derrubados",
+      "fonte": "CNN Brasil / Estadão", "data": "29/12/2026", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons" }
+  ]
+}
