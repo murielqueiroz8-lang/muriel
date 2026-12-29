@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Salvador",
+      "icone": "🎶",
+      "texto": "BaianaSystem confirma o *Navio Pirata* no *Furdunço* de Salvador, com *Manu Chao*",
+      "sub": "Desfile previsto para 30/1/2027, no circuito Ondina–Barra",
+      "fonte": "A Tarde / Bahia Notícias / bahia.ba",
+      "data": "29/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}
