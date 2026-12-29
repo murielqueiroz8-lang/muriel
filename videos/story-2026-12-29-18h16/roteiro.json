@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "texto": "Vai pro *Festival Virada*? Copo térmico e guarda-chuva *não entram* na arena",
+   "sub": "De 30/12 a 3/1, na Boca do Rio: água pode, em garrafa plástica lacrada",
+   "fonte": "A Tarde / Aratu On",
+   "data": "29/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
