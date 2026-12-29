@@ -1,0 +1,139 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Banco do Brasil fecha em alta de 2,5% após indicação de Rossano Maranhão, diz a CNN Brasil"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *aconteceu* em Búzios, o que o Brasil *disse* na ONU e por que Wall Street *caiu*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Armação dos Búzios, RJ",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚤",
+   "texto": "Acidente com duas *lanchas* em Búzios deixa mortos; goleiro do Santos está desaparecido",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🚑",
+     "texto": "Bombeiros contabilizam *25 vítimas*, a maioria com ferimentos leves"
+    },
+    {
+     "icone": "📋",
+     "texto": "Bombeiros confirmaram *2 mortes*; Polícia Civil e Prefeitura falam em *3*"
+    }
+   ],
+   "fonte": "g1 / Corpo de Bombeiros"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🇺🇳",
+   "texto": "Brasil diz na ONU que justificativa dos EUA para atacar Cuba é *“ficção”*",
+   "fonte": "Agência Brasil / Estadão",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "🗣️",
+     "texto": "Embaixador *Sérgio Danese* condenou o ataque como violação do direito internacional"
+    },
+    {
+     "icone": "🇺🇸",
+     "texto": "Os EUA alegam proteger seu território de uma *ameaça militar*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Ações nos EUA fecham em *baixa* com dúvidas sobre IA e juros em alta",
+   "fonte": "CNN Brasil / InfoMoney",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Nasdaq caiu *0,61%* e o S&P 500, *0,34%*"
+    },
+    {
+     "icone": "🤖",
+     "texto": "Alphabet recuou *1,6%* após o Google relatar roubo de código de dois modelos Gemini"
+    }
+   ],
+   "fonte": "CNN Brasil / InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Acidente em Búzios",
+    "Brasil na ONU",
+    "Bolsas nos EUA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
