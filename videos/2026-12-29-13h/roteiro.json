@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Espanha: rei indica Feijóo para votação a primeiro-ministro; partido dele tem 134 cadeiras"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Magalu *negou* a venda, a Petrobras ganhou plataforma e Rússia e Ucrânia vão trocar presos?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Ações do *Magazine Luiza* caem mais de 10% após negar venda de fatia à JD",
+   "sub": "Empresa diz que não há negociação em andamento",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Na segunda (28), as ações subiram *12%* com o rumor"
+    },
+    {
+     "icone": "📄",
+     "texto": "A empresa diz que *não há tratativas* com a JD"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Petróleo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Energia",
+   "icone": "🛢️",
+   "texto": "Plataforma *P-82* chega ao campo de Búzios, no pré-sal",
+   "sub": "Petrobras diz que ela deve operar em 2027",
+   "fonte": "CNN Brasil / comunicado da Petrobras",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Energia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🛢️",
+     "texto": "Capacidade de *225 mil barris* por dia"
+    },
+    {
+     "icone": "⛴️",
+     "texto": "Levou *72 dias* para chegar ao campo"
+    }
+   ],
+   "fonte": "CNN Brasil / Petrobras"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Rússia e Ucrânia vão trocar *700 prisioneiros* de cada lado",
+   "sub": "Troca será nos dias 30 e 31 de dezembro",
+   "fonte": "g1 / CNN Brasil / Metrópoles",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *foi anunciado*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "A troca será em *Belarus*, segundo Trump"
+    },
+    {
+     "icone": "⏸️",
+     "texto": "Ele também anunciou cessar-fogo de Ano-Novo"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Magazine Luiza e a JD",
+    "Plataforma P-82",
+    "Troca de prisioneiros"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
