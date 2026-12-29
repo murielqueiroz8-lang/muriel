@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🐔",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Trougnouf (Benoit Brummer) / CC BY 4.0 / Wikimedia Commons",
+      "texto": "Brasil pede *Lei da Reciprocidade* contra a União Europeia",
+      "sub": "O motivo: barreiras à carne de aves e ao mel",
+      "fonte": "g1 / Folha / Poder360",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "icone": "📄",
+      "titulo": "O que *aconteceu*:",
+      "itens": [
+        {
+          "icone": "📝",
+          "texto": "O pedido, feito no dia 28, é por *contramedidas provisórias*"
+        },
+        {
+          "icone": "⏳",
+          "texto": "A lei, de 2025, permite *reagir a barreiras* às exportações"
+        },
+        {
+          "icone": "🤝",
+          "texto": "O governo diz seguir *aberto ao diálogo*"
+        }
+      ],
+      "fonte": "g1 / Folha / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "icone": "🇪🇺",
+      "titulo": "E o *outro lado*?",
+      "itens": [
+        {
+          "icone": "🚫",
+          "texto": "A venda à UE está *suspensa desde 3 de setembro*"
+        },
+        {
+          "icone": "💊",
+          "texto": "O bloco cobra regras sobre *antibióticos* na criação"
+        },
+        {
+          "icone": "🗣️",
+          "texto": "Em setembro, a UE disse que a regra *não é discriminatória*"
+        }
+      ],
+      "fonte": "g1 / Folha / SBT News",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
