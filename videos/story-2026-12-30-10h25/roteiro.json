@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidades",
+      "icone": "🐾",
+      "texto": "*Onça-parda* é encontrada *dentro de uma casa* em Mato Grosso do Sul e volta à natureza",
+      "sub": "Animal foi sedado, avaliado e solto sem ferimentos aparentes",
+      "fonte": "g1 / Campo Grande News",
+      "data": "29/12/2026",
+      "duracao": 8
+    }
+  ]
+}
