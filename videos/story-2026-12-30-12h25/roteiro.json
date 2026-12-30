@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "⛴️",
+      "texto": "Fila do *ferry-boat* para sair de Salvador passa de *4 horas*",
+      "sub": "Dado desta manhã; consulte o Filômetro antes de sair",
+      "fonte": "A Tarde / Aratu On", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
