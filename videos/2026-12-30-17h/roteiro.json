@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Grávida aguarda resgate no Pico Paraná, mesma trilha do caso Betinho, informa o g1"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 30/12 · 17h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O *rombo* das estatais e o que *Caetano* disse de 2026", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "🏢", "texto": "*Estatais federais* têm *déficit recorde* de *R$ 11,8 bilhões* até novembro", "sub": "É o pior resultado da série histórica do Banco Central para o período", "fonte": "g1 / Folha (Banco Central)", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📉", "texto": "O rombo já é *mais que o dobro* do de todo o ano de *2025*"},
+    {"icone": "✉️", "texto": "A *Folha* aponta os *Correios* como um dos motivos"},
+    {"icone": "🧾", "texto": "A série do BC *não inclui* Petrobras e Eletrobras"}], "fonte": "g1 / Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Cultura", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Famosos", "icone": "🎤", "texto": "*Caetano Veloso* diz que 2026 *foi o ano de Anitta*", "sub": "Em texto de fim de ano, ele também elogiou Xuxa, Paulo Vieira e Rosalía", "fonte": "Estadão / Metrópoles", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Famosos", "titulo": "O que *ele escreveu*:", "itens": [
+    {"icone": "🎶", "texto": "Anitta voltou ao Brasil com *equilíbrio e exuberância*"},
+    {"icone": "🏟️", "texto": "Sobre *Xuxa*: no *Maracanã*, uma multidão viu sua história"},
+    {"icone": "✍️", "texto": "Sobre 2027, só disse: *que possa ser bom*"}], "fonte": "Estadão"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Pyongyang, Coreia do Norte", "bandeira": "🇰🇵", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🚀", "texto": "*Kim Jong-un* chama ataque dos *EUA* a *Cuba* de *bárbaro*", "sub": "Líder norte-coreano disse manter bons sentimentos por Trump, segundo a Folha", "fonte": "Folha / Poder360", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🎙️", "texto": "O discurso foi na *Assembleia Popular Suprema*, dia *29*"},
+    {"icone": "🛡️", "texto": "Duas novas *unidades de mísseis* entram em alerta em *janeiro*"},
+    {"icone": "🤝", "texto": "Ele aceita aproximação se os EUA *reconhecerem* o país como *nuclear*"}], "fonte": "Folha / Poder360"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Rombo das estatais", "Caetano e o ano de Anitta", "Kim Jong-un e Cuba"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
