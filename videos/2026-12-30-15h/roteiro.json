@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Marinha suspende transporte de passageiros em Búzios após acidente com lancha, diz CNN Brasil"],
+ "cenas": [
+  {"type": "vinheta","texto": "notícia do dia · 30/12 · 15h"},
+  {"type": "hook","etiqueta": "3 notícias em 1 minuto","texto": "Como o Brasil *fecha* o ano de *2026*?","sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo","numero": 1,"total": 3,"titulo": "Economia","duracao": 1.3},
+  {"type": "local","lugar": "São Paulo, SP","bandeira": "🇧🇷","duracao": 3.0},
+  {"type": "manchete","categoria": "Economia","icone": "📈","texto": "*Bolsa* e *dólar* fazem o último pregão de *2026* nesta quarta","sub": "Ibovespa fica perto de 168 mil pontos; mercado espera a ata do Fed","fonte": "g1 / Folha","data": "30/12/2026"},
+  {"type": "fatos","categoria": "Economia","titulo": "O que *se sabe*:","itens": [
+   {"icone": "📊","texto": "O *Ibovespa* acumula *alta* de mais de *4%* no ano"},
+   {"icone": "💵","texto": "O *dólar* subiu mais de *3%* em 2026"}],"fonte": "g1 / Folha"},
+  {"type": "capitulo","numero": 2,"total": 3,"titulo": "Clima","duracao": 1.3},
+  {"type": "manchete","categoria": "Clima","icone": "🌡️","texto": "Inmet mantém *alerta vermelho* de *calor* até *2 de janeiro*","sub": "O aviso de grande perigo vale para estados do Centro-Oeste, Sudeste e Nordeste e para o DF","fonte": "Agência Brasil / Estadão","data": "30/12/2026"},
+  {"type": "fatos","categoria": "Clima","titulo": "O que *se sabe*:","itens": [
+   {"icone": "⚠️","texto": "Temperatura *5°C acima* da média por *mais de 5 dias*"},
+   {"icone": "⛈️","texto": "No *Rio Grande do Sul*, há alerta *laranja* de tempestade"}],"fonte": "Agência Brasil (Inmet)"},
+  {"type": "capitulo","numero": 3,"total": 3,"titulo": "Estradas","duracao": 1.3},
+  {"type": "manchete","categoria": "Brasil","icone": "🛣️","texto": "*Mortes* em rodovias concedidas *caem 41%* no feriado de *Natal*","sub": "Dados da ANTT comparam 23 a 27 de dezembro com o mesmo período do ano passado","fonte": "CNN Brasil (dados da ANTT)","data": "30/12/2026"},
+  {"type": "fatos","categoria": "Brasil","titulo": "O que *se sabe*:","itens": [
+   {"icone": "🚗","texto": "O *tráfego* subiu *2,1%* no período"},
+   {"icone": "📉","texto": "Os *acidentes* caíram de *1.264* para *1.218*"}],"fonte": "CNN Brasil (ANTT)"},
+  {"type": "enquete","pergunta": "Qual notícia *mais* te chamou atenção?","opcoes": ["Último pregão de 2026","Alerta vermelho de calor","Mortes em estradas caem"]},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
