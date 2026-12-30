@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidades", "icone": "🎆",
+      "texto": "Réveillon deve reunir *13,4 milhões* em 11 capitais, e *Fortaleza* lidera a previsão",
+      "sub": "Depois: Rio 2,5 mi, Salvador e SP 2 mi",
+      "fonte": "Min. do Turismo / CNN Brasil / Poder360", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
