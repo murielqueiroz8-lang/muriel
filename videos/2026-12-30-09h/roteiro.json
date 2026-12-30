@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Sua *multa* vai chegar *diferente* em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Trânsito",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasil",
+   "bandeira": "🇧🇷",
+   "texto": "Multa *eletrônica* vira a regra",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚗",
+   "texto": "Notificação de *multa* passa a ser *eletrônica* em 1º de janeiro",
+   "sub": "Regra vale em todo o país, pela Lei 14.440, de 2022",
+   "fonte": "CNN Brasil / Folha",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Como *fica*:",
+   "itens": [
+    {
+     "icone": "📱",
+     "texto": "Aviso no app *CNH do Brasil*"
+    },
+    {
+     "icone": "💻",
+     "texto": "Ou no portal da *Senatran*"
+    },
+    {
+     "icone": "✉️",
+     "texto": "Quem quiser *papel* precisa pedir"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasília",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🗓️",
+   "texto": "GDF divulga *feriados* de 2027 e dá *ponto facultativo* nas posses",
+   "sub": "Dias 5 e 6 de janeiro, segundo o Diário Oficial do DF",
+   "fonte": "g1 / Metrópoles",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "texto": "Em 2027 o DF terá *12 feriados* e *13 pontos facultativos*, com dois feriados só locais.",
+   "etiqueta": "Curiosidade",
+   "fonte": "g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Equador",
+   "bandeira": "🇪🇨",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "texto": "*Equador* terá toque de recolher em seis províncias em janeiro",
+   "sub": "De 4 a 10 de janeiro, da 0h às 5h, contra o crime organizado",
+   "fonte": "g1 / Estadão",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    "Anúncio do *ministro do Interior*",
+    "Em 2026, *25 estados de exceção* e 4 toques de recolher"
+   ],
+   "fonte": "g1 / Estadão (AFP)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Multa eletrônica",
+    "Feriados no DF",
+    "Toque no Equador"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
