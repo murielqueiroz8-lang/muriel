@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Trump vai enviar *representante especial* à posse de Lula, dizem Folha e g1",
+      "sub": "Cerimônia é em 5 de janeiro, em Brasília",
+      "fonte": "Folha / g1",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quem *vem* dos EUA:",
+      "itens": [
+        {
+          "icone": "🇺🇸",
+          "texto": "*Juan Pablo Segura*, secretário de Estado adjunto para o Hemisfério Ocidental"
+        },
+        {
+          "icone": "🤝",
+          "texto": "*Daniel Perez*, novo embaixador americano no Brasil, também deve participar"
+        },
+        {
+          "icone": "ℹ️",
+          "texto": "Segundo o g1, ainda *não há confirmação oficial* do governo americano"
+        }
+      ],
+      "fonte": "Folha / g1 / Poder360 · 30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Para *comparar*:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "*2019:* Trump enviou o secretário de Estado, Mike Pompeo"
+        },
+        {
+          "icone": "📅",
+          "texto": "*2023:* Biden enviou a secretária do Interior, Deb Haaland"
+        },
+        {
+          "icone": "📌",
+          "texto": "*2027:* o enviado tem cargo de escalão inferior ao desses dois"
+        }
+      ],
+      "fonte": "Folha / Poder360 · 30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
