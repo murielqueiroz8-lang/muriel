@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "🌡️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Gustavo Facci / CC BY-SA 2.0 / Wikimedia Commons (arquivo)",
+      "texto": "Calor extremo: Saúde aciona a *Força Nacional do SUS* no Rio",
+      "sub": "Até 31/12, 953 municípios devem estar em alerta, diz o ministério",
+      "fonte": "Agência Brasil / Ministério da Saúde",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        {
+          "icone": "💧",
+          "texto": "Beba *água* com frequência, mesmo sem sede"
+        },
+        {
+          "icone": "👕",
+          "texto": "Use roupas *leves e claras* e fique em local ventilado"
+        },
+        {
+          "icone": "☀️",
+          "texto": "Evite o sol nos horários *mais quentes*"
+        }
+      ],
+      "fonte": "Ministério da Saúde / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Quando é *emergência*:",
+      "itens": [
+        {
+          "icone": "⚠️",
+          "texto": "*Confusão mental*, convulsão ou desmaio"
+        },
+        {
+          "icone": "📞",
+          "texto": "Ligue na hora para o *SAMU: 192*"
+        },
+        {
+          "icone": "🧊",
+          "texto": "Comece a *resfriar* a pessoa enquanto espera"
+        }
+      ],
+      "fonte": "Ministério da Saúde / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
