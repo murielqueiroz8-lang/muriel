@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "📉",
+      "texto": "Brasil fecha *12,7 mil vagas* com carteira assinada em novembro",
+      "sub": "No ano, até novembro, o saldo é de 1,25 milhão de vagas criadas",
+      "fonte": "g1 / Folha / InfoMoney", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
