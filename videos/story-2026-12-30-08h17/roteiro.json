@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "🎆",
+      "texto": "*Virada Salvador* começa hoje com *cinco dias* de shows de graça",
+      "sub": "Hoje tem Durval Lelys, Pedro Sampaio e Tony Salles, na Boca do Rio",
+      "fonte": "A Tarde / Correio / Bahia Notícias", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
