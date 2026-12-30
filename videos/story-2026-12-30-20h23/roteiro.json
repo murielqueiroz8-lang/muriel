@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Entretenimento", "icone": "⛈️",
+      "texto": "Temporal derruba o palco do *Réveillon de Porto Alegre* um dia antes da festa",
+      "sub": "Ninguém se feriu no local; prefeitura avalia os danos",
+      "fonte": "g1 / Jornal do Comércio", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
