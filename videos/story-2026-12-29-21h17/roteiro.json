@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇧🇷",
+   "texto": "Lula liga para o presidente de Cuba e presta *solidariedade* após o ataque dos EUA",
+   "sub": "Segundo o Planalto, Lula criticou a omissão do Conselho de Segurança da ONU",
+   "fonte": "g1 / Metrópoles / Exame",
+   "data": "29/12/2026",
+   "duracao": 8
+  }
+ ]
+}
