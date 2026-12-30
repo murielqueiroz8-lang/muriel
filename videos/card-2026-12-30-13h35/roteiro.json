@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Portal da Copa/ME (victoria.camara) / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Orçamento de Salvador em 2027 será de *R$\u00a015,7\u00a0bilhões*",
+      "sub": "Lei sancionada pelo prefeito Bruno Reis e publicada no dia 29",
+      "fonte": "A Tarde / bahia.ba",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Para onde vai o *dinheiro*:",
+      "itens": [
+        { "icone": "🏥", "texto": "Saúde: cerca de *R$ 3,4 bilhões*" },
+        { "icone": "📚", "texto": "Educação: *R$ 3,24 bilhões*" },
+        { "icone": "📈", "texto": "No total, *5,4% a mais* que o orçamento de 2026" }
+      ],
+      "fonte": "A Tarde / bahia.ba / Bahia Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que está *previsto*:",
+      "itens": [
+        { "icone": "🚌", "texto": "*110 ônibus* novos, sendo 40 elétricos" },
+        { "icone": "🏫", "texto": "Construção ou reconstrução de *12 escolas*" },
+        { "icone": "🩺", "texto": "Uma nova *UPA* e quatro unidades básicas de saúde" }
+      ],
+      "fonte": "Bahia Notícias (texto aprovado pela Câmara em 15/12)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
