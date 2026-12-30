@@ -1,0 +1,131 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dois caças F-16 colidem em aeroporto nos EUA e pegam fogo, informam Folha e g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Seu *investimento* vai pagar *imposto* em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Dinheiro",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "*LCI e LCA* passam a pagar *5% de IR* em 2027",
+   "sub": "Vale para títulos novos, segundo a Lei 15.588/2026",
+   "fonte": "Agência Brasil / Capital Aberto",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🧾",
+     "texto": "Imposto de *5%* só sobre o *rendimento*"
+    },
+    {
+     "icone": "✅",
+     "texto": "Títulos emitidos e pagos até *31/12/2026* seguem *isentos*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Búzios, RJ",
+   "bandeira": "🇧🇷",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esporte",
+   "icone": "🕊️",
+   "texto": "Goleiro *Diógenes*, do Santos, é encontrado *morto*",
+   "sub": "Ele tinha 25 anos; o acidente de lancha foi na terça (29), em Búzios",
+   "fonte": "CNN Brasil / Folha / Estadão",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esporte",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    "*4 pessoas* morreram, entre elas o *filho* e a *mãe* do goleiro",
+    "A *Polícia Civil* investiga e a *Marinha* abrirá inquérito"
+   ],
+   "fonte": "Folha / CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Negócios",
+   "icone": "👜",
+   "texto": "Ações da *Kering*, dona da *Gucci*, caem após fala do *CEO* sobre clientes",
+   "sub": "Luca de Meo os chamou de \"loucos\" em vídeo vazado",
+   "fonte": "g1 / Folha (Reuters)",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Negócios",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    "A Kering *não contestou* a autenticidade do vídeo",
+    "Ações já *perderam metade* do valor em 2026"
+   ],
+   "fonte": "g1 / Folha (Reuters)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "IR de 5% em LCI e LCA",
+    "Morte do goleiro Diógenes",
+    "CEO da Gucci e os clientes"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
