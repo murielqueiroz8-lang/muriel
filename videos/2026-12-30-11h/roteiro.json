@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Cleitinho aciona o TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem vai *comandar* as Forças Armadas em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasília",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🎖️",
+   "texto": "Lula escolhe os *três novos comandantes* das Forças Armadas",
+   "sub": "Eles assumem em janeiro de 2027, no 4º mandato",
+   "fonte": "Poder360 / g1",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *nomes*:",
+   "itens": [
+    {
+     "icone": "🪖",
+     "texto": "Exército: general *Montenegro*"
+    },
+    {
+     "icone": "⚓",
+     "texto": "Marinha: almirante *Bettega*"
+    },
+    {
+     "icone": "✈️",
+     "texto": "Aeronáutica: brigadeiro *Walcyr*"
+    }
+   ],
+   "fonte": "Poder360 / g1"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Você sabia?",
+   "texto": "Os três são os atuais *chefes dos Estados-Maiores*, o que indica *continuidade*, segundo o Poder360.",
+   "etiqueta": "Curiosidade",
+   "fonte": "Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Dinheiro",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "Receita paga *hoje* lote da *malha fina* do Imposto de Renda",
+   "sub": "141.594 contribuintes recebem R$ 498,5 milhões",
+   "fonte": "Agência Brasil / InfoMoney",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Como *consultar*:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "Site da *Receita Federal*"
+    },
+    {
+     "icone": "📱",
+     "texto": "Ou no *app* da Receita"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Pagamento na *conta* ou *Pix CPF*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Tecnologia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Tecnologia",
+   "icone": "🤖",
+   "texto": "Chefe de IA da *Meta* pede desculpas por falas sobre humanos",
+   "sub": "Alexandr Wang diz que o NYT tirou trechos de contexto",
+   "fonte": "g1 / InfoMoney",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Tecnologia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    "Falas de um *evento privado*, segundo o *NYT*",
+    "Wang: foi *\"uma estupidez\"* e a responsabilidade é dele"
+   ],
+   "fonte": "g1 / InfoMoney (Bloomberg)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Comandantes militares",
+    "Malha fina paga hoje",
+    "Chefe de IA da Meta"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
