@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Seu bolso",
+      "icone": "🏠",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons (arquivo)",
+      "texto": "Minha Casa, Minha Vida: *juros caem* para parte da Faixa 3",
+      "sub": "Conselho Monetário Nacional decidiu nesta quarta",
+      "fonte": "Reuters / InfoMoney",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "Como *ficam* os juros ao ano:",
+      "itens": [
+        {
+          "icone": "👥",
+          "texto": "Renda familiar de *R$ 5.000,01 a R$ 7.600* por mês"
+        },
+        {
+          "icone": "💼",
+          "texto": "Cotista do FGTS: de 7,66% para *7,00%*"
+        },
+        {
+          "icone": "🏦",
+          "texto": "Não cotista: de 8,16% para *7,50%*"
+        }
+      ],
+      "fonte": "Reuters / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "Para *entender*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Vale para financiamentos com recursos do *Fundo Social*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Iguala o que o Conselho do FGTS já aprovou em *17/12*"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "As matérias lidas *não informam* quando começa a valer"
+        }
+      ],
+      "fonte": "InfoMoney / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
