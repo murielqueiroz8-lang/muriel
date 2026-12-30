@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Concursos",
+      "icone": "👮",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "PM e bombeiros passam a ter *idade máxima de 35 anos* para ingresso em todo o país",
+      "sub": "Lei 15.598 saiu no Diário Oficial em 23/12",
+      "fonte": "Senado Notícias / InfoMoney",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Concursos",
+      "titulo": "O que *diz a lei*:",
+      "itens": [
+        {
+          "icone": "🎂",
+          "texto": "Máximo de *35 anos* nas PMs e nos bombeiros dos estados e do DF"
+        },
+        {
+          "icone": "🩺",
+          "texto": "Até *40 anos* para oficiais médicos, de saúde e outras especialidades"
+        },
+        {
+          "icone": "📅",
+          "texto": "Vale a idade na *publicação do edital*, não na inscrição"
+        }
+      ],
+      "fonte": "Senado Notícias / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Concursos",
+      "titulo": "Como *chegou até aqui*:",
+      "itens": [
+        {
+          "icone": "✋",
+          "texto": "Lula *vetou* o projeto, citando a autonomia dos estados"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Em 17/12, o Congresso *derrubou o veto*"
+        },
+        {
+          "icone": "🗺️",
+          "texto": "Antes, cada estado definia o limite, geralmente entre *25 e 35 anos*"
+        }
+      ],
+      "fonte": "Senado Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
