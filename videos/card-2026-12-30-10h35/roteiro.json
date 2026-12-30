@@ -1,0 +1,77 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "fake": true,
+   "icone": "🧬",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Agência Nacional de Vigilância Sanitária / CC0 / Wikimedia Commons",
+   "texto": "É *falso* que a Anvisa liberou a *polilaminina* para uso no SUS",
+   "sub": "Ainda não há remédio aprovado com a substância",
+   "fonte": "g1 Fato ou Fake (checagem)",
+   "data": "29/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🔬",
+     "texto": "Em janeiro, a Anvisa autorizou a *fase 1* de um estudo clínico"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Essa fase avalia a *segurança*; a eficácia ainda precisa ser provada"
+    },
+    {
+     "icone": "👥",
+     "texto": "Ela prevê *cinco voluntários* com lesão aguda na medula"
+    }
+   ],
+   "fonte": "Anvisa ao g1 / Ministério da Saúde / Agência Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "Para chegar ao *SUS*:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "Comprovar *qualidade, segurança e eficácia*"
+    },
+    {
+     "icone": "2️⃣",
+     "texto": "Ter o *registro* na Anvisa"
+    },
+    {
+     "icone": "3️⃣",
+     "texto": "O *Ministério da Saúde* decide se incorpora"
+    }
+   ],
+   "fonte": "Anvisa ao g1 Fato ou Fake",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "duracao": 5
+  }
+ ]
+}
