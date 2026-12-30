@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["STJ rejeita pedido de Zema para levar denúncia por calúnia contra Gilmar à primeira instância, informam CNN Brasil e g1"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 30/12 · 20h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem vai *mandar* no Brasil em 2027? E o que muda no seu *IPTU*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "texto": "Lula completa a equipe e anuncia os *41 ministros* do quarto mandato", "sub": "Rafael Fonteles, governador do Piauí, vai para a Educação", "fonte": "g1 / Metrópoles / Estadão", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📋", "texto": "Os nomes foram confirmados em *nota do Planalto*"},
+    {"icone": "📊", "texto": "É o *maior número* de ministérios desde *1985*"},
+    {"icone": "🗓️", "texto": "A posse dos ministros será em *5 de janeiro*"}], "fonte": "g1 / Metrópoles"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Seu bolso", "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Economia", "icone": "🏠", "texto": "Prefeitura de SP reajusta em *5%* a base de cálculo do *IPTU* de 2027", "sub": "O boleto não sobe necessariamente 5%", "fonte": "Estadão / InfoMoney", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda*:", "itens": [
+    {"icone": "🧮", "texto": "O *5%* vale para o metro quadrado, não para o *boleto final*"},
+    {"icone": "💸", "texto": "Pagando *à vista*, o desconto é de *3%*"},
+    {"icone": "📱", "texto": "Consulta online a partir de *15 de janeiro*"}], "fonte": "Estadão / InfoMoney"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Campo e crédito", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Economia", "icone": "🌾", "texto": "Governo adia exigência do *Prodes* para liberar *crédito rural* a grandes imóveis", "sub": "Decisão do Conselho Monetário Nacional", "fonte": "CNN Brasil / InfoMoney", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *foi decidido*:", "itens": [
+    {"icone": "📆", "texto": "O início saiu de *4 de janeiro* para *6 de abril de 2027*"},
+    {"icone": "🌳", "texto": "Bancos checam *desmatamento* após *31/07/2019*"},
+    {"icone": "🚜", "texto": "A *bancada do agro* pediu o adiamento"}], "fonte": "CNN Brasil / InfoMoney"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["41 ministros de Lula", "IPTU de SP", "Crédito rural e Prodes"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
