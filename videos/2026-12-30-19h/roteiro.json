@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Cidade de SP registra 37,4°C e bate recorde de calor para dezembro, informam g1 e Estadão", "Inmet prorroga alerta vermelho de onda de calor até os primeiros dias de 2027 (Folha e g1)"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 30/12 · 19h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Esse vídeo de *Cuba* é *falso*? E o que a polícia disse sobre *Búzios*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+  {"type": "local", "lugar": "Havana, Cuba", "bandeira": "🇨🇺", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Fica ligado", "fake": true, "icone": "🔦", "texto": "É *falso* que vídeo de *marcha com tochas* seja de *Cuba* após o ataque dos EUA", "sub": "As imagens são de 27 de janeiro de 2026", "fonte": "Checagem: g1 Fato ou Fake", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:", "itens": [
+    {"icone": "📅", "texto": "A cena é da *Marcha das Tochas*, em Havana, em *27/01/2026*"},
+    {"icone": "✊", "texto": "Houve *protestos reais* em Havana contra o ataque dos EUA"},
+    {"icone": "🔎", "texto": "Antes de compartilhar, *confira a data* e a *fonte* do vídeo"}], "fonte": "g1 Fato ou Fake / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Cotidiano", "duracao": 1.3},
+  {"type": "local", "lugar": "Búzios, RJ", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Cotidiano", "icone": "🕊️", "texto": "Polícia diz que *ninguém* usava *colete* em lancha que matou *4 pessoas* em *Búzios*", "sub": "Entre as vítimas, o goleiro Diógenes, do Santos", "fonte": "g1 / BBC Brasil / Estadão", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Cotidiano", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🦺", "texto": "Segundo a *Polícia Civil*, *não havia coletes* para todos"},
+    {"icone": "⚓", "texto": "A *Marinha* abriu *inquérito administrativo* sobre o acidente"},
+    {"icone": "⚖️", "texto": "O piloto foi *preso*; a *defesa nega* as irregularidades"}], "fonte": "g1 / BBC Brasil / Estadão"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Economia", "icone": "💼", "texto": "Marinho diz que *fim da 6x1* não tem *relação* com o *fechamento de vagas*", "sub": "Brasil perdeu 12.751 empregos formais em novembro, segundo o Caged", "fonte": "CNN Brasil / Poder360", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *disse* o ministro:", "itens": [
+    {"icone": "🏦", "texto": "Ele atribui a *desaceleração* aos *juros altos*"},
+    {"icone": "🌐", "texto": "Cita também o *tarifaço* de Trump e *conflitos* externos"},
+    {"icone": "📉", "texto": "Foi o *pior novembro* da série do Novo Caged, iniciada em 2020"}], "fonte": "CNN Brasil / Poder360"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Vídeo falso de Cuba", "Acidente em Búzios", "Vagas e a 6x1"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
