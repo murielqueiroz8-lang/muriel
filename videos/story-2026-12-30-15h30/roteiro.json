@@ -1,0 +1,25 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "fake": true,
+   "categoria": "Fica ligado",
+   "icone": "🚰",
+   "texto": "É *falso* que o Sistema *Guandu*, no Rio, vai parar por 7 dias a partir de hoje",
+   "sub": "Cedae: não há manutenção no Guandu. Confira só nos canais oficiais",
+   "fonte": "Boatos.org (checagem) / Cedae",
+   "data": "30/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
