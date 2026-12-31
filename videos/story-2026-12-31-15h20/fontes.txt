@@ -1,0 +1,4 @@
+Fontes (não postar)
+https://www.boatos.org/entretenimento/carlos-drummond-de-andrade-e-o-autor-do-texto-cortar-o-tempo-sobre-o-ano-novo.html (checagem, 29/12/2026)
+https://correiodoestado.com.br/extra/2026/12/26/quem-teve-a-ideia-de-cortar-o-tempo-em-fatias-industrializou-a-esperanca-a-reflexao-atribuida-a-carlos-drummond-de-andrade-mas-na-verdade-tem-outra-autoria.html (26/12/2026)
+Checagem: matérias lidas com ler.py; as duas concordam que não é de Drummond e que o trecho inicial é de Roberto Pompeu de Toledo. Busca na web sem checagem em sentido contrário. Tema já saiu em card do feed em 29/12; não havia Story sobre ele.
