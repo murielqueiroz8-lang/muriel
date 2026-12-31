@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Lula chama de *mentira* a justificativa dos EUA para o ataque a *Cuba*",
+      "sub": "Americanos citam ameaça de drones; Lula nega e cobra o Conselho de Segurança da ONU",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "fonte": "Folha / Estadão / CNN Brasil", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
