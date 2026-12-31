@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "Réveillon na Paulista: *Alcione* canta às *22h* e *Péricles* comanda a virada",
+      "fala": "Réveillon na Paulista: Alcione canta às dez da noite, e Péricles comanda a virada.",
+      "sub": "Show de graça, com 16 minutos de fogos silenciosos",
+      "fonte": "g1 / Folha", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}
