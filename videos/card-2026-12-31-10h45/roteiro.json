@@ -1,0 +1,77 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🙏",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Diliff / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "É *golpe* o vídeo do Papa com *sete orações secretas*",
+      "sub": "Imagem e voz foram feitas com inteligência artificial",
+      "fonte": "Boatos.org (checagem)",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade:*",
+      "itens": [
+        {
+          "icone": "❌",
+          "texto": "O Papa Leão XIV *não divulgou* essas orações"
+        },
+        {
+          "icone": "🤖",
+          "texto": "O vídeo é um *deepfake*, criado com IA"
+        },
+        {
+          "icone": "💸",
+          "texto": "O link leva a uma *oferta paga* de terceiros"
+        }
+      ],
+      "fonte": "Boatos.org (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Como se *proteger:*",
+      "itens": [
+        {
+          "icone": "🔗",
+          "texto": "*Não clique* no link nem informe seus dados"
+        },
+        {
+          "icone": "🌐",
+          "texto": "Falas do Papa estão no site oficial *vatican.va*"
+        },
+        {
+          "icone": "🚩",
+          "texto": "*Denuncie* o vídeo na própria rede social"
+        }
+      ],
+      "fonte": "Boatos.org / Vatican News",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
