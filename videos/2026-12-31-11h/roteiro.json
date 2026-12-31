@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Governo reduz em R$ 0,10 o subsídio da gasolina; etanol mantém desoneração até o fim de janeiro, informam g1 e Folha",
+  "Rússia e Ucrânia iniciam trégua de Ano Novo e trocam mais de 700 prisioneiros, informam Estadão e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *não* levar a Copacabana? E quando cai o *salário*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Réveillon",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Copacabana, RJ",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎆",
+   "texto": "Réveillon de Copacabana terá *12 minutos* de fogos e *2.027* drones",
+   "fonte": "g1 / InfoMoney",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *saber*:",
+   "itens": [
+    {
+     "icone": "🎤",
+     "texto": "Shows em *3 palcos*, a partir das *18h*"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Vidro e caixas de som são *proibidos*"
+    },
+    {
+     "icone": "🛂",
+     "texto": "Revista em *17 pontos* de acesso à praia"
+    }
+   ],
+   "fonte": "g1 / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Seu bolso",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "Salário de dezembro deve ser pago até *7 de janeiro*, o quinto dia útil de 2027",
+   "fonte": "g1 / CNN Brasil",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Como *conta*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "O *sábado* conta como dia útil, domingo e feriado não"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Atraso pode ser cobrado na *Justiça do Trabalho*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Famosos",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Goiânia, GO",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "💍",
+   "texto": "Naiara Azevedo se casa com o empresário Bruno Carneiro em Goiânia",
+   "fonte": "Folha / Metrópoles",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🥂",
+     "texto": "Cerimônia *civil* e intimista, no penúltimo dia do ano"
+    },
+    {
+     "icone": "📸",
+     "texto": "A cantora publicou o *ensaio fotográfico* na quarta (30)"
+    }
+   ],
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Réveillon no Rio",
+    "Salário em janeiro",
+    "Casamento da Naiara"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
