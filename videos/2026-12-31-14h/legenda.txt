@@ -1,0 +1,19 @@
+Quem assume a Agricultura? E o que Milei postou com Trump? 👀
+
+⚡ Governo renova por 30 anos a concessão da Enel Ceará, com R$ 10,43 bilhões previstos em investimentos até 2030.
+🌾 O deputado Domingos Neto (PSD-CE) assumirá o Ministério da Agricultura em 5 de janeiro.
+🤖 Milei publica foto com Trump retocada com IA e vira alvo de memes, segundo g1 e Metrópoles.
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+Segue para notícias todo dia!
+
+#brasil #noticias #economia #politica #agro #inteligenciaartificial #milei #anonovo #sereshu
+
+Fontes (não postar):
+- https://www.cnnbrasil.com.br/infra/ministerio-de-minas-e-energia-renova-concessao-da-enel-ceara-por-30-anos/
+- https://www.estadao.com.br/economia/governo-renova-concessao-da-enel-ceara-mas-futuro-da-empresa-em-sp-segue-em-aberto-apos-apagoes/ (ambas lidas; DOU/MME; fatos batem; busca de boato/checagem sem resultado)
+- https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/
+- https://www.infomoney.com.br/politica/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/ (ambas lidas; Secom informou a data; tom neutro)
+- https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml (lida)
+- https://www.metropoles.com/mundo/milei-publica-foto-retocada-com-ia-ao-lado-de-trump-e-vira-alvo-de-memes (lida via WebFetch; ler.py veio vazio; La Nación citado por ambos; busca de checagem: sem desmentido, a foto real foi publicada pelo próprio Milei)
+Nenhuma foto livre usada.

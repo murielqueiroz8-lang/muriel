@@ -1,0 +1,147 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Marco Aurélio de Carvalho escolhe Giuseppe Giamundo para secretário-executivo da Justiça, informam Folha e Poder360",
+  "Shows confirmados para 2027 no Brasil incluem Bon Jovi, U2 e Sandy e Junior, informam Estadão e InfoMoney"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *assume* a Agricultura? E o que Milei *postou* com Trump?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "⚡",
+   "texto": "Governo renova por *30 anos* a concessão da *Enel Ceará*",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Previstos *R$ 10,43 bilhões* em investimentos até *2030*"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "A *Enel São Paulo* segue *sem renovação*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🌾",
+   "texto": "Deputado *Domingos Neto* assumirá o *Ministério da Agricultura* em 5 de janeiro",
+   "fonte": "CNN Brasil / InfoMoney",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Quem *é*:",
+   "itens": [
+    {
+     "icone": "🎂",
+     "texto": "Tem *38 anos* e foi reeleito *deputado federal* pelo *PSD do Ceará*"
+    },
+    {
+     "icone": "🐄",
+     "texto": "É *produtor rural* no sertão cearense"
+    }
+   ],
+   "fonte": "CNN Brasil / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🤖",
+   "texto": "Milei posta foto com Trump *retocada com IA* e vira alvo de *memes*",
+   "fonte": "g1 / Metrópoles",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📰",
+     "texto": "O jornal *La Nación* apontou o uso de *inteligência artificial*"
+    },
+    {
+     "icone": "✍️",
+     "texto": "A legenda também teve um *erro de grafia* em espanhol"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "meme",
+   "emoji": "🤔",
+   "topo": "Eu olhando qualquer foto hoje",
+   "base": "É real ou é IA?",
+   "som": "boing"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Enel Ceará",
+    "Ministro da Agricultura",
+    "Foto de Milei com IA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
