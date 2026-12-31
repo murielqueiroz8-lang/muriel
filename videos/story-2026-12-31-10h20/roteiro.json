@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🌊",
+      "texto": "Vestir *branco* e pular *sete ondas* no Réveillon vêm das religiões de *matriz africana*",
+      "sub": "Os rituais têm ligação com o culto a Iemanjá, a Rainha do Mar",
+      "fonte": "g1 / Agência Brasil / O Povo", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}
