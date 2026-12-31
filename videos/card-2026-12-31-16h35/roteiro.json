@@ -1,0 +1,27 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "enfeites": false,
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🚌", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Felipe Fernandes Ladislau / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Minas cria *tarifa zero* aos domingos em ônibus metropolitanos",
+     "sub": "Lei publicada hoje, mas ainda não começou a valer", "fonte": "g1 / Metrópoles", "data": "31/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que diz a *lei*:", "itens": [
+      {"icone": "📅", "texto": "Passagem grátis para *todos* aos domingos e feriados nacionais"},
+      {"icone": "📍", "texto": "Regiões metropolitanas de *Belo Horizonte* e do *Vale do Aço*"},
+      {"icone": "🎓", "texto": "Há regras de gratuidade para *estudantes* e *pessoas com deficiência*"}
+    ], "fonte": "g1 / Metrópoles", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "E quando *começa*?", "itens": [
+      {"icone": "⏳", "texto": "*Ainda sem data:* depende de regulamento do governo estadual"},
+      {"icone": "🧩", "texto": "A implantação pode ser *gradual*"},
+      {"icone": "💰", "texto": "Vice eleito já alertou: com as contas do Estado apertadas, *não há previsão*"}
+    ], "fonte": "g1 / Metrópoles", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
