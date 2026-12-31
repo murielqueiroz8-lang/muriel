@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Salvador regulamenta *perdão de dívidas* e isenção de impostos para blocos afro",
+      "sub": "Entidades indígenas, de samba e reggae também entram (foto de arquivo: Pelourinho)",
+      "fonte": "A Tarde / bahia.ba",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🧾",
+      "titulo": "O que *muda*:",
+      "itens": [
+        {
+          "icone": "✅",
+          "texto": "Perdão de dívidas acumuladas *até 2026*, inclusive em cobrança judicial"
+        },
+        {
+          "icone": "🏠",
+          "texto": "Isenção de *IPTU* e *Taxa de Lixo* nos imóveis usados pelas entidades"
+        },
+        {
+          "icone": "💼",
+          "texto": "*ISS* e taxas de licença e fiscalização também entram"
+        }
+      ],
+      "fonte": "A Tarde / bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🥁",
+      "titulo": "Como *ter direito*:",
+      "itens": [
+        {
+          "icone": "🤝",
+          "texto": "Ser associação *sem fins lucrativos*, com estatuto em cartório"
+        },
+        {
+          "icone": "🗂️",
+          "texto": "Ter *CNPJ* e inscrição no *CGA*, o cadastro municipal"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Fazer o credenciamento na *Secult*, que envia a lista à Fazenda"
+        }
+      ],
+      "fonte": "A Tarde / bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
