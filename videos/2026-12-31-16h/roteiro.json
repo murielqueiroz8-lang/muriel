@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Deputado Murilo Galdino (Republicanos-PB) é o novo ministro da Pesca e Aquicultura, informam CNN Brasil e InfoMoney",
+  "Fachin diz que ética será central no STF em 2027, informam Folha e CNN Brasil"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O app da Caixa *caiu* de novo? E como será o *calor* de janeiro?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🍀",
+   "texto": "App e site da Caixa *oscilam* a horas do fim das apostas da *Mega da Virada*",
+   "fonte": "g1 / Poder360 / InfoMoney",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Apostas vão até *22h*; bolões digitais até *9h de 1º/1*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Prêmio estimado em *R$ 1 bilhão*, sorteio às *11h de 1º/1*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Clima",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Rio Grande do Sul",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌦️",
+   "texto": "Inmet prevê *até 200 mm* de chuva no *Rio Grande do Sul* até 4 de janeiro",
+   "fonte": "Agência Brasil / Inmet",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "E em *janeiro*:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "Calor *acima da média* em todas as regiões, até *2°C*"
+    },
+    {
+     "icone": "🌧️",
+     "texto": "Nordeste deve ter chuva *acima da média*"
+    }
+   ],
+   "fonte": "CNN Brasil / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Curiosidade",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🎯",
+   "texto": "Por que *prometemos* tanto no Ano Novo? A ciência explica o *efeito do recomeço*",
+   "fonte": "g1 / BBC Brasil / Folha",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "titulo": "O que *dizem* os estudos:",
+   "itens": [
+    {
+     "icone": "🔍",
+     "texto": "Na virada, buscas por *dieta* subiram *82%* nos EUA"
+    },
+    {
+     "icone": "💳",
+     "texto": "Para *39%* dos clientes da Serasa, a meta é *limpar o nome*"
+    }
+   ],
+   "fonte": "g1 / BBC Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "App da Caixa",
+    "Chuva e calor",
+    "Resoluções de Ano Novo"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
