@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💵",
+      "texto": "*Dólar* sobe mais de *4%* em 2026 e termina o ano cotado a *R$ 5,73*",
+      "sub": "A Bolsa também subiu: Ibovespa avançou 4,33%, aos 168.104 pontos",
+      "fonte": "g1 / Poder360", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}
