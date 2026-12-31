@@ -1,0 +1,77 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🏦",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: King of Hearts / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "É *falso* que os EUA descobriram um *banco secreto* de Cuba",
+      "sub": "O Havin Bank opera às claras em Londres (na foto, o distrito onde fica)",
+      "fonte": "Aos Fatos (checagem)",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade:*",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "O banco existe *publicamente* desde os anos 1970"
+        },
+        {
+          "icone": "🇨🇺",
+          "texto": "O *Banco Central de Cuba* é o acionista majoritário, e isso é público"
+        },
+        {
+          "icone": "📄",
+          "texto": "Ele está em lista de sanções dos EUA *desde 1989*"
+        }
+      ],
+      "fonte": "Aos Fatos (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "E o que *aconteceu* agora?",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "Em *18/12*, os EUA anunciaram *novas sanções* ao banco"
+        },
+        {
+          "icone": "🔎",
+          "texto": "O anúncio *não cita* contas secretas de políticos"
+        },
+        {
+          "icone": "✅",
+          "texto": "Antes de compartilhar, *confira a fonte*"
+        }
+      ],
+      "fonte": "Aos Fatos / NBC 6",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
