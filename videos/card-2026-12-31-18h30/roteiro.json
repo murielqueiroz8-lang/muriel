@@ -1,0 +1,72 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Oleg Yunakov / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "MEI: a partir de amanhã, teto sobe para *R$ 110 mil* e perdão de dívidas começa",
+   "sub": "O perdão vale para dívidas com a Previdência",
+   "fonte": "Agência Brasil / Câmara dos Deputados",
+   "data": "31/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda* em 2027:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Teto anual do MEI vai de R$ 81 mil para *R$ 110 mil*"
+    },
+    {
+     "icone": "✅",
+     "texto": "Perdão automático de dívidas do INSS vencidas até *13/10/2026*"
+    },
+    {
+     "icone": "📅",
+     "texto": "Quem seguir ativo precisa pagar o *DAS de janeiro a junho* em dia"
+    }
+   ],
+   "fonte": "Agência Brasil / Câmara dos Deputados",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Como *conferir* e não cair em golpe:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Espere até *10/01* para consultar no portal Regularize, da PGFN"
+    },
+    {
+     "icone": "🚫",
+     "texto": "*Não há taxa*: é automático e gratuito"
+    }
+   ],
+   "fonte": "Agência Brasil / O Povo",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}
