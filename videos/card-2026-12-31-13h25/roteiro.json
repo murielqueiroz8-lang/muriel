@@ -1,0 +1,72 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Seu bolso",
+      "icone": "⛽",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Moacir Ximenes / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Desconto de impostos na *gasolina* fica menor a partir de *1º de janeiro*",
+      "sub": "De R$ 0,89 para R$ 0,79 por litro",
+      "fonte": "g1 / CNN Brasil / Folha / Estadão",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "Gasolina e *etanol*:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "A nova regra vale até *31 de janeiro*"
+        },
+        {
+          "icone": "⛽",
+          "texto": "Gasolina: o *PIS/Cofins* volta em parte e a *Cide* segue zerada"
+        },
+        {
+          "icone": "🌱",
+          "texto": "Etanol hidratado: *PIS/Cofins* continua zerado"
+        }
+      ],
+      "fonte": "Ministério da Fazenda, via g1 e Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "E o *custo*?",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Impacto estimado de *R$ 1,78 bilhão* (antes: R$ 2 bilhões)"
+        },
+        {
+          "icone": "🚚",
+          "texto": "Diesel: subsídio de *R$ 2,12* por litro já tinha sido renovado por 30 dias"
+        }
+      ],
+      "fonte": "Ministério da Fazenda, via CNN Brasil e Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}
