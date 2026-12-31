@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Saúde",
+   "icone": "🧴",
+   "texto": "Anvisa libera detergentes e desinfetantes *Ypê* fabricados a partir de *janeiro de 2025*",
+   "sub": "Lote com final 1 feito até dez/2024 segue suspenso; lava-roupas não entrou na decisão",
+   "fonte": "g1 / InfoMoney / O Tempo",
+   "data": "31/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}
