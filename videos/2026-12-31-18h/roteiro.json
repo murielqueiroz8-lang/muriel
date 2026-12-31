@@ -1,0 +1,134 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Veículos militares e soldados ocupam Havana dias após ataque dos EUA, informam CNN Brasil e InfoMoney"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem é o *baiano* do novo ministério? E o prazo da *biometria*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🏅",
+   "texto": "Baiano *Cláudio Cajado* inicia transição no *Ministério do Esporte*; *Arthur Maia* deve voltar à Câmara",
+   "fonte": "g1 Bahia / A Tarde",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📋",
+     "texto": "Lula anunciou *41 ministros* na quarta (30)"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Maia, *1º suplente* da federação União-PP, volta em *janeiro*"
+    }
+   ],
+   "fonte": "g1 Bahia / A Tarde"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Serviço",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🪪",
+   "texto": "Governo amplia até *30 de junho de 2027* o prazo da *biometria* para benefícios do INSS",
+   "fonte": "Agência Brasil / A Tarde",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🪪",
+     "texto": "Biometria da *CNH* e do *título* vale se coletada até *30/06/2027*"
+    },
+    {
+     "icone": "🆕",
+     "texto": "Desde *julho de 2028*, só a biometria da *CIN*"
+    }
+   ],
+   "fonte": "Agência Brasil / A Tarde"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🥇",
+   "texto": "Ouro termina 2026 com queda de *17%*, o *pior ano* desde *2013*",
+   "fonte": "Estadão / InfoMoney",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Por que *caiu*:",
+   "itens": [
+    {
+     "icone": "🏦",
+     "texto": "Ano de *juros altos* nos EUA e *dólar forte*"
+    },
+    {
+     "icone": "🥈",
+     "texto": "A prata caiu ainda mais: *39,5%* no ano"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Cajado no Esporte",
+    "Prazo da biometria",
+    "Ouro em queda"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
