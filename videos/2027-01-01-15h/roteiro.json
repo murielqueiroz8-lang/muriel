@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Trabalhador cai durante montagem da estrutura da posse, em Brasília; está consciente, diz a Secom"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/01 · 15h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *mudou* nas multas e nos vetos de Lula?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasília (DF)", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "📜", "texto": "Lula veta *97 trechos* da LDO de 2027", "sub": "Congresso pode derrubar os vetos; não há sessão prevista antes de 1º de fevereiro", "fonte": "Estadão / g1", "data": "31/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que o *governo* alegou:", "itens": [
+    {"icone": "⚖️", "texto": "Regra *excluía outros Poderes* do esforço fiscal"},
+    {"icone": "🏘️", "texto": "Emendas só com *prestação de contas* dos municípios"},
+    {"icone": "📑", "texto": "Decisão do *STF* barra emendas de ex-parlamentares"}
+   ], "fonte": "g1 / Estadão"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "📱", "texto": "Multas de trânsito passam a ser *avisadas pelo celular* desde hoje", "sub": "Adesão é automática no app CNH do Brasil; carta só se você cancelar", "fonte": "Agência Brasil / InfoMoney", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *continua igual*:", "itens": [
+    {"icone": "💸", "texto": "*Desconto de 40%* para quem não recorre"},
+    {"icone": "⚖️", "texto": "Direito de *defesa e recurso*"},
+    {"icone": "✉️", "texto": "Quer carta? *Cancele* no app ou no portal da Senatran"}
+   ], "fonte": "Min. dos Transportes / Agência Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Rússia e Ucrânia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🕊️", "texto": "Rússia e Ucrânia trocam *700 prisioneiros*", "sub": "350 de cada lado, diz a Defesa russa; trégua de 48 h veio em seguida", "fonte": "Euronews / SCMP", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *vem agora*:", "itens": [
+    {"icone": "🤝", "texto": "Trégua de *48 horas*, mediada pelos EUA, começou em *31/12*"},
+    {"icone": "🔁", "texto": "Nova troca de *500 por lado* por volta de *7/1*"},
+    {"icone": "📊", "texto": "Total previsto: *3.404 combatentes*"}
+   ], "fonte": "Euronews"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* chamou sua atenção?", "opcoes": ["Vetos de Lula na LDO", "Multa pelo celular", "Troca de prisioneiros"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
