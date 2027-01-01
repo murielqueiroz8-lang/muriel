@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Israel aciona sirenes de alerta em todo o país, diz o Exército"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 01/01 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *mudou* no Irã esta noite?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Irã",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌍",
+   "texto": "EUA e Israel lançam *novos ataques* contra o Irã; Trump confirma a ofensiva",
+   "sub": "Explosões foram ouvidas em Teerã e Mashhad, diz a TV estatal iraniana",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🚀",
+     "texto": "Trump cita *mísseis, aeronaves e drones*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "São os *primeiros ataques* em mais de *três meses*"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Alvos e balanço de vítimas *ainda não estão claros*"
+    }
+   ],
+   "fonte": "CNN Brasil / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Salvador, BA",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "texto": "Polícia Técnica usa *scanner 3D* para investigar desabamento em bar de Salvador",
+   "sub": "A escada caiu no Réveillon e matou uma médica de 27 anos",
+   "fonte": "g1 / CNN Brasil / Agência Brasil",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *diz a apuração*:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Defesa Civil viu *sinais de corrosão* na estrutura"
+    },
+    {
+     "icone": "📄",
+     "texto": "O MP pedia a *suspensão* do bar desde *23/12*"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Perícia deve sair em até *10 dias*"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Morre o atacante brasileiro *Arthur Sales*, do Mamelodi Sundowns, aos *24 anos*",
+   "sub": "Ele estava internado desde um choque de cabeça em treino, em 19/12",
+   "fonte": "g1 / Estadão / Folha",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *o clube informou*:",
+   "itens": [
+    {
+     "icone": "🏥",
+     "texto": "Passou por *cirurgia de emergência* e ficou na UTI"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Foi *vice* da Copa Intercontinental; começou no *Vasco*"
+    },
+    {
+     "icone": "🕊️",
+     "texto": "Infantino, da Fifa, *lamentou* a morte"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Ataques ao Irã",
+    "Desabamento em Salvador",
+    "Morte de Arthur Sales"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
