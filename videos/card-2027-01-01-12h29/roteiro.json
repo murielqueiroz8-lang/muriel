@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Loterias",
+      "icone": "🍀",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Moacir Ximenes / Domínio público / Wikimedia Commons",
+      "texto": "Mega da Virada: *7 apostas* acertam as seis dezenas e cada uma leva *R$ 129,3 milhões*",
+      "sub": "05 · 15 · 35 · 49 · 54 · 59",
+      "fonte": "Folha / g1 / InfoMoney",
+      "data": "01/01/2027",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Loterias",
+      "titulo": "Os *números* do sorteio:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Prêmio principal de *R$ 905,1 milhões*, abaixo do R$ 1 bilhão estimado"
+        },
+        {
+          "icone": "🎟️",
+          "texto": "São *6 bolões* e *1 aposta simples* de R$ 6, feita em Maceió"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Ganhadores têm *90 dias* para retirar o dinheiro"
+        }
+      ],
+      "fonte": "InfoMoney / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Loterias",
+      "titulo": "De onde saíram as *apostas*:",
+      "itens": [
+        {
+          "icone": "📍",
+          "texto": "*Nordeste:* Maceió (AL), Fortaleza (CE) e Colinas (MA)"
+        },
+        {
+          "icone": "📍",
+          "texto": "*Sudeste:* Nova Lima (MG), São João de Meriti (RJ) e São Bernardo do Campo (SP)"
+        },
+        {
+          "icone": "📍",
+          "texto": "*Sul:* Biguaçu (SC)"
+        }
+      ],
+      "fonte": "Folha / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
