@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Economia",
+      "icone": "🍀",
+      "texto": "Mega da Virada: saíram as dezenas *05, 15, 35, 49, 54 e 59*",
+      "sub": "Prêmio principal de R$ 905 milhões; não acumula",
+      "fonte": "g1 / InfoMoney / Poder360",
+      "data": "01/01/2027",
+      "duracao": 6.5
+    }
+  ]
+}
