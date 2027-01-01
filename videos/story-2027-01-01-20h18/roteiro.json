@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎶",
+      "texto": "O clipe de 2026 *mais visto* no YouTube é de *Shakira*",
+      "sub": "\"Dai Dai\", com Burna Boy, somou cerca de 1,6 bilhão de visualizações",
+      "fonte": "Folha / O Tempo", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
