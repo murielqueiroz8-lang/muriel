@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "*Raphael Veiga* volta ao *Palmeiras* após um ano no América do México",
+      "sub": "Contrato vai até o fim de 2028",
+      "imagem": "foto.jpg", "creditoImagem": "Foto de arquivo: Roberto Sabino / CC BY 2.0 / Wikimedia Commons",
+      "fonte": "Estadão / Gazeta Esportiva", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
