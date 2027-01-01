@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🥵",
+      "texto": "2027 começa com *onda de calor*: aviso do Inmet vai até *sábado* em boa parte do país",
+      "sub": "Temperaturas 5 °C acima da média: beba água e evite o sol forte",
+      "fonte": "Inmet / Folha / NSC Total", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
