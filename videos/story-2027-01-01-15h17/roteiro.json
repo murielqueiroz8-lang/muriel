@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💳",
+      "texto": "Cartão de crédito: a partir de hoje, bancos olham seu *rotativo* em várias instituições",
+      "sub": "Redução de limite só a partir de julho, para quem usar o rotativo em 3 ou mais meses num período de 6",
+      "fonte": "Agência Brasil / IstoÉ", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
