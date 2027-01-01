@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Willemarcel / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*Shakira* confirma em vídeo: show em *Salvador* é na quarta (6)",
+      "sub": "Na Arena Fonte Nova, a primeira apresentação dela na Bahia",
+      "fonte": "A Tarde / Bahia Notícias",
+      "data": "01/01/2027",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🎤",
+      "titulo": "Para *se programar*:",
+      "itens": [
+        {
+          "icone": "🚪",
+          "texto": "Portões abrem às *17h*"
+        },
+        {
+          "icone": "🎶",
+          "texto": "Show previsto para as *21h*"
+        },
+        {
+          "icone": "🎟️",
+          "texto": "Ingressos na *Fever* e no 3º piso do *Shopping da Bahia*"
+        }
+      ],
+      "fonte": "A Tarde / Bahia Notícias",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🎒",
+      "titulo": "*Antes* de sair de casa:",
+      "itens": [
+        {
+          "icone": "🧒",
+          "texto": "Menores de *16 anos* só com responsável"
+        },
+        {
+          "icone": "💧",
+          "texto": "Pode garrafa plástica transparente de até *600 ml*"
+        },
+        {
+          "icone": "🚫",
+          "texto": "Proibido *guarda-chuva* e câmera profissional; não há guarda-volumes"
+        }
+      ],
+      "fonte": "Fever / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
