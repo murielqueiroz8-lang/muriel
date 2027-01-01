@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Salvador",
+      "icone": "⛵",
+      "texto": "Salvador abre 2027 com a *procissão marítima* do Bom Jesus dos Navegantes",
+      "sub": "Imagem seguiu na Galeota Gratidão do Povo rumo à Ponta do Humaitá",
+      "fonte": "g1 / Bahia Notícias",
+      "data": "01/01/2027",
+      "duracao": 6.5
+    }
+  ]
+}
