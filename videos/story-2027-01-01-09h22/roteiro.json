@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🕊️",
+      "texto": "Na missa de Ano Novo, papa Leão XIV alerta contra a *adoração do poder* e pede *paz*",
+      "sub": "Ele disse que nem o poder nem a tecnologia garantem paz e liberdade",
+      "fonte": "g1 / CNN Brasil", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
