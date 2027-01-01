@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "Alicia Keys vai apresentar o *Grammy 2027*, pela terceira vez",
+      "sub": "Cerimônia será em 7 de fevereiro, em Los Angeles",
+      "fonte": "Folha / ABC News", "data": "01/01/2027", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons" }
+  ]
+}
