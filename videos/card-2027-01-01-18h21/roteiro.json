@@ -1,0 +1,27 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🇧🇷", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto de arquivo: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Posse de Lula já tem *170 delegações* estrangeiras confirmadas",
+     "sub": "Cerimônia será na terça-feira (5), em Brasília", "fonte": "g1 / Poder360", "data": "01/01/2027", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Quem *confirmou* presença:",
+     "itens": [
+       {"icone": "🌎", "texto": "*133 países* e *37 organismos* internacionais"},
+       {"icone": "🤝", "texto": "*19* chefes de Estado e *7* chefes de governo"},
+       {"icone": "🏛️", "texto": "ONU, Banco Mundial, BID, OEA e OCDE estão entre os organismos"}
+     ],
+     "fonte": "g1 (dados parciais até 30/12)", "duracao": 5},
+    {"type": "manchete", "categoria": "Brasil", "icone": "🇧🇷", "imagem": "foto2.jpg",
+     "creditoImagem": "Foto de arquivo: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+     "texto": "E os *EUA* e a *Rússia*?",
+     "sub": "EUA: secretário de Estado adjunto e o novo embaixador. Rússia: presidente da Duma, a câmara baixa", "fonte": "g1", "data": "01/01/2027", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
