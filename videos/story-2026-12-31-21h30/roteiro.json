@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Brasil aciona Lei de Reciprocidade, e *União Europeia* diz manter o *diálogo*",
+      "sub": "Pedido de 28/12 reage a restrições à carne de aves e ao mel",
+      "fonte": "Estadão / TV Brasil", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}
