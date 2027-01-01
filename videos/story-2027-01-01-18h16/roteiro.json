@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "🎶",
+      "texto": "Festival Virada Salvador tem *Timbalada*, Nattan e Zé Vaqueiro hoje, de graça",
+      "sub": "Arena O Canto da Cidade, Boca do Rio. Palco principal a partir das 19h",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: CostaPPPR / CC BY-SA 4.0 / Wikimedia Commons",
+      "fonte": "A Tarde / Bahia Notícias", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
