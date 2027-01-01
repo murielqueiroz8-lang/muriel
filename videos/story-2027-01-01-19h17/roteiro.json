@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🏦",
+      "texto": "Banco de Brasília chega ao *3º dia* sem conseguir liberar o *envio de Pix*",
+      "sub": "BRB cita ocorrência de segurança e diz que contas e dados não foram afetados; receber Pix já voltou",
+      "fonte": "Folha / Money Times / SBT News", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
