@@ -1,0 +1,26 @@
+Quem levou R$ 129 milhões e o que o veto muda? 👀
+
+🍀 Mega da Virada: uma aposta simples de R$ 6, em Maceió, leva sozinha R$ 129,3 milhões. Outras seis apostas vencedoras são bolões.
+🎓 Lula vetou a trava da LDO de 2027 que protegia as verbas das universidades federais de bloqueios. O governo diz que a regra exigiria cortes maiores em outras áreas; a deputada Duda Salabert (PSol-MG) critica e quer derrubar o veto.
+🌍 O Reino Unido retirou temporariamente seus funcionários do Irã, citando a situação de segurança. Trump diz que nada iminente está planejado contra o país.
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+A) Mega da Virada  B) Veto às universidades  C) Reino Unido e Irã
+
+Segue para notícias todo dia!
+
+#noticias #brasil #megadavirada #politica #educacao #mundo #seresHU #noticiasdodia
+
+---
+Fontes (não postar):
+1. g1 https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml
+   Estadão https://www.estadao.com.br/einvestidor/loterias/mega-da-virada-sete-apostas-dividem-premio-de-r-905-milhoes/
+   InfoMoney https://www.infomoney.com.br/consumo/mega-da-virada-2026-de-r-13-milhao-a-r-129-milhoes-veja-quanto-leva-cada-cota/
+   Checagem: g1, Estadão e InfoMoney leram e batem (7 apostas, R$ 129,3 mi, Maceió simples de 6 números, 6 bolões). Prazo de 1º/4 só no InfoMoney. Nenhuma checagem de agência encontrada (checagens.py 72h).
+2. Estadão https://www.estadao.com.br/educacao/lula-veta-protecao-contra-bloqueio-de-verbas-em-universidades-e-institutos-federais/
+   Metrópoles https://www.metropoles.com/minas-gerais/duda-salabert-critica-veto-de-lula-sobre-verbas-de-universidades-federais
+   Checagem: as duas lidas; fala do governo (mensagem ao Congresso) e da deputada atribuídas. Sem checagem de agência sobre o tema.
+3. CNN Brasil https://www.cnnbrasil.com.br/internacional/reino-unido-retira-funcionarios-do-ira-por-preocupacoes-com-seguranca/
+   Metrópoles https://www.metropoles.com/mundo/reino-unido-decide-esvaziar-embaixada-no-ira-por-questoes-de-seguranca
+   Checagem: CNN lida (cita o Ministério das Relações Exteriores britânico); Metrópoles só pelo título/grupo do feed. Sem checagem de agência.
+Letreiro: CNN Brasil / Estadão (Cuba, drones defensivos).

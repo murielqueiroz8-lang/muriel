@@ -1,0 +1,33 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Cuba diz que drones do complexo bombardeado pelos EUA eram defensivos"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/01 · 19h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem levou *R$ 129 milhões* e o que o *veto* muda?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Maceió, AL", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🍀", "texto": "Aposta simples de *R$ 6* em Maceió leva *R$ 129 milhões* na Mega da Virada", "sub": "Outras seis apostas vencedoras são bolões", "fonte": "g1 / Estadão / InfoMoney", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🎟️", "texto": "*7 apostas* acertaram e cada uma leva *R$ 129,3 milhões*"},
+    {"icone": "🤝", "texto": "*6 são bolões*, de SP, CE, MA, MG, RJ e SC"},
+    {"icone": "📅", "texto": "Prazo para retirar o prêmio: *1º de abril*"}
+   ], "fonte": "g1 / Estadão / InfoMoney"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasília, DF", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Política", "icone": "🎓", "texto": "Lula veta trava que protegia *verbas das universidades federais* de bloqueios", "sub": "Veto à LDO de 2027 ainda será analisado pelo Congresso", "fonte": "Estadão / Metrópoles", "data": "31/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "Os *dois lados*:", "itens": [
+    {"icone": "🏛️", "texto": "Governo diz que a trava exigiria *cortes maiores* em outras áreas"},
+    {"icone": "🗣️", "texto": "A deputada *Duda Salabert* (PSol-MG) critica e quer derrubar o veto"},
+    {"icone": "⚖️", "texto": "O *Congresso* ainda pode derrubar, sem data definida"}
+   ], "fonte": "Estadão / Metrópoles"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🌍", "texto": "Reino Unido retira *temporariamente* seus funcionários do *Irã*", "sub": "Decisão cita a atual situação de segurança", "fonte": "CNN Brasil / Metrópoles", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *foi dito*:", "itens": [
+    {"icone": "🇬🇧", "texto": "Anúncio do *governo britânico* nesta sexta (1º)"},
+    {"icone": "🇺🇸", "texto": "Trump diz que *nada iminente* está planejado contra o Irã"}
+   ], "fonte": "CNN Brasil"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* chamou sua atenção?", "opcoes": ["Mega da Virada", "Veto às universidades", "Reino Unido e Irã"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}
