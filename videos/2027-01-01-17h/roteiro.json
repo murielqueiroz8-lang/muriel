@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula veta 97 trechos da LDO de 2027",
+  "Petrobras reduz em 20,9% o preço do querosene de aviação"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 01/01 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *assume* o GDF, o calor *derruba* a luz e Cuba?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasília, DF",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Celina Leão divulga *nomes das secretarias* do governo do DF",
+   "sub": "Gustavo Rocha, vice, volta a comandar a Casa Civil",
+   "fonte": "g1 / CNN Brasil",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📰",
+     "texto": "Lista saiu no *Diário Oficial do DF* nesta sexta (1º)"
+    },
+    {
+     "icone": "🆕",
+     "texto": "Há *8 novos nomes*, reconduções e gestores mantidos"
+    },
+    {
+     "icone": "🐾",
+     "texto": "Sem nomeação para a *Proteção Animal*, diz o g1"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Rio de Janeiro, RJ",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🌡️",
+   "texto": "Fiocruz alerta: *calor* e *queda de energia* aumentam riscos à saúde",
+   "sub": "Estudo usa dados da cidade do Rio de Janeiro",
+   "fonte": "Agência Brasil / Poder360",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Quanto o calor pesa na rede?",
+   "texto": "A cada *1°C* a mais na média do dia, as quedas de energia do dia seguinte sobem cerca de *20%*, segundo a Fiocruz.",
+   "etiqueta": "Você sabia?",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cuba",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Trump diz esperar que a *família Castro* deixe Cuba",
+   "sub": "Fala foi na quinta (31), após o ataque dos EUA a Havana",
+   "fonte": "CNN Brasil / BBC News Brasil",
+   "data": "01/01/2027"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "🇺🇸",
+     "texto": "Trump: *todas as opções* seguem abertas"
+    },
+    {
+     "icone": "🇨🇺",
+     "texto": "Cuba nega ter drones que ameacem os EUA"
+    },
+    {
+     "icone": "🕊️",
+     "texto": "Raúl Castro, 95, diz que Cuba *superará os obstáculos*"
+    }
+   ],
+   "fonte": "BBC News Brasil / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Secretarias do GDF",
+    "Calor e apagões",
+    "Trump e Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}
