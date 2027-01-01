@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Justiça", "icone": "⚖️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto de arquivo: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Fux propõe acabar com as *Turmas* do STF e limitar decisões individuais",
+     "sub": "É uma proposta: nada mudou ainda", "fonte": "g1 / Estadão / Poder360", "data": "31/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Justiça", "icone": "📄", "titulo": "O que a *proposta* prevê:",
+     "itens": [
+       {"icone": "🏛️", "texto": "Fim das *duas Turmas*, de 5 ministros cada: tudo iria ao Plenário"},
+       {"icone": "🗳️", "texto": "Decisões do Plenário com pelo menos *6 votos*"},
+       {"icone": "✋", "texto": "Ninguém poderia derrubar *sozinho* a decisão de um colega"}
+     ], "fonte": "g1 / Estadão / Poder360", "duracao": 5},
+    {"type": "manchete", "categoria": "Justiça", "icone": "⚖️", "imagem": "foto2.jpg",
+     "creditoImagem": "Foto (recortada): Dasfour2022 / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Liminar de um só ministro viraria *exceção* e, em regra, precisaria de *8 votos* para valer",
+     "sub": "O texto foi enviado ao presidente do STF, Edson Fachin", "fonte": "g1 / Estadão / Poder360", "data": "31/12/2026", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
