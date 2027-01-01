@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Benefícios",
+      "icone": "👶",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+      "texto": "*Salário-paternidade* já pode ser pedido ao INSS a partir de hoje",
+      "sub": "Licença passa de 5 para 10 dias em 2027",
+      "fonte": "Agência Brasil / Folha / CNN Brasil",
+      "data": "01/01/2027",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Benefícios",
+      "titulo": "Quem *pode* receber:",
+      "itens": [
+        { "icone": "💼", "texto": "Quem tem *carteira assinada* (a empresa paga)" },
+        { "icone": "🧰", "texto": "*MEIs*, autônomos, trabalhadores rurais e facultativos" },
+        { "icone": "🛡️", "texto": "Desempregados que ainda são *segurados* do INSS" }
+      ],
+      "fonte": "Agência Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Benefícios",
+      "titulo": "Como *pedir*:",
+      "itens": [
+        { "icone": "📱", "texto": "Pelo site ou app *Meu INSS*, ou no telefone *135*" },
+        { "icone": "📄", "texto": "Com certidão de nascimento ou termo de *adoção* ou *guarda*" },
+        { "icone": "🗓️", "texto": "Sem carência, e é preciso *se afastar* do trabalho" }
+      ],
+      "fonte": "Agência Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
