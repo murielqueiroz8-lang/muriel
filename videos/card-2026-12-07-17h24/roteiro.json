@@ -1,0 +1,57 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Educação",
+      "icone": "🎓",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Mike Peel / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Fuvest* termina 2ª fase com questões sobre canetas emagrecedoras e terras raras",
+      "sub": "31.682 candidatos disputam 8.147 vagas na USP",
+      "fonte": "g1 / Folha",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Educação",
+      "titulo": "O que *caiu* na prova:",
+      "itens": [
+        {"icone": "🧬", "texto": "*Biologia:* canetas emagrecedoras e vacina do sarampo"},
+        {"icone": "🌍", "texto": "*Geografia:* terras raras e acordo Mercosul-União Europeia"},
+        {"icone": "📜", "texto": "*História:* ditadura militar a partir de uma música de 1974"}
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Educação",
+      "titulo": "E *agora*?",
+      "itens": [
+        {"icone": "📅", "texto": "Provas de competências específicas: *8 a 11 de dezembro*"},
+        {"icone": "🎒", "texto": "Primeira chamada para matrícula: *26 de janeiro de 2027*"}
+      ],
+      "fonte": "Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

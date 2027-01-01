@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "São Paulo",
+      "icone": "🎄",
+      "texto": "SP afasta *fiscais* dos contratos de Natal de mais de R$ 19 milhões",
+      "sub": "MP investiga os contratos; prefeitura diz que quer apurar",
+      "fonte": "g1 / Estadão / Folha",
+      "data": "05/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

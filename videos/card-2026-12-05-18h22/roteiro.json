@@ -1,0 +1,26 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🌧️", "imagem": "foto2.jpg",
+     "creditoImagem": "Foto: Aislan Ferreira / CC BY 3.0 / Wikimedia Commons",
+     "texto": "*Chuva forte* no fim de semana: SP e MG têm alerta, e domingo é o dia mais crítico",
+     "sub": "Serra da Mantiqueira e sul de Minas estão entre as áreas de atenção",
+     "fonte": "CNN Brasil / g1", "data": "05/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *dizem* as previsões:",
+     "itens": [
+       {"icone": "🌧️", "texto": "Climatempo: até *140 mm* pontuais entre sábado (5) e segunda (7)"},
+       {"icone": "📍", "texto": "Domingo (6): sul de MG pode passar de *100 mm* em um dia"},
+       {"icone": "⚠️", "texto": "Inmet: alerta para *778 cidades* de MG neste sábado, com granizo"}
+     ],
+     "fonte": "CNN Brasil / g1", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Como se *proteger*:",
+     "itens": [
+       {"icone": "🌊", "texto": "Evite atravessar *ruas alagadas* e enxurradas"},
+       {"icone": "⛰️", "texto": "Quem mora em *encostas* ou perto de rios deve acompanhar a Defesa Civil"},
+       {"icone": "📲", "texto": "Confira os avisos oficiais do *Inmet* e da Defesa Civil"}
+     ],
+     "fonte": "CNN Brasil / g1", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

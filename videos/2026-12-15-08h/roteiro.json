@@ -1,0 +1,133 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Venezuela concede indulto a 1.200 pessoas, incluindo presos políticos",
+  "SP registra 1ª morte por mpox em 2026; estado tem 897 casos confirmados"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 15/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o *Brasil* faz para driblar o *tarifaço*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🤝",
+   "texto": "Lula, Sheinbaum e Carney se reúnem no *G20* para ampliar o comércio",
+   "sub": "Brasil busca acordos com Canadá e México em meio ao tarifaço dos EUA",
+   "fonte": "BBC News Brasil / g1",
+   "data": "15/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto *vale* esse mercado?",
+   "texto": "México e Canadá compraram *US$ 14,9 bilhões* do Brasil em 2025: cerca de *40%* do que o país vendeu aos EUA.",
+   "fonte": "BBC News Brasil / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🕯️",
+   "texto": "Lula decreta *luto oficial* de três dias pela morte do cacique Raoni",
+   "sub": "Líder indígena morreu na segunda (14); Mato Grosso também decretou luto",
+   "fonte": "Agência Brasil / Folha / g1",
+   "data": "14/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "A trajetória de *Raoni*:",
+   "itens": [
+    {
+     "icone": "🎬",
+     "texto": "Ganhou projeção em *1977*, no Festival de Cannes"
+    },
+    {
+     "icone": "🌎",
+     "texto": "Em *1989*, viajou por 17 países com Sting"
+    },
+    {
+     "icone": "🌳",
+     "texto": "Mais de *seis décadas* na defesa da Amazônia"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "📈",
+   "texto": "Índia e EUA fecham acordo comercial com tarifa de *17%*",
+   "sub": "Meta é dobrar o comércio para US$ 500 bilhões até 2030",
+   "fonte": "Folha / InfoMoney (Reuters)",
+   "data": "14–15/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🏷️",
+     "texto": "Tarifa de *17%*, e não os 25% ameaçados"
+    },
+    {
+     "icone": "✍️",
+     "texto": "Vale só após a *assinatura* do texto final"
+    }
+   ],
+   "fonte": "Folha / InfoMoney (Reuters)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Lula, México e Canadá",
+    "Luto por Raoni",
+    "Acordo Índia e EUA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

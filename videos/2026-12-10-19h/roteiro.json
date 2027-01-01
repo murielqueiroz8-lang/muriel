@@ -1,0 +1,34 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": ["Lula e Alckmin são diplomados pelo TSE, diz g1", "Câmara deve votar hoje a PEC do ajuste fiscal, diz g1"],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 10/12 · 19h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Você caiu nesses *3 boatos*?", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🕒", "fake": true, "texto": "É *falso* que a escala *5x2* aumenta a jornada diária e corta horas extras", "sub": "Veredito da Lupa: falso", "fonte": "Checagem: Lupa / Agência Gov", "data": "09/12/2026"},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:", "itens": [
+      {"icone": "⏱️", "texto": "A jornada máxima cai de *44 para 42 horas* a partir de *16/12*"},
+      {"icone": "💰", "texto": "O *salário* é mantido e as *horas extras* continuam"},
+      {"icone": "📅", "texto": "Folga na *quarta* não é obrigatória: depende do *contrato*"}
+    ], "fonte": "Lupa / Agência Gov"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🚨", "fake": true, "texto": "É *falso* o alerta de *50 mil presos* na *saidinha* de Natal", "sub": "A mensagem circula igual desde 2024", "fonte": "Checagem: Aos Fatos", "data": "09/12/2026"},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:", "itens": [
+      {"icone": "🔎", "texto": "Nenhum órgão de segurança confirmou o aviso"},
+      {"icone": "🏛️", "texto": "Minas Gerais chamou o número de *notícia falsa*"},
+      {"icone": "⚖️", "texto": "Desde *2024*, a lei acabou com a saída para *visitar a família*"}
+    ], "fonte": "Aos Fatos"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "⚠️", "fake": true, "texto": "É *golpe* o site que promete *96% de desconto* em dívidas com a *Serasa*", "sub": "O endereço oficial é serasa.com.br", "fonte": "Checagem: Lupa", "data": "09/12/2026"},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Como *se proteger*:", "itens": [
+      {"icone": "🌐", "texto": "O site falso usa o final *.fun*, não *serasa.com.br*"},
+      {"icone": "🪪", "texto": "Ele pede *CPF* e *data de nascimento* para roubar dados"},
+      {"icone": "🚫", "texto": "A Serasa diz que o site *não pertence* à empresa"}
+    ], "fonte": "Lupa"},
+    {"type": "enquete", "pergunta": "Qual *boato* você já recebeu?", "opcoes": ["Escala 5x2", "Saidinha de 50 mil", "Golpe da Serasa"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

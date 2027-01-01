@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Para onde vai o *dinheiro* do governo federal?",
+   "sub": "O Orçamento em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que é",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "💰",
+   "texto": "O *Orçamento da União* prevê quanto o governo federal vai *arrecadar* e *gastar*",
+   "sub": "O presidente propõe; o Congresso vota",
+   "fonte": "Câmara dos Deputados",
+   "data": "Portal da Câmara"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "São 3 leis:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "*PPA*: plano de *4 anos*"
+    },
+    {
+     "icone": "🧭",
+     "texto": "*LDO*: metas do ano seguinte"
+    },
+    {
+     "icone": "📒",
+     "texto": "*LOA*: o Orçamento do ano"
+    }
+   ],
+   "fonte": "Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quem decide",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *presidente* envia o projeto e o *Congresso* altera e vota",
+   "sub": "Depois, o texto volta para sanção",
+   "fonte": "Câmara dos Deputados",
+   "data": "Portal da Câmara"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O caminho:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "Governo envia a *LOA* em *agosto*"
+    },
+    {
+     "icone": "👥",
+     "texto": "A *CMO* analisa"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Sessão conjunta vota; presidente *sanciona*"
+    }
+   ],
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "E em 2027?",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "✅",
+   "texto": "Congresso aprovou o *Orçamento de 2027*: *R$ 7,5 trilhões* em despesas",
+   "sub": "Votação em 17/12; segue para sanção",
+   "fonte": "Band / IstoÉ",
+   "data": "17/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Do total:",
+   "itens": [
+    {
+     "icone": "🏦",
+     "texto": "Mais de *R$ 2 tri* refinanciam a *dívida*"
+    },
+    {
+     "icone": "🏥",
+     "texto": "*Saúde*: cerca de *R$ 283 bi*"
+    }
+   ],
+   "fonte": "Band / IstoÉ"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "O *novo presidente* herda o plano do anterior?",
+   "texto": "Sim: o último ano do *PPA* é o primeiro do novo governo, para os programas não pararem. Segundo o Senado.",
+   "fonte": "Senado Federal"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Voto obrigatório"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

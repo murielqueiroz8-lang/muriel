@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "📊", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Spoladore / CC BY-SA 3.0 / Wikimedia Commons",
+     "texto": "Pobreza cai ao menor nível desde 2012, mas *13,1 milhões* de trabalhadores ainda são pobres",
+     "sub": "Dados do IBGE referentes a 2025",
+     "fonte": "g1 / Poder360 (IBGE)", "data": "04/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *mostra* o IBGE:",
+     "itens": [
+       {"icone": "📉", "texto": "Pobreza foi de *26,5%* para *24,8%* da população em 2025"},
+       {"icone": "👷", "texto": "*12,7%* dos ocupados vivem na pobreza (eram 24,2% em 2012)"},
+       {"icone": "📄", "texto": "Sem carteira: *21,9%* são pobres. Com carteira: *7,9%*"}
+     ],
+     "fonte": "g1 / Poder360 (IBGE)", "duracao": 6},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Como o IBGE *mede*:",
+     "itens": [
+       {"icone": "💵", "texto": "Pobre: renda abaixo de *R$ 773* por pessoa no domicílio"},
+       {"icone": "⚖️", "texto": "Extrema pobreza ficou *estável*: 4,6% (9,8 milhões)"}
+     ],
+     "fonte": "g1 / Poder360 (IBGE)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+     "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

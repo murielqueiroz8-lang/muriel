@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Bahia", "icone": "🚀",
+      "texto": "O *clarão* que intrigou a *Bahia* na noite de segunda era a nave *Starship*, da SpaceX",
+      "sub": "Lançada no Texas (EUA), a nave também foi vista em outros estados do Nordeste",
+      "fonte": "Correio / A Tarde", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}

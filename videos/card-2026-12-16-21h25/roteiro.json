@@ -1,0 +1,54 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "💉",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Agência Nacional de Vigilância Sanitária / CC0 / Wikimedia Commons",
+      "texto": "*Anvisa* suspende por 270 dias a importação de insumos para canetas manipuladas",
+      "sub": "Canetas industrializadas seguem à venda normalmente",
+      "fonte": "Agência Brasil / Folha / CNN Brasil",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que *muda* e o que *não muda*:",
+      "itens": [
+        {"icone": "⏸️", "texto": "Fica suspensa a *importação* de IFAs (como semaglutida e tirzepatida) para manipulação"},
+        {"icone": "✅", "texto": "Estoques *já liberados* pela Anvisa podem ser usados; a manipulação não foi proibida"},
+        {"icone": "💊", "texto": "Canetas *industrializadas* registradas continuam à venda"}
+      ],
+      "fonte": "Agência Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "Por que a *Anvisa* fez isso?",
+      "itens": [
+        {"icone": "🔎", "texto": "Irregularidades na *importação* e na manipulação, inclusive em larga escala"},
+        {"icone": "🧪", "texto": "Insumos já importados passam por testes no *INCQS/Fiocruz*"},
+        {"icone": "🗣️", "texto": "Associação de farmácias (Anme) *criticou* a medida"}
+      ],
+      "fonte": "Folha / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

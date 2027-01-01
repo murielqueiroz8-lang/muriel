@@ -1,0 +1,23 @@
+🏥 Lula fez cirurgia para retirar lesões de pele no braço e excesso de pele nas pálpebras, em São Paulo, sem intercorrências, segundo o hospital.
+
+🏥 Bolsonaro recebeu alta após 15 dias internado em Brasília e foi para casa, onde cumpre prisão domiciliar.
+🏛️ Uma obra de Picasso foi furtada de um museu da UFJF, em Juiz de Fora. A Polícia Federal foi acionada.
+
+Qual dessas você já tinha visto? Comenta aqui 👇
+Segue para notícias todo dia!
+
+#brasil #noticias #politica #lula #bolsonaro #picasso #juizdefora #cultura #seresHu
+
+Fontes (não postar):
+https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml
+https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/
+https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/
+https://www.poder360.com.br/poder-brasil/bolsonaro-tem-alta-hospitalar-apos-15-dias-internado-em-brasilia/
+https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/
+https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml
+https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/05/obra-de-pablo-picasso-e-furtada-de-museu-em-juiz-de-fora.ghtml
+https://www.estadao.com.br/cultura/artes/escultura-de-picasso-e-roubada-em-museu-de-juiz-de-fora/
+https://www.metropoles.com/minas-gerais/obra-de-pablo-picasso-e-furtada-de-museu-em-juiz-de-fora-mg
+1: g1 (lida, nota do hospital) + CNN/Estadão/Metrópoles/Folha/Poder360 (8 veículos); sem boato nas checagens (checagens.py).
+2: Poder360 + CNN Brasil (lidas) + g1/Metrópoles/Folha/Estadão; tema de saúde, 3+ veículos, tom sóbrio, sem foto.
+3: g1 + Estadão (lidas) + Metrópoles; Estadão cita Tribuna de Minas, PF sem retorno; sem boato.

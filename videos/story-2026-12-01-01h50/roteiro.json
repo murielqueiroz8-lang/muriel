@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Segurança pública", "icone": "🇧🇷",
+      "texto": "Lula convida o vice *Alckmin* para comandar o novo Ministério da Segurança Pública",
+      "sub": "Pasta será criada no próximo mandato, que começa em 5 de janeiro",
+      "fonte": "Agência Brasil / g1 / Estadão", "data": "30/11/2026", "duracao": 6.5 }
+  ]
+}

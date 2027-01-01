@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "Show de *Shakira* no Réveillon de Balneário Camboriú *não será* mais na praia, diz prefeitura",
+      "sub": "Produtoras deixaram a organização; cancelamento da turnê ainda não foi confirmado",
+      "fonte": "CNN Brasil / g1 / Folha", "data": "17/12/2026", "duracao": 7 }
+  ]
+}

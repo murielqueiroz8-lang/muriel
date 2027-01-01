@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Educação",
+      "icone": "🎓",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Governo vai *ampliar o Pé-de-Meia*: mais de 7 milhões de alunos e universitários a partir de 2027",
+      "sub": "Anúncio do ministro da Educação em live com Lula",
+      "fonte": "Folha / CNN Brasil / Estadão",
+      "data": "28/11/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Educação",
+      "titulo": "O que o ministro *anunciou*:",
+      "itens": [
+        {
+          "icone": "🏫",
+          "texto": "Ensino médio público inteiro, não só CadÚnico: de *4,5 mi* para *7 mi+* de alunos"
+        },
+        {
+          "icone": "🎓",
+          "texto": "*Pé-de-Meia Universitário* começa em *março de 2027*"
+        },
+        {
+          "icone": "📚",
+          "texto": "EJA até *29 anos* está *em estudo* (hoje, 19 a 24)"
+        }
+      ],
+      "fonte": "Folha / CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💼",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Marcello Casal Jr/ABr (recorte) / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Brasil fecha *12,7 mil vagas* com carteira assinada em novembro",
+      "sub": "É o pior novembro da série do Novo Caged, iniciada em 2020",
+      "fonte": "Agência Brasil / g1 / Folha",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Onde *abriu* e onde *fechou*:",
+      "itens": [
+        {
+          "icone": "📈",
+          "texto": "Abriram: *comércio* (+56 mil) e *serviços* (+29 mil)"
+        },
+        {
+          "icone": "📉",
+          "texto": "Fecharam: *construção* (−42 mil), *indústria* (−37 mil) e *agro* (−19 mil)"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "De janeiro a novembro, o saldo segue *positivo*: 1,25 milhão de vagas"
+        }
+      ],
+      "fonte": "MTE (Caged), via Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Por que *caiu*?",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Ministro Luiz Marinho: *juros altos*, guerras, tarifaço dos EUA e fim da *taxa das blusinhas*"
+        },
+        {
+          "icone": "📊",
+          "texto": "Economista da Tendências: os motores do emprego formal *começam a parar*"
+        },
+        {
+          "icone": "💬",
+          "texto": "Sobre a *escala 6x1*, Marinho diz que o corte de novembro não tem relação"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

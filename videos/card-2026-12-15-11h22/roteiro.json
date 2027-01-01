@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🚗",
+      "texto": "*IPVA 2027:* Minas e Rio divulgam calendário, com 3% de desconto à vista",
+      "sub": "Governos estaduais publicaram as datas nesta terça",
+      "fonte": "g1 / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Minas Gerais",
+      "titulo": "O que vale em *Minas*:",
+      "itens": [
+        { "icone": "📅", "texto": "Vencimentos de *15 a 19 de fevereiro*, conforme o final da placa" },
+        { "icone": "💸", "texto": "Cota única com *3% de desconto* ou *3 parcelas* sem desconto" },
+        { "icone": "📝", "texto": "Licenciamento de *R$ 36,09* vence em 31 de março" }
+      ],
+      "fonte": "g1 / SEF-MG",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Rio de Janeiro",
+      "titulo": "O que vale no *Rio*:",
+      "itens": [
+        { "icone": "📅", "texto": "Cota única de *19 de janeiro a 3 de fevereiro*" },
+        { "icone": "💸", "texto": "*3% de desconto* à vista; parcelado em 3 vezes vai até *7 de abril*" },
+        { "icone": "⚠️", "texto": "Digite o *site oficial* no navegador: golpistas usam páginas falsas" }
+      ],
+      "fonte": "Folha (Diário Oficial do RJ)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

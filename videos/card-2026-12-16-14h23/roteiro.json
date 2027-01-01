@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🏠",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Spoladore / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*87%* das mulheres lavam roupa em casa; entre os homens, são *45%*",
+      "sub": "Pnad 2025 do IBGE mostra quem faz o trabalho de casa",
+      "fonte": "IBGE / g1 / InfoMoney",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que o *IBGE* encontrou:",
+      "itens": [
+        {"icone": "💼", "texto": "*90,9%* das mulheres com emprego também fazem trabalho de casa"},
+        {"icone": "🔧", "texto": "Pequenos reparos: *22,9%* deles e *3,2%* delas"},
+        {"icone": "🎓", "texto": "Entre os homens, quem tem *superior* dedica mais horas"}
+      ],
+      "fonte": "IBGE / g1 / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

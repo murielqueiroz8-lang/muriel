@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "A cantora *Pink* anuncia o fim do casamento com *Carey Hart* após 20 anos",
+      "sub": "Ela diz que a decisão não foi repentina e pede privacidade para os filhos",
+      "fonte": "CNN Brasil / Folha", "data": "08/12/2026", "duracao": 6.5 }
+  ]
+}

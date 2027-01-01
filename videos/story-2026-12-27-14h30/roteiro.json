@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Você sabia?",
+   "icone": "🗳️",
+   "texto": "Com *15 anos* já dá para tirar o *título*, mas o voto só a partir dos *16*",
+   "sub": "Aos 16 e 17, votar é facultativo",
+   "fonte": "Agência Brasil / Câmara",
+   "data": "27/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🕊️",
+      "texto": "Trump diz que Putin aceitou cessar-fogo de fim de ano na *Ucrânia*, e o Kremlin confirma a proposta",
+      "sub": "Trégua de 31/12 a 2/1 e de 6 a 8/1; Kiev ainda não se manifestou",
+      "fonte": "g1 / CNN Brasil", "data": "11/12/2026", "duracao": 6.5 }
+  ]
+}

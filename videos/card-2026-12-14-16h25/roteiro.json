@@ -1,0 +1,18 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Justiça", "icone": "⚖️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Salários de juízes *subiram em 23 de 40 tribunais* após decisão do STF sobre penduricalhos, diz estudo",
+     "sub": "Levantamento de Transparência Brasil, Pessoas à Frente e República.org",
+     "fonte": "g1 / Folha", "data": "14/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Justiça", "titulo": "O que o estudo *aponta*:",
+     "itens": [
+       {"icone": "📊", "texto": "*39%* dos magistrados passaram a receber mais"},
+       {"icone": "💰", "texto": "Benefícios proibidos caíram *R$ 731 milhões*; outros pagamentos subiram *R$ 723 milhões*"},
+       {"icone": "🧾", "texto": "A queda no custo total se deve, em grande parte, à *suspensão de retroativos*"}
+     ], "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

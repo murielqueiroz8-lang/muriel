@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌧️",
+      "texto": "Réveillon deve ter *calor* e chance de *chuva* em 17 capitais, prevê o Inmet",
+      "sub": "Rio e São Paulo podem ter pancadas com trovoadas na virada",
+      "fonte": "Inmet / Folha", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}

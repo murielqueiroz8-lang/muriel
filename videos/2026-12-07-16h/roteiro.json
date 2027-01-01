@@ -1,0 +1,37 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Economia", "icone": "🏛️", "contador": "1/3",
+   "texto": "Governo apresenta *pacote de R$ 100 bilhões* e quer cortar emendas em 30%",
+   "sub": "Gasto pode subir só 1,8% acima da inflação se a dívida crescer",
+   "imagem": "foto1.jpg", "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+   "fonte": "g1 / CNN Brasil / Poder360", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *prevê*:",
+   "itens": [
+    {"icone": "💰", "texto": "*R$ 78,4 bi* em gastos a menos e *R$ 22 bi* em impostos a mais em 2027"},
+    {"icone": "📜", "texto": "Precisa de *PEC*: três quintos dos votos, em dois turnos"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Educação", "icone": "📝", "contador": "2/3",
+   "texto": "Fuvest cobra *canetas emagrecedoras* e terras raras na 2ª fase",
+   "sub": "Segundo dia de prova teve 12 questões discursivas",
+   "imagem": "foto2.jpg", "creditoImagem": "Foto: Rafael Vianna Croffi / CC BY 2.0 / Wikimedia Commons",
+   "fonte": "g1 / Folha", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Educação", "titulo": "O que *caiu*:",
+   "itens": [
+    {"icone": "🧪", "texto": "*Whey protein* em química e *tornados no Sul* em matemática"},
+    {"icone": "🎓", "texto": "*31.682* candidatos disputam *8.147* vagas; 1ª chamada em *26/01*"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🏡", "contador": "3/3",
+   "texto": "Governo habilita *2.080 moradias* do Minha Casa, Minha Vida Rural",
+   "sub": "Obras em 8 estados; a decisão saiu no Diário Oficial de hoje",
+   "fonte": "g1 / Metrópoles", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "Quem *recebe*:",
+   "itens": [
+    {"icone": "📍", "texto": "*Maranhão* lidera, com *1.270* moradias em 22 cidades"},
+    {"icone": "🌾", "texto": "Programa atende *agricultores familiares*, quilombolas e indígenas"}
+   ], "fonte": "g1 / Metrópoles"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

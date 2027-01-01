@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Lula diz que a *Fazenda* deve preparar recursos para a Segurança de Alckmin",
+      "sub": "Em live, falou em \"dinheirinho extra\"",
+      "fonte": "CNN Brasil / InfoMoney",
+      "data": "06/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

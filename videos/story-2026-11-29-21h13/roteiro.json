@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Domingo da Política", "icone": "🗳️", "type": "manchete",
+      "texto": "Você sabia? O voto é *obrigatório* dos 18 aos 70 anos e facultativo para jovens de 16 e 17 e maiores de 70",
+      "sub": "Também é facultativo para quem não é alfabetizado (Constituição, art. 14)",
+      "fonte": "TSE / Senado Notícias", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

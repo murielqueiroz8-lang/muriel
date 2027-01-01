@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Fachin dá *90 dias* para o STF analisar o Código de Ética de Cármen Lúcia",
+      "sub": "Debate será interno, até o fim do prazo",
+      "fonte": "CNN Brasil / InfoMoney / Folha", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "TSE aprova por unanimidade a *federação* entre *PSB e PDT*",
+      "sub": "Os dois partidos ficam unidos por no mínimo 4 anos",
+      "fonte": "Agência Brasil / Metrópoles", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

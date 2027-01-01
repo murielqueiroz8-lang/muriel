@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "⚖️",
+      "texto": "Supremo da Espanha mantém *absolvição* de Daniel Alves no caso da boate em Barcelona",
+      "sub": "Corte diz que provas não bastaram",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}

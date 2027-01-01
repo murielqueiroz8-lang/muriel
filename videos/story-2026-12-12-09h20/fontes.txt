@@ -1,0 +1,4 @@
+https://www1.folha.uol.com.br/mundo/2026/12/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-fere-ao-menos-700.shtml
+https://www.estadao.com.br/internacional/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-centenas-de-feridos/
+https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/
+Checagem: 3 veículos lidos (ler.py); consenso: explosão na Prva Iskra, Baric, mortos (incl. 1 bombeiro), centenas de feridos (700 a mais de 1000 conforme fonte), evacuação, causa em investigação. WebSearch por boato/fake sem checagem contrária.

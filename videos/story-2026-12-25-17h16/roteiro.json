@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Economia",
+      "icone": "🎁",
+      "texto": "Loja física *não é obrigada* a trocar presente por *gosto ou tamanho*",
+      "sub": "Se prometeu, tem de cumprir. Online: 7 dias para desistir",
+      "fonte": "Agência Brasil / CNN Brasil (Procon-SP)",
+      "data": "25/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Datafolha: 34% veem a escolha de Trabuco para a Fazenda como ótima ou boa, segundo Folha e Poder360"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que a *Quaest* mostrou sobre Lula e como ficam os *bancos* no Natal?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Quaest: *47%* aprovam o governo Lula e *45%* desaprovam",
+   "sub": "Em novembro eram 48% e 44%",
+   "fonte": "g1 / Poder360 / Metrópoles",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que a pesquisa *mostra*:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "Ouviu *25.786 eleitores* em dezembro"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Maior aprovação: *Piauí, 73%*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Natal",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏦",
+   "texto": "Bancos e INSS terão *horário especial* no Natal e no Ano-Novo",
+   "sub": "Agências fecham nos dias 25 e 1º",
+   "fonte": "Folha / Febraban",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Anota aí:",
+   "itens": [
+    {
+     "icone": "🏦",
+     "texto": "Bancos: dia 24, *9h às 11h*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "INSS: dias 24 e 31, *até 13h*"
+    },
+    {
+     "icone": "📱",
+     "texto": "O *Pix funciona* normalmente"
+    }
+   ],
+   "fonte": "Folha / Febraban"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Espaço",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🌕",
+   "texto": "A *superlua de Natal* aparece nesta noite, a olho nu",
+   "sub": "A maior de 2026, segundo a imprensa",
+   "fonte": "g1 / Diário do Grande ABC",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "titulo": "Os *horários* (Brasília):",
+   "itens": [
+    {
+     "icone": "🌕",
+     "texto": "Lua cheia às *22h28* de hoje"
+    },
+    {
+     "icone": "✨",
+     "texto": "Pode parecer até *14% maior* que o normal"
+    }
+   ],
+   "fonte": "g1 / Diário do Grande ABC"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Pesquisa Quaest",
+    "Bancos e INSS no Natal",
+    "Superlua de Natal"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

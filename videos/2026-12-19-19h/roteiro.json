@@ -1,0 +1,105 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Lula publica MP após acordo do BRB ser homologado por Fux no STF",
+    "Defesa Civil de BH emite alerta de chuva intensa neste sábado"
+  ],
+  "cenas": [
+    { "type": "vinheta", "texto": "notícia do dia · 19/12 · 19h" },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "Você *caiu* nessa ou quase caiu?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    { "type": "capitulo", "numero": 1, "total": 3, "titulo": "Fica ligado", "duracao": 1.3 },
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🎁",
+      "fake": true,
+      "texto": "É *golpe* a promoção da Sadia com *10 mil kits* de Natal",
+      "sub": "Checagem: g1 Fato ou Fake. A empresa diz que não há promoção assim",
+      "fonte": "g1 Fato ou Fake (checagem)",
+      "data": "17/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        { "icone": "🏭", "texto": "A *Sadia* nega qualquer promoção de kits" },
+        { "icone": "💸", "texto": "O site pede *frete via Pix*, de R$ 39 a R$ 56,90" },
+        { "icone": "🛒", "texto": "Compre só nos *sites oficiais* indicados pela empresa" }
+      ],
+      "fonte": "g1 Fato ou Fake"
+    },
+    { "type": "capitulo", "numero": 2, "total": 3, "titulo": "Fica ligado", "duracao": 1.3 },
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🛍️",
+      "fake": true,
+      "texto": "Site que imita o *Magazine Luiza* é *golpe* e pede dados e Pix",
+      "sub": "Checagem: Lupa. A empresa já pediu a derrubada da página",
+      "fonte": "Lupa (checagem)",
+      "data": "17/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        { "icone": "🔎", "texto": "O site oficial é *magazineluiza.com.br*" },
+        { "icone": "📅", "texto": "O domínio falso foi criado *4 dias antes* da checagem" },
+        { "icone": "🚫", "texto": "Não passe *CPF nem Pix* em site suspeito" }
+      ],
+      "fonte": "Lupa"
+    },
+    { "type": "capitulo", "numero": 3, "total": 3, "titulo": "Fica ligado", "duracao": 1.3 },
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🎬",
+      "fake": true,
+      "texto": "É *falso* que vídeo mostre *Lula com cinco dedos* na mão esquerda",
+      "sub": "Vídeo foi espelhado, segundo Lupa e Aos Fatos",
+      "fonte": "Lupa / Aos Fatos (checagem)",
+      "data": "16 e 17/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que as agências *mostraram*:",
+      "itens": [
+        { "icone": "🔄", "texto": "A imagem foi *espelhada*: a mão era a *direita*" },
+        { "icone": "📅", "texto": "O original é de *28/11*, numa live" },
+        { "icone": "✋", "texto": "Em imagens recentes, a mão esquerda segue *sem o 5º dedo*" }
+      ],
+      "fonte": "Lupa / Aos Fatos"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual checagem *mais* chamou sua atenção?",
+      "opcoes": [
+        "Golpe dos kits da Sadia",
+        "Site falso do Magalu",
+        "Vídeo editado do Lula"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}

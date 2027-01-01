@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🚗",
+      "texto": "BMW vai investir *R$ 1,6 bilhão* no Brasil até 2029 e passa a fazer o *X3* em Santa Catarina",
+      "sub": "Plano prevê 15 lançamentos de carros e motos em 2027",
+      "fonte": "g1 / Estadão", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

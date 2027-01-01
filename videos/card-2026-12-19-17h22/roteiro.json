@@ -1,0 +1,25 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🎙️", "fake": true,
+     "texto": "É *falso* que *Roberto Carlos* vai ajudar fãs com dificuldades financeiras",
+     "sub": "A voz do vídeo foi gerada por inteligência artificial",
+     "fonte": "Agência Lupa (checagem)", "data": "17/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🤖", "texto": "O áudio da narração foi *gerado com IA*, segundo a Lupa"},
+       {"icone": "🔎", "texto": "*Não há registro* de o cantor ter prometido ajuda a fãs"},
+       {"icone": "📢", "texto": "A assessoria já avisou: informações saem *só pelos canais oficiais*"}
+     ],
+     "fonte": "Agência Lupa / Boatos.org (checagens)", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Como *se proteger*:",
+     "itens": [
+       {"icone": "🚫", "texto": "*Desconfie* de famoso prometendo dinheiro ou prêmio"},
+       {"icone": "🔗", "texto": "*Não clique* em links nem passe dados pessoais"},
+       {"icone": "📣", "texto": "*Denuncie* o vídeo na própria rede social"}
+     ],
+     "fonte": "Agência Lupa (checagem)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

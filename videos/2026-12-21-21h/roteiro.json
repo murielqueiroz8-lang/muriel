@@ -1,0 +1,21 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "ticker": ["Congresso adia para 2027 reeleição, maioridade penal e misoginia", "STF: Fux acompanha Toffoli e vota por adiar a reforma tributária para 1º de março"],
+  "tickerComVoz": true,
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 21/12 · 21h"},
+    {"type": "hook", "etiqueta": "notícia do dia · 21/12", "texto": "*Inquérito* no STF, clube *devendo* e um *auxílio* polêmico", "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+    {"categoria": "Brasil", "type": "manchete", "icone": "⚖️", "texto": "STF autoriza *inquérito* sobre relações entre *Hugo Motta* e *Vorcaro*, no caso *Master*", "sub": "Pedido da PF teve aval da PGR", "fonte": "g1 e Folha", "data": "21/12/2026"},
+    {"categoria": "Brasil", "type": "fatos", "titulo": "O que se sabe:", "itens": [{"icone": "📅", "texto": "Decisão de *Mendonça* é de *sexta (18)*"}, {"icone": "🕵️", "texto": "O pedido veio da *PF*, com *concordância* da *PGR*"}, {"icone": "🗣️", "texto": "Motta diz que o inquérito vai mostrar sua *conduta correta*"}], "fonte": "g1 e Folha"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+    {"categoria": "Esportes", "type": "manchete", "icone": "⚽", "texto": "*Corinthians* chega ao *quinto mês* de atraso nos *direitos de imagem* do elenco", "sub": "Clube diz buscar recursos para quitar", "fonte": "Estadão e CNN Brasil", "data": "21/12/2026"},
+    {"categoria": "Esportes", "type": "fatos", "titulo": "O cenário:", "itens": [{"icone": "💸", "texto": "Há também *1 mês* de *salário* em atraso"}, {"icone": "📉", "texto": "Déficit de *R$ 392,2 milhões* de janeiro a outubro"}, {"icone": "🔄", "texto": "Clube negocia *venda de atletas* para pagar"}], "fonte": "Estadão"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"categoria": "Mundo", "type": "manchete", "icone": "👨‍👩‍👧", "texto": "*Trump* propõe *auxílio* a pais casados que *ficam em casa* com os filhos", "sub": "Verba viria do programa de creches", "fonte": "Folha e Estadão", "data": "21/12/2026"},
+    {"categoria": "Mundo", "type": "fatos", "titulo": "O que muda:", "itens": [{"icone": "💵", "texto": "O programa dá cerca de *US$ 9 mil* por criança ao ano"}, {"icone": "🛂", "texto": "Filhos de *alguns imigrantes* perderiam o direito"}, {"icone": "🗓️", "texto": "Proposta fica aberta a *comentários* por *60 dias*"}], "fonte": "Folha e Estadão"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Inquérito de Hugo Motta", "Corinthians e os atrasos", "Auxílio de Trump a pais"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

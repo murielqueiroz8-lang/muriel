@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚽",
+      "texto": "*Botafogo* e *Internacional* são rebaixados à Série B na última rodada do Brasileirão",
+      "sub": "Grêmio venceu o Mirassol e escapou da queda",
+      "fonte": "Agência Brasil / Estadão", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

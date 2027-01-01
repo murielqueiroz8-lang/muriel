@@ -1,0 +1,17 @@
+O prêmio de R$ 1 bilhão da Mega da Virada muda? E quem vai à posse de Lula? 👀
+
+🍀 AGU e Caixa garantem: a nova MP não muda o prêmio de R$ 1 bilhão da Mega da Virada. Valem as regras de 3 de novembro.
+🏠 O CMN reduziu os juros do Minha Casa, Minha Vida para a Faixa 3: de 8,16% para 7,50% ao ano (sem FGTS) e de 7,66% para 7,00% (com FGTS).
+🌎 Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula, em 5 de janeiro.
+
+Qual te chamou mais atenção? Comenta A, B ou C 👇
+A) Prêmio da Mega  B) Juros do Minha Casa  C) Posse de Lula
+
+Segue para notícias todo dia!
+
+#brasil #noticias #megadavirada #minhacasaminhavida #posse #economia #politica #sereshu
+
+Fontes (não postar):
+- Agência Brasil (AGU e Caixa): https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao | g1 (agrupado no noticias.py). Checagem: fonte oficial (AGU/Caixa) lida; busca de boato sem checagem de agência; MP 1.407 é real (Metrópoles/O Povo), prêmio de R$ 1 bi mantido segundo AGU.
+- InfoMoney (lida): https://www.infomoney.com.br/economia/cmn-reduz-juros-do-minha-casa-minha-vida-para-familias-da-faixa-3/ | Metrópoles (no grupo, leitura falhou): https://www.metropoles.com/brasil/conselho-monetario-nacional-reduz-juros-da-faixa-3-do-minha-casa-minha-vida . Checagem: citação do Ministério da Fazenda; nenhuma checagem de boato encontrada.
+- g1 (lida): https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml | Metrópoles (lida): https://www.metropoles.com/brasil/janja-anuncia-170-delegacoes-estrangeiras-confirmadas-para-posse-de-lula . Checagem: número atribuído a Janja em live; sem checagem contrária.

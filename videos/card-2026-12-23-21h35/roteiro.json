@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Seu bolso",
+      "icone": "💡",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Glauco Umbelino from Moro em Belo Horizonte, Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Conta de luz começa 2027 *sem taxa extra*: bandeira de janeiro é *verde*",
+      "sub": "Na foto: usina hidrelétrica de Sobradinho (BA)",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "23/12/2026",
+      "duracao": 5.7
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "Por que segue *verde*:",
+      "itens": [
+        {
+          "icone": "🌧️",
+          "texto": "Segundo a Aneel, *chuvas* e *reservatórios* permitem manter a bandeira"
+        },
+        {
+          "icone": "💧",
+          "texto": "Reservatórios do sistema nacional: *56%* em novembro (ANA)"
+        },
+        {
+          "icone": "📅",
+          "texto": "Será o *4º mês seguido* sem cobrança extra"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Seu bolso",
+      "titulo": "Se *mudar* de cor, o extra é:",
+      "itens": [
+        {
+          "icone": "🟨",
+          "texto": "Amarela: *R$ 1,88* a cada 100 kWh"
+        },
+        {
+          "icone": "🟥",
+          "texto": "Vermelha 1: *R$ 4,46* a cada 100 kWh"
+        },
+        {
+          "icone": "🟥",
+          "texto": "Vermelha 2: *R$ 7,87* a cada 100 kWh"
+        }
+      ],
+      "fonte": "g1",
+      "duracao": 6.3
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

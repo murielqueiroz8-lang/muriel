@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "📉",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Ibovespa* fecha em queda de 0,83% e dólar termina a R$ 5,69 após o novo pacote fiscal",
+      "sub": "Ações de bancos pesaram no pregão desta segunda",
+      "fonte": "Agência Brasil / g1",
+      "data": "07/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Como foi o *pregão*:",
+      "itens": [
+        {"icone": "📉", "texto": "Bolsa fechou aos *168,9 mil pontos*, após chegar a 172,3 mil"},
+        {"icone": "💵", "texto": "Dólar chegou a *R$ 5,63* de manhã e fechou perto de *R$ 5,69*"},
+        {"icone": "🏦", "texto": "Bancos caíram com a proposta de subir a *CSLL de 20% para 25%*"}
+      ],
+      "fonte": "Agência Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

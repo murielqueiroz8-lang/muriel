@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🇧🇷",
+      "texto": "*Brasil e Canadá* anunciam início de negociações para acordo de livre comércio",
+      "sub": "Anúncio foi feito à margem da cúpula do G20, em Miami",
+      "fonte": "CNN Brasil / Estadão / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "🤝",
+          "texto": "Lula e Mark Carney pediram um *cronograma acelerado* às equipes"
+        },
+        {
+          "icone": "🌎",
+          "texto": "Acordo poderá ter cláusula para *adesão futura* dos demais países do Mercosul"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Os governos *não definiram prazo* para concluir"
+        }
+      ],
+      "fonte": "Folha / Estadão / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

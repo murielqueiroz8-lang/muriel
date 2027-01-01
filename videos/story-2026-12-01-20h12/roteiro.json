@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": false,
+  "cenas": [
+    { "type": "manchete", "categoria": "Famosos", "icone": "🎬",
+      "texto": "Morre aos *93 anos* o ator britânico Michael Caine, o Alfred da trilogia Batman",
+      "sub": "Vencedor de 2 Oscars, morreu em casa, cercado pela família",
+      "fonte": "Folha / CNN Brasil / Estadão", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

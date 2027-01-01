@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Senado eleito em outubro: 54 vagas de oito anos, para a legislatura 2027-2035",
+  "Câmara tem 513 deputados; Senado, 81 senadores"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Deputado ou senador? Qual é a *diferença*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Os deputados",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "A *Câmara* tem *513* deputados, que representam a *população*",
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *deputados*:",
+   "itens": [
+    {
+     "icone": "👥",
+     "texto": "*513* eleitos, pela população"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Mandato de *4 anos*"
+    },
+    {
+     "icone": "🔄",
+     "texto": "A Casa troca *toda* a cada eleição"
+    }
+   ],
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Os senadores",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗺️",
+   "texto": "O *Senado* tem *81* senadores: *3 por estado* e 3 pelo DF",
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *senadores*:",
+   "itens": [
+    {
+     "icone": "🗺️",
+     "texto": "*3* por estado, em qualquer tamanho"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Mandato de *8 anos*"
+    },
+    {
+     "icone": "🔄",
+     "texto": "Renova *1/3* e depois *2/3*"
+    }
+   ],
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O que fazem",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📜",
+   "texto": "Juntos, deputados e senadores *fazem as leis* e *fiscalizam* o governo",
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Nas *duas Casas*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Discutem e votam as *leis*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Fiscalizam o *Executivo*, até com CPIs"
+    },
+    {
+     "icone": "💰",
+     "texto": "Votam o *Orçamento*"
+    }
+   ],
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "*São Paulo* e *Roraima* têm o mesmo peso no Senado?",
+   "texto": "Sim: cada um tem *3 senadores*. Mas na Câmara, São Paulo tem *70* deputados e Roraima, só *8*.",
+   "fonte": "Agência Senado / Band / Congresso em Foco, 2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como funciona uma eleição",
+    "Emendas parlamentares",
+    "Como funciona uma CPI"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

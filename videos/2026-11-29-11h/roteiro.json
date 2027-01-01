@@ -1,0 +1,139 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "Netanyahu oferece a Eisenkot ser o primeiro a comandar governo de rodízio em Israel",
+  "China diz que \"reunificação\" com Taiwan não pode ser impedida"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/11 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O Brasil *passou* a Argentina e um ator *se despede*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Futebol",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏆",
+   "texto": "Palmeiras é recebido por multidão no CT após o *tetra da Libertadores*",
+   "sub": "Jogadores ergueram a taça em trio elétrico, de madrugada",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "29/11/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que a *conquista* mudou:",
+   "itens": [
+    {
+     "icone": "🥇",
+     "texto": "Brasil chega a *26 títulos*, contra 25 da Argentina"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "Clubes brasileiros ganharam as *últimas 8* edições"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Palmeiras *igualou* o Flamengo, com 4 taças"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Há quanto tempo?",
+   "texto": "Os argentinos lideravam o ranking da Libertadores havia *57 anos*, desde 1967.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Famosos",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🕊️",
+   "texto": "*Fábio Assunção* se despede do irmão Fernando, que morreu aos 52 anos",
+   "sub": "O ator disse que ele \"foi embora dormindo\" e em paz",
+   "fonte": "Estadão / Folha / Metrópoles",
+   "data": "28–29/11/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que o ator *contou*:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "Fernando morreu na *quarta (25)*"
+    },
+    {
+     "icone": "👨‍👦",
+     "texto": "Os irmãos se reaproximaram após a morte do *pai*, há 5 meses"
+    }
+   ],
+   "fonte": "Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🤝",
+   "texto": "Netanyahu e Eisenkot se reúnem para tentar formar um *governo de unidade*",
+   "sub": "Netanyahu aceitou que Eisenkot seja o primeiro a comandar, em rodízio",
+   "fonte": "CNN Brasil / Estadão (AP)",
+   "data": "29/11/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Qual é o *prazo*?",
+   "texto": "Eisenkot tem até *6 de dezembro* para formar a coalizão, mas pode pedir mais duas semanas.",
+   "fonte": "Estadão (AP)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Brasil líder da Libertadores",
+    "Despedida de Fábio Assunção",
+    "Governo de unidade em Israel"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

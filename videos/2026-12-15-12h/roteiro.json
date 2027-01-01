@@ -1,0 +1,37 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dólar sobe e chega a R$ 5,79 com foco em dados dos EUA",
+  "Tesouro prefixado 2029 sobe a 13,74% após a ata do Copom"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 15/12 · 12h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quem recebe o *Bolsa Presença* hoje? E por que os *trens de SP* travaram de novo?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Bahia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Bahia", "icone": "🎒", "texto": "Bahia paga *R$ 48,3 milhões* do Bolsa Presença a estudantes", "sub": "É a última parcela de 2026", "fonte": "A Tarde / Acorda Cidade, com dados da SEC-BA", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Bahia", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🧑‍🎓", "texto": "Mais de *344 mil estudantes* recebem"},
+    {"icone": "💰", "texto": "*R$ 150* por família, mais *R$ 50* a partir do 2º aluno"},
+    {"icone": "📅", "texto": "Parcela de dezembro só na *2ª quinzena de janeiro*"}
+   ], "fonte": "A Tarde / Acorda Cidade"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🚆", "texto": "Linhas *8-Diamante* e *9-Esmeralda* têm nova manhã de problemas em São Paulo", "sub": "Circulação só normalizou por volta das 7h18", "fonte": "Estadão / Folha", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *aconteceu*:", "itens": [
+    {"icone": "🔧", "texto": "Manutenção deixou os *intervalos maiores*"},
+    {"icone": "🚌", "texto": "Ônibus do *Paese* reforçaram o atendimento"},
+    {"icone": "⚖️", "texto": "A Artesp multou a *ViaMobilidade* em *R$ 400 mil* na quinta"}
+   ], "fonte": "Estadão / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🌐", "texto": "No *G20*, líderes europeus criticam *Putin* pela guerra na Ucrânia", "sub": "Trump: \"é preciso duas pessoas para dançar tango\"", "fonte": "BBC News Brasil / g1", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "💻", "texto": "Putin participou *por videoconferência*"},
+    {"icone": "🇪🇺", "texto": "Von der Leyen: \"podemos acabar *a qualquer momento*\""},
+    {"icone": "🇺🇸", "texto": "Trump: *Zelensky* também precisa trabalhar pela paz"}
+   ], "fonte": "BBC News Brasil / g1"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Bolsa Presença", "Trens de SP", "G20 em Miami"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

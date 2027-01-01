@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "🚇",
+      "texto": "Falha em trem interrompe parte da *Linha 1* do metrô de *Salvador* nesta manhã",
+      "sub": "Parada entre Acesso Norte e Retiro; no resto da linha, intervalo maior. Linha 2 sem impacto",
+      "fonte": "g1 / Correio / A Tarde", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🚔",
+   "texto": "Lula assina MP que *recria o Ministério da Segurança Pública*",
+   "sub": "Assinatura veio logo após a promulgação da PEC",
+   "fonte": "g1 / Folha / Estadão", "data": "03/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📜", "texto": "MP foi enviada ao *Congresso* hoje"},
+    {"icone": "👤", "texto": "Alckmin foi anunciado *como ministro*"}
+   ], "fonte": "Folha / g1"},
+  {"type": "manchete", "categoria": "Economia", "icone": "📱",
+   "texto": "Caixa diz que saldos no novo app *são dinheiro do próprio cliente*",
+   "sub": "Valores já estavam nas contas; não é dinheiro extra",
+   "fonte": "Agência Brasil / Estadão", "data": "03/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "Antes de *procurar*:",
+   "itens": [
+    {"icone": "🏦", "texto": "Ver o saldo *não é* saque imediato"},
+    {"icone": "🔎", "texto": "Outros bancos: *site do Banco Central* (SVR)"}
+   ], "fonte": "Agência Brasil"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🤖",
+   "texto": "IA do Mercosul *põe bigode* em foto do chanceler Mauro Vieira",
+   "sub": "Organização pediu desculpas ao Itamaraty",
+   "fonte": "g1 / Folha", "data": "03/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "Você *sabia*?",
+   "itens": [
+    {"icone": "🪑", "texto": "A IA tentava *tirar uma cadeira* da foto"},
+    {"icone": "🔁", "texto": "Foto foi *trocada* minutos depois"}
+   ], "fonte": "g1"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

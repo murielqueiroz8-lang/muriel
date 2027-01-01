@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Musculação para menores de 16 anos: BBC e Folha explicam o que dizem os estudos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *vem aí* na jornada de trabalho e quem vai *cantar* na posse?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🗓️",
+   "texto": "Lula diz que *não há necessidade* de adiar o fim da escala *6x1*",
+   "sub": "PGR defendeu mais prazo para o teto de 42 horas",
+   "fonte": "CNN Brasil / Folha",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *está em jogo*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Começa em *16 de dezembro*: jornada cai de 44 para *42 horas*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "STF analisa na *segunda (14)*, no plenário virtual"
+    }
+   ],
+   "fonte": "Folha / g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Esplanada, Brasília",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Entretenimento",
+   "icone": "🎤",
+   "imagem": "foto2.jpg",
+   "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Janja anuncia *Zeca Pagodinho*, *Maria Rita* e *Xamã* nos shows da posse",
+   "sub": "Festival do Brasil, na Esplanada, após a posse de 6 de janeiro",
+   "fonte": "g1 / Metrópoles",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "🎶",
+     "texto": "Também *Fafá de Belém*, *Roberta Sá* e *Nação Zumbi*"
+    },
+    {
+     "icone": "💸",
+     "texto": "Artistas *não cobrarão cachê*, informa o g1"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Belo Horizonte, MG",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Talk2lurch / CC BY 3.0 / Wikimedia Commons",
+   "texto": "*Diego Sanches* é eleito presidente da *Câmara de BH* para 2027-2028",
+   "sub": "Foram 25 votos contra 16 na eleição da Mesa",
+   "fonte": "g1 Minas / Metrópoles",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "Sanches (Solidariedade) tem *25 votos*; Vanderlei Porto (PRD), *16*"
+    },
+    {
+     "icone": "📆",
+     "texto": "Mesa *assume em 1º de janeiro* e dura dois anos"
+    }
+   ],
+   "fonte": "g1 Minas"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Fim da escala 6x1",
+    "Shows da posse",
+    "Câmara de BH"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

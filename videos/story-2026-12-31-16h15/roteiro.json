@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidade",
+      "icone": "✈️",
+      "texto": "Viagem no tempo? *37 voos* programados para decolar em *2027* e pousar em *2026*",
+      "sub": "Fuso horário: um deles sai de Tóquio em 1º de janeiro e chega a Los Angeles em 31 de dezembro",
+      "fonte": "g1 / Aeroin (dados AirNav Radar)",
+      "data": "31/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

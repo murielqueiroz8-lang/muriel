@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Fachin pede ao STF que *evite decisões individuais* no caso Deltan",
+      "sub": "Em carta, presidente do Supremo cobra que o TSE conclua o julgamento",
+      "fonte": "g1 / Folha / Estadão / Poder360",
+      "data": "18/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que diz a *carta*:",
+      "itens": [
+        {
+          "icone": "🤝",
+          "texto": "Ministros devem *evitar novas decisões individuais* sobre o caso"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "TSE deve *concluir o julgamento* em sessão virtual, se entender cabível"
+        },
+        {
+          "icone": "⚠️",
+          "texto": "Sem solução nos próximos dias, a Presidência *adotará providências*"
+        }
+      ],
+      "fonte": "g1 / Folha / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: Everton137 / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "No TSE, *4 votos a 0* contra a candidatura; julgamento parou em pedido de vista",
+      "sub": "André Mendonça pediu mais tempo. Justiça entra em recesso e volta em fevereiro",
+      "fonte": "Poder360 / Folha",
+      "data": "18/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

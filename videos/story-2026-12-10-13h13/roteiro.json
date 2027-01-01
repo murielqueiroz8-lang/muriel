@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Trabalho *temporário* não faz perder o *Bolsa Família* por si só, diz ministro",
+      "sub": "Renda alta por 1 a 4 meses não tira mais a família do programa",
+      "fonte": "Agência Brasil / Poder360",
+      "data": "10/12/2026",
+      "duracao": 6.5,
+      "urgente": "PLANTÃO"
+    }
+  ]
+}

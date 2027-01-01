@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "TSE admite *ação de investigação* sobre a frota de ônibus de Salvador no 2º turno",
+      "sub": "Flávio Bolsonaro e Bruno Reis são alvos; a decisão não aponta culpa",
+      "fonte": "Folha / Estadão", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏦",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Eurico Zimbres / CC BY-SA 2.5 / Wikimedia Commons",
+      "texto": "Senado aprova *novo marco legal* das infraestruturas do mercado financeiro",
+      "sub": "Projeto segue para sanção presidencial",
+      "fonte": "CNN Brasil / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda*:",
+      "itens": [
+        {"icone": "📜", "texto": "Regras hoje *dispersas* passam a ficar em *uma só lei*"},
+        {"icone": "🏛️", "texto": "*Banco Central* e *CVM* regulam e supervisionam"},
+        {"icone": "🛡️", "texto": "Exigência de *plano de recuperação* para crises"}
+      ],
+      "fonte": "CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

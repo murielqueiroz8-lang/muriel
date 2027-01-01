@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Justiça",
+   "icone": "⚖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Congresso aprova *48 novas vagas* de juiz nos Tribunais Regionais Federais",
+   "sub": "Texto segue para sanção do presidente Lula",
+   "fonte": "Folha / CNN Brasil",
+   "data": "21/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Justiça",
+   "titulo": "Onde ficam as *vagas*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "*TRF-1:* 21 · *TRF-2:* 4 · *TRF-3:* 8"
+    },
+    {
+     "icone": "📍",
+     "texto": "*TRF-4:* 9 · *TRF-5:* 6"
+    },
+    {
+     "icone": "👥",
+     "texto": "Também cria *1.594 cargos* de analista e técnico, além de comissionados e funções"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Justiça",
+   "titulo": "O que *acontece* agora?",
+   "itens": [
+    {
+     "icone": "✍️",
+     "texto": "Lula pode *sancionar ou vetar*, no todo ou em parte"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Os cargos serão criados *aos poucos*, conforme a necessidade e o orçamento"
+    },
+    {
+     "icone": "💰",
+     "texto": "Segundo a CNN Brasil, o projeto *não informa* quanto vai custar"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

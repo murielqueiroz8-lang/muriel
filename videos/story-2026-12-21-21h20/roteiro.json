@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌎",
+      "texto": "Presidente do México pede que não haja *intervenção militar* em *Cuba*",
+      "sub": "Na sexta (18), Trump previu algo “muito dramático e positivo” na ilha",
+      "fonte": "g1, CNN Brasil e Estadão", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Energia",
+      "icone": "💡",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Romxl / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Consumidores pedem a Lula *tarifa de Itaipu* de até *US$ 9* por kW em 2027",
+      "sub": "Hoje, o custo oficial é de US$ 19,28 por kW ao mês",
+      "fonte": "CNN Brasil / Folha / Poder360",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Energia",
+      "titulo": "O que *está* em jogo:",
+      "itens": [
+        {
+          "icone": "✉️",
+          "texto": "A *FNCE* enviou carta a Lula pedindo *queda de 53,4%* no custo base"
+        },
+        {
+          "icone": "📋",
+          "texto": "A área técnica da *Aneel* propõe *US$ 12,76* para 2027, de forma provisória"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Na *quarta (16)*, Aneel define a tarifa e Brasil e Paraguai retomam a negociação"
+        }
+      ],
+      "fonte": "CNN Brasil / Folha / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

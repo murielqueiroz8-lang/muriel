@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Mauro Vieira, em despedida, diz que o Brasil *saiu do isolamento*",
+      "sub": "Ele agradeceu a Lula e desejou êxito a Audo Faleiro",
+      "fonte": "g1 / Agência Brasil", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}

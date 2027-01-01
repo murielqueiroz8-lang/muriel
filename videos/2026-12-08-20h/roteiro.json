@@ -1,0 +1,93 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💡",
+   "contador": "1/3",
+   "texto": "Aneel aprova *teto de subsídios* da conta de luz; *solar* e fontes incentivadas pagarão encargo",
+   "sub": "A cobrança começa em janeiro de 2027",
+   "fonte": "CNN Brasil e Poder360",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "☀️",
+     "texto": "O encargo atinge a *geração solar* em casas, comércios e empresas"
+    },
+    {
+     "icone": "💰",
+     "texto": "Cerca de *R$ 6,4 bilhões* deixam de ser repassados aos demais consumidores"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "contador": "2/3",
+   "texto": "Dólar fecha a *R$ 5,72* e Ibovespa cai *0,68%* com o pacote fiscal",
+   "sub": "Mercado também espera a Superquarta, amanhã (9)",
+   "fonte": "g1 e InfoMoney",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Na máxima do dia, o dólar chegou a *R$ 5,80*"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Ibovespa fechou aos *167.726 pontos*"
+    }
+   ],
+   "fonte": "g1 / InfoMoney"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🎤",
+   "contador": "3/3",
+   "texto": "A cantora *Pink* anuncia o fim do casamento com *Carey Hart* após 20 anos",
+   "sub": "Ela contou em post no Instagram, nesta terça (8)",
+   "fonte": "CNN Brasil e Folha",
+   "data": "08/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "itens": [
+    {
+     "icone": "💬",
+     "texto": "Ela diz que a decisão *não foi repentina* e que o casal seguirá *amigo*"
+    },
+    {
+     "icone": "👨‍👩‍👧‍👦",
+     "texto": "Os dois prometem *estar presentes* na vida dos filhos"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

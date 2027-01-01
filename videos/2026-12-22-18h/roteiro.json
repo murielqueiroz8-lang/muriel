@@ -1,0 +1,131 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "MPPR abre inquérito para investigar falhas da Copel no fornecimento de energia ao campo",
+  "Salvador antecipa R$ 339 milhões com operação financeira inédita"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O *Carnaval* da Bahia corre risco? O governador respondeu",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Salvador, BA",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🎭",
+   "texto": "Jerônimo diz que cancelar o *Carnaval* por causa da mpox *não está no radar*",
+   "sub": "Governo anuncia campanha de informação antes da festa",
+   "fonte": "A Tarde / BNews / g1",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *foi anunciado*:",
+   "itens": [
+    {
+     "icone": "🩺",
+     "texto": "Sesab: *79 casos* em 2026 até 16/12, contra 25 em 2025"
+    },
+    {
+     "icone": "💉",
+     "texto": "Vacina só para *grupos prioritários*"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "No Brasil: *3.379 casos* em 2026"
+    }
+   ],
+   "fonte": "BNews / g1 / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Rio entra em *Calor 4*, o penúltimo nível, e moradores recebem *alerta severo*",
+   "sub": "Segunda vez desde a criação do protocolo, em 2024",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *a prefeitura fez*:",
+   "itens": [
+    {
+     "icone": "🥵",
+     "texto": "Calor 4: índice de calor entre *40 °C e 44 °C*"
+    },
+    {
+     "icone": "💧",
+     "texto": "*76 pontos de resfriamento* abertos"
+    }
+   ],
+   "fonte": "CNN Brasil (COR-Rio)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🚀",
+   "texto": "SpaceX faz a *primeira recuperação completa* do megafoguete Starship",
+   "sub": "Propulsor e espaçonave foram capturados na mesma missão",
+   "fonte": "g1 / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Carnaval e mpox na Bahia",
+    "Calor 4 no Rio",
+    "Starship recuperada"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

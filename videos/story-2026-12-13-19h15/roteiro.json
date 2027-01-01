@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Dino antecipa voto no STF e defende manter o início da escala *5x2* em 16 de dezembro",
+      "sub": "Plenário virtual julga a partir de segunda (14) e vai até terça (15)",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

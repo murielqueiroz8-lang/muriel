@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Governo propõe ao STF adiar para *março de 2027* a cobrança da CBS e do imposto do pecado",
+      "sub": "Até o Supremo decidir, vale 1º de janeiro",
+      "fonte": "g1 / Estadão", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

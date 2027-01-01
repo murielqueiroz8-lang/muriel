@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "📱", "fake": true,
+     "imagem": "foto1.jpg", "creditoImagem": "Foto: Skitterphoto / CC0 / Wikimedia Commons",
+     "texto": "É *golpe*: notícia falsa de *atentado* contra famosos empurra plataforma de investimento",
+     "sub": "Foto ilustrativa · veredito: falso",
+     "fonte": "Boatos.org (checagem)", "data": "19/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Como o *golpe* funciona:",
+     "itens": [
+       {"icone": "📰", "texto": "A página *imita sites de notícia* conhecidos"},
+       {"icone": "🎭", "texto": "Inventa um *atentado* e coloca falas falsas na boca de um famoso"},
+       {"icone": "💰", "texto": "No fim, a história leva você a uma *plataforma de investimento*"}
+     ],
+     "fonte": "Boatos.org / Lupa (checagens)", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Antes de *investir*:",
+     "itens": [
+       {"icone": "🔎", "texto": "Confira o *endereço* do site: ele é do próprio veículo?"},
+       {"icone": "🏛️", "texto": "Veja nos cadastros da *CVM* se quem oferece está *autorizado*"},
+       {"icone": "🚦", "texto": "Teste a oferta na ferramenta gratuita *contragolpe.org.br* (CVM e ABCripto)"}
+     ],
+     "fonte": "CVM (gov.br) / Lupa", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

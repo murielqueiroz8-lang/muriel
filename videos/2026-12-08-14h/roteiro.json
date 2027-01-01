@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Economia","icone": "💰","contador": "1/3",
+   "texto": "Banco Central diz que *R$ 6,3 bilhões* esquecidos em bancos ainda podem ser resgatados",
+   "sub": "São 23,6 milhões de pessoas com direito a valores","fonte": "g1, Metrópoles e Banco Central","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "🔎","texto": "A consulta é *grátis* e só no *site oficial* do Banco Central"},
+    {"icone": "🔑","texto": "Para receber, é preciso informar uma *chave Pix*"}],
+   "fonte": "g1 / Banco Central"},
+  {"type": "manchete","categoria": "Política","icone": "🏦","contador": "2/3",
+   "texto": "Lula deve escolher *Rossano Maranhão* para presidir o *Banco do Brasil*, dizem aliados",
+   "sub": "Ele substituiria Tarciana Medeiros; ações do banco sobem cerca de 5%","fonte": "Folha, CNN Brasil e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Política","itens": [
+    {"icone": "📉","texto": "O lucro do BB caiu *66,5%* no terceiro trimestre, para *R$ 1,3 bilhão*"},
+    {"icone": "📜","texto": "Maranhão já presidiu o banco, de *2004 a 2006*"}],
+   "fonte": "Folha / CNN Brasil / Estadão"},
+  {"type": "manchete","categoria": "Ciência","icone": "🔭","contador": "3/3",
+   "texto": "Nasa divulga as primeiras imagens do novo telescópio *Nancy Grace Roman*",
+   "sub": "Campo de visão 100 vezes maior que o do Hubble e do James Webb","fonte": "g1 e BBC News Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Ciência","itens": [
+    {"icone": "⭐","texto": "Uma das imagens mostra *300 milhões de estrelas* no centro da Via Láctea"},
+    {"icone": "🪐","texto": "A missão deve buscar mais de *100 mil exoplanetas*"}],
+   "fonte": "g1 / BBC News Brasil"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

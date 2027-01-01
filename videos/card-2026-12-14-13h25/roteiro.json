@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💨",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fabiogurgelamaral / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*TotalEnergies* eleva para 49% a fatia na brasileira Casa dos Ventos",
+      "sub": "Empresa de energia eólica e solar; foto ilustrativa de parque eólico no RN",
+      "fonte": "Estadão / Folha",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda* na empresa:",
+      "itens": [
+        {"icone": "📊", "texto": "Fatia da francesa sobe de *34% para 49%*"},
+        {"icone": "🏢", "texto": "Os *51%* restantes seguem com o fundo do fundador, Mário Araripe"},
+        {"icone": "⚡", "texto": "Meta: *12 GW* instalados até 2030 (hoje, 7,5 GW em operação ou construção)"}
+      ],
+      "fonte": "Estadão / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

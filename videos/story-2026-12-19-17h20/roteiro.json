@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🛢️",
+      "texto": "Petrobras paga *R$ 15,6 bilhões* em dividendos extras na quarta-feira (23)",
+      "sub": "São R$ 1,21 por ação; na segunda (21), mais R$ 0,67 por ação",
+      "fonte": "Estadão / B3", "data": "19/12/2026", "duracao": 6.5 }
+  ]
+}

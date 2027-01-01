@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Educação", "icone": "🎓",
+      "texto": "Inscrições do *Sisu 2027* serão de 19 a 23 de janeiro, pela internet",
+      "sub": "MEC publicou o edital; resultado da chamada regular em 29 de janeiro",
+      "fonte": "MEC / CNN Brasil", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

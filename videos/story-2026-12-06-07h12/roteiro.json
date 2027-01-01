@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Domingo da Política", "type": "manchete", "icone": "🏛️",
+      "texto": "Deputado José Rocha é *encontrado* bem após se perder em trilha na Bahia",
+      "sub": "Segundo nota da assessoria, ele está bem e sem ferimentos",
+      "fonte": "g1 / Folha / Estadão", "data": "06/12/2026", "duracao": 7 }
+  ]
+}

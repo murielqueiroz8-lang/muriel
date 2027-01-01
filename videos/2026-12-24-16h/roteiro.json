@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "ECONOMIA",
+ "ticker": [
+  "Milei admite queda do PIB, mas descarta recessão na Argentina, segundo Estadão e InfoMoney"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Qual *plataforma* bateu o *topo* do pré-sal antes do prazo?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Pré-sal",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🛢️",
+   "texto": "Plataforma *P-79* da Petrobras atinge *180 mil barris por dia* no pré-sal",
+   "sub": "Meta foi alcançada mais de dois meses antes do previsto",
+   "fonte": "CNN Brasil / Folha (Reuters)",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *a Petrobras* informou:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Marca atingida na *quarta (23)*, com o *4º poço* em operação"
+    },
+    {
+     "icone": "⚙️",
+     "texto": "Produção começou há *pouco mais de 7 meses*"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Calor em SP",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "São Paulo bate *recorde de calor do ano* pelo *3º dia seguido*",
+   "sub": "Mirante de Santana marcou 35,8°C; Interlagos chegou a 36,9°C",
+   "fonte": "g1 / Folha / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *vem por aí*:",
+   "itens": [
+    {
+     "icone": "⚠️",
+     "texto": "Inmet mantém *alerta de grande perigo* até *segunda (28)*"
+    },
+    {
+     "icone": "☀️",
+     "texto": "Previsão do Inmet para o *Natal*: até *39°C* na capital"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Divórcio do século",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⚖️",
+   "texto": "*Divórcio do século* na Coreia do Sul termina com *US$ 706 milhões*",
+   "sub": "Presidente do Grupo SK pagará à ex-mulher após nove anos de disputa",
+   "fonte": "BBC Brasil / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Dado",
+   "pergunta": "Quanto ela *recebe* do patrimônio?",
+   "texto": "A Justiça decidiu que ela tem direito a *um terço* dos bens do casal, que se casou em *1988*.",
+   "fonte": "BBC Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Plataforma P-79 no pré-sal",
+    "Recorde de calor em SP",
+    "Divórcio do século na Coreia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

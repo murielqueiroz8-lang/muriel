@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Brasil fica em 83º no ranking de desenvolvimento humano da ONU, a *0,002* ponto do grupo muito alto",
+      "sub": "IDH de 0,798 em 2025, segundo o relatório do Pnud divulgado hoje",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🍀",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leonardo Marques Souza / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Mega da Virada:* apostas terminam *hoje, às 22h*",
+      "sub": "Prêmio estimado em R$ 1 bilhão",
+      "fonte": "g1 / CNN Brasil",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Como *apostar:*",
+      "itens": [
+        {
+          "icone": "🏪",
+          "texto": "Nas *lotéricas* ou pelo site e app *Loterias Caixa*"
+        },
+        {
+          "icone": "💰",
+          "texto": "6 números: *R$ 6*. No site, compra mínima de *R$ 30*"
+        },
+        {
+          "icone": "👥",
+          "texto": "Bolões digitais da Caixa: até *9h de 1º/1*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "E o *sorteio?*",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "*1º de janeiro*, às 11h (Brasília), na Av. Paulista"
+        },
+        {
+          "icone": "🎯",
+          "texto": "*Não acumula:* sem ganhador com 6, vai para a quina"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Quem ganhar tem *90 dias* para retirar o prêmio"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

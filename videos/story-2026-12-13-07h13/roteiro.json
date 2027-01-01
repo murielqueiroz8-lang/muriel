@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🏛️",
+      "texto": "Governador eleito de MG corta *R$ 15 milhões* em patrocínio ao Carnaval de BH",
+      "sub": "Cleitinho quer patrocínio privado; estado deve ~R$ 200 bi",
+      "fonte": "CNN Brasil / Estadão", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}

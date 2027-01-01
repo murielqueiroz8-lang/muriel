@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "💸", "fake": true,
+     "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "É *falso* que o Pix vai ganhar um imposto a partir de janeiro de 2027",
+     "sub": "Na foto, o Banco Central, em Brasília · veredito: falso",
+     "fonte": "Boatos.org (checagem) / Receita Federal", "data": "20/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🚫", "texto": "O novo tributo federal, a *CBS*, *não* incide sobre transferências de dinheiro"},
+       {"icone": "🛒", "texto": "Ela incide sobre a *venda de bens e serviços*, seja qual for o meio de pagamento"},
+       {"icone": "📅", "texto": "A CBS começa em *1º/1/2027*, no lugar de PIS e Cofins"}
+     ],
+     "fonte": "Receita Federal (cartilha da CBS, 18/12) / Boatos.org", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Cuidado com *golpe*:",
+     "itens": [
+       {"icone": "⚠️", "texto": "A Receita diz que o boato já foi *usado em golpes*"},
+       {"icone": "🔒", "texto": "Desconfie de pedido de *senha, dados bancários ou pagamento* em nome do órgão"},
+       {"icone": "✅", "texto": "Na dúvida, confira nos *canais oficiais* da Receita Federal"}
+     ],
+     "fonte": "Receita Federal / Canal Rural", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

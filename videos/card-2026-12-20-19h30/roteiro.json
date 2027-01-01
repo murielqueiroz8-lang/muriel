@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🗳️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Plebiscito* x *referendo*: qual a diferença? O povo decide, mas em momentos diferentes",
+      "sub": "Política sem juridiquês: art. 14 da Constituição",
+      "fonte": "Constituição Federal / Lei 9.709/1998 / Politize",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como *cada um* funciona:",
+      "itens": [
+        {
+          "icone": "❓",
+          "texto": "*Plebiscito*: o povo vota *antes* de a lei ou a medida existir"
+        },
+        {
+          "icone": "✅",
+          "texto": "*Referendo*: o povo aprova ou rejeita *depois* que a lei foi feita"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Quem convoca é o *Congresso Nacional*, por decreto legislativo (art. 49, XV)"
+        }
+      ],
+      "fonte": "Constituição Federal, arts. 14 e 49 / Lei 9.709/1998 / Politize",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Já aconteceu no *Brasil*:",
+      "itens": [
+        {
+          "icone": "🇧🇷",
+          "texto": "*1993*, plebiscito: venceram a *república* e o *presidencialismo*"
+        },
+        {
+          "icone": "🔫",
+          "texto": "*2005*, referendo sobre proibir a venda de armas: o *não* venceu"
+        },
+        {
+          "icone": "📜",
+          "texto": "Sem a proibição, o comércio de armas *continuou permitido*, com as regras do Estatuto do Desarmamento"
+        }
+      ],
+      "fonte": "TSE / Senado / Politize",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

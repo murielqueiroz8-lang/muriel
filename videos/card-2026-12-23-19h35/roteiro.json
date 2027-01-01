@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Evandro Nascimento from Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Ônibus de *4 terminais* de Salvador vão deixar de aceitar *dinheiro*",
+      "sub": "Começa no sábado (26) · na foto, a Estação da Lapa (arquivo)",
+      "fonte": "Bahia Notícias / Correio / A Tarde",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "*Quando* muda:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "*26/12:* linhas dos terminais Acesso Norte e Águas Claras"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "*30/12:* linhas das estações Lapa e Pirajá"
+        },
+        {
+          "icone": "🚌",
+          "texto": "Vale em *todos os dias e horários* das linhas incluídas"
+        }
+      ],
+      "fonte": "Bahia Notícias / Correio / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Como *pagar*:",
+      "itens": [
+        {
+          "icone": "💳",
+          "texto": "Com o cartão *SalvadorCard*"
+        },
+        {
+          "icone": "📱",
+          "texto": "Com *QR Code*, pelo aplicativo *KIM*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Recarga no app, nos postos dos terminais ou em *mais de 600 pontos*"
+        }
+      ],
+      "fonte": "Bahia Notícias / Correio / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "🎬",
+      "texto": "Andrea Beltrão e Fabio Assunção voltam a ser casal em *nova série* da Netflix",
+      "sub": "Comédia \"Enfim Sós\" estreia em 6 de janeiro",
+      "fonte": "Folha / Netflix", "data": "29/12/2026", "duracao": 6.5 }
+  ]
+}

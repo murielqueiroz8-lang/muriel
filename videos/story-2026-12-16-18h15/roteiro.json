@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Alerj aprova *aumento de 64,6%* no salário do governador do Rio",
+      "sub": "Passa de R$ 21,9 mil para R$ 36 mil; texto segue para sanção",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "16/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

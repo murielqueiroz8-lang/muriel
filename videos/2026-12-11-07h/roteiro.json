@@ -1,0 +1,127 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "tickerComVoz": true,
+ "ticker": [
+  "Brasil conhece hoje as adversárias na Copa do Mundo feminina 2027",
+  "Mega-Sena acumula e prêmio vai a R$ 12 milhões"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 11/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A PEC do ajuste *avançou*. E o que mais *mudou*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "A *Câmara* votou a PEC do ajuste fiscal",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Câmara aprova o *texto-base* da PEC do ajuste fiscal em primeiro turno",
+   "sub": "Foram 356 votos a favor e 116 contra; o segundo turno é hoje",
+   "fonte": "g1 / CNN Brasil",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que a *PEC* prevê:",
+   "itens": [
+    {
+     "icone": "✂️",
+     "texto": "Corte de *10%* nas emendas, quando a dívida subir"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Fundo eleitoral *30%* menor"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Pesquisa",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Ipsos-Ipec: *51%* aprovam a forma como Lula governa; 44% desaprovam",
+   "sub": "Em setembro, a aprovação era de 42%",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "E a *avaliação* do governo?",
+   "texto": "*38%* avaliam como ótimo ou bom e 34% como ruim ou péssimo. Foram ouvidos 2 mil eleitores, com margem de 2 pontos.",
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Games",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Games",
+   "icone": "🎮",
+   "texto": "*GTA 6* vence o prêmio de Jogo do Ano no The Game Awards 2026",
+   "sub": "O game da Rockstar foi lançado em novembro",
+   "fonte": "Folha / Estadão",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Quanto ele *faturou*?",
+   "texto": "Mais de *US$ 3,79 bilhões* em 24 horas, segundo a Take-Two, dona da Rockstar.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "PEC do ajuste fiscal",
+    "Pesquisa Ipec",
+    "GTA 6 jogo do ano"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

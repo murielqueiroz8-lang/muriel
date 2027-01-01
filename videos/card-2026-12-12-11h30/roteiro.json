@@ -1,0 +1,29 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Economia", "icone": "🛻",
+      "imagem": "foto1.jpg", "creditoImagem": "Foto: TTTNIS / CC0 / Wikimedia Commons",
+      "texto": "Nova *Hilux* chega ao Brasil com visual renovado e versão elétrica em 2027",
+      "sub": "Linha 2027 vai de R$ 273.990 a R$ 319.990",
+      "fonte": "g1 / Folha", "data": "12/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Economia", "titulo": "O que *muda* na picape:",
+      "itens": [
+        { "icone": "⛽", "texto": "Seis versões a *diesel*, com motor 2.8 de *204 cv*, nas concessionárias em dezembro" },
+        { "icone": "🔋", "texto": "Em 2027, a *SRX Plus* terá sistema *híbrido leve* de 48 volts" },
+        { "icone": "🏭", "texto": "Feita em *Zárate*, na Argentina, com *nova grade* e novos faróis" }
+      ],
+      "fonte": "g1 / Folha", "duracao": 5 },
+    { "type": "manchete", "categoria": "Economia", "icone": "🔌",
+      "imagem": "foto2.jpg", "creditoImagem": "Foto: TTTNIS / CC0 / Wikimedia Commons",
+      "texto": "Hilux *elétrica* tem *196 cv* e, na estreia, será só para *locação* a empresas",
+      "sub": "Chegada prevista para o 1º semestre de 2027, pela KINTO",
+      "fonte": "g1 / Folha", "data": "12/12/2026", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

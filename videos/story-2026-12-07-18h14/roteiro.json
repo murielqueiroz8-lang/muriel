@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Gilmar Mendes diverge de Zanin no STF e vota para *analisar* ação do PSD sobre 2º turno no Rio",
+      "sub": "Placar está 2 a 1; votação vai até 15/12",
+      "fonte": "g1 / Estadão / CNN Brasil", "data": "07/12/2026", "duracao": 9 }
+  ]
+}

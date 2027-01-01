@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Defesa Civil emite alerta de chuva para a Região Metropolitana de São Paulo"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 16/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Seu *vale-refeição* vai mudar? E o *Corinthians* escapou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esporte",
+   "icone": "⚽",
+   "texto": "Corinthians *quita* dívida com a comissão de Vítor Pereira e afasta risco de perder pontos",
+   "sub": "Pagamento foi de cerca de R$ 6,1 milhões",
+   "fonte": "CNN Brasil / Estadão / Metrópoles",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esporte",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💶",
+     "texto": "Pagamento de cerca de *1 milhão de euros* na manhã de quarta (16)"
+    },
+    {
+     "icone": "📄",
+     "texto": "Clube enviou os *comprovantes* à Fifa e aguarda a retirada de 5 transfer bans"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Trabalho",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🍽️",
+   "texto": "Ministro diz que seria *mesquinharia* reduzir vale-refeição com a nova escala 5x2",
+   "sub": "Declaração de Luiz Marinho nesta quarta (16)",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "🛒",
+     "texto": "Vale-*alimentação* é mensal: segundo o ministro, não há por que mexer"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Vale-*refeição* depende do acordo coletivo e pode ser rediscutido"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esporte",
+   "icone": "🏆",
+   "texto": "Cucurella conta *bastidores* da conversa com Messi na final da Copa",
+   "sub": "Relato está em documentário da campeã",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esporte",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🤭",
+     "texto": "Cucurella cobriu a *boca* ao falar com Messi, que pediu sua expulsão"
+    },
+    {
+     "icone": "🗣️",
+     "texto": "Ele diz que só elogiou a habilidade de Messi com os *rebotes*"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Corinthians quita dívida",
+    "Vale-refeição e 5x2",
+    "Cucurella e Messi"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

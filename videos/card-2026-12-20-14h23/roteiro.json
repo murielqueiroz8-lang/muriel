@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "O que é *imunidade parlamentar*? Ela protege o deputado ou o mandato?",
+      "sub": "As regras do art. 53 da Constituição, em linguagem simples",
+      "fonte": "Constituição Federal / EC 35/2001",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que a imunidade *garante*:",
+      "itens": [
+        {
+          "icone": "🗣️",
+          "texto": "*Opiniões, palavras e votos*: deputados e senadores são *invioláveis*, civil e penalmente"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "Desde a diplomação, são julgados pelo *STF*"
+        },
+        {
+          "icone": "🚔",
+          "texto": "Só podem ser presos em *flagrante de crime inafiançável*"
+        }
+      ],
+      "fonte": "Constituição Federal, art. 53",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E *depois* da prisão ou da denúncia?",
+      "itens": [
+        {
+          "icone": "⏱️",
+          "texto": "Em *24 horas*, os autos vão à Casa, que decide a prisão pela *maioria dos membros*"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Denúncia por crime após a diplomação: a Casa pode *sustar* o processo, se um *partido* pedir e a maioria votar"
+        },
+        {
+          "icone": "🎂",
+          "texto": "Regra da *EC 35*, de *20/12/2001*: faz *25 anos* hoje"
+        }
+      ],
+      "fonte": "Constituição Federal / EC 35/2001",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

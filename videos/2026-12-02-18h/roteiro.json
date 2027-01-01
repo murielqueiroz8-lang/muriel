@@ -1,0 +1,20 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Economia", "icone": "🧾", "texto": "Receita publica regras da *reforma tributária* e livra empresas de multa por erro de boa-fé", "sub": "Programa de conformidade vale em 2027, quando começam IBS e CBS", "fonte": "Agência Brasil / Folha", "data": "02/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda*:", "itens": [
+    {"icone": "✅", "texto": "Adesão *automática* ao programa, sem inscrição"},
+    {"icone": "📅", "texto": "Lista do IPI em consulta pública até *9 de dezembro*"}], "fonte": "Agência Brasil / Folha"},
+  {"type": "manchete", "categoria": "Educação", "icone": "📝", "texto": "SP muda o *Provão Paulista* após denúncias de fraude e cola", "sub": "Bônus dos professores passa a usar o Enem; haverá mais fiscais", "fonte": "Estadão / Folha", "data": "02/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Educação", "titulo": "O que o *secretário* disse:", "itens": [
+    {"icone": "🔀", "texto": "Alunos serão *misturados*, longe de colegas"},
+    {"icone": "👀", "texto": "O número de *fiscais* vai aumentar"}], "fonte": "Estadão / Folha"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🏛️", "texto": "Senado dos EUA aprova por unanimidade *mais arquivos* do caso Epstein", "sub": "O texto segue para Trump, que ainda não disse se vai sancionar", "fonte": "g1 / CNN Brasil", "data": "02/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🗳️", "texto": "A Câmara aprovou na véspera, por *419 a 4*"},
+    {"icone": "⚖️", "texto": "Vítimas e procuradores poderão *processar* o governo"}], "fonte": "g1 / CNN Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ],
+ "aberturaPronta": true
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Lei sancionada cria imposto de *5%* para big techs e eleva a CSLL dos bancos",
+      "sub": "Cobrança começa em abril de 2027; LCI e LCA terão IR de 5%",
+      "fonte": "Agência Brasil / Folha", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

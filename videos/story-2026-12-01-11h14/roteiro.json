@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "✈️",
+      "texto": "Petrobras sobe em *0,8%* o preço do querosene de aviação em dezembro",
+      "sub": "Alta de R$ 0,05 por litro; reajuste segue fórmula prevista em contrato",
+      "fonte": "g1 / CNN Brasil / Folha / Estadão", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

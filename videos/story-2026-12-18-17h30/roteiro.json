@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🏦",
+      "texto": "Fux homologa acordo para salvar o BRB, com *R$ 3 bilhões* da Caixa",
+      "sub": "Efeito depende da adesão dos 5 tribunais com depósitos no banco",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "💧",
+      "texto": "Vídeo *tira de contexto* a falta de água em Aracaju",
+      "sub": "Racionamento é estadual e causado pela estiagem, diz checagem",
+      "fonte": "Lupa (checagem) / g1 SE",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Água e racionamento são gestão *estadual* (Deso e Iguá), não federal"
+        },
+        {
+          "icone": "🌧️",
+          "texto": "Chuva *68% abaixo* da média e El Niño agravaram a estiagem"
+        },
+        {
+          "icone": "📉",
+          "texto": "Barragem do Poxim está com *14,6%* do volume útil"
+        }
+      ],
+      "fonte": "Lupa (checagem) / g1 SE",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Como *está* o racionamento:",
+      "itens": [
+        {
+          "icone": "🕙",
+          "texto": "Cortes sempre das *22h às 7h*, desde 16 de novembro"
+        },
+        {
+          "icone": "📍",
+          "texto": "Atinge Aracaju, São Cristóvão, N. Sra. do Socorro e Barra dos Coqueiros"
+        },
+        {
+          "icone": "🚨",
+          "texto": "*25 dos 75* municípios de Sergipe estão em emergência"
+        }
+      ],
+      "fonte": "g1 SE (16/12) / Lupa",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

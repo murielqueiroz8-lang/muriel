@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Esportes", "icone": "🕊️", "type": "manchete",
+      "texto": "Morre *Palhinha*, bicampeão mundial pelo São Paulo, aos 58 anos em acidente de carro",
+      "sub": "Ex-atacante também brilhou no Cruzeiro",
+      "fonte": "CNN Brasil / Folha / Estadão", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

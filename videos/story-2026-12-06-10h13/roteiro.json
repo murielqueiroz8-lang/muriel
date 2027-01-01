@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Gilmar Mendes propõe regra no *STF* que pode levar o caso Master ao plenário",
+      "sub": "Proposta foi enviada ao presidente Fachin e ainda precisa ser aprovada",
+      "fonte": "g1 / Folha", "data": "06/12/2026", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons" }
+  ]
+}

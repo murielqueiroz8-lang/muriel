@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Esportes",
+      "icone": "🏆",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Túllio F / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Grêmio* e *Palmeiras* voltam a decidir a Copa do Brasil, 6 anos depois da final de 2020",
+      "sub": "Jogo único, neste domingo (6), às 16h, no Mané Garrincha",
+      "fonte": "CNN Brasil / Poder360",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Esportes",
+      "titulo": "Como foi a *última* decisão:",
+      "itens": [
+        {
+          "icone": "🏆",
+          "texto": "Em 2020 (jogada em 2021), o *Palmeiras* foi campeão: 1 a 0 e 2 a 0"
+        },
+        {
+          "icone": "🆚",
+          "texto": "Agora o Grêmio busca o *hexa* e o Palmeiras, o *penta*"
+        },
+        {
+          "icone": "1️⃣",
+          "texto": "Será a *primeira* final em jogo único da Copa do Brasil"
+        }
+      ],
+      "fonte": "CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

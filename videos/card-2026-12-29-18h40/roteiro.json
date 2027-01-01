@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Réveillon",
+      "icone": "🎆",
+      "imagem": "foto-orla.jpg",
+      "creditoImagem": "Foto de arquivo: Tet / CC BY 4.0 / Wikimedia Commons (recorte)",
+      "texto": "Virada em *Copacabana* terá *3.545 PMs*, revistas e reconhecimento facial",
+      "sub": "Expectativa é de 2,5 milhões de pessoas",
+      "fonte": "Agência Brasil / CNN Brasil",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Réveillon",
+      "titulo": "Na *orla*, dia 31:",
+      "itens": [
+        {
+          "icone": "🔎",
+          "texto": "*17 pontos de revista*, com detector de metal e reconhecimento facial"
+        },
+        {
+          "icone": "🗼",
+          "texto": "*78 torres* de observação para a polícia"
+        },
+        {
+          "icone": "🚁",
+          "texto": "Monitoramento com *drones*, helicópteros e embarcações"
+        }
+      ],
+      "fonte": "Agência Brasil / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Réveillon",
+      "titulo": "Vai *passar* a virada lá?",
+      "itens": [
+        {
+          "icone": "⏰",
+          "texto": "Chegue *cedo*: com as revistas, o acesso pode demorar mais"
+        },
+        {
+          "icone": "🚒",
+          "texto": "Bombeiros terão *176 militares* em 20 postos em Copacabana"
+        },
+        {
+          "icone": "👮",
+          "texto": "A *12ª DP*, em Copacabana, será a central de flagrantes"
+        }
+      ],
+      "fonte": "Agência Brasil / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

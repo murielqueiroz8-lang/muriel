@@ -1,0 +1,3 @@
+https://www1.folha.uol.com.br/cotidiano/2026/12/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-valor-e-de-r-10-por-dia-para-visitantes-brasileiros.shtml
+https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade
+Checagem: matérias lidas com ler.py (Folha e Agência Brasil); noticias.py agrupou 2+ veículos; busca "boato/falso/checagem" sem desmentido (taxa é real, depende de sanção). Valores: Folha R$20 estrangeiro/R$10 doméstico; Agência Brasil R$20 com 50% de desconto p/ quem mora fora do RJ. Texto usa só o consenso.

@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🚌",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Rcandre / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Ônibus capota na BR-040 em *Juiz de Fora* e deixa 4 mortos e 23 feridos",
+      "sub": "Veículo seguia de Niterói (RJ) para São João del-Rei (MG)",
+      "fonte": "g1 / Estadão / CNN Brasil",
+      "data": "05/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que se *sabe* até agora:",
+      "itens": [
+        {
+          "icone": "🕒",
+          "texto": "Acidente por volta das *3h*, no km 791 da BR-040"
+        },
+        {
+          "icone": "🚑",
+          "texto": "*27 ocupantes*: 4 morreram no local e 23 foram socorridos"
+        },
+        {
+          "icone": "🔎",
+          "texto": "*Causas* ainda são investigadas; perícia da Polícia Civil"
+        }
+      ],
+      "fonte": "g1 / Estadão / CNN Brasil (Bombeiros de MG)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

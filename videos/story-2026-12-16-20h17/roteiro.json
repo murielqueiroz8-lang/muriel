@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Famosos", "icone": "🕊️",
+      "texto": "Fisiculturista *Gorila Albino* morre aos 28 anos, após AVC e coma",
+      "sub": "Família confirmou a morte de Josué Fabiano nesta quarta (16)",
+      "fonte": "g1 / Folha / Metrópoles", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

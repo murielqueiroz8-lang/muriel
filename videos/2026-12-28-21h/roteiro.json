@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Ministério da Saúde: 953 cidades em alerta de calor até 31 de dezembro"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Festa barrada, prédio doente e *Cuba*: o que mudou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⚖️",
+   "texto": "Justiça manda *lacrar* o Réveillon Araxás, em São Sebastião (SP)",
+   "sub": "Festa teve a 1ª noite mesmo suspensa; decisão é desta segunda (28)",
+   "fonte": "Estadão / g1",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *a decisão diz*:",
+   "itens": [
+    {
+     "icone": "🌿",
+     "texto": "Falta de autorização ambiental em *área de preservação*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Multa de *R$ 1 milhão* por noite de festa realizada"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A organização diz que *respeita a Justiça* e vai recorrer"
+    }
+   ],
+   "fonte": "Estadão / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "💧",
+   "texto": "Prefeitura de SP investiga *surto* de diarreia e vômito em prédio na Zona Oeste",
+   "sub": "34 pessoas tiveram sintomas desde 22 de dezembro",
+   "fonte": "g1 / Folha",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🧪",
+     "texto": "Amostras de *água* foram coletadas e vão para análise"
+    },
+    {
+     "icone": "🚰",
+     "texto": "A Sabesp diz que a água está *dentro dos padrões*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "A causa *ainda não foi confirmada*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi *violação injustificada*",
+   "sub": "Declaração foi dada em coletiva, em Brasília, nesta segunda (28)",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "✈️",
+     "texto": "EUA dizem ter atacado *instalação militar* e estaleiro em Havana"
+    },
+    {
+     "icone": "🇨🇺",
+     "texto": "Embaixador diz que Cuba *não tem armas ofensivas*"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "O Brasil chamou o ataque de *violação* do direito internacional"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Réveillon Araxás barrado",
+    "Surto em prédio de SP",
+    "Embaixador de Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

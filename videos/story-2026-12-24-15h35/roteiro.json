@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Fica ligado", "icone": "🇧🇷", "fake": true,
+      "texto": "É *falso* que Lula disse que, se pobre não tem onde dormir, que *durma na rua*",
+      "sub": "A fala de 2025 era sobre falta de hotel na COP30: dormir “olhando para o céu”",
+      "fonte": "Aos Fatos (checagem) / InfoMoney", "data": "23/12/2026", "duracao": 7 }
+  ]
+}

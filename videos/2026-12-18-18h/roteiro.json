@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
+  "Lula participa do Natal dos Catadores em São Paulo"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *sai* do Réveillon de Salvador? E o *STF* decide sobre a reforma tributária?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Salvador",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "texto": "Jorge e Mateus *cancelam* show no Festival *Virada Salvador*",
+   "sub": "Prefeitura vai anunciar nova atração na próxima semana",
+   "fonte": "A Tarde / BNews",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Show estava marcado para *31 de dezembro*"
+    },
+    {
+     "icone": "📝",
+     "texto": "Segundo a Prefeitura, os *artistas* decidiram cancelar"
+    },
+    {
+     "icone": "🎤",
+     "texto": "*Nova atração* será anunciada na próxima semana"
+    }
+   ],
+   "fonte": "A Tarde / BNews"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "Fux *homologa* acordo entre União e DF para *salvar o BRB*",
+   "sub": "Caixa emprestará *R$ 3 bilhões*",
+   "fonte": "g1 / CNN Brasil",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *prevê*:",
+   "itens": [
+    {
+     "icone": "🏢",
+     "texto": "DF criará *empresa pública* para ativos ligados ao Master"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Vale só se os *5 tribunais* com depósitos no BRB aderirem"
+    },
+    {
+     "icone": "📍",
+     "texto": "Entre eles, o *Tribunal da Bahia*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "STF *mantém* início da *reforma tributária* em 1º de janeiro",
+   "sub": "Placar foi de *7 a 3* no plenário virtual",
+   "fonte": "Estadão / InfoMoney",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "*CBS* passa a valer em *1º/01/2027*, no lugar de PIS/Cofins"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Fux, Mendonça e Nunes Marques votaram por *adiar*"
+    },
+    {
+     "icone": "📈",
+     "texto": "Transição gradual vai até *2033*"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Virada Salvador",
+    "Crise do BRB",
+    "Reforma tributária"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Haddad diz em entrevista à Folha que entregou a Lula resultados *além das expectativas*",
+      "sub": "Ex-ministro nega acordo para voltar ao governo e diz ser cedo falar de 2030",
+      "fonte": "Folha / Poder360",
+      "data": "19/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Cidades",
+      "icone": "🏖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Donatas Dabravolskas / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Câmara do Rio *adia* votação da taxa de R$ 15 por dia para turistas",
+      "sub": "Sessão foi suspensa por falta de quórum",
+      "fonte": "g1 / CNN Brasil",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cidades",
+      "titulo": "O que *prevê* o projeto:",
+      "itens": [
+        {
+          "icone": "💵",
+          "texto": "*R$ 15* por pessoa e por diária, com variação de 50% para mais ou menos"
+        },
+        {
+          "icone": "🏨",
+          "texto": "Cobrança via *hospedagem*, plataformas e agências, até 7 diárias"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Nova data não é oficial; expectativa é a *terça (8)*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cidades",
+      "titulo": "O que *dizem* os críticos:",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "Comissão de Turismo dará *parecer contrário*"
+        },
+        {
+          "icone": "📉",
+          "texto": "Estudo aponta *impacto maior* em hospedagens econômicas"
+        },
+        {
+          "icone": "🏝️",
+          "texto": "Noronha, Jericoacoara e Bombinhas *já cobram* taxas"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🌳",
+      "texto": "Após mais de *100 anos*, *antas* voltam a Guapimirim, no Rio, depois de viajar *1.500 km*",
+      "sub": "Quatro animais vieram do Paraná em 9/12 e passam por adaptação antes da soltura",
+      "fonte": "g1 / Diário do Rio", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

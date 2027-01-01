@@ -1,0 +1,64 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏦",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Banco Central decreta *liquidação extrajudicial* de duas empresas do grupo BMP e da Conta Pronta",
+      "sub": "Decisões atingem instituições de São Paulo",
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "data": "04/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que o BC *informou*:",
+      "itens": [
+        {
+          "icone": "📋",
+          "texto": "BMP: *violações graves e reiteradas* às normas do sistema financeiro"
+        },
+        {
+          "icone": "📉",
+          "texto": "BMP soma *0,012%* dos ativos do sistema; Conta Pronta, menos de *0,00015%*"
+        },
+        {
+          "icone": "🔒",
+          "texto": "*Bens indisponíveis* dos controladores e ex-administradores"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "curiosidade",
+      "categoria": "Economia",
+      "pergunta": "Você sabia?",
+      "texto": "As instituições liquidadas *não tinham* captações cobertas pelo FGC, o Fundo Garantidor de Créditos",
+      "etiqueta": "Entenda",
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

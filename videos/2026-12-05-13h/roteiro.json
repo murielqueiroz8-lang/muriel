@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Saúde", "icone": "💉",
+   "texto": "Receita apreende *548 mil* canetas emagrecedoras em 2026, alta de 1.541%",
+   "sub": "Dados de janeiro a novembro; em 2025 foram bem menos",
+   "fonte": "g1 / dados da Receita Federal", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "O que *mostram* os dados:",
+   "itens": [
+    {"icone": "📍", "texto": "O *Paraná* concentra *71,6%* das apreensões"},
+    {"icone": "⚠️", "texto": "A Receita orienta *não comprar* em canais informais"}
+   ], "fonte": "g1 / Receita Federal"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽",
+   "texto": "*Estêvão* marca em 2 minutos e Chelsea vence o Liverpool por 3 a 0",
+   "sub": "Brasileiro entrou aos 39 do segundo tempo, em Stamford Bridge",
+   "fonte": "CNN Brasil / Estadão", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Como *foi* o jogo:",
+   "itens": [
+    {"icone": "🟨", "texto": "Barcola foi *expulso* no segundo tempo"},
+    {"icone": "🧤", "texto": "O gol saiu no ângulo do brasileiro *Alisson*"}
+   ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "manchete", "categoria": "Economia", "icone": "🌍",
+   "texto": "Banco Mundial mira *US$ 100 bilhões* para os países mais pobres",
+   "sub": "Meta da próxima rodada trienal, segundo executiva à Reuters",
+   "fonte": "CNN Brasil / InfoMoney", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🤝", "texto": "O fundo ajuda *78 países* com doações e juros baixos"},
+    {"icone": "📉", "texto": "Doadores *priorizam defesa* e enfrentam mais dívida"}
+   ], "fonte": "CNN Brasil / InfoMoney"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

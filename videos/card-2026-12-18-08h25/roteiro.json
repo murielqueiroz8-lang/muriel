@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Congresso aprova a *LDO de 2027*, que segue para sanção",
+      "sub": "Sessão conjunta de Senado e Câmara, na quinta (17)",
+      "fonte": "g1 / CNN Brasil",
+      "data": "18/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *prevê* a LDO:",
+      "itens": [
+        {"icone": "🎯", "texto": "Meta de *superávit* de R$ 73,22 bi (0,5% do PIB)"},
+        {"icone": "🛡️", "texto": "Proteção ao orçamento de *agências reguladoras* e da Embrapa"},
+        {"icone": "🎓", "texto": "*Universidades* e institutos federais fora do contingenciamento"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E as *emendas*?",
+      "itens": [
+        {"icone": "✂️", "texto": "Corte de *10%* previsto na Emenda Constitucional 143, dividido entre os autores"},
+        {"icone": "🔎", "texto": "Valores descontados de cada parlamentar serão *divulgados*"},
+        {"icone": "📄", "texto": "Governo deverá explicar *motivos* de emendas não enviadas"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌧️",
+   "texto": "SP e MG têm *alerta de chuva forte* até segunda; domingo é o dia mais crítico",
+   "sub": "Risco de alagamentos, enxurradas e deslizamentos, segundo Climatempo e Inmet",
+   "fonte": "CNN Brasil / Agência Brasil", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *esperar*:",
+   "itens": [
+    {"icone": "☔", "texto": "Sul de Minas pode ter *mais de 100 mm* em um dia, no domingo"},
+    {"icone": "⚠️", "texto": "Em encostas e perto de rios, *acompanhe a Defesa Civil*"}
+   ], "fonte": "CNN Brasil / Agência Brasil (Inmet)"},
+  {"type": "manchete", "categoria": "Saúde", "icone": "🎗️",
+   "texto": "Novas infecções por *HIV* sobem 25% na América Latina desde 2010, diz a ONU",
+   "sub": "No Brasil, o governo anunciou em 1º/12 a primeira queda simultânea em 40 anos",
+   "fonte": "g1 / BBC News Brasil / Min. da Saúde", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "Os *números*:",
+   "itens": [
+    {"icone": "📈", "texto": "Brasil: infecções *cresceram 42%* de 2010 a 2025"},
+    {"icone": "📉", "texto": "Mas 2025 teve *queda* em infecções, casos de aids e mortes"}
+   ], "fonte": "g1 / BBC News Brasil / Min. da Saúde"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🏺",
+   "texto": "Arqueólogos acham *tumbas reais maias intactas* de 1.500 anos na Guatemala",
+   "sub": "Também havia uma fossa ritual com restos de pelo menos 90 pessoas",
+   "fonte": "g1 / Folha", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *acharam*:",
+   "itens": [
+    {"icone": "💎", "texto": "Pingente de *jade*, colar de conchas e *13 vasos*"},
+    {"icone": "🫓", "texto": "Talvez o *comal mais antigo* já visto nas terras baixas maias"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

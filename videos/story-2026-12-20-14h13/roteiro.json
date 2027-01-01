@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Festival da posse de Lula terá *mais de 70 artistas*, entre eles Ney Matogrosso e Pabllo Vittar",
+      "sub": "Shows em 5 de janeiro, na Esplanada, sem cachê e com patrocínio privado",
+      "fonte": "g1 / Folha", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}

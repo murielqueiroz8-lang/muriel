@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🕊️",
+      "texto": "Morre o cacique *Raoni Metuktire*, liderança indígena de projeção mundial, aos 94 anos",
+      "sub": "Ele estava internado em Peixoto de Azevedo (MT) desde sábado",
+      "fonte": "g1 / Folha / Estadão / Metrópoles",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que se sabe:",
+      "itens": [
+        {
+          "icone": "🏥",
+          "texto": "Estava internado desde *sábado (12)* com quadro de *choque séptico*"
+        },
+        {
+          "icone": "🗞️",
+          "texto": "Morte confirmada pela *família* e pelo instituto que leva o nome dele"
+        },
+        {
+          "icone": "🌳",
+          "texto": "Líder do povo *Kayapó*, defendeu o *Xingu* e os direitos indígenas por décadas"
+        }
+      ],
+      "fonte": "g1 / Folha / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dasfour2022 / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "O que é uma *liminar*? A Justiça pode decidir antes do fim do processo",
+      "sub": "Política sem juridiquês · na foto, a estátua da Justiça no STF",
+      "fonte": "TJDFT / Código de Processo Civil",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quando há *urgência*:",
+      "itens": [
+        {
+          "icone": "⏱️",
+          "texto": "É uma decisão *rápida*, para proteger um direito que corre risco de se perder"
+        },
+        {
+          "icone": "🔎",
+          "texto": "O juiz exige sinais de que o direito é *provável* e de que há *risco* na demora"
+        },
+        {
+          "icone": "👂",
+          "texto": "Pode sair *antes* de o outro lado ser ouvido"
+        }
+      ],
+      "fonte": "TJDFT · CPC, arts. 9º e 300",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Vale *para sempre*?",
+      "itens": [
+        {
+          "icone": "🕒",
+          "texto": "Não: é *provisória*. Depende da decisão final, a *sentença*"
+        },
+        {
+          "icone": "🔄",
+          "texto": "Pode ser *mudada* ou *revogada* a qualquer tempo, com justificativa"
+        },
+        {
+          "icone": "📨",
+          "texto": "Quem discorda pode *recorrer*"
+        }
+      ],
+      "fonte": "TJDFT · CPC, arts. 296 e 298",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-sp-desliga-enfeites-natalinos-apos-mp-apontar-risco
+https://www.estadao.com.br/sao-paulo/prefeitura-sp-desliga-luzes-natal-apos-mp-apontar-riscos-choques-eletricos-npr/
+https://www.metropoles.com/sao-paulo/prefeitura-de-sp-desliga-energia-de-decoracao-de-natal-apos-risco-de-choque
+Checagem: 3 veículos via noticias.py, Agência Brasil e Estadão lidas; WebSearch de boato/fake sem checagem contrária; prefeitura confirma o desligamento.

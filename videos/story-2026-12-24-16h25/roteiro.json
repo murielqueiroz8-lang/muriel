@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🍗",
+      "texto": "O Chester da ceia é um *frango*, criado no Brasil para a Perdigão disputar com o peru",
+      "sub": "Segundo a Perdigão, cerca de 70% da carne fica no peito e nas coxas",
+      "fonte": "BBC News Brasil (g1) / DW (O Povo)", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}

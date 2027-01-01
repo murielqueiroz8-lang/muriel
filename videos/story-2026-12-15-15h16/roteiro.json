@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Brasil e Canadá abrem negociação de *acordo comercial* após encontro no G20",
+      "sub": "Ainda não há acordo assinado nem mudança nas tarifas",
+      "fonte": "BBC Brasil / g1 / Gazeta do Povo", "data": "15/12/2026", "duracao": 6.5 }
+  ]
+}

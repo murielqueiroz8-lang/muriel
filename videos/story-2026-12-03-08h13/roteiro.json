@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "🎤",
+      "texto": "Chris Martin, do *Coldplay*, faz show beneficente hoje em Belém",
+      "sub": "21h, no Theatro da Paz; renda apoia comunidades quilombolas da Amazônia",
+      "fonte": "CNN Brasil / Folha", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

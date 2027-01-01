@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Toffoli nega ações e mantém cronograma da reforma tributária",
+  "Incêndio na região da 25 de Março é extinto após 44 horas"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 16/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem vai *pagar* mais imposto? E o que o *Enamed* mostrou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💻",
+   "texto": "Alckmin *sanciona* lei que taxa big techs e eleva imposto dos bancos",
+   "sub": "Lei saiu no Diário Oficial desta quarta",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "Cide-Digital: *até 5%* sobre grandes plataformas"
+    },
+    {
+     "icone": "🏦",
+     "texto": "CSLL dos bancos sobe de *20% para 25%*"
+    }
+   ],
+   "fonte": "g1 / Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Educação",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🩺",
+   "texto": "Cursos de Medicina com *nota baixa* no Enamed caem de 107 para 58",
+   "sub": "Inep divulgou o resultado nesta quarta",
+   "fonte": "g1 / Estadão / Folha",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *chama atenção*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Fatia de cursos com nota 1 ou 2: de *30,6% para 17%*"
+    },
+    {
+     "icone": "📝",
+     "texto": "Concluintes avaliados caíram *cerca de 31%*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Calor",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⚡",
+   "texto": "Brasil bate *recorde* de consumo de energia com o calor",
+   "sub": "Pico de 112.186 MW na segunda, diz o ONS",
+   "fonte": "Estadão / Poder360",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "⚡",
+     "texto": "Recorde anterior: *110.816 MW*, no dia 2"
+    },
+    {
+     "icone": "🌡️",
+     "texto": "Motivo: *altas temperaturas* e El Niño"
+    }
+   ],
+   "fonte": "Estadão / Poder360"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Imposto das big techs",
+    "Enamed de Medicina",
+    "Recorde de energia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

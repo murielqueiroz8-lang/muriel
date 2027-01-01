@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Economia","icone": "🏛️","contador": "1/3",
+   "texto": "Motta define relator do *ajuste fiscal* e quer votar o projeto na *quarta (9)*",
+   "sub": "Cláudio Cajado (PP-BA) relatará o texto que eleva a arrecadação","fonte": "g1 e Poder360","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "💻","texto": "O projeto cria a *CIDE Digital*: 5% sobre a receita de grandes empresas de tecnologia"},
+    {"icone": "💰","texto": "Segundo o governo, a arrecadação sobe *R$ 18 bilhões* em 2027"}],
+   "fonte": "g1 / Poder360"},
+  {"type": "manchete","categoria": "Saúde","icone": "💊","contador": "2/3",
+   "texto": "Anvisa *anula autorizações* de farmácia de canetas emagrecedoras em Brasília",
+   "sub": "Decisão foi publicada no Diário Oficial desta terça","fonte": "g1 e Folha","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Saúde","itens": [
+    {"icone": "🏗️","texto": "O g1 revelou que as autorizações saíram *antes* de a farmácia ficar pronta"},
+    {"icone": "📅","texto": "A Anvisa decidiu na *segunda (7)*, em reunião"}],
+   "fonte": "g1 / Folha"},
+  {"type": "manchete","categoria": "Cultura","icone": "🦇","contador": "3/3",
+   "texto": "Morre *Frank Miller*, criador de Sin City e de Batman: O Cavaleiro das Trevas, aos 69",
+   "sub": "Morte no domingo (6), em Nova York, foi confirmada pela família","fonte": "Folha e CNN Brasil","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Cultura","itens": [
+    {"icone": "📚","texto": "*O Cavaleiro das Trevas* foi lançado em *1986*"},
+    {"icone": "🎬","texto": "Também criou *Os 300 de Esparta* e *Sin City*"}],
+   "fonte": "Folha / CNN Brasil"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

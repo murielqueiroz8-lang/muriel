@@ -1,0 +1,135 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Nova série de Harry Potter inspira produtos de cafés a acessórios, segundo BBC Brasil e CNN Brasil"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "*Mpox* na Bahia, caos em Guarulhos e árvore *no espaço*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Bahia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "📍",
+   "texto": "Mpox: *Bahia* está entre os estados com aumento de casos, diz o Ministério da Saúde",
+   "sub": "Aeroportos e festas terão avisos de prevenção até o Carnaval",
+   "fonte": "A Tarde / CNN Brasil",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "O Brasil tem *mais de 3,3 mil casos* em 2026"
+    },
+    {
+     "icone": "📈",
+     "texto": "Casos *crescem* na Bahia e em outros 4 estados"
+    },
+    {
+     "icone": "🩺",
+     "texto": "Com *lesões na pele* e febre, procure o SUS"
+    }
+   ],
+   "fonte": "Ministério da Saúde / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "✈️",
+   "texto": "Atrasos e cancelamentos causam *tumulto* em Guarulhos na véspera de Natal",
+   "sub": "Nesta sexta (25), companhias dizem que não há voos cancelados",
+   "fonte": "Folha / Agência Brasil / Estadão",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "⛈️",
+     "texto": "*Mau tempo* na noite de 23/12 cancelou e desviou voos"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Mau tempo *tira* o seu direito?",
+   "texto": "Não. Pelas regras da Anac, a *assistência* vale mesmo com mau tempo: *alimentação* após 2 horas e *hospedagem* após 4.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🎄",
+   "texto": "Nasa mostra uma *árvore de Natal* feita de estrelas a 2.500 anos-luz da Terra",
+   "sub": "O aglomerado fica na constelação do Unicórnio",
+   "fonte": "BBC Brasil / Folha",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quão *jovens* são esses enfeites?",
+   "texto": "As estrelas têm de *1 a 5 milhões de anos*. O Sol tem cerca de *4,5 bilhões*.",
+   "fonte": "BBC Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Alta de mpox na Bahia",
+    "Caos em Guarulhos",
+    "Árvore de estrelas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

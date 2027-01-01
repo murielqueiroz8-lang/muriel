@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Brasil *condena* o ataque dos Estados Unidos a Cuba",
+      "sub": "Itamaraty vê violação do direito internacional e pede o fim das hostilidades",
+      "fonte": "g1 / CNN Brasil", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}

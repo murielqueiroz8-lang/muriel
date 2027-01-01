@@ -1,0 +1,3 @@
+https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml
+https://www.poder360.com.br/poder-tech/pochmann-defende-criacao-de-big-tech-publica-brasileira-no-governo-lula/
+Checagem: matérias lidas (ler.py), fatos batem (artigo no Brasil 247, 13/12); WebSearch por boato/falso sem checagem apontando falsidade. Apresentado como opinião declarada do autor, não decisão do governo.

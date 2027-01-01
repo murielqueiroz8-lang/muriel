@@ -1,0 +1,3 @@
+g1: https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/fas-de-sandy-e-junior-enfrentam-fila-de-ate-tres-horas-em-bilheteria-para-comprar-ingressos-em-sp-apos-atraso-na-pre-venda.ghtml
+Estadão: https://www.estadao.com.br/cultura/musica/pre-venda-para-shows-de-sandy-junior-e-adiada-saiba-novo-horario-nprec/
+Checagem: matérias lidas (ler.py); WebSearch com "boato/falso/golpe" sem nenhuma checagem negativa; Ticketmaster (fonte oficial citada pelos dois veículos) informou o adiamento para 11h. Outros veículos (O Tempo, Terra) coincidem.

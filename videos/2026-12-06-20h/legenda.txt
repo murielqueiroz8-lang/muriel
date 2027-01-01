@@ -1,0 +1,18 @@
+🔎 Domingo da Política: como saber o que seu deputado faz? Os sites oficiais mostram emendas, gastos e votações.
+
+🏛️ O Portal da Câmara tem uma página para cada deputado, com as emendas ao Orçamento que ele indicou.
+🧾 A Cota Parlamentar é um valor mensal para despesas do mandato, e o deputado precisa comprovar o gasto.
+📊 O Dados Abertos da Câmara mostra votações, tramitação de propostas e gastos.
+💻 Dá para usar os dados em planilha, app de celular ou programa de estatística.
+
+Qual tema você quer ver na semana? Comenta aqui 👇
+Segue para notícias todo dia!
+
+#politica #brasil #explica #domingodapolitica #deputado #camara #transparencia #sereshu
+
+Fontes (não postar):
+https://www.camara.leg.br/transparencia
+https://www.camara.leg.br/cota-parlamentar/
+https://www.camara.leg.br/deputados/204379
+https://dadosabertos.camara.leg.br/
+Checagem: conteúdo didático de civismo, só texto de páginas oficiais da Câmara lidas via ler.py; sem boato, sem foto de pessoas, tom neutro; voz gerada (sem AVISO). Não citei valores da cota (variam). Duração 65 s (faixa do domingo: 50-70 s).

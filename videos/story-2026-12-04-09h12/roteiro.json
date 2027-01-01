@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "categoria": "Mundo", "type": "manchete", "icone": "🌍",
+      "texto": "Incêndio mata *cinco pessoas* em centro de pesquisa nuclear russo; Kremlin diz que não há risco",
+      "sub": "Fogo atingiu oficina em Sarov; Rússia fala em detonação espontânea de propelente",
+      "fonte": "g1 / Folha", "data": "04/12/2026", "duracao": 6.5 }
+  ]
+}

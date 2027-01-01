@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🚌",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Mateusmatsuda / CC BY 4.0 / Wikimedia Commons",
+      "texto": "Passagem de ônibus em *Curitiba* cai de R$ 6 para *R$ 5,90* em janeiro e fica congelada por 2 anos",
+      "sub": "Acordo renova contratos das atuais empresas por 15 anos",
+      "fonte": "CNN Brasil / Metrópoles",
+      "data": "18/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que o acordo *prevê*:",
+      "itens": [
+        {
+          "icone": "💰",
+          "texto": "Tarifa de *R$ 5,90* a partir de janeiro de 2027, *congelada* por dois anos"
+        },
+        {
+          "icone": "🔋",
+          "texto": "*300 ônibus* novos: 150 elétricos e 150 híbridos, segundo a CNN"
+        },
+        {
+          "icone": "🏗️",
+          "texto": "Mais de *R$ 300 milhões* em melhorias, como estações-tubo e terminais"
+        }
+      ],
+      "fonte": "CNN Brasil / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Como se *chegou* ao acordo:",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "Nova licitação foi *suspensa* após questionamentos judiciais e cautelares do TCE-PR"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Mediação do *TJPR* com prefeitura, Ministério Público e empresas"
+        },
+        {
+          "icone": "📄",
+          "texto": "A licitação será *revogada* e as atuais operadoras seguem por *15 anos*"
+        }
+      ],
+      "fonte": "CNN Brasil / Metrópoles",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

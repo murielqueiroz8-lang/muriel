@@ -1,0 +1,3 @@
+https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml
+https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml
+Checagem: matérias lidas com ler.py; nota oficial do Itamaraty citada pelo g1; WebSearch "boato/é falso" sem desmentido.

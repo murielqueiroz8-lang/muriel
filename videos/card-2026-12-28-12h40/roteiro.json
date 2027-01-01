@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Concursos",
+      "icone": "📝",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paulo Rená da Silva Santarém / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "*Banco Central* abre concurso com 100 vagas de auditor e salário de *R$ 20 mil*",
+      "sub": "Edital saiu nesta segunda-feira (28)",
+      "fonte": "Folha / InfoMoney",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Concursos",
+      "titulo": "Anote as *datas*:",
+      "itens": [
+        {
+          "icone": "🖊️",
+          "texto": "Inscrições de *4/1 a 4/2 de 2027*, no site da FGV"
+        },
+        {
+          "icone": "💰",
+          "texto": "Taxa de *R$ 100* para auditor"
+        },
+        {
+          "icone": "📅",
+          "texto": "Provas previstas para *11 de abril*, nas capitais"
+        }
+      ],
+      "fonte": "Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Concursos",
+      "titulo": "Quem pode *disputar*?",
+      "itens": [
+        {
+          "icone": "🎓",
+          "texto": "Auditor: diploma de nível superior em *qualquer área*"
+        },
+        {
+          "icone": "📍",
+          "texto": "Vagas de auditor em *Brasília, São Paulo e Rio*"
+        },
+        {
+          "icone": "🧾",
+          "texto": "Há ainda *50 vagas* de técnico (nível médio, R$ 8,3 mil), segundo o InfoMoney"
+        }
+      ],
+      "fonte": "Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

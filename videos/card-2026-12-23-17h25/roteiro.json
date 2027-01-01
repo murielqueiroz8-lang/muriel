@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🚨",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "É *falso* que *Janja* comprou casa de praia de R$ 11 milhões",
+      "sub": "Vídeo que circula nas redes é montagem. Planalto nega a compra",
+      "fonte": "Aos Fatos / Boatos.org (checagem)",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        {
+          "icone": "🎬",
+          "texto": "O vídeo *junta imagens antigas* de Janja com as de outro imóvel"
+        },
+        {
+          "icone": "📐",
+          "texto": "A casa mostrada é um *projeto* de arquitetos do *Recife*"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "A *Secom* da Presidência *nega* que ela tenha comprado imóvel de luxo"
+        }
+      ],
+      "fonte": "Aos Fatos / Boatos.org (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

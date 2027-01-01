@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🌡️", "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Donatas Dabravolskas / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Natal de *calorão*: Rio pode chegar a *40°C*, e Inmet emite alerta máximo",
+      "sub": "Aviso de grande perigo vale até segunda (28)",
+      "fonte": "Agência Brasil / Poder360", "data": "23/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "O que *esperar*:",
+      "itens": [
+        { "icone": "🔥", "texto": "Áreas do Sudeste, Centro-Oeste e Nordeste: *5°C acima da média*" },
+        { "icone": "🏙️", "texto": "São Paulo: capital com *34 a 36°C* e interior perto de *39°C*" },
+        { "icone": "⛈️", "texto": "No *Rio Grande do Sul*, chuva até o Natal, sobretudo na fronteira com o Uruguai" }
+      ],
+      "fonte": "Inmet / Agência Brasil / Defesa Civil de SP", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "Como se *proteger*:",
+      "itens": [
+        { "icone": "💧", "texto": "Beba *água* ao longo do dia, mesmo sem sede" },
+        { "icone": "☀️", "texto": "Evite o *sol* nos horários mais quentes" },
+        { "icone": "👵", "texto": "Atenção a *crianças, idosos* e animais de estimação" }
+      ],
+      "fonte": "Defesa Civil de SP / g1", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5 }
+  ]
+}

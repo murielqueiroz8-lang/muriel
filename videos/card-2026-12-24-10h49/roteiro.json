@@ -1,0 +1,45 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🔎",
+      "texto": "É *falso* que vídeo de agentes de saúde na China seja uma ação *atual* contra o Mers",
+      "sub": "A gravação é de abril de 2022, em Xangai, na época de um surto de Covid-19",
+      "fonte": "Aos Fatos (checagem)",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        { "icone": "🏥", "texto": "A China confirmou *3 casos* de Mers em Urumqi, com *1 morte*" },
+        { "icone": "📋", "texto": "Até o boletim de 20/12, *nenhum caso secundário* tinha sido detectado" },
+        { "icone": "🌍", "texto": "A OMS classifica o risco global do Mers como *moderado* (avaliação de janeiro)" }
+      ],
+      "fonte": "OMS (20/12/2026) / Aos Fatos",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

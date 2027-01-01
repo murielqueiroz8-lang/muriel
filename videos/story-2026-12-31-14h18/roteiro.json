@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Música",
+      "icone": "🎤",
+      "texto": "Vai ter show! *U2*, *Bon Jovi* e *Sandy e Junior* estão confirmados no Brasil em 2027",
+      "sub": "Os três se apresentam em São Paulo; Bon Jovi toca no festival The Town, em setembro",
+      "fonte": "Estadão / InfoMoney",
+      "data": "31/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

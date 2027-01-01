@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "BC corta de 1,4% para 0,7% a previsão de *crescimento do PIB* em 2027",
+      "sub": "Relatório de Política Monetária também eleva as projeções de inflação",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

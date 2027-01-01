@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🛢️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Divulgação Petrobras / ABr / CC BY 3.0 BR / Wikimedia Commons",
+      "texto": "Produção de petróleo e gás do Brasil *cai 5,3%* em outubro e fica abaixo de 6 milhões de boe/dia",
+      "sub": "Boletim da ANP; Petrobras recuou 7% no mês",
+      "fonte": "CNN Brasil / InfoMoney (ANP)",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *mostra* o boletim:",
+      "itens": [
+        {
+          "icone": "📉",
+          "texto": "Brasil: *5,791 milhões* de boe/dia, queda de 5,3% sobre setembro"
+        },
+        {
+          "icone": "🛢️",
+          "texto": "Petrobras: *3,405 milhões* de boe/dia, recuo de 7%"
+        },
+        {
+          "icone": "🌊",
+          "texto": "Pré-sal responde por *82,1%* da produção total"
+        }
+      ],
+      "fonte": "CNN Brasil / InfoMoney (ANP)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

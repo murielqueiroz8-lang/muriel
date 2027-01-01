@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Governo informa volta de Letícia Villar e mais *cinco brasileiros* que estavam presos na *Rússia*",
+      "sub": "Houve expulsão pelas autoridades russas, após tratativas diplomáticas",
+      "fonte": "g1 / CNN Brasil",
+      "data": "27/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Itamaraty: Fwsbsb / Wikimedia Commons, CC BY-SA 4.0"
+    }
+  ]
+}

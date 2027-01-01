@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": false,
+  "cenas": [
+    { "type": "manchete", "categoria": "Salvador", "icone": "🕯️",
+      "texto": "Morre o sambista baiano *Walmir Lima*, autor de *Ilha de Maré*, aos 95 anos",
+      "sub": "Ele estava internado em Salvador, com complicações da Covid-19",
+      "fonte": "g1 / A Tarde / iBahia", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}

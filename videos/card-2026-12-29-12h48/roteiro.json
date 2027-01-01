@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏠",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons",
+      "texto": "Paga aluguel? O *IGP-M* fechou 2026 em alta de *6,73%*",
+      "sub": "Índice da FGV é usado para reajustar contratos",
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "E o *seu* aluguel?",
+      "itens": [
+        {
+          "icone": "📄",
+          "texto": "Olhe o contrato: muitos já trocaram o IGP-M pelo *IPCA*"
+        },
+        {
+          "icone": "🧮",
+          "texto": "Exemplo: R$ 1.000 corrigidos em 6,73% viram *R$ 1.067,30*"
+        },
+        {
+          "icone": "📈",
+          "texto": "Em 2025, o índice tinha *caído 1,05%*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Altas de *2026* dentro do índice:",
+      "itens": [
+        {
+          "icone": "🏭",
+          "texto": "Preços ao produtor: *7,23%*"
+        },
+        {
+          "icone": "🛒",
+          "texto": "Preços ao consumidor: *4,89%*"
+        },
+        {
+          "icone": "🧱",
+          "texto": "Custo da construção: *6,78%*"
+        }
+      ],
+      "fonte": "FGV, via g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

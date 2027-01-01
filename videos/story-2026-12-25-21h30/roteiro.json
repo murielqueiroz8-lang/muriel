@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌍",
+   "texto": "Na *Nigéria*, boato sobre doação de arroz no Natal termina em tumulto com *19 mortos*",
+   "sub": "Segundo a polícia, nenhuma distribuição acontecia; o caso é investigado",
+   "fonte": "g1 / Agência Brasil / Poder360",
+   "data": "25/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

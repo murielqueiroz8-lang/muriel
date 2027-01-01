@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌡️",
+      "texto": "São Paulo marca *34,9 graus* e bate o *recorde de calor* do ano",
+      "sub": "Medição do Inmet às 15h superou os 34,6 °C de 10 de janeiro",
+      "fonte": "g1 / Folha / Metrópoles", "data": "22/12/2026",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Wilfredo Rodríguez / CC BY-SA 4.0 / Wikimedia Commons", "duracao": 6.5 }
+  ]
+}

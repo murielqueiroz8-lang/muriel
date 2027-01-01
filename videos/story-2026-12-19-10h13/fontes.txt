@@ -1,0 +1,3 @@
+https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-alaga-ruas-e-arrasta-carros-em-jau-no-interior-de-sp.shtml
+https://www.estadao.com.br/sao-paulo/video-enxurrada-arrasta-carros-em-cidade-do-interior-de-sp-durante-temporal-npr/
+Checagem: matérias lidas com ler.py; fatos em consenso (13 bairros, carros arrastados, sem feridos, Defesa Civil); números divergentes (casas, mm) omitidos; busca de boato sem checagem contrária.

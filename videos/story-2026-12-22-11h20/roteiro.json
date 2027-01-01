@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "Bancos abrem só *2 horas* no dia 24 e *fecham* nos dias 25 e 31; *Pix* funciona",
+   "sub": "Dia 24: das 9h às 11h de Brasília · Agências também fecham em 1º/1",
+   "fonte": "g1 / Agência Brasil",
+   "data": "22/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

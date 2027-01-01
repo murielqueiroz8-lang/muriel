@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": ["Domingo da Política: toda semana um tema explicado de forma simples"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 13/12 · 09h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 13/12", "texto": "Por que mudar a *Constituição* é tão *difícil*?", "sub": "Entenda a PEC em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Quem propõe", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📖", "imagem": "foto1.jpg", "creditoImagem": "Foto: P - A - S / CC BY-SA 2.0 / Wikimedia Commons", "texto": "A *PEC* é a proposta que muda o texto da *Constituição*", "sub": "Não é uma lei comum", "fonte": "Constituição Federal", "data": "Art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem pode propor:", "itens": [
+    {"icone": "👥", "texto": "*Um terço* dos deputados ou dos senadores"},
+    {"icone": "🏛️", "texto": "O *presidente* ou mais da metade das *Assembleias* estaduais"}
+   ], "fonte": "Constituição Federal"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "A votação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "texto": "Cada Casa vota *duas vezes* e precisa de *três quintos* dos votos", "sub": "Lei comum só precisa de maioria simples", "fonte": "Constituição Federal · Senado Verifica", "data": "Art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Depois de aprovada:", "itens": [
+    {"icone": "✍️", "texto": "As *Mesas* da Câmara e do Senado *promulgam* a emenda"},
+    {"icone": "🚫", "texto": "O presidente *não sanciona* nem *veta*"}
+   ], "fonte": "Constituição Federal · Senado Verifica"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Os limites", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🛑", "texto": "Algumas *garantias* não podem ser abolidas nem por *PEC*", "sub": "São as chamadas cláusulas pétreas", "fonte": "Constituição Federal", "data": "Art. 60, § 4º"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Não podem acabar:", "itens": [
+    {"icone": "🇧🇷", "texto": "A *forma federativa* de Estado"},
+    {"icone": "🗳️", "texto": "O *voto* direto, secreto, universal e periódico"},
+    {"icone": "⚖️", "texto": "A *separação dos Poderes* e os *direitos individuais*"}
+   ], "fonte": "Constituição Federal"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Quantas vezes a Constituição já mudou?", "texto": "Desde 1988 foram *141 emendas*. A mais recente é de *16/10/2026*. E ela *não* pode ser emendada durante *intervenção federal*, estado de defesa ou de sítio.", "fonte": "Planalto · Gazeta Mercantil"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📈",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Marcos Elias de Oliveira Júnior / Public domain / Wikimedia Commons",
+   "texto": "Arrecadação federal bate *recorde* de R$ 253,9 bilhões em novembro",
+   "sub": "Maior valor para o mês desde 1995, diz a Receita Federal",
+   "fonte": "Agência Brasil / CNN Brasil / Folha",
+   "data": "18/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números* do mês:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Alta real de *6,84%* sobre novembro de 2025, já descontada a inflação"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "De janeiro a novembro: *R$ 2,899 trilhões*, também recorde"
+    },
+    {
+     "icone": "👷",
+     "texto": "Receita previdenciária somou *R$ 63,1 bi*, alta real de 3,14%"
+    }
+   ],
+   "fonte": "Agência Brasil / CNN Brasil / Folha",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *pesou* no resultado:",
+   "itens": [
+    {
+     "icone": "🛢️",
+     "texto": "*R$ 3,6 bi* do imposto de exportação sobre petróleo bruto"
+    },
+    {
+     "icone": "🏢",
+     "texto": "*R$ 8 bi* em pagamentos extraordinários de IRPJ e CSLL"
+    },
+    {
+     "icone": "💵",
+     "texto": "Esses fatores *não recorrentes* somam R$ 11,6 bi no mês"
+    }
+   ],
+   "fonte": "Agência Brasil / Receita Federal",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

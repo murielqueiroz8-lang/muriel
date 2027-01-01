@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🏚️",
+      "texto": "Casarão *tombado* de Santa Teresa, no Rio, desaba; não houve vítimas",
+      "sub": "Imóvel abandonado estava à venda",
+      "fonte": "g1 / Estadão",
+      "data": "04/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

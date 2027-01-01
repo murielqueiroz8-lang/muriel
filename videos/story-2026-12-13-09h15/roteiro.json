@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula embarca para o *G20*, em Miami, com reunião marcada com Xi Jinping",
+      "sub": "Cúpula é na segunda (14) e na terça (15); retorno previsto para quarta",
+      "fonte": "CNN Brasil / g1", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

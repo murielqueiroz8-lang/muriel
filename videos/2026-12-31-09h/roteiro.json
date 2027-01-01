@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula diz ter ficado “muito nervoso” com o ataque dos EUA a Cuba e cobra o Conselho de Segurança da ONU, informam CNN Brasil e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "A *gasolina* vai ficar mais cara? E o que *Marina* respondeu a Lula?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Combustíveis",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "duracao": 2.6
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "⛽",
+   "texto": "Governo mantém desoneração da gasolina e do etanol até o fim de janeiro",
+   "sub": "Desconto na gasolina cai de R$ 0,89 para R$ 0,79 por litro",
+   "fonte": "g1 / Ministério da Fazenda",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "Subsídio da gasolina cai *R$ 0,10* por litro a partir de 2027"
+    },
+    {
+     "icone": "🌽",
+     "texto": "No etanol hidratado, o *PIS/Cofins* segue zerado"
+    }
+   ],
+   "fonte": "g1 / Ministério da Fazenda"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🌳",
+   "texto": "Marina Silva responde a Lula: “não posso concordar que estou *cansada*”",
+   "sub": "Ela ficou fora do novo ministério",
+   "fonte": "g1 / Folha / Agência Brasil",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *dois lados*:",
+   "itens": [
+    {
+     "icone": "🎙️",
+     "texto": "Lula disse que ela *“está cansada de ser ministra”*"
+    },
+    {
+     "icone": "💬",
+     "texto": "Marina afirmou que continua *comprometida* com a causa ambiental"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌐",
+   "texto": "Trump avalia retomar *grandes ataques* contra o Irã, diz jornal americano",
+   "sub": "Ele ainda não tomou uma decisão, segundo autoridades ouvidas",
+   "fonte": "g1 / Folha / Estadão / CNN Brasil",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    {
+     "icone": "🪖",
+     "texto": "Israel elevou o nível de prontidão e está em *alerta máximo*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Assessores de Trump estão *divididos* sobre a utilidade"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Gasolina e etanol",
+    "Marina e Lula",
+    "Trump e o Irã"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

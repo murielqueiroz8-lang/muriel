@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🎰", "contador": "1/3",
+   "texto": "*AGU* pede *R$ 29,5 milhões* de *10 influenciadores* que divulgaram *bets*",
+   "sub": "Ação na Justiça Federal do DF cita propaganda feita após a proibição",
+   "fonte": "Agência Brasil e CNN Brasil", "data": "09/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "itens": [
+   {"icone": "💰", "texto": "Os valores vão de *R$ 127 mil* a *R$ 12 milhões* por pessoa"},
+   {"icone": "⚖️", "texto": "A AGU pede também *multa de R$ 50 mil* se houver reincidência"}],
+   "fonte": "Agência Brasil / CNN Brasil"},
+  {"type": "manchete", "categoria": "Política", "icone": "⚖️", "contador": "2/3",
+   "texto": "*CCJ do Senado* aprova projeto que torna *estupro* e *feminicídio* imprescritíveis",
+   "sub": "Foram 14 votos a favor e nenhum contra; texto segue para a Câmara",
+   "fonte": "g1, CNN Brasil e Metrópoles", "data": "09/12/2026"},
+  {"type": "fatos", "categoria": "Política", "itens": [
+   {"icone": "📜", "texto": "Hoje, só *racismo* e ação de *grupos armados* contra a democracia são imprescritíveis"},
+   {"icone": "🏛️", "texto": "Se não houver *recurso* ao plenário, o texto vai à *Câmara*"}],
+   "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Economia", "icone": "🏦", "contador": "3/3",
+   "texto": "*Felipe Salto* deixa a *Warren* para integrar a equipe de *Trabuco* na *Fazenda*",
+   "sub": "Ele fará parte da equipe de transição do futuro ministro",
+   "fonte": "CNN Brasil, Folha e Estadão", "data": "09/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "itens": [
+   {"icone": "📊", "texto": "Salto foi *secretário da Fazenda* de SP e diretor da *IFI* do Senado"}],
+   "fonte": "Folha / Estadão"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Economia", "icone": "💻", "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Gribiche (Rob Sinclair) / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "Câmara aprova por *311 a 160* projeto que amplia o poder do Cade sobre big techs",
+      "sub": "O texto segue para análise do Senado",
+      "fonte": "g1 / Estadão / Folha / Metrópoles", "data": "03/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Economia", "titulo": "O que o projeto *prevê*:",
+      "itens": [
+        { "icone": "🏢", "texto": "Cade poderá definir as plataformas de *relevância sistêmica*" },
+        { "icone": "💰", "texto": "Critério: faturamento acima de *R$ 5 bi* no Brasil ou *R$ 50 bi* no mundo" },
+        { "icone": "⚖️", "texto": "Relator diz que o texto *não permite* moderar conteúdo; a oposição fala em risco de censura" }
+      ],
+      "fonte": "g1 / Estadão / Metrópoles", "duracao": 6 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

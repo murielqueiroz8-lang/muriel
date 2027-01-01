@@ -1,0 +1,22 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Salvador", "icone": "⚽", "imagem": "foto1.jpg", "creditoImagem": "Foto: ME/Portal da Copa / CC BY 3.0 br / Wikimedia Commons",
+     "texto": "*Esporte Clube Bahia* completa *96 anos* neste 1º de janeiro",
+     "sub": "O Tricolor foi fundado em Salvador, em 1931", "fonte": "A Tarde / Bahia Notícias / BNews", "data": "01/01/2027", "duracao": 5},
+    {"type": "fatos", "categoria": "Salvador", "icone": "🏆", "titulo": "Dois títulos *brasileiros*:",
+     "itens": [
+       {"icone": "🥇", "texto": "*1959:* campeão sobre o Santos de Pelé"},
+       {"icone": "🥇", "texto": "*1988:* título sobre o Internacional"},
+       {"icone": "🌎", "texto": "Em *2027*, o clube vai disputar a *Libertadores*"}
+     ], "fonte": "A Tarde / Bahia Notícias / BNews", "duracao": 5},
+    {"type": "curiosidade", "categoria": "Salvador", "pergunta": "Você sabia?", "texto": "O Bahia foi campeão baiano já em *1931*, o ano em que nasceu.", "fonte": "A Tarde", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🤖",
+      "texto": "*Câmara* adia para fevereiro a votação do *marco legal da inteligência artificial*",
+      "sub": "Sem acordo entre governo e oposição, projeto fica para depois do recesso",
+      "fonte": "Metrópoles / Folha",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que se *sabe*:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "Urgência foi aprovada por *298 a 154* na semana passada"
+        },
+        {
+          "icone": "©️",
+          "texto": "Um dos pontos de maior divergência: *direitos autorais* no treino de IA"
+        },
+        {
+          "icone": "📅",
+          "texto": "Votação ficou para *fevereiro*, após o recesso que começa em *23/12*"
+        }
+      ],
+      "fonte": "Metrópoles / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

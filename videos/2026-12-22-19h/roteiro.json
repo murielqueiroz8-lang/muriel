@@ -1,0 +1,122 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "MPRJ denuncia quatro policiais do Bope por obstruir câmeras corporais na Operação Contenção, no Rio"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Vão *taxar o Pix* em 2027? A Receita respondeu",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "📱",
+   "fake": true,
+   "texto": "É *falso* que o *Pix* vai ser taxado em 2027",
+   "sub": "Mensagem mistura a reforma tributária com imposto sobre o Pix",
+   "fonte": "Boatos.org (checagem) / Receita Federal",
+   "data": "20/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "Receita: a CBS *não incide* sobre o Pix nem sobre o salário"
+    },
+    {
+     "icone": "🛒",
+     "texto": "O tributo recai sobre a *venda de bens e serviços*"
+    }
+   ],
+   "fonte": "Boatos.org / SouBrasília (cartilha da Receita)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "texto": "Dólar fecha *estável*, a *R$ 5,65*, com mercado de olho na inflação",
+   "sub": "Pouco volume antes do Natal; IPCA-15 sai nesta quarta",
+   "fonte": "InfoMoney / Poder360",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Como foi *o dia*:",
+   "itens": [
+    {
+     "icone": "💵",
+     "texto": "Dólar encerrou em *R$ 5,65*, queda de *0,01%*"
+    },
+    {
+     "icone": "📊",
+     "texto": "Quarta: *IPCA-15* no Brasil e *PCE* nos EUA"
+    }
+   ],
+   "fonte": "InfoMoney / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏐",
+   "texto": "Gabi Guimarães é eleita a *6ª melhor jogadora* de vôlei do mundo",
+   "sub": "Em 2024 e 2025, ela foi a 2ª; Júlia Bergmann ficou em 8º",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Pix não será taxado",
+    "Dólar a R$ 5,65",
+    "Gabi no top 6 do vôlei"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

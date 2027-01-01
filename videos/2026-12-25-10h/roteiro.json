@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Série de Harry Potter deixa boa primeira impressão, segundo Folha, BBC Brasil e g1",
+  "Papa Leão XIV alerta para os desafios da inteligência artificial no sermão de Natal, segundo CNN Brasil, Estadão e g1"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Sua *vacina da Covid* está *em dia*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Vacina da Covid",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "💉",
+   "texto": "Cerca de *95%* dos idosos e gestantes estão com a vacina da *Covid* atrasada",
+   "sub": "Ministério da Saúde alerta para alta de casos",
+   "fonte": "Agência Brasil / CNN Brasil",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *diz o ministério*:",
+   "itens": [
+    {
+     "icone": "👶",
+     "texto": "*90%* dos menores de 2 anos não tomaram dose alguma"
+    },
+    {
+     "icone": "🏥",
+     "texto": "A vacina é *gratuita* no SUS: procure uma UBS"
+    }
+   ],
+   "fonte": "Agência Brasil / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Calor em SP",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Clima",
+   "icone": "🥵",
+   "texto": "São Paulo pode bater *novo recorde de calor* neste Natal e no sábado",
+   "sub": "A capital já teve 3 recordes seguidos; na quinta (24) chegou a 36°C",
+   "fonte": "Folha / g1",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Clima",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "Recordes seguidos: *34,9°C*, *35,2°C* e *36°C*"
+    },
+    {
+     "icone": "☀️",
+     "texto": "Sábado pode ser o *dia mais quente do ano*: até 39°C"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Chips de IA",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "💻",
+   "texto": "China ameaça os EUA com *contramedidas* por lei de chips de IA",
+   "sub": "Pequim pede que Washington pare a tramitação do projeto",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *está em jogo*:",
+   "itens": [
+    {
+     "icone": "🇨🇳",
+     "texto": "A China diz que a lei foge do *acordo da trégua comercial*"
+    },
+    {
+     "icone": "🇺🇸",
+     "texto": "Trump tem até *1º de janeiro de 2027* para sancionar ou vetar"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Vacina da Covid atrasada",
+    "Recorde de calor em SP",
+    "China e a lei dos chips"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

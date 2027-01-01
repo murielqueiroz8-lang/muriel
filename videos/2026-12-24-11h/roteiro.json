@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Jornal inglês elege os 100 melhores do ano sem brasileiro no Top 10, segundo Estadão e InfoMoney"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quanto *vai ganhar* o brasileiro que recebe o *mínimo*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Salário mínimo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "Lula publica decreto: salário mínimo sobe para *R$ 1.743* em *2027*",
+   "sub": "Hoje o valor é de R$ 1.621",
+   "fonte": "Folha / Estadão",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Alta de *R$ 122*, ou *7,5%*, a partir de 1º de janeiro"
+    },
+    {
+     "icone": "👵",
+     "texto": "Muda o piso do *INSS* e o *BPC*"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "BBB 27",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "📺",
+   "texto": "MPF processa a Globo e pede *R$ 10 milhões* e regras de proteção no *BBB 27*",
+   "sub": "A Globo diz que já adota medidas parecidas",
+   "fonte": "Folha / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que o *MPF pede*:",
+   "itens": [
+    {
+     "icone": "⏱️",
+     "texto": "*Limite de tempo* nas provas e acesso a água, comida e banheiro"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A Globo chama o pedido de *censura prévia*"
+    }
+   ],
+   "fonte": "Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Richarlison",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Richarlison deixa o Tottenham e é anunciado pelo *Trabzonspor*, da Turquia",
+   "sub": "Contrato até 2029",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💶",
+     "texto": "Transferência de *8 milhões de euros*, cerca de R$ 48,3 milhões"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Ele se apresenta em *1º de janeiro*"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Salário mínimo de 2027",
+    "MPF e o BBB 27",
+    "Richarlison na Turquia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "ticker": [
+  "Dólar abre em baixa de 0,25%, cotado a R$ 5,57",
+  "Golpe do falso emprego no RS é alvo de operação em SP"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 02/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *investiga* quem e quanto *custa* a ponte?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "💉",
+   "texto": "PF investiga diretor da *Anvisa* por suposto esquema ligado às canetas emagrecedoras",
+   "sub": "Ele nega irregularidades; a investigação segue sob sigilo",
+   "fonte": "Poder360 / CNN Brasil / g1",
+   "data": "02/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Suspeita de *favorecer empresas* em importações"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "O diretor *nega* irregularidades"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "A Anvisa diz que *apura* o caso"
+    }
+   ],
+   "fonte": "Poder360 / CNN Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantas *doses* cabem nisso?",
+   "texto": "No 2º semestre de 2025, o Brasil importou cerca de *130 quilos* de insumos, o bastante para até *25 milhões de doses*.",
+   "fonte": "CNN Brasil / Anvisa"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🚗",
+   "texto": "Pedágio da *Ponte Rio-Niterói* sobe de R$ 6,60 para R$ 6,90 nos carros",
+   "sub": "Alta de 4,55%, aprovada pela ANTT",
+   "fonte": "g1 / CNN Brasil",
+   "data": "02/12/2026",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Marinelson Almeida - Traveling through Brazil / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Quem *paga* quanto:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "O reajuste foi adiado de *1º* para *2 de dezembro*"
+    },
+    {
+     "icone": "📈",
+     "texto": "A alta ficou abaixo do IPCA, de *4,63%*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⛪",
+   "texto": "Papa Leão 14 condena ataques a igrejas na *Cisjordânia* e chama os atos de *racistas*",
+   "sub": "Em Taybeh, colonos incendiaram a porta de uma igreja; Israel diz buscar os responsáveis",
+   "fonte": "CNN Brasil / Folha / Estadão",
+   "data": "02/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Anvisa e as canetas",
+    "Pedágio da ponte",
+    "Papa e as igrejas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

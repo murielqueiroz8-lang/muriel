@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Curiosidades",
+      "icone": "🌘",
+      "texto": "Sábado de Carnaval de 2027 terá eclipse com *anel de fogo*, visível no Brasil",
+      "sub": "6/2: anel completo só no extremo sul do RS. Nunca olhe sem filtro",
+      "fonte": "InfoMoney / Diario de Pernambuco",
+      "data": "07/12 e 12/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

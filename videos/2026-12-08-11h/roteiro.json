@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Economia","icone": "🏭","contador": "1/3",
+   "texto": "Lula sanciona lei com *R$ 13,5 bilhões* em crédito para empresas afetadas pelo *tarifaço*",
+   "sub": "Publicada no Diário Oficial desta terça (8)","fonte": "CNN Brasil e InfoMoney","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "🏦","texto": "O *BNDES* soma mais *R$ 9,1 bilhões* ao Programa *Brasil Soberano*"},
+    {"icone": "💳","texto": "As linhas de crédito terão *juros subsidiados*"}],
+   "fonte": "CNN Brasil / InfoMoney"},
+  {"type": "manchete","categoria": "Economia","icone": "🌾","contador": "2/3",
+   "texto": "Lula sanciona com *três vetos* a lei de *renegociação de dívidas rurais*",
+   "sub": "Texto e vetos saíram no Diário Oficial desta terça (8)","fonte": "Estadão e InfoMoney","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "📉","texto": "Vale para quem perdeu *renda de 30% ou mais* em *duas safras* entre 2019 e 2025"},
+    {"icone": "📝","texto": "A perda precisa de *laudo técnico*"}],
+   "fonte": "Estadão / InfoMoney"},
+  {"type": "manchete","categoria": "Música","icone": "🎤","contador": "3/3",
+   "texto": "*Sandy e Junior* abrem pré-venda de *seis shows extras* em São Paulo em 2027",
+   "sub": "Pré-venda começou às 10h, pela Ticketmaster","fonte": "Estadão e InfoMoney","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Música","itens": [
+    {"icone": "🎟️","texto": "Ingressos de *R$ 175 a R$ 690*; venda geral começa *amanhã (9)*"},
+    {"icone": "👥","texto": "Chegou a ter *363 mil pessoas* na fila virtual"}],
+   "fonte": "Estadão / InfoMoney"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "⚖️",
+      "texto": "Justiça suspende a posse de *Sergio Janikian* no Corinthians até uma perícia na eleição",
+      "sub": "Decisão é cautelar: a eleição de 28/11 não foi anulada",
+      "fonte": "CNN Brasil / Estadão", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}

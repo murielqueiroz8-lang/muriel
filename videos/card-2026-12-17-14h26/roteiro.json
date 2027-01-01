@@ -1,0 +1,27 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🚆",
+      "texto": "Primeiro *leilão* de ferrovia de cargas em cinco anos tem um único vencedor",
+      "sub": "Consórcio leva o Corredor Minas-Rio com outorga de R$ 300 mil",
+      "fonte": "g1 / Folha", "data": "17/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* nos trilhos:",
+      "itens": [
+        { "icone": "📏", "texto": "*Lote 1*: 626 km, de Iguatama (MG) a Barra Mansa (RJ)" },
+        { "icone": "⏳", "texto": "Autorização de *99 anos* para recuperar e operar" },
+        { "icone": "🛠️", "texto": "Projeto de recuperação em *até 2 anos* após o contrato" }
+      ],
+      "fonte": "g1 / Folha", "duracao": 5 },
+    { "type": "curiosidade", "categoria": "Brasil", "etiqueta": "VOCÊ SABIA?",
+      "pergunta": "Por que o lance mínimo era só R$ 1?",
+      "texto": "Um estudo da Infra S.A. mostrou retorno *negativo* de R$ 707,9 milhões em 30 anos. Por isso o governo fixou o mínimo em R$ 1.",
+      "fonte": "Folha", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

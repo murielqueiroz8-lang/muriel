@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "📊", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Boaventuravinicius / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "*IGP-10* sobe 0,65% em dezembro e fecha o ano com alta de *6,27%*",
+     "sub": "Resultado ficou um pouco abaixo do esperado, diz a FGV",
+     "fonte": "CNN Brasil / InfoMoney (Reuters)", "data": "15/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *mostra* o índice:",
+     "itens": [
+       {"icone": "🏭", "texto": "*Atacado (IPA-10):* alta de 0,71%, ante 0,94% em novembro"},
+       {"icone": "🛒", "texto": "*Consumidor (IPC-10):* alta de 0,66%, ante 0,33% em novembro"},
+       {"icone": "🏗️", "texto": "*Construção (INCC-10):* alta de 0,24%, ante 0,33% em novembro"}
+     ],
+     "fonte": "CNN Brasil / InfoMoney (Reuters)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

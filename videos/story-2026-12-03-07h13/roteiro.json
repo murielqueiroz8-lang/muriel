@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Acaba *hoje* o prazo para justificar a ausência no 1º turno das eleições",
+      "sub": "Pelo e-Título ou no cartório; sem justificar, há multa de R$ 3,51",
+      "fonte": "CNN Brasil / g1 / TSE", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

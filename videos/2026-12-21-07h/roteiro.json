@@ -1,0 +1,132 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Palmeiras vira sobre a Ferroviária e é pentacampeão do Paulistão Feminino",
+  "Corinthians e Yuri Alberto fecham acordo para evitar rescisão"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 21/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "notícia do dia · 21/12",
+   "texto": "Concurso de *R$ 22 mil* e a *reforma* que pode *esperar*",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Concurso da Receita",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "icone": "💼",
+   "texto": "*Receita Federal* abre inscrições para *146 vagas* com salário de até *R$ 22,9 mil*",
+   "sub": "Inscrições começam hoje, às 16h",
+   "fonte": "g1 e Folha",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O que você precisa saber:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Inscrições até *4 de fevereiro*, no site da *FGV*"
+    },
+    {
+     "icone": "🎓",
+     "texto": "Exige *ensino superior*, de qualquer área"
+    },
+    {
+     "icone": "📝",
+     "texto": "Provas em *21 de março de 2027*"
+    }
+   ],
+   "fonte": "g1 e Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Reforma tributária",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Economia",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Governo projeta *impacto fiscal* de até *R$ 11,3 bilhões* com *adiamento* da reforma tributária",
+   "sub": "Acordo propõe início em 1º de março",
+   "fonte": "Folha e Estadão",
+   "data": "20/12/2026"
+  },
+  {
+   "categoria": "Economia",
+   "type": "fatos",
+   "titulo": "O que o acordo prevê:",
+   "itens": [
+    {
+     "icone": "🗓️",
+     "texto": "Início em *1º de março*, e não em *1º de janeiro*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Impacto de *R$ 8,8 bi* a *R$ 11,3 bi* em 2027"
+    }
+   ],
+   "fonte": "Folha e Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Música",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Música",
+   "type": "manchete",
+   "icone": "🎤",
+   "texto": "Morre *Frankie Valli*, voz do *The Four Seasons* e de *Grease*, aos *92 anos*",
+   "sub": "Família confirmou em comunicado",
+   "fonte": "CNN Brasil, Folha e Estadão",
+   "data": "21/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "De onde veio o nome *Four Seasons*?",
+   "texto": "De um *bar de coquetéis* numa pista de boliche de Nova Jersey que *recusou* contratar o grupo.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Concurso da Receita",
+    "Reforma tributária",
+    "Frankie Valli"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

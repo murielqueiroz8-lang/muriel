@@ -1,0 +1,140 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Banco do Brasil fecha em alta de mais de 2% após indicação de Rossano Maranhão à presidência",
+  "Ataque russo deixa 223 mineradores presos sem eletricidade no subsolo, na Ucrânia"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *fecha* na virada e o que o *papa* pediu?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Feriado",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasil",
+   "bandeira": "🇧🇷",
+   "texto": "O que *abre* e o que *fecha* no Ano Novo",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "*Bancos* e *Bolsa* não abrem em 31/12 e 1º/01",
+   "sub": "Agências só voltam na segunda-feira, 4 de janeiro",
+   "fonte": "Poder360 / g1",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Na virada:",
+   "itens": [
+    {
+     "icone": "🏦",
+     "texto": "Agências *fechadas* até *4/01*"
+    },
+    {
+     "icone": "📱",
+     "texto": "*Pix* funciona *24 horas*"
+    },
+    {
+     "icone": "📈",
+     "texto": "*B3* sem pregão nos dois dias"
+    }
+   ],
+   "fonte": "Poder360 / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Búzios, RJ",
+   "bandeira": "🇧🇷",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "texto": "*Buscas* por goleiro do Santos continuam em Búzios",
+   "sub": "Acidente de lancha deixou 3 mortos, segundo a Polícia Civil",
+   "fonte": "g1 / BBC Brasil / Metrópoles",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que se *sabe*:",
+   "itens": [
+    "Buscas por *mar e ar*, com helicóptero e drones",
+    "Polícia Civil *apura* se havia excesso de peso",
+    "Santos *acompanha o caso* com as autoridades"
+   ],
+   "fonte": "g1 / BBC Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "texto": "*Papa Leão XIV* pede diálogo urgente entre EUA e Cuba",
+   "sub": "Pedido veio na audiência geral desta quarta-feira (30)",
+   "fonte": "CNN Brasil / g1",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "citacao",
+   "texto": "É mais urgente do que nunca que as autoridades dos Estados Unidos e de Cuba estabeleçam um diálogo sincero e construtivo",
+   "autor": "Papa Leão XIV",
+   "cargo": "Audiência geral, Vaticano",
+   "fonte": "CNN Brasil",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Feriado: bancos e Bolsa",
+    "Buscas em Búzios",
+    "Pedido do papa"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

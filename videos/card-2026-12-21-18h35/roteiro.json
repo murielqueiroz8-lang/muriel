@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Justiça",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Moraes já recalculou *170 penas* do *8 de Janeiro* com a Lei da Dosimetria",
+      "sub": "64 delas foram assinadas nesta segunda (21)",
+      "fonte": "Folha / CNN Brasil",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Justiça",
+      "titulo": "O que a *lei* muda:",
+      "itens": [
+        {
+          "icone": "➕",
+          "texto": "Golpe e abolição do Estado de Direito no mesmo contexto: penas *não se somam*; vale a maior, com acréscimo"
+        },
+        {
+          "icone": "👥",
+          "texto": "Crime em *multidão* pode ter redução de *1/3 a 2/3*, conforme o caso"
+        },
+        {
+          "icone": "📋",
+          "texto": "A revisão é *caso a caso* e não anula a condenação"
+        }
+      ],
+      "fonte": "g1 / Folha / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Justiça",
+      "titulo": "E na *prática*?",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "O STF confirmou a *validade* da lei na semana passada"
+        },
+        {
+          "icone": "🔓",
+          "texto": "Parte dos condenados pode passar ao *semiaberto*, se cumprir as condições"
+        },
+        {
+          "icone": "📌",
+          "texto": "Segundo o STF, a prioridade é para *presos* e penas menores"
+        }
+      ],
+      "fonte": "g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

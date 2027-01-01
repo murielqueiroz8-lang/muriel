@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil · Clima", "icone": "🥵",
+      "texto": "Calor extremo: mais de *100 milhões* de brasileiros estão sob alerta de *grande perigo*",
+      "sub": "Aviso do Inmet vale até segunda (28). Beba água e evite o sol forte",
+      "fonte": "g1 (levantamento) / CNN Brasil / Estadão", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

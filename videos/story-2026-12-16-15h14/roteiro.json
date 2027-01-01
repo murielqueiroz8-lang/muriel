@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Fica ligado", "icone": "🌪️", "fake": true,
+      "texto": "É *falso* que um tornado devastou Pernambuco em 13 de dezembro",
+      "sub": "Vídeos são de outros lugares; a Apac não registrou o fenômeno no estado",
+      "fonte": "Aos Fatos e Boatos.org (checagem)", "data": "16/12/2026", "duracao": 7 }
+  ]
+}

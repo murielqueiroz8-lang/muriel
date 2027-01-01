@@ -1,0 +1,159 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Linha 2-Verde do Metrô de SP opera com velocidade reduzida após falha",
+  "Homem levado por enxurrada em Cajamar (SP) é encontrado dormindo em casa"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que o *Banco Central* prevê para 2027? E por que o *Tietê* não é o *Tâmisa*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O Banco Central revisou o *PIB*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Banco Central corta projeção do *PIB* de 2027 de *1,4%* para *0,7%*",
+   "sub": "É o pior resultado em sete anos, segundo o g1",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Para 2026, a projeção caiu de *1,8%* para *1,7%*"
+    },
+    {
+     "icone": "🎯",
+     "texto": "Inflação só chega à meta de *3%* depois de *2029*, diz o BC"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Sebastião, SP",
+   "bandeira": "🇧🇷",
+   "texto": "A *Praia de Maresias* entra no circuito",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏄",
+   "texto": "Brasil terá *duas etapas* do Circuito Mundial de *Surfe* pela primeira vez em *2027*",
+   "sub": "Maresias (SP) se junta a Saquarema (RJ)",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "16/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Saquarema em *junho*, Maresias em *setembro*"
+    },
+    {
+     "icone": "🏆",
+     "texto": "O Brasil venceu *6 dos últimos 7* circuitos"
+    }
+   ],
+   "fonte": "Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "texto": "O *Tietê* segue poluído",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "🌊",
+   "texto": "Por que *Londres* limpou o *Tâmisa* e *São Paulo* ainda não limpou o *Tietê*?",
+   "sub": "O programa de despoluição do Tietê tem mais de 30 anos",
+   "fonte": "BBC Brasil / g1",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🦭",
+     "texto": "Nos anos 1950, o *Tâmisa* foi declarado *biologicamente morto*; hoje tem *focas*"
+    },
+    {
+     "icone": "🚫",
+     "texto": "O Tietê segue *impróprio* para pesca e lazer na capital"
+    }
+   ],
+   "fonte": "BBC Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "PIB de 2027",
+    "Surfe em Maresias",
+    "Tietê x Tâmisa"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

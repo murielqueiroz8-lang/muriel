@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Licença-paternidade *dobra* e passa a *10 dias* a partir de janeiro",
+      "sub": "15 dias em 2028 e 20 em 2029, se a meta fiscal for cumprida",
+      "fonte": "g1 / BBC Brasil / Agência Brasil",
+      "data": "23/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

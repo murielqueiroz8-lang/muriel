@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (STF): Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Quem defende a *União* na Justiça? É a *AGU*",
+      "sub": "A Advocacia-Geral da União é a advogada do governo federal",
+      "fonte": "Constituição Federal (Planalto)",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "O que a *AGU* faz:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Representa a *União* na Justiça e *fora dela*"
+        },
+        {
+          "icone": "📝",
+          "texto": "Dá *orientação jurídica* ao Poder *Executivo*"
+        },
+        {
+          "icone": "💰",
+          "texto": "Na cobrança de *impostos em dívida ativa*, quem atua é a *PGFN*"
+        }
+      ],
+      "fonte": "Constituição Federal (Planalto)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Quem *comanda*:",
+      "itens": [
+        {
+          "icone": "👤",
+          "texto": "O *Advogado-Geral da União*, de *livre nomeação* do presidente"
+        },
+        {
+          "icone": "📚",
+          "texto": "Mais de *35 anos*, notável saber jurídico e reputação ilibada"
+        },
+        {
+          "icone": "✅",
+          "texto": "As *carreiras* da AGU começam por *concurso público*"
+        }
+      ],
+      "fonte": "Constituição, art. 131",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

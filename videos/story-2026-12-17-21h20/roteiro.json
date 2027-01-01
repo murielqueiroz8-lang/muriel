@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇺🇸",
+      "texto": "Trump diz que seria *ótimo* uma chapa de Vance e Rubio em 2028, mas afirma que ainda é cedo",
+      "sub": "Nenhum dos dois anunciou candidatura; Trump não apontou favorito",
+      "fonte": "g1 / Folha / Estadão", "data": "17/12/2026", "duracao": 7 }
+  ]
+}

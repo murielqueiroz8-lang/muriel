@@ -1,0 +1,23 @@
+🌡️ O Rio de Janeiro está no nível 3 do protocolo de calor e a previsão para hoje chega a 40°C.
+
+🔥 Nível 3 desde as 12h35 de segunda (14), segundo a prefeitura
+📏 O nível 3 vale para 36°C a 40°C por pelo menos 3 dias
+🌧️ Frente fria deve chegar entre quarta e quinta; na quinta a máxima cai para cerca de 28°C
+💧 Cuidados: beber água mesmo sem sede, evitar o sol entre 10h e 16h, roupas leves e protetor solar
+
+Arrasta pro lado ➡️
+
+E aí, como está o calor aí na sua cidade? Conta nos comentários 👇
+
+Segue para notícias todo dia!
+
+#brasil #riodejaneiro #calor #clima #previsaodotempo #noticias #sereshu #rj
+
+Foto: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons
+
+---
+Fontes (não postar):
+- Folha: https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-pode-chegar-a-40c-nesta-terca-feira-15.shtml
+- CNN Brasil: https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-atinge-nivel-3-de-alerta-por-calor-extremo-perto-de-40oc/
+- Prefeitura/COR-Rio (via busca): https://cor.rio/
+Checagem: 2 veículos lidos com ler.py (Folha, CNN Brasil) + comunicado oficial da prefeitura citado por ambos; busca por boato/fake sobre calor no Rio não achou desmentido (só um boato de "megafuracão", outro assunto). 40°C é previsão do Climatempo, 39°C do Alerta Rio; dito como previsão. Sem pessoas na foto; tema não sensível.

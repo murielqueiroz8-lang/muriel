@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "texto": "Jammil faz show *gratuito* neste domingo na *Ponta de Humaitá*, em Salvador",
+      "sub": "Domingo, 27/12, a partir das 16h. Entrada gratuita",
+      "fonte": "A Tarde / Alô Alô Bahia",
+      "data": "24/12/2026",
+      "duracao": 6.5,
+      "urgente": "PLANTÃO"
+    }
+  ]
+}

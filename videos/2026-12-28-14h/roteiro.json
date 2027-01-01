@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Romero, ídolo do Corinthians, fecha com o clube que o revelou e volta a jogar com o irmão",
+  "Onda de calor coloca 49 cidades de MS em alerta vermelho de grande perigo"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Reforma adiada, calor e Cuba: o que *muda* agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "Cobrança de *CBS e IBS* da reforma tributária fica para 1º de março de 2027",
+   "sub": "Acordo foi homologado pelo ministro Dias Toffoli, do STF",
+   "fonte": "Agência Brasil / Estadão",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Janeiro e fevereiro seguem como *período de testes*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "Empresas devem *continuar destacando* a CBS nas notas"
+    }
+   ],
+   "fonte": "Agência Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🌡️",
+   "texto": "Ministério da Saúde *reforça orientações* contra o calor extremo",
+   "sub": "Idosos acamados são prioridade, diz o ministro Alexandre Padilha",
+   "fonte": "g1 / Metrópoles",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "Como *se proteger*:",
+   "itens": [
+    {
+     "icone": "💧",
+     "texto": "Beba água o dia todo, *mesmo sem sede*"
+    },
+    {
+     "icone": "🕘",
+     "texto": "Evite sair nas *horas mais quentes*"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Havana, Cuba",
+   "bandeira": "🇨🇺",
+   "texto": "Depois do *ataque dos EUA*, a ilha reage",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Cuba *rompe relações diplomáticas* com os EUA após o ataque a Havana",
+   "sub": "Governo Lula condenou a ação dos EUA",
+   "fonte": "g1 / Agência Brasil / CNN Brasil",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *foi anunciado*:",
+   "itens": [
+    {
+     "icone": "⏳",
+     "texto": "Prazo para *diplomatas americanos* deixarem Cuba"
+    },
+    {
+     "icone": "✈️",
+     "texto": "Voos de *repatriação* de cubanos suspensos"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Pedido de reunião de emergência na *ONU*"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Reforma tributária adiada",
+    "Orientações contra o calor",
+    "Cuba rompe com os EUA"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+https://g1.globo.com/economia/noticia/2026/12/18/banco-do-japao-eleva-taxa-de-juros-ao-maior-nivel-em-31-anos.ghtml
+https://www1.folha.uol.com.br/mercado/2026/12/bc-do-japao-eleva-taxa-de-juros-a-15-maior-nivel-em-31-anos.shtml
+https://www.metropoles.com/mundo/banco-central-do-japao-sobe-juros-a-15-ao-ano-maior-taxa-em-31-anos
+Checagem: g1 e Folha lidos com ler.py (1,5%, maior em 31 anos, 3a alta do ano, IPCA japones 2,6%); Metrópoles no grupo do feed. WebSearch de boato/fake sem checagem contraria.

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Tecnologia", "icone": "📱",
+      "texto": "*Instagram, WhatsApp e Facebook* ficam instáveis em vários países",
+      "sub": "Na madrugada de segunda; causa não explicada",
+      "fonte": "g1 / Folha / Estadão", "data": "14/12/2026", "duracao": 8.5 }
+  ]
+}

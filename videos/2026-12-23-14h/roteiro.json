@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "PF apreende cerca de R$ 2 milhões em dinheiro na bagagem de passageiro no Santos Dumont, segundo g1 e Estadão"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *comanda* a Fazenda de Lula e quem é o *novo técnico* do Botafogo?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💼",
+   "texto": "Trabuco confirma a *equipe da Fazenda*, com nomes aprovados por Lula",
+   "sub": "Time assume em janeiro de 2027",
+   "fonte": "g1 / CNN Brasil",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os nomes *confirmados*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*George Santoro*: secretário-executivo"
+    },
+    {
+     "icone": "💰",
+     "texto": "*Felipe Salto*: Tesouro Nacional"
+    },
+    {
+     "icone": "📈",
+     "texto": "*Samuel Pessôa*: Política Econômica"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "Que desafio vem aí?",
+   "texto": "O Banco Central projeta crescimento de só *0,7% em 2027*, o menor em sete anos.",
+   "etiqueta": "Você sabia?",
+   "fonte": "g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "Botafogo anuncia o uruguaio *Paulo Pezzolano* como técnico para a Série B",
+   "sub": "Ele substitui Tite, demitido após o rebaixamento",
+   "fonte": "Estadão / CNN Brasil",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Contrato *até dezembro de 2027*"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Foi campeão da *Série B de 2022* pelo Cruzeiro"
+    },
+    {
+     "icone": "🎯",
+     "texto": "Missão: *voltar à Série A*"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Famosos",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "👶",
+   "texto": "Nasce *Rio*, filho de Sabrina Sato e Nicolas Prattes, em São Paulo",
+   "sub": "Nascimento foi nesta quarta (23)",
+   "fonte": "g1 / Metrópoles",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏥",
+     "texto": "Parto na *Maternidade Pro Matre*, em SP"
+    },
+    {
+     "icone": "👧",
+     "texto": "*Zoe*, de 8 anos, virou irmã mais velha"
+    }
+   ],
+   "fonte": "g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Equipe da Fazenda",
+    "Técnico do Botafogo",
+    "Filho da Sabrina Sato"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

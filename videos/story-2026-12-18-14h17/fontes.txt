@@ -1,0 +1,3 @@
+https://f5.folha.uol.com.br/voceviu/2026/12/homenagem-a-rita-lee-desaparece-de-fachada-em-sp-artistas-querem-refazer-mural.shtml
+https://www.metropoles.com/sao-paulo/sou-mais-a-rita-lee-mural-em-homenagem-a-cantora-e-coberto-por-azulejos
+Checagem: Folha lida via ler.py, Metropoles lida via WebFetch; busca de boato sem nada contrario; sem foto.

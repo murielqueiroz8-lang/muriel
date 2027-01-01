@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Clima",
+   "icone": "🌡️",
+   "texto": "São Paulo chega a *37,2°C* e tem neste sábado a *maior temperatura do ano* na cidade",
+   "sub": "Marca foi na estação de Interlagos, na zona sul",
+   "fonte": "g1 (Inmet) / Estadão",
+   "data": "26/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

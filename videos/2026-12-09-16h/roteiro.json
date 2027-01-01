@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type":"manchete","categoria":"Política","icone":"🏛️","contador":"1/3",
+   "texto":"Senado diz ao *STF* que *Flávio Bolsonaro* não pediu autorização para sair do país",
+   "sub":"Ofício foi enviado ao ministro Flávio Dino; 14 emendas seguem suspensas",
+   "fonte":"g1, CNN Brasil e InfoMoney","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Política","itens":[
+   {"icone":"💰","texto":"As *14 emendas* somam *R$ 79,38 milhões*"},
+   {"icone":"🗳️","texto":"Ele votou *de forma remota* em *10 sessões*, diz o Senado"}],
+   "fonte":"g1 / CNN Brasil"},
+  {"type":"manchete","categoria":"Política","icone":"🏙️","contador":"2/3",
+   "texto":"*Nunes* pede reunião com *Lula* para liberar *R$ 2 bilhões* em empréstimos de *São Paulo*",
+   "sub":"Prefeito acusa o governo federal de boicote, sem apresentar provas",
+   "fonte":"g1 e Metrópoles","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Política","itens":[
+   {"icone":"🏦","texto":"Os créditos estão travados pelos *limites do CMN* para estados e municípios"},
+   {"icone":"📩","texto":"O g1 aguarda posicionamento da *Presidência*"}],
+   "fonte":"g1 / Metrópoles"},
+  {"type":"manchete","categoria":"Mundo","icone":"⚖️","contador":"3/3",
+   "texto":"*Meta* perde na Justiça da *UE* contra proibição de anúncios direcionados",
+   "sub":"Tribunal Geral confirma a decisão do órgão de proteção de dados do bloco",
+   "fonte":"CNN Brasil e InfoMoney (Reuters)","data":"09/12/2026"},
+  {"type":"fatos","categoria":"Mundo","itens":[
+   {"icone":"📢","texto":"A Meta diz que *vai analisar* se recorre da decisão"},
+   {"icone":"🇪🇺","texto":"O caso trata do modelo usado *antes de novembro de 2023*"}],
+   "fonte":"CNN Brasil / InfoMoney"},
+  {"type":"cta","texto":"Segue o *Seres HU* para notícias todo dia","botao":"Seguir","sub":"Brasil · Política · Economia · Mundo","rodape":"SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

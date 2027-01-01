@@ -1,0 +1,145 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Tiago Nunes, ex-Corinthians, é apresentado como técnico do Tigres, do México",
+  "Polícia faz operação contra braço armado de milícia na Baixada Fluminense"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 21/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "notícia do dia · 21/12",
+   "texto": "O *verão* chegou com *El Niño* e uma cidade virou alvo de *EUA e China*",
+   "sub": "3 notícias em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Verão",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "icone": "☀️",
+   "texto": "*Verão* começa hoje, às *17h50*, sob *El Niño* forte, com calor e chuva acima da média",
+   "sub": "Previsão vale para os próximos meses",
+   "fonte": "CNN Brasil e g1",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O que esperar:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "*Norte* e *Nordeste*: calor mais frequente"
+    },
+    {
+     "icone": "🌧️",
+     "texto": "*Sul* e *Sudeste*: chuva acima da média"
+    }
+   ],
+   "fonte": "CNN Brasil e g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Terras raras",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Economia",
+   "type": "manchete",
+   "icone": "⛏️",
+   "texto": "Cidade de *Goiás* com *terras raras* entra na disputa entre *EUA e China*",
+   "sub": "Mineradora Serra Verde foi comprada por empresa americana",
+   "fonte": "BBC News Brasil e g1",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Economia",
+   "type": "fatos",
+   "titulo": "O que mudou:",
+   "itens": [
+    {
+     "icone": "💵",
+     "texto": "Compra de *US$ 2,8 bilhões*"
+    },
+    {
+     "icone": "🚢",
+     "texto": "Exportação para a *China* foi encerrada"
+    },
+    {
+     "icone": "🏭",
+     "texto": "Governo quer *industrializar* no Brasil"
+    }
+   ],
+   "fonte": "BBC News Brasil e g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Nomes de bebês",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Brasil",
+   "type": "manchete",
+   "icone": "👶",
+   "texto": "*Helena* lidera nomes de bebês pelo *terceiro ano*; *Miguel* volta ao topo entre os meninos",
+   "sub": "Dados do Registro Civil até 15/12",
+   "fonte": "Folha e g1",
+   "data": "21/12/2026"
+  },
+  {
+   "categoria": "Brasil",
+   "type": "fatos",
+   "titulo": "O ranking de 2026:",
+   "itens": [
+    {
+     "icone": "🥇",
+     "texto": "*Helena*: 28.430 registros"
+    },
+    {
+     "icone": "🥈",
+     "texto": "*Cecília*: 21.246"
+    },
+    {
+     "icone": "🥉",
+     "texto": "*Miguel*: 20.831"
+    }
+   ],
+   "fonte": "Folha (Arpen-Brasil)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Verão com El Niño",
+    "Terras raras",
+    "Nomes de bebês"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

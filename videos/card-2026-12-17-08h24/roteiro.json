@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "🌾", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Senado aprova projeto que *adia* a cobrança de *IBS e CBS* sobre produtos do agro",
+     "sub": "Votação de 48 a 8; texto segue para a Câmara",
+     "fonte": "g1 / Estadão / Poder360", "data": "17/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda* na prática:",
+     "itens": [
+       {"icone": "🌾", "texto": "Produtor poderá *adiar* o imposto na venda de produtos in natura"},
+       {"icone": "🧾", "texto": "A escolha consta na *nota fiscal*, a cada operação"},
+       {"icone": "🏛️", "texto": "*Governo é contra* as emendas do relator e o texto vai à Câmara"}
+     ],
+     "fonte": "g1 / Estadão / Poder360", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dasfour2022 / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Lula confirma *Kassab* nas Cidades e *Fátima Bezerra* nas Mulheres",
+      "sub": "Anúncio foi feito neste sábado, em transmissão ao vivo",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "26/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "titulo": "Quem são os *confirmados*:",
+      "itens": [
+        {
+          "icone": "🏙️",
+          "texto": "*Gilberto Kassab*, presidente do PSD, foi prefeito de São Paulo"
+        },
+        {
+          "icone": "👤",
+          "texto": "*Fátima Bezerra* (PT) governou o Rio Grande do Norte"
+        },
+        {
+          "icone": "📋",
+          "texto": "Com os dois, são *20 nomes* confirmados para o próximo mandato"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "icone": "📅",
+      "titulo": "E os *outros nomes*?",
+      "itens": [
+        {
+          "icone": "🎆",
+          "texto": "Lula diz que vai anunciar parte deles na *virada do ano*"
+        },
+        {
+          "icone": "🗣️",
+          "texto": "“Já estou com quase todos escolhidos”, afirmou o presidente"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Ele cobrou que partidos com ministério *votem com o governo*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

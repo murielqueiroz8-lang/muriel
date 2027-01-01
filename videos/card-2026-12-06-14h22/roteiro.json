@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Eurico Zimbres / CC BY-SA 2.5 / Wikimedia Commons",
+      "texto": "O que é uma *CPI* e como ela é aberta no Congresso?",
+      "sub": "Comissão Parlamentar de Inquérito, sem juridiquês",
+      "fonte": "Constituição / Rádio Senado",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Para abrir uma CPI, são *3 requisitos*:",
+      "itens": [
+        {
+          "icone": "✍️",
+          "texto": "Pedido assinado por *1/3* dos membros: *171* deputados ou *27* senadores"
+        },
+        {
+          "icone": "🎯",
+          "texto": "Um *fato determinado* a investigar"
+        },
+        {
+          "icone": "⏳",
+          "texto": "*Prazo certo* de funcionamento"
+        }
+      ],
+      "fonte": "Constituição, art. 58 / Rádio Senado",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "O que a CPI *pode* fazer:",
+      "itens": [
+        {
+          "icone": "🔍",
+          "texto": "Poderes de investigação *próprios de autoridades judiciais*"
+        },
+        {
+          "icone": "🗣️",
+          "texto": "*Convocar* depoentes e pedir *quebra de sigilo*"
+        },
+        {
+          "icone": "📨",
+          "texto": "Ao fim, *encaminha* as conclusões ao *Ministério Público*"
+        }
+      ],
+      "fonte": "Constituição, art. 58 / Rádio Senado",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

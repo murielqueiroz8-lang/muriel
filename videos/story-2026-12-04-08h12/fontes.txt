@@ -1,0 +1,3 @@
+https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml
+https://www.bbc.com/portuguese/articles/ckj05nppm9v0o
+Checagem: matérias lidas (ler.py); WebSearch por boato/falso não achou desmentido; InfoMoney e Eco/Sapo confirmam a queda e o alerta da NSA. Fato verificado, sem boato.

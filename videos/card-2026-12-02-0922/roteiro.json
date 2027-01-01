@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "📉",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Spoladore / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*PIB* do Brasil cai 0,4% no 3º trimestre, a primeira queda desde 2021",
+      "sub": "Dado do IBGE interrompe 20 trimestres seguidos de alta",
+      "fonte": "g1 / Folha / InfoMoney",
+      "data": "02/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *puxou* o resultado:",
+      "itens": [
+        {
+          "icone": "🛒",
+          "texto": "*Serviços* caíram 0,4%, e o *comércio* recuou 1,3%"
+        },
+        {
+          "icone": "🌾",
+          "texto": "*Agropecuária* subiu 0,6% e *indústria*, 1%"
+        },
+        {
+          "icone": "📊",
+          "texto": "Em 12 meses, o PIB ainda cresce *2%*"
+        }
+      ],
+      "fonte": "g1 / Folha / InfoMoney",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

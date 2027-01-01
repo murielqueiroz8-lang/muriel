@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Salvador *proíbe* churrasqueira e som no *Porto da Barra* e anuncia energia cortada às 23h",
+      "sub": "Prefeitura cita brigas e tiros na praia",
+      "fonte": "g1 / Folha / A Tarde",
+      "data": "17/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *foi anunciado*:",
+      "itens": [
+        {
+          "icone": "🔇",
+          "texto": "*Churrasqueiras* e aparelhos de *som* proibidos na praia"
+        },
+        {
+          "icone": "🌙",
+          "texto": "Energia da praia cortada às *23h*, segundo o prefeito"
+        },
+        {
+          "icone": "🗣️",
+          "texto": "Governador e vereadora do PT *criticam* o apagão"
+        }
+      ],
+      "fonte": "g1 / Folha / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que *ainda falta* definir:",
+      "itens": [
+        {
+          "icone": "📋",
+          "texto": "Prefeitura *ainda discute* o alcance da medida, diz a Folha"
+        },
+        {
+          "icone": "🚓",
+          "texto": "Reunião com a *SSP-BA* tratou de ações conjuntas"
+        },
+        {
+          "icone": "💬",
+          "texto": "Jerônimo defende *mais policiais* e câmeras"
+        }
+      ],
+      "fonte": "Folha / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

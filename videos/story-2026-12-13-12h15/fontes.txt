@@ -1,0 +1,4 @@
+https://www12.senado.leg.br/noticias/materias/2026/11/04/congresso-preve-votar-orcamento-de-2027-ate-17-de-dezembro (Agência Senado, 04/11/2026: previsão de votar até 17/12; LDO antes; CMO)
+https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/cmo-aprova-relatorio-preliminar-do-orcamento-para-2027 (Agência Brasil, 26/11/2026: PLOA precisa ser votado até 23/12; passa pela CMO e depois plenário)
+https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027 (PLN 24/2026, oficial)
+Checagem: sem notícia política nova com 2+ veículos hoje (Lula/G20 já feito às 9h); Story de pauta oficial. Matérias lidas com ler.py; sem boato; datas "prevê" = calendário oficial, não resultado.

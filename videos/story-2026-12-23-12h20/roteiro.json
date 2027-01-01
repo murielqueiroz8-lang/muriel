@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Bahia", "icone": "☀️",
+      "texto": "Calor no Natal: *Bom Jesus da Lapa* pode chegar a *40°C* na véspera",
+      "sub": "Em Salvador, a Codesal prevê até 35°C. Hidrate-se!",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Fronteira / CC BY-SA 4.0 / Wikimedia Commons",
+      "fonte": "Alô Alô Bahia / Correio / A Tarde", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

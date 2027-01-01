@@ -1,0 +1,146 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Sabesp pede economia de água com calor recorde em SP, segundo Estadão e InfoMoney",
+  "Rei Charles diz que IA não deve ofuscar a humanidade, segundo CNN Brasil e InfoMoney"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Temporal *no Sul*, um *boato* fatal e Faustão *no Natal*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⛈️",
+   "texto": "Temporais no Natal afetam *quase 15 mil pessoas* no *Rio Grande do Sul*",
+   "sub": "Em Rosário do Sul, uma moradora de 66 anos morreu na enxurrada",
+   "fonte": "g1 / CNN Brasil",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🌧️",
+     "texto": "Rosário do Sul teve *125 mm* de chuva em 24 horas"
+    },
+    {
+     "icone": "🏠",
+     "texto": "Prefeitura fala em *1,5 mil a 2 mil* casas afetadas"
+    },
+    {
+     "icone": "📋",
+     "texto": "Defesa Civil estadual confirma *1 morte* e *2 feridos*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "📵",
+   "texto": "Boato sobre *distribuição de arroz* no Natal termina em tumulto com *19 mortos* na Nigéria",
+   "sub": "Polícia diz que nenhuma distribuição estava acontecendo",
+   "fonte": "g1 / Agência Brasil",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que a *polícia* diz:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Tumulto em *Calabar*, no sul do país"
+    },
+    {
+     "icone": "🚑",
+     "texto": "*19 mortos* e *12 feridos*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Causas do tumulto seguem *sob investigação*"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Famosos",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🎄",
+   "texto": "*Faustão* aparece sorrindo em foto de *Natal* com a família",
+   "sub": "Imagem foi publicada pelo filho João Silva no Instagram",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *mostra* a foto:",
+   "itens": [
+    {
+     "icone": "👨‍👩‍👧‍👦",
+     "texto": "Ele posa com a esposa, *Luciana Cardoso*, e os filhos"
+    },
+    {
+     "icone": "📺",
+     "texto": "Está *afastado da TV* desde 2023"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Temporais no RS",
+    "Boato na Nigéria",
+    "Faustão no Natal"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "TV",
+      "icone": "📺",
+      "texto": "*Carlos Alberto de Nóbrega*, 90, se aposenta e *A Praça é Nossa* fica só com reprises",
+      "sub": "Segundo o SBT, ele priorizou a saúde",
+      "fonte": "Estadão / Metrópoles / SBT",
+      "data": "11/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

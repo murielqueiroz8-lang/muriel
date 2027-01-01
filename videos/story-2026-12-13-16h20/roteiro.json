@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Presidente do IBGE defende uma *big tech pública* nacional",
+      "sub": "Pochmann propõe em artigo; não é decisão do governo",
+      "fonte": "g1 / Poder360",
+      "data": "13/12/2026",
+      "duracao": 7
+    }
+  ]
+}

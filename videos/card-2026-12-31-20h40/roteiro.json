@@ -1,0 +1,72 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasília",
+      "icone": "🚌",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "DF terá *ônibus e metrô de graça* no dia da *posse de Lula*",
+      "sub": "Decreto vale para terça-feira, 5 de janeiro",
+      "fonte": "Metrópoles / Poder360",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasília",
+      "titulo": "Como *funciona:*",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "Sem cobrança em *1º, 3 e 5 de janeiro*"
+        },
+        {
+          "icone": "💳",
+          "texto": "Passe o *cartão do transporte*; quem não tiver será liberado"
+        },
+        {
+          "icone": "🚫",
+          "texto": "Linhas do *Entorno* ficam de fora"
+        }
+      ],
+      "fonte": "Poder360 (com Agência Brasília)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasília",
+      "titulo": "No *dia da posse:*",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Cerimônia na *Esplanada dos Ministérios*"
+        },
+        {
+          "icone": "🚇",
+          "texto": "Metrô das *5h30* do dia 5 até as *4h* do dia 6"
+        }
+      ],
+      "fonte": "Metrópoles / Metrô-DF",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

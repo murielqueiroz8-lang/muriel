@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "🎤",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (Farol da Barra): Ruy Carvalho / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "*Festival Virada* começa hoje: quem sobe ao palco na *Boca do Rio*?",
+      "sub": "Entrada gratuita na Arena O Canto da Cidade",
+      "fonte": "A Tarde / Bahia.ba",
+      "data": "30/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🎶",
+      "titulo": "Palco principal, *a partir das 19h*:",
+      "itens": [
+        {
+          "icone": "🎸",
+          "texto": "*Durval Lelys* e *Pedro Sampaio*"
+        },
+        {
+          "icone": "🎤",
+          "texto": "*Pablo* e *Natanzinho Lima*"
+        },
+        {
+          "icone": "🥁",
+          "texto": "*Tony Salles*"
+        }
+      ],
+      "fonte": "A Tarde / Bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "titulo": "Antes de *sair de casa*:",
+      "itens": [
+        {
+          "icone": "🕡",
+          "texto": "*Palco Brisa* começa mais cedo, às *18h30*"
+        },
+        {
+          "icone": "🚌",
+          "texto": "Linhas especiais: *Acesso Norte, Pirajá e Pituaçu*"
+        },
+        {
+          "icone": "📺",
+          "texto": "De longe, dá para ver os shows pelo *YouTube*"
+        }
+      ],
+      "fonte": "A Tarde / Bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

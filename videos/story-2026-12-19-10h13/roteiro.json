@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🌧️",
+      "texto": "Enxurrada *arrasta carros* e alaga 13 bairros de Jaú, no interior de São Paulo",
+      "sub": "Defesa Civil: sem registro de feridos; fim de semana tem alerta de tempo severo",
+      "fonte": "Folha / Estadão",
+      "data": "19/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "ticker": [
+  "Domingo da Política: toda semana um tema do Brasil explicado de forma simples e neutra",
+  "Governador e prefeito têm mandato de 4 anos, segundo a Constituição (arts. 28 e 29)"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 29/11 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 29/11",
+   "texto": "Quem *manda* no seu estado e na sua cidade?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O governador",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *governador* comanda o Executivo do estado, com mandato de *4 anos*",
+   "sub": "Eleito junto com o vice, toma posse em 6 de janeiro",
+   "fonte": "Constituição Federal / Senado",
+   "data": "Art. 28"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "No estado, há também:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "O governador e o vice são *eleitos pelo voto direto*"
+    },
+    {
+     "icone": "📜",
+     "texto": "Cada estado tem sua *Constituição estadual*"
+    },
+    {
+     "icone": "🏢",
+     "texto": "As leis estaduais saem da *Assembleia Legislativa*"
+    }
+   ],
+   "fonte": "Constituição Federal, arts. 25 a 28"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O prefeito",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏙️",
+   "texto": "O *prefeito* administra o município, com mandato de *4 anos*",
+   "sub": "Prefeito, vice e vereadores são eleitos na mesma eleição",
+   "fonte": "Constituição Federal",
+   "data": "Art. 29"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "O município:",
+   "itens": [
+    {
+     "icone": "📖",
+     "texto": "Tem uma *lei orgânica*, a \"constituição\" da cidade"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Elege *prefeito*, vice e vereadores"
+    },
+    {
+     "icone": "🏘️",
+     "texto": "Cuida de *assuntos locais*, como o transporte da cidade"
+    }
+   ],
+   "fonte": "Constituição Federal, arts. 29 e 30"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Os vereadores",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🧑‍⚖️",
+   "texto": "A *Câmara de Vereadores* faz as leis do município e fiscaliza o prefeito",
+   "sub": "O número de vereadores é proporcional à população",
+   "fonte": "Constituição Federal",
+   "data": "Art. 29, IV e art. 31"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "1️⃣",
+     "texto": "O *governador* comanda o estado"
+    },
+    {
+     "icone": "2️⃣",
+     "texto": "O *prefeito* comanda a cidade"
+    },
+    {
+     "icone": "3️⃣",
+     "texto": "Os *vereadores* fazem as leis locais e fiscalizam"
+    }
+   ],
+   "fonte": "Constituição Federal, arts. 28 a 31"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantos *vereadores* pode ter uma cidade?",
+   "texto": "Depende da população: o teto vai de *9 vereadores*, em cidades pequenas, até *55*, nas maiores.",
+   "fonte": "Constituição Federal, art. 29, IV (EC 58/2009)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Como acompanhar seu deputado",
+    "Constituição",
+    "Partidos políticos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

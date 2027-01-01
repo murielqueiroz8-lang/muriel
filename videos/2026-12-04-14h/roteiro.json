@@ -1,0 +1,36 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🇺🇸",
+   "texto": "Trump diz que *não gostou das eleições* no Brasil, mas que gosta de Lula",
+   "sub": "Ele voltou a contestar o pleito, sem apresentar provas",
+   "fonte": "g1 / CNN Brasil / Folha", "data": "04/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *ele disse*:",
+   "itens": [
+    {"icone": "🗣️", "texto": "\"Eu gosto dele. Não gostei da eleição, porque achei que foi *injusta*\""},
+    {"icone": "✅", "texto": "O TSE confirmou o resultado: Lula teve *51,79%* dos votos válidos"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "manchete", "categoria": "Política", "icone": "👶",
+   "texto": "Câmara aprova *PEC da primeira infância* e texto segue para o Senado",
+   "sub": "Estado deverá criar políticas e serviços, como creches, para crianças até 6 anos",
+   "fonte": "CNN Brasil / Folha / Metrópoles", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "A *votação*:",
+   "itens": [
+    {"icone": "🗳️", "texto": "*448 votos a favor* e 3 contra no 1º turno; *465 a favor* no 2º"},
+    {"icone": "🏛️", "texto": "No Senado, a PEC precisa de *49 apoios* em cada turno"}
+   ], "fonte": "CNN Brasil / Folha"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🏆",
+   "texto": "Grêmio e Palmeiras decidem a *Copa do Brasil* no domingo, em Brasília",
+   "sub": "Jogo único no Mané Garrincha, às 16h, segundo a CNN Brasil",
+   "fonte": "CNN Brasil / Estadão", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "O que *está em jogo*:",
+   "itens": [
+    {"icone": "🏅", "texto": "O Grêmio busca o *hexa*; o Palmeiras, o *penta*"},
+    {"icone": "📹", "texto": "Novidade: o árbitro usará uma *câmera no corpo* (RefCam)"}
+   ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

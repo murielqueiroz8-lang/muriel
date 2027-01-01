@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Só *35,82%* das localidades indígenas têm internet, diz IBGE",
+      "sub": "38,86% não tinham nenhum meio de telecomunicação",
+      "fonte": "Agência Brasil / Poder360 / Metrópoles", "data": "07/12/2026", "duracao": 7 }
+  ]
+}

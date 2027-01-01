@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "🎗️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Jefferson Rudy/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Pela 1ª vez em 40 anos, *HIV, aids e mortes* caem ao mesmo tempo no Brasil",
+      "sub": "Dados do Ministério da Saúde, no Dia Mundial de Luta contra a Aids",
+      "fonte": "g1 / NC News / Metrópoles",
+      "data": "01/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que *mostram* os dados:",
+      "itens": [
+        { "icone": "📉", "texto": "Mortalidade por aids caiu de *5,3 para 3,4* por 100 mil em dez anos" },
+        { "icone": "🔢", "texto": "Casos de aids: *37.082* em 2025, contra 37.343 em 2024" },
+        { "icone": "⚠️", "texto": "Novas infecções por HIV ainda estão *acima de 2015*" }
+      ],
+      "fonte": "g1 / NC News",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

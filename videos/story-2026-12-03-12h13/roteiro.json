@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Congresso promulga a *PEC da Segurança Pública* e abre caminho para novo ministério",
+      "sub": "Planalto confirmou Alckmin no comando da nova pasta",
+      "fonte": "CNN Brasil / Poder360", "data": "03/12/2026", "duracao": 6.5 }
+  ]
+}

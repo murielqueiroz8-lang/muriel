@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": false,
+  "cenas": [
+    { "type": "manchete", "categoria": "Famosos", "icone": "🕊️",
+      "texto": "Morre aos 96 anos *Rogério Márcico*, ator e voz de Barney em Os Flintstones",
+      "sub": "Atuou em O Rei do Gado e morreu na sexta (25)",
+      "fonte": "g1 / Folha / Estadão", "data": "26/12/2026", "duracao": 6.5 }
+  ]
+}

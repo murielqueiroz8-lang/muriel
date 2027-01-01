@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Política", "icone": "🏥",
+   "texto": "Bolsonaro *deve receber alta* neste sábado, após 15 dias internado",
+   "sub": "Segundo a senadora eleita Michelle Bolsonaro; hospital ainda não confirmou",
+   "fonte": "Poder360 / Estadão / InfoMoney", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "📅", "texto": "Internado no *DF Star* desde *20 de novembro*"},
+    {"icone": "🩺", "texto": "Quadro de *obstrução intestinal* e *pneumonia*"}
+   ], "fonte": "Poder360 / Estadão / InfoMoney"},
+  {"type": "manchete", "categoria": "Saúde", "icone": "💪",
+   "texto": "Fisiculturista *Gorila Albino*, de 28 anos, sofre AVC e está em coma induzido",
+   "sub": "Informação foi divulgada pela família na sexta-feira (4)",
+   "fonte": "CNN Brasil / g1", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "O que a *família* disse:",
+   "itens": [
+    {"icone": "🙏", "texto": "Pediu *respeito* e orações"},
+    {"icone": "🏆", "texto": "Foi *3º lugar* no Mr. Olympia de 2023"}
+   ], "fonte": "CNN Brasil / g1"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽",
+   "texto": "Torcida do *Manchester United* bloqueia ônibus do time e atrasa jogo",
+   "sub": "Protesto contra a má fase do vice-lanterna da Premier League",
+   "fonte": "CNN Brasil / Estadão", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Como *foi*:",
+   "itens": [
+    {"icone": "⏱️", "texto": "O jogo contra o Coventry atrasou *quase 1 hora*"},
+    {"icone": "📉", "texto": "O time tem *1 vitória* em 13 jogos no campeonato"}
+   ], "fonte": "Estadão / CNN Brasil"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Bahia",
+      "icone": "🌡️",
+      "texto": "Onda de calor: *133 cidades* da Bahia seguem em *alerta vermelho* até terça-feira",
+      "sub": "Salvador está fora do aviso. Beba água e evite o sol forte",
+      "fonte": "g1 / A Tarde / iBahia · Inmet",
+      "data": "28/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

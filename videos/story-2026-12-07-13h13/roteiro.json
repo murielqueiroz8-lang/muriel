@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Saúde", "icone": "💊",
+      "texto": "Anvisa aprova a *primeira caneta* para controle de peso fabricada no Brasil",
+      "sub": "Ozivy, da EMS, é semaglutida; preço e chegada às farmácias ainda não foram divulgados",
+      "fonte": "Agência Brasil / CNN Brasil", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

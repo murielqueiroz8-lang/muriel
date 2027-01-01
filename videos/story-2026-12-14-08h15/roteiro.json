@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Famosos", "icone": "💃",
+      "texto": "*Mell Muzzillo* é a grande campeã da Dança dos Famosos 2026",
+      "sub": "Atriz levou o título na final de domingo, com 139,2 pontos",
+      "fonte": "g1 / Folha", "data": "14/12/2026", "duracao": 8.5 }
+  ]
+}

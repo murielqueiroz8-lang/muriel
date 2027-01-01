@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Domingo da Política", "icone": "🏛️",
+      "texto": "Você sabia? Para um impeachment, a Câmara precisa de *342 votos* e o Senado de 54 para condenar",
+      "sub": "São dois terços de 513 deputados e de 81 senadores",
+      "fonte": "Câmara / Agência Senado / Congresso em Foco", "data": "29/11/2026", "duracao": 6.5,
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons" }
+  ]
+}

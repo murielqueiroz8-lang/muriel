@@ -1,0 +1,67 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "💰",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Barão de Itararé / CC BY-SA 4.0 / Wikimedia Commons (recorte)",
+      "texto": "*PIS/Pasep:* prazo para sacar o abono termina em *30 de dezembro*",
+      "sub": "R$ 263,3 milhões ainda não foram retirados",
+      "fonte": "Ministério do Trabalho / Agência Brasil",
+      "data": "25/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Veja se é *com você*:",
+      "itens": [
+        {
+          "icone": "👷",
+          "texto": "Ano-base *2024*: renda média de até *R$ 2.766*, entre outras regras"
+        },
+        {
+          "icone": "💵",
+          "texto": "Valor de *R$ 136 a R$ 1.621*, conforme o tempo trabalhado"
+        },
+        {
+          "icone": "📱",
+          "texto": "Consulte na *Carteira de Trabalho Digital* ou no *gov.br*"
+        }
+      ],
+      "fonte": "Ministério do Trabalho / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏦",
+      "imagem": "foto2.jpg",
+      "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*PIS* sai pela Caixa; *Pasep*, pelo Banco do Brasil",
+      "sub": "Perdeu o prazo? O direito não some na hora: vale por 5 anos",
+      "fonte": "Ministério do Trabalho",
+      "data": "25/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

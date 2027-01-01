@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é o *recesso parlamentar* e por que o Congresso para em dezembro?",
+      "sub": "Em 2026, começa em 23 de dezembro",
+      "fonte": "Câmara dos Deputados / NC News",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Quando o Congresso *funciona*:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "De *2 de fevereiro a 17 de julho* e de *1º de agosto a 22 de dezembro*"
+        },
+        {
+          "icone": "⏸️",
+          "texto": "Recesso: *18 a 31 de julho* e de *23 de dezembro a 1º de fevereiro*"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "No recesso, *não há votações* em plenário"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição (art. 57)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "E se *precisar* votar algo?",
+      "itens": [
+        {
+          "icone": "📣",
+          "texto": "Presidente da República, da Câmara ou do Senado podem *convocar sessão extraordinária*"
+        },
+        {
+          "icone": "📌",
+          "texto": "Só se vota o *assunto da convocação*"
+        },
+        {
+          "icone": "⚡",
+          "texto": "*Medidas provisórias* em vigor entram na pauta"
+        }
+      ],
+      "fonte": "Câmara dos Deputados / Constituição (art. 57)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

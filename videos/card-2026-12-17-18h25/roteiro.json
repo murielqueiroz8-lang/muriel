@@ -1,0 +1,63 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "São Paulo",
+      "icone": "🍺",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Photograph by Mike Peel (www.mikepeel.net) / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Câmara de *São Paulo* aprova em 1º turno a volta da venda de *bebida alcoólica* nos estádios",
+      "sub": "Proibida desde 1996, a venda ainda depende de 2º turno e da Alesp",
+      "fonte": "Folha / CNN Brasil",
+      "data": "17/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "São Paulo",
+      "titulo": "O que *muda* (e o que *não muda* ainda):",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "Aprovado por *32 votos a 12*; falta o *2º turno*, previsto para 2027"
+        },
+        {
+          "icone": "🥤",
+          "texto": "Bebidas de até *15%* de teor alcoólico, só em *copos plásticos*"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "A lei *estadual* de 1996 segue valendo: precisa de mudança na *Alesp*"
+        }
+      ],
+      "fonte": "Folha / CNN Brasil",
+      "duracao": 6
+    },
+    {
+      "type": "curiosidade",
+      "pergunta": "Por que a venda foi *proibida*?",
+      "texto": "A proibição veio após a *briga de torcidas* de Palmeiras e São Paulo na decisão da *Supercopa de Juniores de 1995*, no *Pacaembu*. A lei estadual é de *1996*.",
+      "etiqueta": "Você sabia?",
+      "fonte": "Folha / CNN Brasil",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

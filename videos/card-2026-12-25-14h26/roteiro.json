@@ -1,0 +1,77 @@
+{
+  "estilo": "seres",
+  "enfeites": false,
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "💧",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Imagem de arquivo (Cantareira): CGOBT/INPE / CC BY-SA 2.0 / Wikimedia Commons",
+      "texto": "Com calor recorde, *Sabesp* pede que a população *economize água*",
+      "sub": "Há falta de água pontual na Grande SP e no interior",
+      "fonte": "Estadão / Exame",
+      "data": "25/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que está *acontecendo*:",
+      "itens": [
+        {
+          "icone": "🌡️",
+          "texto": "A capital fez *36,9°C* na quinta (24), recorde do ano"
+        },
+        {
+          "icone": "🚚",
+          "texto": "*Caminhões-pipa* reforçam o abastecimento"
+        },
+        {
+          "icone": "💧",
+          "texto": "Cantareira está em *75,9%*, mas a rede tem limite nos picos"
+        }
+      ],
+      "fonte": "Estadão / Exame",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que a Sabesp *pede*:",
+      "itens": [
+        {
+          "icone": "✅",
+          "texto": "*Priorizar* as atividades essenciais"
+        },
+        {
+          "icone": "🚫",
+          "texto": "*Evitar* desperdícios de água"
+        },
+        {
+          "icone": "☀️",
+          "texto": "Calor deve seguir ao menos até *domingo (27)*, diz o Inmet"
+        }
+      ],
+      "fonte": "Estadão / Exame",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

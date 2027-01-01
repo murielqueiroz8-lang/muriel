@@ -1,0 +1,142 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Desemprego cai a 5%, menor taxa da série do IBGE, e ocupação bate recorde"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Aluguel, *R$ 80 mil* por amendoim e líder de 11 anos: o que rolou?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "📈",
+   "texto": "IGP-M sobe *0,43%* em dezembro e fecha 2026 com alta de 6,73%",
+   "sub": "Índice que reajusta aluguéis desacelerou menos do que o esperado, diz a FGV",
+   "fonte": "InfoMoney / Folha / CNN Brasil",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *você precisa saber*:",
+   "itens": [
+    {
+     "icone": "🎯",
+     "texto": "Mercado esperava alta de *0,38%* (pesquisa da Reuters)"
+    },
+    {
+     "icone": "📉",
+     "texto": "Em novembro, o índice tinha subido *1,24%*"
+    }
+   ],
+   "fonte": "InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Copacabana, Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🥜",
+   "texto": "Justiça mantém preso homem que cobrou quase *R$ 80 mil* por pacote de amendoim",
+   "sub": "Prisão em flagrante virou preventiva em audiência de custódia nesta terça",
+   "fonte": "Agência Brasil / Metrópoles",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💸",
+     "texto": "Turista filipino foi cobrado por um pacote que custava *R$ 20*"
+    },
+    {
+     "icone": "🚔",
+     "texto": "Preso na sexta (25) pela *Força Municipal*"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🛕",
+   "texto": "Mongólia entroniza menino de *11 anos* como líder espiritual budista",
+   "sub": "Ele é o 10º Bogd; cerimônia ocorreu em Ulan Bator e a China protestou",
+   "fonte": "g1 / Folha",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "👦",
+     "texto": "Nascido nos *EUA*, foi apresentado pelo Dalai Lama em 2023"
+    },
+    {
+     "icone": "🇨🇳",
+     "texto": "*Pequim* pediu que a Mongólia leve em conta sua posição"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "IGP-M e os aluguéis",
+    "R$ 80 mil por amendoim",
+    "Líder budista de 11 anos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

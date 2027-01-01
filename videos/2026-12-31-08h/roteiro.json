@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula diz que vai chamar Marina Silva para conversar e quer que ela represente o Brasil no exterior, informam CNN Brasil e Agência Brasil"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *venceu* a São Silvestre? E quantas *mulheres* terá o novo ministério?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "São Silvestre",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "duracao": 2.6
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🏃",
+   "texto": "Quênia domina a *101ª São Silvestre*; brasileira Nubia de Oliveira fica em *3º*",
+   "sub": "Sheila Chepkirui vence a prova feminina em 50min40s",
+   "fonte": "CNN Brasil / Estadão / Metrópoles",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🥇",
+     "texto": "Sheila Chepkirui, do *Quênia*, venceu os 15 km pela primeira vez"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "O Brasil segue sem vencer a prova *feminina* desde 2006"
+    }
+   ],
+   "fonte": "CNN Brasil / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Governo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Novo ministério de Lula terá *10 mulheres* entre *41 ministros*",
+   "sub": "Participação feminina cai de 29,7% para 24,4%",
+   "fonte": "g1 / Folha",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "No início de 2023, eram *11 mulheres* entre *37 ministros*"
+    },
+    {
+     "icone": "🆕",
+     "texto": "Entram Luciana Santos, Joênia Wapichana e Fernanda Machiaveli"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "✈️",
+   "texto": "CMN define regras de crédito de até *R$ 3 bilhões* para companhias aéreas",
+   "sub": "Linha vale para 2027 e será operada pelo Banco do Brasil",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "As *regras*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Teto de *R$ 972 milhões* para quem tem mais de 5% do mercado"
+    },
+    {
+     "icone": "📅",
+     "texto": "Pagamento até *17 de dezembro de 2027*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "São Silvestre",
+    "Mulheres no ministério",
+    "Crédito às aéreas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

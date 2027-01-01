@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🌡️",
+      "texto": "Inmet emite alerta de *grande perigo* por onda de calor em 12 estados e no DF",
+      "sub": "Vale até segunda (28), com 5°C acima da média. Beba água!",
+      "fonte": "Inmet / g1 / Estadão", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

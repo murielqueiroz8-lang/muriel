@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "💡",
+      "texto": "Rio passa a véspera de Natal com mais de *35 mil imóveis sem luz* em pleno calor extremo",
+      "sub": "Só na capital, às 12h33, segundo a Light",
+      "fonte": "Super Rádio Tupi / Poder360", "data": "24/12/2026", "duracao": 6.5 }
+  ]
+}

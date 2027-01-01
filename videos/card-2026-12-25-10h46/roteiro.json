@@ -1,0 +1,77 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🦠",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Jefferson Rudy/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "É *falso* o áudio de que há uma Ômicron sem vacina se espalhando",
+      "sub": "A gravação é de 2021 e voltou a circular",
+      "fonte": "Checagem: Boatos.org",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade* hoje:",
+      "itens": [
+        {
+          "icone": "🔬",
+          "texto": "A variante mais comum agora é a *PJ.2.1*"
+        },
+        {
+          "icone": "📊",
+          "texto": "Foi *66%* das amostras de 15/11 a 12/12"
+        },
+        {
+          "icone": "🩺",
+          "texto": "Vacinas atuais *seguem eficazes*; sem sinal de mais gravidade"
+        }
+      ],
+      "fonte": "Fiocruz, via g1 / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Mas fique *atento*:",
+      "itens": [
+        {
+          "icone": "📈",
+          "texto": "Casos de covid estão *em alta*"
+        },
+        {
+          "icone": "💉",
+          "texto": "*95%* dos idosos e gestantes não estão com a vacina em dia"
+        },
+        {
+          "icone": "🏥",
+          "texto": "Confira sua dose no *posto de saúde*"
+        }
+      ],
+      "fonte": "Ministério da Saúde, via Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

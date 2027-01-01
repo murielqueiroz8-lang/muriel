@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Lula diz que não há *pressa* para indicar uma ministra negra ao STF: terá quatro indicações a fazer",
+      "sub": "Declaração foi em Montevidéu, ao ler um cartaz na plateia",
+      "fonte": "g1 / Folha / Estadão", "data": "04/12/2026",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons", "duracao": 6.5 }
+  ]
+}

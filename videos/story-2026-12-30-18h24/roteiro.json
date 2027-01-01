@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Brasil pede que os EUA desistam de nova *tarifa de 10%* sobre aviões brasileiros",
+      "sub": "Governo diz que a medida prejudicaria a própria indústria americana",
+      "fonte": "Folha / Metrópoles", "data": "30/12/2026", "duracao": 9 }
+  ]
+}

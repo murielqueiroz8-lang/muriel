@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Gaza: mortes chegam a 75 mil desde o início da guerra, diz Hamas"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "*1.940 cidades* em alerta e Rio sem luz: o que está rolando?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Inmet mantém *aviso vermelho* de calor para 1.940 cidades",
+   "sub": "Alerta vale até 23h59 desta terça; dez estados e o DF estão em grande perigo",
+   "fonte": "Folha / g1 / Inmet",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *você precisa saber*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Mais cidades: *Minas (787)* e *São Paulo (642)*"
+    },
+    {
+     "icone": "🔥",
+     "texto": "Rio chegou ao *Calor 5* pela 1ª vez em 23/12"
+    }
+   ],
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "💡",
+   "texto": "Rio começa terça com *37.740 clientes* sem luz, diz painel da Light",
+   "sub": "1.156 estão sem energia há mais de 48 horas",
+   "fonte": "g1 / Poder360",
+   "data": "29/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "*Copacabana, Ipanema e Leblon* somam mais da metade dos casos"
+    },
+    {
+     "icone": "🔥",
+     "texto": "A Light cita *sobrecarga* pelo calor: consumo *140%* acima da média"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇫🇮",
+   "texto": "Putin pede desculpas à Finlândia por míssil russo abatido",
+   "sub": "Ele atribuiu a invasão do espaço aéreo a uma falha técnica",
+   "fonte": "g1 / Folha",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🚀",
+     "texto": "O míssil *Kh-101* foi abatido em *23 de dezembro*"
+    },
+    {
+     "icone": "📞",
+     "texto": "Putin ligou ao presidente *Stubb* por 45 minutos"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Calor e alerta vermelho",
+    "Rio sem luz",
+    "Putin e a Finlândia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

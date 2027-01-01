@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete", "categoria": "Saúde", "icone": "💊", "contador": "1/3",
+   "texto": "Anvisa aprova *primeira caneta* para obesidade feita no Brasil",
+   "sub": "Ozivy, da EMS, usa semaglutida e foi registrado no Diário Oficial",
+   "fonte": "Agência Brasil / CNN Brasil", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Saúde", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🏭", "texto": "Produzida no Brasil, com insumo *vindo da China*"},
+    {"icone": "⚕️", "texto": "Só com *prescrição* médica; preço ainda não saiu"}
+   ], "fonte": "Agência Brasil / CNN Brasil"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🤝", "contador": "2/3",
+   "texto": "Zelensky diz que *iria a encontro* com Putin se Lula organizar",
+   "sub": "Fala foi ao ar no Fantástico, da TV Globo, no domingo (6)",
+   "fonte": "CNN Brasil / InfoMoney", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *ele disse*:",
+   "itens": [
+    {"icone": "🇧🇷", "texto": "O Brasil tem *voz forte* na América Latina"},
+    {"icone": "🗺️", "texto": "Descartou ceder o *Donbass* em acordo"}
+   ], "fonte": "CNN Brasil / InfoMoney"},
+  {"type": "manchete", "categoria": "Entretenimento", "icone": "🏆", "contador": "3/3",
+   "texto": "Globo de Ouro indica *A Odisseia* e deixa o Brasil de fora",
+   "sub": "Filme de Nolan lidera com nove indicações; cerimônia é em 10 de janeiro",
+   "fonte": "g1 / Folha / Estadão", "data": "07/12/2026"},
+  {"type": "fatos", "categoria": "Entretenimento", "titulo": "O que *importa*:",
+   "itens": [
+    {"icone": "🎬", "texto": "Brasil estava na disputa *havia 2 anos*"},
+    {"icone": "🎞️", "texto": "Agora busca vaga no *Oscar* com Feito Pipa"}
+   ], "fonte": "Estadão / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo"}
+ ]
+}

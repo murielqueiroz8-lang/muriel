@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Energia", "icone": "🔋",
+      "texto": "Primeiro leilão de baterias do Brasil é *suspenso* após dificuldade de acesso à plataforma",
+      "sub": "Empresas pediram a suspensão; CCEE e Aneel apuram a causa",
+      "fonte": "CNN Brasil / InfoMoney / Poder360", "data": "02/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Energia", "titulo": "O que *se sabe*:",
+      "itens": [
+        { "icone": "⏱️", "texto": "Começou às *10h* e parou a pedido de participantes" },
+        { "icone": "🔍", "texto": "CCEE e Aneel *apuram* a causa do problema" },
+        { "icone": "⏭️", "texto": "Segundo leilão, sem exigência de conteúdo nacional, na *sexta (4)*" }
+      ],
+      "fonte": "CNN Brasil / InfoMoney / Poder360", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

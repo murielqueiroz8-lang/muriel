@@ -1,0 +1,57 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Maioria *simples*, *absoluta* e *qualificada*: qual é a diferença?",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "Senado Federal / Congresso Nacional",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "*Simples* x *absoluta*:",
+      "itens": [
+        {"icone": "🙋", "texto": "*Simples*: mais da metade dos *presentes*, com a maioria da Casa em plenário. Vale para lei ordinária"},
+        {"icone": "🔢", "texto": "*Absoluta*: mais da metade de *todos* os membros. São *257* deputados e *41* senadores"},
+        {"icone": "📜", "texto": "A absoluta é exigida, por exemplo, para *lei complementar*"}
+      ],
+      "fonte": "Senado Federal / Congresso Nacional",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "As maiorias *qualificadas*:",
+      "itens": [
+        {"icone": "📖", "texto": "*Três quintos*: *308* deputados e *49* senadores, em dois turnos. É o caso da *PEC*"},
+        {"icone": "⚖️", "texto": "*Dois terços*: *342* deputados e *54* senadores. Vale no *impeachment*"}
+      ],
+      "fonte": "Senado Federal / Turim",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🦃",
+      "texto": "Na véspera do Natal de 2025, peru e Chester saíram *16% mais baratos* em São Paulo",
+      "sub": "Estudo da Hypr compara com a 1ª quinzena de dezembro; pernil subiu",
+      "fonte": "CNN Brasil / Folha", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "icone": "🎄", "fake": true,
+     "texto": "É *falso* que a *Sadia* esteja distribuindo 10 mil *kits de Natal*",
+     "sub": "É golpe: o site falso pede dados e cobra frete por Pix",
+     "fonte": "g1 Fato ou Fake / Lupa (checagem)", "data": "17/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "🏢", "texto": "A *Sadia* diz que *não tem* promoção de kits ou quiz nesse período"},
+       {"icone": "💸", "texto": "O golpe cobra *frete de R$ 39 a R$ 56,90*, só por *Pix*, e pede CPF e outros dados"},
+       {"icone": "🛒", "texto": "A empresa orienta comprar kits só nos *sites oficiais*"}
+     ],
+     "fonte": "g1 Fato ou Fake / Lupa (checagem)", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Como *se proteger*:",
+     "itens": [
+       {"icone": "🔗", "texto": "*Desconfie* de prêmio grátis que pede quiz, roleta e frete"},
+       {"icone": "🚫", "texto": "*Não* informe CPF nem pague *Pix* para receber brinde"},
+       {"icone": "📣", "texto": "*Denuncie* o anúncio na própria rede social"}
+     ],
+     "fonte": "g1 Fato ou Fake / Lupa (checagem)", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌎",
+      "texto": "Trump oferecerá *jantar* a Xi Jinping no fim da cúpula do G20, em Miami, na terça",
+      "sub": "Trégua comercial EUA–China vence em 10/01 e deve entrar na pauta",
+      "fonte": "CNN Brasil / g1 / InfoMoney (Reuters)", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}

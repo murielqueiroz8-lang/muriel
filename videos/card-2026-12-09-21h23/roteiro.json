@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Cultura", "icone": "🎓", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: rvcroffi / CC BY 2.0 / Wikimedia Commons",
+     "texto": "*Gilberto Gil* recebe o título de doutor honoris causa da *USP*",
+     "sub": "Cerimônia na Cidade Universitária, em São Paulo",
+     "fonte": "g1 / Agência Brasil / Estadão / Folha", "data": "09/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Cultura", "titulo": "O que *marcou* a cerimônia:",
+     "itens": [
+       {"icone": "🏅", "texto": "É o *14º título* de doutor honoris causa da carreira de Gil"},
+       {"icone": "🎻", "texto": "A *Orquestra de Câmara da USP* tocou \"Drão\" e \"Expresso 2222\""},
+       {"icone": "🎤", "texto": "Gil é o *2º músico* brasileiro a receber a honraria da USP, depois de *Marisa Monte*"}
+     ],
+     "fonte": "g1 / Agência Brasil", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

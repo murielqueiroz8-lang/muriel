@@ -1,0 +1,139 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula diz que vai enviar ao Congresso, na segunda (14), projeto contra supersalários",
+  "Palmeiras perde nos pênaltis para o Mamelodi e está fora da Copa Intercontinental"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Fica ligado: o que *circula* e o que é *verdade*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "💊",
+   "fake": true,
+   "texto": "É *golpe* o vídeo de *Drauzio Varella* que promete curar diabetes",
+   "sub": "Lupa: é deepfake feito com IA para vender cápsulas sem registro na Anvisa",
+   "fonte": "Lupa (checagem)",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "🤖",
+     "texto": "A imagem e a voz foram criadas por *IA*"
+    },
+    {
+     "icone": "🚫",
+     "texto": "Drauzio *não faz propaganda* de remédios"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "A Anvisa orienta *desconfiar* de cura milagrosa"
+    }
+   ],
+   "fonte": "Lupa / Anvisa"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "💉",
+   "fake": true,
+   "texto": "É *falso* que a população esteja sendo *coagida* a tomar vacina da Covid",
+   "sub": "Lupa: o Ministério da Saúde recomenda a vacinação, não obriga",
+   "fonte": "Lupa (checagem)",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Covid responde por *58%* das mortes por SRAG"
+    },
+    {
+     "icone": "🧪",
+     "texto": "As vacinas passaram por *testes* antes do uso geral"
+    },
+    {
+     "icone": "🏥",
+     "texto": "O SUS oferece vacinas contra *casos graves*"
+    }
+   ],
+   "fonte": "Lupa / Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Fica ligado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "icone": "📱",
+   "texto": "Figurinhas com *áudio* do WhatsApp invadem celular? *Não há evidência*",
+   "sub": "g1 Fato ou Fake: a Meta diz não ter visto provas dessas alegações",
+   "fonte": "g1 Fato ou Fake",
+   "data": "11/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Fica ligado",
+   "pergunta": "Qual é o *risco real*?",
+   "texto": "Golpistas pedem o *código de seis dígitos* para liberar pacotes de figurinhas. Nunca passe esse código.",
+   "fonte": "g1 Fato ou Fake"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual checagem *mais* te surpreendeu?",
+   "opcoes": [
+    "Golpe do Drauzio",
+    "Vacina da Covid",
+    "Figurinhas do Zap"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

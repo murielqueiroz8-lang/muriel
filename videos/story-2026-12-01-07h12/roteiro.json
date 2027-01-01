@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Bolsa Família de dezembro será pago nos dias *10, 11 e 14*, conforme o final do NIS",
+      "sub": "Piso é de R$ 691 por família; consulte no app Caixa Tem",
+      "fonte": "g1 / Folha", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": [
+    "Rio tem chuva forte após máxima de 38,1°C; Defesa Civil envia alerta severo",
+    "BH: Defesa Civil emite novo alerta de risco alto para onda de calor"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 19/12 · 20h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "Fim de um *clássico* da TV e um *golaço* em 33 segundos?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "TV",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "TV",
+      "icone": "🎭",
+      "texto": "Carlos Alberto diz que *faltou diálogo* no fim de *A Praça É Nossa*",
+      "sub": "Humorista de 90 anos publicou carta aberta neste sábado",
+      "fonte": "Folha / Estadão",
+      "data": "19/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "TV",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {
+          "icone": "✍️",
+          "texto": "Ele diz que o fim *não seria por dinheiro*"
+        },
+        {
+          "icone": "📺",
+          "texto": "O SBT diz que ele pediu a *aposentadoria*"
+        },
+        {
+          "icone": "🔁",
+          "texto": "O programa segue no ar só com *reprises*"
+        }
+      ],
+      "fonte": "Folha / Estadão"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Futebol",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "texto": "Raphinha *brilhou* no Camp Nou",
+      "bandeira": "🇪🇸",
+      "lugar": "Barcelona, Espanha",
+      "duracao": 3.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Futebol",
+      "icone": "⚽",
+      "texto": "*Raphinha* faz 2 gols e o *Barcelona* vence a Real Sociedad por 3 a 0",
+      "sub": "Time fecha 2026 na liderança de La Liga com 51 pontos",
+      "fonte": "Estadão / Metrópoles",
+      "data": "19/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "texto": "O primeiro gol saiu aos *33 segundos*. Ele chegou a *24 gols* em La Liga, 9 a mais que Mbappé.",
+      "fonte": "Estadão",
+      "etiqueta": "Você sabia?",
+      "pergunta": "Quando saiu o *primeiro* gol?"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Mundo",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "🌎",
+      "texto": "Presidente de Cuba promete *'inferno na Terra'* a eventuais invasores",
+      "sub": "Díaz-Canel diz que Cuba não quer confronto e aceita dialogar com os EUA",
+      "fonte": "Folha / Metrópoles",
+      "data": "19/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Mundo",
+      "titulo": "O *contexto*:",
+      "itens": [
+        {
+          "icone": "🇺🇸",
+          "texto": "Na sexta (18), *Trump* previu algo 'muito dramático' em Cuba"
+        },
+        {
+          "icone": "🛢️",
+          "texto": "Desde janeiro, Cuba enfrenta *bloqueio de petróleo*"
+        },
+        {
+          "icone": "🤝",
+          "texto": "Havana diz querer *diálogo sério*"
+        }
+      ],
+      "fonte": "Folha"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais* chamou sua atenção?",
+      "opcoes": [
+        "Fim de A Praça É Nossa",
+        "Raphinha no Barcelona",
+        "Cuba e os EUA"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}

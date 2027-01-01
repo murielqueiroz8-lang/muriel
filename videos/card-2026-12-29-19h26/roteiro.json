@@ -1,0 +1,65 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Ridiculopathy / CC0 / Wikimedia Commons",
+      "texto": "Salvador abre *78 vagas* temporárias para o *Carnaval 2027*",
+      "sub": "Função: educador social, segundo edital da Prefeitura",
+      "fonte": "g1 / Alô Alô Bahia",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Como *se inscrever*:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "Pela internet, de *8 a 11 de janeiro* de 2027"
+        },
+        {
+          "icone": "💳",
+          "texto": "Taxa de *R$ 10*, para maiores de 18 anos"
+        },
+        {
+          "icone": "📄",
+          "texto": "Seleção por *avaliação de títulos*: leia o edital"
+        }
+      ],
+      "fonte": "g1 / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "💰",
+      "texto": "Pagamento vai de *R$838,35* a *R$897,03* pelo período",
+      "sub": "8 dias: 2 de treinamento e 6 de trabalho, de 4 a 9 de fevereiro",
+      "fonte": "g1 / Alô Alô Bahia",
+      "data": "29/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

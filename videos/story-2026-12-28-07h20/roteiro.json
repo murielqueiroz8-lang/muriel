@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🚒",
+      "texto": "Dois bombeiros *morrem* em incêndio em loja no Rio; suspeito de atear o fogo é preso",
+      "sub": "Fogo no Méier começou na manhã de domingo; Polícia Civil investiga",
+      "fonte": "g1 / Agência Brasil / CNN Brasil",
+      "data": "28/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

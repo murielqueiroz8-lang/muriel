@@ -1,0 +1,44 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "BRASIL",
+  "ticker": [
+    "Padilha sobre seguir na Saúde: \"Quem decide é o presidente\", diz Estadão",
+    "Decisão do STF pode reduzir penas de 455 condenados por atos golpistas, aponta g1"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 29/11 · 12h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *Lula, Bortoleto e a Espanha* têm em comum hoje?", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+    {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "Lula vai receber o presidente do *PL* na terça", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Política", "icone": "🏛️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "PT diz que *anistia* a quem planejou golpe é *inegociável*, antes de reunião de Lula com Valdemar",
+     "sub": "Encontro no Planalto é na terça (1º/12), às 16h",
+     "fonte": "g1 / Poder360 / Estadão", "data": "29/11/2026"},
+    {"type": "fatos", "categoria": "Política", "titulo": "O que *foi dito*:",
+     "itens": [
+       {"icone": "🗣️", "texto": "Valdemar quer tratar da *anistia* do 8 de janeiro"},
+       {"icone": "🛑", "texto": "Edinho: PT dialoga, mas anistia é *inegociável*"},
+       {"icone": "📅", "texto": "Reunião na terça, às *16h*"}
+     ], "fonte": "g1 / Poder360"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+    {"type": "local", "lugar": "Lusail, Catar", "bandeira": "🇶🇦", "texto": "Dois *brasileiros* no grid da F1 hoje", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Esportes", "icone": "🏎️",
+     "texto": "*Bortoleto* minimiza incidente com Câmara e larga em *13º* no GP do Catar",
+     "sub": "Rafael Câmara larga em 18º; a corrida começa às 13h",
+     "fonte": "Estadão / InfoMoney", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E tem uma *regra* nova:",
+     "texto": "A Pirelli limitou cada jogo de pneus a *27 voltas* no GP do Catar.", "fonte": "Estadão"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "local", "lugar": "Madri, Espanha", "bandeira": "🇪🇸", "texto": "A Espanha *vota hoje*", "duracao": 3.2},
+    {"type": "manchete", "categoria": "Mundo", "icone": "🗳️",
+     "texto": "Espanha vai às urnas após crise da *moradia*; brasileiros estão entre os afetados",
+     "sub": "Pesquisas apontam o PP à frente do PSOE",
+     "fonte": "g1 / BBC Brasil", "data": "29/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "O que *motivou* a eleição?",
+     "texto": "Os aluguéis na Espanha subiram *45%* em cinco anos, e o Congresso vetou os decretos de Sánchez.", "fonte": "BBC Brasil"},
+    {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+     "opcoes": ["Anistia e a reunião de Lula", "Bortoleto e Câmara na F1", "Eleição na Espanha"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

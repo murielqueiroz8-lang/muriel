@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "texto": "Toffoli *nega adiar* a reforma tributária e mantém a cobrança da CBS a partir de 1º de janeiro",
+      "sub": "Plenário do STF analisa a decisão em sessão virtual a partir de quinta (17)",
+      "fonte": "Agência Brasil / Poder360 / Folha", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

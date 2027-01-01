@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "⚽",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Doll91939 / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Globo vai *encerrar o Cartola FC* após 21 anos; jogo não terá edição em 2027",
+      "sub": "Plataforma segue aberta até o fim da temporada 2026",
+      "fonte": "Estadão / Poder360",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *se sabe*:",
+      "itens": [
+        {"icone": "📅", "texto": "Criado em *2005*, o jogo fecha depois da *rodada final* de 2026"},
+        {"icone": "📝", "texto": "Globo diz que é parte da *revisão de portfólio* anunciada em 1º/12"},
+        {"icone": "📉", "texto": "Lucro da empresa no 3º tri: *R$ 173 mi*, *30% menos* que um ano antes"}
+      ],
+      "fonte": "Estadão / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

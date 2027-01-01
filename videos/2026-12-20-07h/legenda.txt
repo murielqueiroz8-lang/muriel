@@ -1,0 +1,19 @@
+🏛️ O presidente manda no Congresso e no STF? Domingo da Política: os 3 Poderes do Brasil em 1 minuto.
+
+📜 Legislativo (Câmara + Senado): faz as leis e fiscaliza o governo. São 513 deputados (4 anos) e 81 senadores (8 anos).
+🏢 Executivo: presidente, governadores e prefeitos cuidam de saúde, segurança, educação e serviços.
+⚖️ Judiciário: garante o cumprimento das leis e da Constituição. A mais alta instância é o STF, com 11 ministros.
+🤝 Os Poderes são independentes e harmônicos, com freios e contrapesos para um vigiar o outro.
+
+Qual tema você quer ver na semana? Comenta A (Constituição), B (partidos políticos) ou C (voto obrigatório) 👇
+Segue para notícias todo dia!
+
+#politica #brasil #explica #domingodapolitica #tresPoderes #constituicao #educacaopolitica #sereshu
+
+Fotos: Senado Federal / CC BY 2.0 e Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons
+
+Fontes (não postar):
+https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (art. 2º, Poderes independentes e harmônicos)
+https://www.camara.leg.br/radio/radioagencia/935902-conheca-as-funcoes-do-poder-legislativo (oficial; lida hoje: 513 deputados, 4 anos; 81 senadores, 3 por estado, 8 anos)
+https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-entenda-a-diferenca-entre-os-poderes-da-republica/ (lida hoje: Executivo, Judiciário, STF 11 ministros, tribunais superiores, freios e contrapesos)
+Checagem: conteúdo cívico/educativo, sem alegação sujeita a boato; números conferidos em fonte oficial (Câmara) e CNN, matérias lidas com ler.py. Tema igual ao de 13/12 07h (rodízio semanal), com gancho novo. Voz gerada (sem aviso), quadros conferidos.

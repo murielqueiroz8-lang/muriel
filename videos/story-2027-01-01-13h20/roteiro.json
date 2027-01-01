@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Explosão de fogos no Réveillon mata *três pessoas* da mesma família em São Bernardo (SP)",
+      "sub": "Outra pessoa teve ferimentos leves",
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "data": "01/01/2027",
+      "duracao": 9
+    }
+  ]
+}

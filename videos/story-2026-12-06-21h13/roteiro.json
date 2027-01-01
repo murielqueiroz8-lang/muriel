@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Você sabia?", "icone": "🏛️",
+      "texto": "O Senado tem *81* senadores: *três* por estado e três pelo Distrito Federal",
+      "sub": "Mandato de 8 anos, com renovação a cada 4 anos",
+      "fonte": "Congresso Nacional / CNN Brasil", "data": "Domingo da Política", "duracao": 8 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Tesouro prevê dívida pública em *92,1% do PIB* em 2031, o pico da projeção",
+      "sub": "Para o fim de 2026, a estimativa é de 83,8% do PIB",
+      "fonte": "Poder360 / Estadão / Folha", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}

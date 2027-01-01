@@ -1,0 +1,131 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Merz diz ser contra tentativa de proibir a AfD na Alemanha",
+  "X, antigo Twitter, apresenta instabilidade nesta terça"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quando *começa* o Paulistão e o que o *temporal* fez em SP?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "FPF divulga a tabela do *Paulistão 2027*: começa em *9 de janeiro*",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏟️",
+     "texto": "Estreia: *Corinthians x Novorizontino*, dia 9, às 16h"
+    },
+    {
+     "icone": "⏱️",
+     "texto": "Novidade: intervalo de *18 minutos*"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "⛈️",
+   "texto": "Após recorde de calor, SP tem *alagamentos* e *480 mil* clientes sem luz",
+   "fonte": "g1 / Estadão / Folha / Metrópoles",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🌡️",
+     "texto": "*34,9 °C* no Mirante de Santana, o maior do ano"
+    },
+    {
+     "icone": "🌧️",
+     "texto": "Capital toda em *atenção* para alagamentos às 16h05"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "💘",
+   "texto": "Itália propõe rebatizar o aeroporto de Verona como *Romeu e Julieta*",
+   "fonte": "Estadão / InfoMoney",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Já *mudaram* outro nome por lá?",
+   "texto": "Em setembro, o aeroporto de *Malpensa*, em Milão, foi rebatizado em homenagem a *Silvio Berlusconi*.",
+   "fonte": "Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *surpreendeu*?",
+   "opcoes": [
+    "Paulistão começa em 9/1",
+    "Temporal e apagão em SP",
+    "Aeroporto Romeu e Julieta"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

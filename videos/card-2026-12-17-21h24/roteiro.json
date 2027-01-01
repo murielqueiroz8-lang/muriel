@@ -1,0 +1,63 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🏠",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Almanaque Lusofonista / Domínio público / Wikimedia Commons",
+      "texto": "Conselho do FGTS reduz juros do *Minha Casa, Minha Vida* e eleva o teto dos imóveis",
+      "sub": "Mudança vale para parte da classe média e da Faixa 3",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "17/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda* no programa:",
+      "itens": [
+        {
+          "icone": "📉",
+          "texto": "Classe média: juros de *10% para 9%* ao ano para parte da Faixa 4"
+        },
+        {
+          "icone": "🏘️",
+          "texto": "Faixa 3: *juros menores* para renda de R$ 5 mil a R$ 7,6 mil"
+        },
+        {
+          "icone": "🏠",
+          "texto": "Faixas 1 e 2: teto dos imóveis sobe, chegando a *R$ 290 mil*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "curiosidade",
+      "texto": "As novas condições ainda serão *regulamentadas* pelo Ministério das Cidades antes de chegarem ao público.",
+      "fonte": "Folha",
+      "duracao": 5,
+      "pergunta": "Quando *começa* a valer?",
+      "etiqueta": "Você sabia?"
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

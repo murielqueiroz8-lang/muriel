@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "💨",
+      "texto": "Defesa Civil emite alerta severo de *ventos fortes* para toda a Grande São Paulo",
+      "sub": "Rajadas chegaram a 75 km/h, com risco de queda de árvores",
+      "fonte": "g1 / Folha / CNN Brasil", "data": "07/12/2026", "duracao": 6.5 }
+  ]
+}

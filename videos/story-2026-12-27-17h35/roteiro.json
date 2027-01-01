@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Justiça Federal *nega* pedido do Novo para barrar dinheiro público no festival da *posse*",
+      "sub": "Decisão do dia 24 é liminar; o partido alega uso político e o mérito ainda será julgado",
+      "fonte": "CNN Brasil / Metrópoles",
+      "data": "27/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons"
+    }
+  ]
+}

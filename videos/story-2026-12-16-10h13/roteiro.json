@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Mulheres dedicam *25 horas* por semana ao trabalho doméstico; homens, 12,9",
+      "sub": "Pnad 2025: quase o dobro do tempo, diz o IBGE",
+      "fonte": "IBGE / g1 / Folha", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

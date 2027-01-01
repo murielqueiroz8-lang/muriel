@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Economia", "icone": "🏦",
+   "texto": "Justiça do DF mantém *bloqueio de bens* de ex-presidente do BRB",
+   "sub": "Decisão de quinta (3); bloqueio de até R$ 1 milhão em bens",
+   "fonte": "Estadão / Folha", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "⚖️", "texto": "O bloqueio vale também para *outros ex-diretores* do banco"},
+    {"icone": "⏳", "texto": "O BRB e os réus têm *15 dias* para opinar sobre a entrada do governo do DF no caso"}
+   ], "fonte": "Estadão / Folha"},
+  {"type": "manchete", "categoria": "Famosos", "icone": "✈️",
+   "texto": "Avião de *Zé Felipe* bate no de Virginia em hangar de Goiânia",
+   "sub": "Segundo o cantor, outros dois aviões também foram atingidos",
+   "fonte": "CNN Brasil / Folha", "data": "05/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Famosos", "titulo": "O que *eles contaram*:",
+   "itens": [
+    {"icone": "🛩️", "texto": "A batida foi durante a *manobra* das aeronaves no hangar"},
+    {"icone": "💬", "texto": "Virginia chamou o episódio de *rolo e confusão*"}
+   ], "fonte": "CNN Brasil / Folha"},
+  {"type": "manchete", "categoria": "Tecnologia", "icone": "🔐",
+   "texto": "Binance anuncia *US$ 10 milhões* contra riscos da computação quântica",
+   "sub": "A empresa diz que o risco atual é baixo e que usuários não precisam mover ativos",
+   "fonte": "Estadão / InfoMoney", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Tecnologia", "titulo": "O que a *empresa* disse:",
+   "itens": [
+    {"icone": "🧊", "texto": "Vai *reorganizar carteiras frias* como prevenção"},
+    {"icone": "🔬", "texto": "O dinheiro financia *pesquisa* e ferramentas de segurança"}
+   ], "fonte": "Estadão / InfoMoney"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

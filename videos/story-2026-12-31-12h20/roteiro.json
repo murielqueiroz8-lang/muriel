@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "🏟️",
+      "texto": "Arena Multiuso de Salvador chega a *90%* das obras e deve abrir em *26 de março*",
+      "sub": "Na Boca do Rio; anúncio do prefeito Bruno Reis",
+      "fonte": "Bahia Notícias / Alô Alô Bahia", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}

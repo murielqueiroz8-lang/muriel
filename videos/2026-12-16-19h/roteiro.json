@@ -1,0 +1,49 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Senado aprova projeto de regulação econômica das big techs; texto vai à sanção",
+  "Alerj aprova reajuste de 64,6% no salário do governador do RJ"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "Fica ligado · 16/12 · 19h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Será que *isso* é verdade? *3 boatos* que circulam hoje", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+  {"type": "local", "lugar": "Camaçari, BA", "bandeira": "🇧🇷", "texto": "Um vídeo de *briga* ligado à *BYD* na *Bahia*", "duracao": 3.2},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🏭", "fake": true,
+   "texto": "É *falso* que vídeo de briga mostre protesto na *fábrica da BYD* na Bahia",
+   "sub": "As imagens são de 2019 e foram gravadas na Rússia",
+   "fonte": "Lupa / g1 Fato ou Fake (checagem)", "data": "15/12/2026"},
+  {"type": "curiosidade", "pergunta": "Você sabia?",
+   "texto": "A briga foi num canteiro de obras de uma *usina de gás na Rússia*, em *setembro de 2019*. O protesto de *sexta (11)* na BYD existiu, mas é *outra coisa*.",
+   "etiqueta": "O que é verdade", "fonte": "Lupa"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "📸", "fake": true,
+   "texto": "É *falso* que a *Janja* tenha sido excluída de foto oficial das primeiras-damas no G20",
+   "sub": "Ela nem viajou aos Estados Unidos com o presidente Lula",
+   "fonte": "g1 Fato ou Fake (checagem)", "data": "16/12/2026"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+   "itens": [
+    {"icone": "✈️", "texto": "A primeira-dama *não acompanhou* Lula aos EUA"},
+    {"icone": "📸", "texto": "A foto foi de um *evento de Melania Trump*"},
+    {"icone": "🏛️", "texto": "A *Presidência* diz que a alegação é falsa"}
+   ],
+   "fonte": "g1 Fato ou Fake"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Fica ligado", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Fica ligado", "icone": "🎁", "fake": true,
+   "texto": "É *falso* que Trump tenha prometido um *presentão* ao Brasil depois do Réveillon",
+   "sub": "Duas agências de checagem não acharam nenhuma declaração",
+   "fonte": "Lupa / Aos Fatos (checagem)", "data": "15/12/2026"},
+  {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+   "itens": [
+    {"icone": "🔎", "texto": "Não há *nenhum pronunciamento* oficial desse tipo"},
+    {"icone": "📰", "texto": "Os posts citam a *BBC*, mas ela *não publicou* nada"},
+    {"icone": "✅", "texto": "Desconfie de *print* sem link da fonte"}
+   ],
+   "fonte": "Lupa / Aos Fatos"},
+  {"type": "enquete", "pergunta": "Qual boato você *já recebeu* no zap?", "opcoes": ["Vídeo da BYD", "Foto da Janja", "Presentão de Trump"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

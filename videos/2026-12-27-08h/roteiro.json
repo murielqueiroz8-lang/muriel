@@ -1,0 +1,157 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Projeto de lei: sanção ou veto do Presidente em até 15 dias úteis",
+  "Iniciativa popular exige assinaturas de 1% do eleitorado nacional"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 08h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Como uma *lei* nasce? Do projeto até a *sanção*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "A proposta",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📝",
+   "texto": "Todo *projeto de lei* começa com uma proposta de quem tem iniciativa",
+   "sub": "Deputados, senadores, Presidente, STF e cidadãos",
+   "fonte": "Câmara dos Deputados / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Quem pode *propor*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Deputados e *senadores*"
+    },
+    {
+     "icone": "🇧🇷",
+     "texto": "O *Presidente* e o STF"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Cidadãos: *1%* do eleitorado"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Câmara e Senado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "O projeto passa por *comissões* e depois é votado pelas duas Casas",
+   "sub": "Câmara e Senado analisam o texto",
+   "fonte": "Câmara dos Deputados / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "No *Congresso*:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Comissões *analisam* o texto"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "*Plenário* da Câmara: 257 presentes para votar"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Se o Senado *mudar*, volta à Câmara"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Sanção ou veto",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🖋️",
+   "texto": "Aprovado, o texto vai ao *Presidente*, que sanciona ou veta",
+   "sub": "Prazo de 15 dias úteis",
+   "fonte": "Câmara dos Deputados / Senado Federal",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Depois da *votação*:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "*Sancionou*: vira lei, publicada no Diário Oficial"
+    },
+    {
+     "icone": "⛔",
+     "texto": "*Vetou*: o veto volta ao Congresso"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Congresso *mantém* ou *derruba* o veto"
+    }
+   ],
+   "fonte": "Câmara dos Deputados / Senado Federal"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Cidadão pode propor *lei*?",
+   "texto": "Pode! Basta reunir assinaturas de *1%* do eleitorado, em pelo menos *5 estados*, com 0,3% dos eleitores em cada um.",
+   "fonte": "Câmara dos Deputados"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "O que é PEC",
+    "Medida provisória",
+    "O que faz o STF"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 18h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "O presidente *decide tudo* sozinho? E os *ministros*?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Quem escolhe",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🖊️",
+   "texto": "É o *presidente* quem *nomeia* e *exonera* os ministros de Estado",
+   "sub": "Não precisa de aprovação do Congresso",
+   "fonte": "Constituição, art. 84 (Planalto)",
+   "data": "05/10/1988"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Para ser ministro:",
+   "itens": [
+    {
+     "icone": "🇧🇷",
+     "texto": "Ser *brasileiro*"
+    },
+    {
+     "icone": "🎂",
+     "texto": "Ter mais de *21 anos*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Estar com *direitos políticos*"
+    }
+   ],
+   "fonte": "Constituição, art. 87"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O que faz",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🧭",
+   "texto": "O *ministro* orienta, coordena e supervisiona a *área* do governo que comanda",
+   "sub": "Saúde, Educação, Fazenda e outras",
+   "fonte": "Constituição, art. 87 (Planalto)",
+   "data": "05/10/1988"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Também cabe a ele:",
+   "itens": [
+    {
+     "icone": "✍️",
+     "texto": "*Referendar* atos do presidente"
+    },
+    {
+     "icone": "📋",
+     "texto": "Expedir *instruções* para executar leis"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Cumprir o que o presidente *delegar*"
+    }
+   ],
+   "fonte": "Constituição, art. 87"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem cria",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏢",
+   "texto": "Criar ou acabar com um *ministério* depende de *lei*",
+   "sub": "Ou seja, o Congresso também participa",
+   "fonte": "Constituição, art. 88 (Planalto)",
+   "data": "05/10/1988"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "👤",
+     "texto": "*Presidente* escolhe e demite"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "*Ministro* comanda a sua área"
+    }
+   ],
+   "fonte": "Constituição, arts. 84, 87 e 88"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem tem *idade mínima* maior?",
+   "texto": "Para ser *ministro*, basta ter *mais de 21 anos*. Para ser *presidente*, a Constituição exige *35 anos*.",
+   "fonte": "Constituição, arts. 14 e 87"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

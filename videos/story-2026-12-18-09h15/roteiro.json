@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇯🇵",
+      "texto": "Banco do Japão sobe os juros a *1,5%*, o maior nível em 31 anos",
+      "sub": "É a terceira alta do ano; inflação japonesa foi de 2,6% em novembro",
+      "fonte": "g1 / Folha / Metrópoles", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

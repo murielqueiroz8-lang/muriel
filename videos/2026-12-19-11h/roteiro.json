@@ -1,0 +1,143 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Caixa antecipa para hoje os sorteios de domingo; resultados a partir das 21h"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 19/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quantos *brasileiros* vão voar até o Ano Novo?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Viagens",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Guarulhos, SP",
+   "bandeira": "🇧🇷",
+   "texto": "Aeroporto com *maior fluxo* previsto",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "✈️",
+   "texto": "Aeroportos devem receber *8,5 milhões* de passageiros até 5 de janeiro",
+   "sub": "Estimativa do Ministério do Turismo",
+   "fonte": "Agência Brasil / InfoMoney",
+   "data": "19/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "🛫",
+     "texto": "Guarulhos lidera: *1,6 milhão* de passageiros"
+    },
+    {
+     "icone": "💺",
+     "texto": "Congonhas terá *1 milhão* de assentos"
+    },
+    {
+     "icone": "🏝️",
+     "texto": "Galeão: *880 mil* assentos ofertados"
+    }
+   ],
+   "fonte": "Agência Brasil / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📊",
+   "texto": "Moretti rebate o *IFI* e prevê superávit de até *R$ 80 bi* em 2027",
+   "sub": "Ele diz que o cálculo do órgão tem \"equívocos\"",
+   "fonte": "Estadão / InfoMoney",
+   "data": "19/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *dois lados*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "O IFI vê melhora de *R$ 21,6 bi* em 2027"
+    },
+    {
+     "icone": "📈",
+     "texto": "Governo espera *R$ 40 bi* com os pacotes aprovados"
+    },
+    {
+     "icone": "🧮",
+     "texto": "Com novas medidas, a pasta calcula *R$ 80 bi*"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cinema",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Filmes",
+   "icone": "🎬",
+   "texto": "China cancela a pré-estreia de *Duna: Parte Três*",
+   "sub": "Nenhum motivo oficial; Hollywood Reporter cita fala sobre o dalai-lama",
+   "fonte": "Folha / InfoMoney",
+   "data": "19/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Qual era a *polêmica*?",
+   "texto": "O manto de *Chalamet* se inspirou em roupa do dalai-lama e pesava cerca de *23 quilos*.",
+   "fonte": "InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "8,5 milhões nos aeroportos",
+    "Moretti x IFI",
+    "Duna barrada na China"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

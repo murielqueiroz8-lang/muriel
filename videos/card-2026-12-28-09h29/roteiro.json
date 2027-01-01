@@ -1,0 +1,56 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Webysther / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Ivete Sangalo* terá circuito próprio no pré-Carnaval de Salvador",
+      "sub": "O Circuito de Mainha está marcado para 10 de janeiro",
+      "fonte": "g1 / A Tarde / Alô Alô Bahia",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "🎉",
+      "titulo": "O que *já se sabe*:",
+      "itens": [
+        {
+          "icone": "🗓️",
+          "texto": "Dia *10 de janeiro* de 2027, com trio elétrico e de *graça*"
+        },
+        {
+          "icone": "📍",
+          "texto": "Saída da *Bahia Marina*, no Comércio, pela Avenida Contorno"
+        },
+        {
+          "icone": "⏳",
+          "texto": "*Horário* e ponto final ainda não foram divulgados"
+        }
+      ],
+      "fonte": "g1 / A Tarde / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

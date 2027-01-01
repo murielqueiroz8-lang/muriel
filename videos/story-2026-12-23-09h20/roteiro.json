@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Mundo",
+      "icone": "🇧🇷",
+      "texto": "Datafolha: para *49%*, o Brasil é quem mais perde na crise com a *Argentina*",
+      "sub": "38% apontam a Argentina. Margem de erro: 2 pontos",
+      "fonte": "Folha / Poder360",
+      "data": "22/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

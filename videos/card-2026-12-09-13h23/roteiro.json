@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Salvador* tem o menor número de *nascimentos* em 52 anos, enquanto a *Bahia* volta a crescer",
+      "sub": "Dados do IBGE sobre os registros de 2025",
+      "fonte": "g1 Bahia / A Tarde",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "O que o *IBGE* mostrou:",
+      "itens": [
+        {"icone": "📈", "texto": "*Bahia:* 163.799 nascimentos, alta de *2,8%* após 6 anos de queda"},
+        {"icone": "📉", "texto": "*Salvador:* 23.236 nascimentos, queda de *0,5%* e menor número da série"},
+        {"icone": "👶", "texto": "*Feira de Santana* teve 467 nascimentos a mais, alta de *6,4%*"}
+      ],
+      "fonte": "g1 Bahia / A Tarde (IBGE)",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

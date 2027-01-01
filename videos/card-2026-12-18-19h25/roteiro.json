@@ -1,0 +1,16 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Educação", "icone": "🎓", "imagem": "foto1.jpg", "creditoImagem": "Foto: Dasfour2022 / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Inscrições do *Sisu 2027* vão de 19 a 23 de janeiro, só pela internet",
+     "sub": "MEC publicou o edital; foto: Esplanada dos Ministérios, em Brasília", "fonte": "MEC / CNN Brasil / Folha", "data": "18/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Educação", "titulo": "O que você *precisa saber*:",
+     "itens": [
+       {"icone": "📝", "texto": "Vale a nota do Enem *2024, 2025 ou 2026*, a melhor para cada curso"},
+       {"icone": "🎯", "texto": "Até *2 opções* de curso, com conta *Gov.br* e inscrição gratuita"},
+       {"icone": "📅", "texto": "Resultado em *29 de janeiro*; lista de espera até *2 de fevereiro*"}],
+     "fonte": "MEC / CNN Brasil / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

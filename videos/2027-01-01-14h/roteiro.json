@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Atacante brasileiro Arthur Sales, do Mamelodi Sundowns, morre aos 24 anos, confirma o clube"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/01 · 14h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Como foi a *despedida* do Diógenes e a festa no Rio?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Santos (SP)", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🕊️", "texto": "Goleiro *Diógenes*, a mãe e o filho são velados em Santos", "sub": "Cerimônia restrita a familiares; torcida fez homenagem do lado de fora", "fonte": "CNN Brasil / Estadão / g1", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "🪧", "texto": "Faixa da torcida: “*Eterno Menino da Vila*”"},
+    {"icone": "⚫", "texto": "Santos decretou *luto de 3 dias*"},
+    {"icone": "⚖️", "texto": "Piloto da lancha é *investigado*"}
+   ], "fonte": "CNN Brasil / Estadão"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Rio de Janeiro", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🎆", "texto": "Réveillon do Rio reúne *5 milhões* de pessoas na orla, diz prefeitura", "sub": "Só em Copacabana, foram 2,6 milhões, segundo o balanço", "fonte": "Agência Brasil / g1", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "A festa em *números*:", "itens": [
+    {"icone": "🎤", "texto": "*13 palcos* de shows pela orla"},
+    {"icone": "🚢", "texto": "*24 mil* disparos de fogos em *12 minutos*"},
+    {"icone": "🤖", "texto": "Drones formaram o *Cristo Redentor*"}
+   ], "fonte": "Agência Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "São Paulo (SP)", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "São Paulo anuncia *Rafael Guanaes*, ex-Mirassol, como novo técnico", "sub": "Ele assume o lugar de Dorival Júnior", "fonte": "Folha / Metrópoles / comunicado do clube", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Quem é *Guanaes*:", "itens": [
+    {"icone": "📝", "texto": "Contrato vai até *31/12/2028*"},
+    {"icone": "🏆", "texto": "Melhor técnico do *Brasileirão de 2025*"},
+    {"icone": "📅", "texto": "Elenco se reapresenta *sábado (2)*"}
+   ], "fonte": "Folha / Metrópoles"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* chamou sua atenção?", "opcoes": ["Despedida do Diógenes", "Réveillon do Rio", "Guanaes no São Paulo"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

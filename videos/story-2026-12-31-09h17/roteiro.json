@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🎆",
+      "texto": "*2027 já começou!* Uma ilha de Kiribati, no Pacífico, foi a primeira a virar o ano",
+      "sub": "Lá foi meia-noite às 7h de hoje, no horário de Brasília",
+      "fonte": "CNN Brasil / InfoMoney", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}

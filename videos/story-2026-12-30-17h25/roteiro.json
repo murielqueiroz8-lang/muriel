@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Pão de Açúcar faz acordo para encerrar cobrança de *R$ 10,2 bilhões* em impostos",
+      "sub": "Vai pagar cerca de R$ 2,5 bilhões em dinheiro",
+      "fonte": "CNN Brasil / Folha", "data": "30/12/2026", "duracao": 6.5 }
+  ]
+}

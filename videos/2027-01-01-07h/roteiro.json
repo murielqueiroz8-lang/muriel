@@ -1,0 +1,31 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Licença-paternidade passa de 5 para 10 dias a partir de hoje",
+  "Contribuição mensal do MEI sobe de R$ 81,05 para R$ 87,15"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/01 · 07h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *muda* no seu bolso em 2027?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Loterias", "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "texto": "O sorteio será na *Avenida Paulista*", "duracao": 3.4},
+  {"type": "manchete", "categoria": "Economia", "icone": "🍀", "texto": "Mega da Virada sorteia *R$ 1 bilhão* hoje, às 11h", "sub": "Prêmio estimado pela Caixa; aposta simples custa R$ 6", "fonte": "g1 / CNN Brasil", "data": "01/01/2027"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E se *ninguém* acertar?", "texto": "O prêmio da Virada *não acumula*: sem ganhador da faixa principal, o valor vai para quem acertou a quina.", "fonte": "g1 / CNN Brasil"},
+  {"type": "meme", "formato": "pov", "texto": "POV: você conferindo o resultado da Mega", "reacoes": ["🤞", "😬", "🤑"], "base": "Boa sorte! 🍀"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "💰", "texto": "Salário mínimo sobe para *R$ 1.743* a partir de hoje", "sub": "Alta de R$ 122, ou 7,5%, sobre os R$ 1.621 de 2026", "fonte": "g1 / CNN Brasil / Folha", "data": "01/01/2027"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda*:", "itens": [
+    {"icone": "👴", "texto": "Benefícios do INSS e o *BPC* sobem junto"},
+    {"icone": "👶", "texto": "Licença-paternidade vai de 5 para *10 dias*"},
+    {"icone": "📅", "texto": "Nos salários, só a partir de *fevereiro*"}
+  ], "fonte": "g1 / CNN Brasil"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🎆", "texto": "O mundo recebeu *2027* com festas e fogos em várias capitais", "sub": "Sydney e Hong Kong fizeram os maiores espetáculos de sua história", "fonte": "CNN Brasil / g1", "data": "31/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "Quantos *fogos*?", "texto": "Hong Kong lançou mais de *50 mil* fogos em 15 minutos; Sydney, mais de *40 mil* efeitos em 12 minutos.", "fonte": "CNN Brasil"},
+  {"type": "enquete", "pergunta": "Qual notícia mais *chamou* sua atenção?", "opcoes": ["Mega da Virada de R$ 1 bi", "Salário mínimo de R$ 1.743", "Fogos pelo mundo"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

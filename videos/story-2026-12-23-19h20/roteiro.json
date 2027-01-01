@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🚰",
+      "texto": "Adutora se rompe e deixa *52 bairros* de Belo Horizonte e Nova Lima em risco de ficar sem água",
+      "sub": "Copasa prevê volta gradual até a tarde desta quinta (24) e pede economia",
+      "fonte": "g1 / Metrópoles", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

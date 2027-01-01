@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Zelenski confirma nova embaixadora da Ucrânia no Brasil, diz Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Onde será *Flamengo x Palmeiras* e por que o *dólar* subiu?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "CBF confirma *Brasília* como sede da Supercopa Rei 2027: *Flamengo x Palmeiras*",
+   "fonte": "Estadão / CNN Brasil / Metrópoles",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Jogo em *24 de janeiro*, às *16h* de Brasília"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Já decidiram a Supercopa em *2021 e 2023*, também em Brasília"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "texto": "Dólar sobe a *R$ 5,67* e Ibovespa cai *mais de 1%*",
+   "fonte": "g1 / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *pesa* hoje:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "Dólar em alta de *0,32%*, segundo o g1"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Reforma tributária começa em *1º de março de 2027*"
+    }
+   ],
+   "fonte": "g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Baía de Guantánamo, Cuba",
+   "bandeira": "🇨🇺"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "EUA anunciam *novos exercícios militares* perto de Cuba",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *dizem* os lados:",
+   "itens": [
+    {
+     "icone": "🪖",
+     "texto": "Comando Sul cita *treinamento* marítimo e anfíbio"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Cuba diz ter *atualizado seus planos de defesa*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Supercopa em Brasília",
+    "Dólar a R$ 5,67",
+    "Exercícios perto de Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

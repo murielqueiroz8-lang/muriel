@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "icone": "🏫",
+      "fake": true,
+      "texto": "É *falso* que Lula tenha anunciado aulas obrigatórias de candomblé e umbanda em 2027",
+      "sub": "MEC diz que não há proposta de obrigatoriedade. Ensino religioso tem matrícula facultativa",
+      "fonte": "Aos Fatos (checagem) e MEC",
+      "data": "18/12/2026",
+      "duracao": 7
+    }
+  ]
+}

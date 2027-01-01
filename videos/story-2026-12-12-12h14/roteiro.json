@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Lula diz que enviará na segunda projeto contra *supersalários*",
+      "sub": "Anúncio foi feito em live neste sábado (12)",
+      "fonte": "g1 / CNN Brasil / Metrópoles",
+      "data": "12/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Entretenimento", "icone": "📺",
+      "texto": "Senado aprova regras para o *streaming*: cota de 10% de obras brasileiras e taxa de até 3%",
+      "sub": "Vale p/ Netflix e YouTube; vai à sanção",
+      "fonte": "g1 / Folha / Poder360", "data": "09/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula diz por que não se levantou para Trump: \"não gosto de *lambeção*\"",
+      "sub": "Disse em live que não tem nada contra Trump",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "20/12/2026", "duracao": 6.5 }
+  ]
+}

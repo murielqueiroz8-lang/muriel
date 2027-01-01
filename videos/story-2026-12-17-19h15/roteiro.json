@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Saúde", "icone": "💉",
+      "texto": "Saúde começa a distribuir *25 mil doses* da vacina contra a *mpox* a partir de sexta",
+      "sub": "São Paulo e Rio recebem 3 mil doses cada; mais 127 mil devem chegar em janeiro",
+      "fonte": "Agência Brasil / g1 / CNN Brasil", "data": "17/12/2026", "duracao": 7 }
+  ]
+}

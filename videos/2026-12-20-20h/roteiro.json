@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Seu *deputado* trabalha? Dá para *conferir*",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "A página do deputado",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔎",
+   "texto": "No *site da Câmara*, cada *deputado* tem uma *página* aberta para qualquer pessoa",
+   "sub": "Caminho: Deputados, depois Quem são",
+   "fonte": "Câmara dos Deputados",
+   "data": "20/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na página você vê:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "*Projetos* que ele escreveu"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Como *votou* em Plenário"
+    },
+    {
+     "icone": "🙋",
+     "texto": "*Presença* e discursos"
+    }
+   ],
+   "fonte": "Portal da Câmara dos Deputados"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O dinheiro do mandato",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🧾",
+   "texto": "Os *gastos* da *Cota Parlamentar* de cada deputado também ficam *públicos*",
+   "sub": "Menu Transparência do site da Câmara",
+   "fonte": "Câmara dos Deputados e Politize!",
+   "data": "20/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Ao abrir uma despesa:",
+   "itens": [
+    {
+     "icone": "🏢",
+     "texto": "A *empresa* que recebeu"
+    },
+    {
+     "icone": "🔢",
+     "texto": "O *CNPJ*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "O número da *nota fiscal*"
+    }
+   ],
+   "fonte": "Politize! (guia sobre fiscalizar deputados)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "E os senadores?",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *Senado* também mostra os *gastos* de cada *senador* no *Portal da Transparência*",
+   "sub": "Na guia Senadores, é só pesquisar pelo nome",
+   "fonte": "Senado Federal",
+   "data": "20/12/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Câmara*: página de cada deputado"
+    },
+    {
+     "icone": "🧾",
+     "texto": "*Cota*: gastos com nota fiscal"
+    },
+    {
+     "icone": "🔍",
+     "texto": "*Senado*: guia Senadores"
+    }
+   ],
+   "fonte": "Câmara dos Deputados e Senado Federal"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Dá para *receber* o que o deputado fez *no e-mail*?",
+   "texto": "Sim. O portal da *Câmara* envia um *boletim* a cada *15 dias* com os projetos, votos e discursos do deputado que você escolher.",
+   "fonte": "Portal da Câmara dos Deputados (guia para jornalistas)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

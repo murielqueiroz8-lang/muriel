@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": ["Domingo da Política: toda semana um tema explicado de forma simples"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 20/12 · 09h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 20/12", "texto": "Por que mudar a Constituição é *tão difícil*?", "sub": "O que é PEC em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Quem propõe", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📜", "texto": "PEC é a *única* forma de mudar o texto da *Constituição*", "sub": "Lei comum não altera a Constituição", "fonte": "Câmara dos Deputados", "data": "Constituição, art. 60"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Quem pode propor:", "itens": [
+    {"icone": "🏛️", "texto": "*1/3* dos deputados (171) ou dos senadores (27)"},
+    {"icone": "🇧🇷", "texto": "O *presidente da República*"},
+    {"icone": "🗺️", "texto": "Mais da metade das *Assembleias Legislativas*"}
+   ], "fonte": "Constituição / Band"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "A votação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "texto": "Cada Casa vota *duas vezes*, em dois turnos", "sub": "Passa por CCJ e comissão especial antes do plenário", "fonte": "Câmara dos Deputados", "data": "Entenda a tramitação"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Votos necessários:", "itens": [
+    {"icone": "🏛️", "texto": "Câmara: *308* de 513 deputados"},
+    {"icone": "🏢", "texto": "Senado: *49* de 81 senadores"}
+   ], "fonte": "Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "A promulgação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "✍️", "texto": "O texto aprovado é *promulgado* pelo Congresso", "sub": "O presidente da República *não* pode vetar uma PEC", "fonte": "Câmara dos Deputados", "data": "Band Jornalismo"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Se o Senado mudar o texto:", "itens": [
+    {"icone": "🔁", "texto": "A parte alterada *volta* para a Câmara"},
+    {"icone": "✅", "texto": "As duas Casas precisam aprovar o *mesmo texto*"}
+   ], "fonte": "Câmara dos Deputados"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Tem coisa que nem PEC muda?", "texto": "Sim. As *cláusulas pétreas*, como direitos e garantias individuais e a separação dos Poderes, *não podem* ser abolidas.", "fonte": "Band Jornalismo"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

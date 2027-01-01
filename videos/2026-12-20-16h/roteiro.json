@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 16h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "O que é uma *CPI* e como ela *nasce*?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O que é",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔎",
+   "texto": "A *CPI* é uma comissão do Congresso que *investiga* um fato específico",
+   "sub": "Faz parte da função de fiscalizar",
+   "fonte": "Agência Senado",
+   "data": "15/04/2021"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como funciona:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Prevista na *Constituição*"
+    },
+    {
+     "icone": "🎯",
+     "texto": "Só investiga *fato determinado*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Tem *prazo certo*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Como se abre",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "✍️",
+   "texto": "Para abrir, é preciso *1/3* dos parlamentares assinando o *pedido*",
+   "sub": "Na Câmara, 171 deputados. No Senado, 27 senadores",
+   "fonte": "Agência Senado",
+   "data": "15/04/2021"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Passo a passo:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "*Pedido* com as assinaturas"
+    },
+    {
+     "icone": "📢",
+     "texto": "Leitura em *Plenário*"
+    },
+    {
+     "icone": "👥",
+     "texto": "Líderes indicam os *membros*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O que pode",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "A CPI *investiga*, mas *não julga* nem pune ninguém",
+   "sub": "Tem poder de investigação próprio de autoridades judiciais",
+   "fonte": "Agência Senado e Agência Câmara",
+   "data": "15/04/2021"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Limites:",
+   "itens": [
+    {
+     "icone": "📂",
+     "texto": "Pode *requisitar documentos*"
+    },
+    {
+     "icone": "🚫",
+     "texto": "*Não* decreta prisão nem busca em casa"
+    },
+    {
+     "icone": "📤",
+     "texto": "Relatório vai ao *Ministério Público*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quanto tempo dura uma *CPI*?",
+   "texto": "Na *Câmara*, o prazo máximo é de *seis meses*: *120 dias* mais *60* de prorrogação. E só *cinco CPIs* podem funcionar ao mesmo tempo, segundo a *Agência Câmara*.",
+   "fonte": "Agência Câmara"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

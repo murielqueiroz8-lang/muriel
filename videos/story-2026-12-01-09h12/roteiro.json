@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇱🇺",
+      "texto": "Brasileiros são os estrangeiros que mais conseguiram a cidadania de *Luxemburgo* entre 2020 e 2025",
+      "sub": "Dados do governo luxemburguês; a lei de 2008 vale para descendentes de emigrantes",
+      "fonte": "g1 / BBC News Brasil", "data": "01/12/2026", "duracao": 6.5 }
+  ]
+}

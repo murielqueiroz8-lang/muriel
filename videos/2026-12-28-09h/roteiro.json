@@ -1,0 +1,152 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Onda de calor deve continuar na última semana do ano, dizem previsões",
+  "Trump diz que não vai sancionar projeto sobre chips, mas deixa que ele vire lei"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Chuva, fogo e Cuba: o que *mudou* nesta manhã?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌧️",
+   "texto": "Homem *morre* arrastado por enxurrada na zona norte de São Paulo",
+   "sub": "É a 23ª morte da Operação El Niño no estado",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "27–28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🌊",
+     "texto": "A água *arrastou* o homem e ele ficou preso sob um carro"
+    },
+    {
+     "icone": "☔",
+     "texto": "Foram *71 mm* em 1h30, 41% do esperado para dezembro"
+    }
+   ],
+   "fonte": "g1 / Folha / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Rio de Janeiro",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Méier, Rio de Janeiro, RJ",
+   "bandeira": "🇧🇷",
+   "texto": "Um incêndio em loja *matou* dois bombeiros no domingo",
+   "duracao": 3.6
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚒",
+   "texto": "Suspeito de incendiar loja no Méier, onde *dois bombeiros* morreram, é preso",
+   "sub": "A Polícia Civil trata o fogo como criminoso",
+   "fonte": "CNN Brasil / Estadão / Folha",
+   "data": "27–28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🎥",
+     "texto": "Câmeras *flagraram* um homem com papel em chamas na loja"
+    },
+    {
+     "icone": "🕯️",
+     "texto": "Morreram um *aspirante* de 23 anos e um *soldado* de 25"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Havana, Cuba",
+   "bandeira": "🇨🇺",
+   "texto": "Trump fala sobre os próximos *passos* após o ataque",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "Trump diz que EUA *não buscam* novos ataques a Cuba, mas ameaça reagir",
+   "sub": "Fala foi dada ao Wall Street Journal nesta segunda",
+   "fonte": "CNN Brasil / Folha / InfoMoney",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "Entenda o *momento*:",
+   "itens": [
+    {
+     "icone": "🎯",
+     "texto": "Trump diz que atingiu *instalações* de drones em Havana"
+    },
+    {
+     "icone": "💵",
+     "texto": "O *dólar* subiu no mundo, com investidores cautelosos"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Enxurrada em São Paulo",
+    "Incêndio no Méier, no Rio",
+    "Trump e Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

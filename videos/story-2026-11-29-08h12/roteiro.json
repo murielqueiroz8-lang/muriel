@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🏎️",
+      "texto": "Bortoleto largará em *13º* e Câmara em 18º no GP do Catar de F1 neste domingo",
+      "sub": "Câmara perdeu 3 posições por atrapalhar o compatriota; Russell faz a pole",
+      "fonte": "Estadão / CNN Brasil", "data": "29/11/2026", "duracao": 6.5 }
+  ]
+}

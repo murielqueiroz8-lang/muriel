@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Cinema", "icone": "🎬",
+      "texto": "*Feito Pipa* fica fora da pré-lista do Oscar de filme internacional; Brasil não avança",
+      "sub": "Academia divulgou 15 pré-selecionados; anúncio dos indicados é em 21 de janeiro",
+      "fonte": "CNN Brasil / Folha", "data": "15/12/2026", "duracao": 6.5 }
+  ]
+}

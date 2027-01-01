@@ -1,0 +1,49 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Alckmin defende fortalecer o Mercosul, diz Estadão"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 26/12 · 15h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Lula *volta* a Davos e o *Coaf* muda de casa?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "Davos, Suíça", "bandeira": "🇨🇭", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Política", "icone": "✈️",
+   "texto": "Lula diz que *voltará a Davos* após *20 anos* ausente",
+   "sub": "Anúncio feito em live com o deputado André Janones",
+   "fonte": "Estadão / Metrópoles", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🗓️", "texto": "Fórum Econômico Mundial: *18 a 22 de janeiro*"},
+    {"icone": "⏪", "texto": "A última ida de Lula foi em *2007*"},
+    {"icone": "🎙️", "texto": "Ele quer falar sobre *guerras* e *o Brasil*"}
+   ], "fonte": "Estadão / Metrópoles"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Política", "icone": "🔎",
+   "texto": "Alckmin diz que o *Coaf* deve ficar na *Fazenda* ou no *Banco Central*",
+   "sub": "Ele comandará a Segurança Pública a partir de 2027",
+   "fonte": "Estadão / InfoMoney", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *Alckmin disse*:",
+   "itens": [
+    {"icone": "🌍", "texto": "*No mundo*, o órgão fica na Fazenda ou no BC"},
+    {"icone": "🏛️", "texto": "O destino do Coaf *ainda está em discussão*"},
+    {"icone": "💰", "texto": "O Coaf rastreia *movimentações suspeitas*"}
+   ], "fonte": "Estadão / InfoMoney"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+  {"type": "local", "lugar": "Lago Chade, Chade", "bandeira": "🇹🇩", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🕯️",
+   "texto": "Ataque do Boko Haram mata *56 soldados* no Chade",
+   "sub": "Segundo o Exército chadiano; ataque foi na quinta (24)",
+   "fonte": "g1 / CNN Brasil / Estadão", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *o Exército informou*:",
+   "itens": [
+    {"icone": "🩹", "texto": "*145 feridos*, três em estado grave"},
+    {"icone": "📍", "texto": "Patrulha atacada na região do *Lago Chade*"},
+    {"icone": "⚔️", "texto": "Mais de *200 combatentes* do grupo mortos, diz o Exército"}
+   ], "fonte": "g1 / CNN Brasil / Estadão"},
+  {"type": "enquete", "pergunta": "Qual notícia você *quer acompanhar*?", "opcoes": ["Lula em Davos", "Coaf e Alckmin", "Ataque no Chade"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

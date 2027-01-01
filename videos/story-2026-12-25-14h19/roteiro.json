@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": false,
+  "cenas": [
+    { "type": "manchete", "categoria": "Música", "icone": "🎤",
+      "texto": "*MC Lavinne*, cantor de pagode baiano, morre aos *25 anos* após acidente de moto",
+      "sub": "Foi nesta sexta, em Feira de Santana; a Polícia Civil vai investigar",
+      "fonte": "g1 / Correio Braziliense / iBahia", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

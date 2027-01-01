@@ -1,0 +1,21 @@
+🛂 A PF passou a exigir conta gov.br para pedir passaporte, inclusive de crianças!
+
+🔐 Login com CPF e senha do gov.br (bronze, prata ou ouro)
+👧 Menores de 18 anos também precisam de conta própria
+✍️ Parte dos dados vem preenchida da conta, segundo a PF
+🌐 O pedido continua pela internet, no site da PF, e o atendimento presencial segue necessário
+💵 Taxa comum: R$ 257,25
+
+Arrasta pro lado ➡️
+
+Você já tinha conta no gov.br? Conta aqui nos comentários 👇
+
+Segue para notícias todo dia!
+
+#brasil #passaporte #policiafederal #govbr #noticias #serviços #viagem #seresHU
+
+Fontes (não postar):
+- g1: https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml
+- CNN Brasil: https://www.cnnbrasil.com.br/nacional/brasil/pf-fara-novas-exigencias-para-emissao-de-passaporte-a-partir-de-hoje-veja/
+- Estadão: https://www.estadao.com.br/brasil/emissao-de-passaporte-tera-mudancas-a-partir-desta-segunda-feira-veja-quais-npr/
+Checagem: 3 veículos lidos com ler.py, fatos conferidos; busca por boato/fake sem desmentido (o único boato achado é outro, o de "R$ 20 mil na conta", que não foi usado). Sem foto: nenhuma foto livre adequada.

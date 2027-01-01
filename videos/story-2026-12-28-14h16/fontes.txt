@@ -1,0 +1,5 @@
+https://www1.folha.uol.com.br/ilustrada/2026/12/sertanejo-domina-listas-das-musicas-mais-tocadas-nas-radios-do-brasil-em-2026.shtml
+https://www.opovo.com.br/vidaearte/2026/12/27/retrospectiva-2026-quais-foram-as-musicas-mais-tocadas.html
+https://billboard.com.br/elis-justi-lidera-parada-radios-brasil-cowgirl/ (apoio)
+https://www.acidadeon.com/campinas/lazer-e-cultura/cantora-sertaneja-de-piracicaba-chega-ao-topo-das-radios-do-brasil-conheca-elis-justi/ (apoio)
+Checagem: matérias lidas com ler.py; Folha e O Povo trazem os rankings Crowley/Connectmix; busca por boato/checagem sobre a faixa sem apontamentos; sem repetição nas últimas postagens.

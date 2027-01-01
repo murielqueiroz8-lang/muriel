@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Economia",
+      "icone": "🛒",
+      "texto": "*Minecraft* lidera os produtos mais buscados no Google no Brasil em 2026",
+      "sub": "Passagens aéreas, PS5 e iPhone 17 completam o top 4",
+      "fonte": "Google Brasil / Folha",
+      "data": "05/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

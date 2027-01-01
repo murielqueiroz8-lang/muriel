@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Câmara *rejeita a urgência* de projeto que mexe no Fundo Partidário",
+      "sub": "Votação simbólica: todos os partidos foram contra o pedido",
+      "fonte": "g1 / Poder360",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "O que *o projeto* prevê:",
+      "itens": [
+        {
+          "icone": "🔁",
+          "texto": "Passa o fundo do orçamento da *Justiça Eleitoral* para o do *Executivo*"
+        },
+        {
+          "icone": "💰",
+          "texto": "O Orçamento de 2027 prevê *R$ 1,54 bilhão* para o fundo"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "O autor *nega* querer ampliar o fundo e diz que o pedido veio do *TSE*"
+        }
+      ],
+      "fonte": "g1 / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E *agora*?",
+      "itens": [
+        {
+          "icone": "❌",
+          "texto": "Só a *urgência* foi rejeitada; o projeto *não foi arquivado*"
+        },
+        {
+          "icone": "📜",
+          "texto": "Ele ainda pode ser votado *sem urgência* pela Câmara e pelo Senado"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "A Justiça Eleitoral continuaria *distribuindo* o dinheiro"
+        }
+      ],
+      "fonte": "g1 / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

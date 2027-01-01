@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Eleição para presidente e governador: é preciso mais de 50% dos votos válidos",
+  "Votos em branco e nulos não entram na conta dos votos válidos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Como um *voto* vira *mandato*? Entenda a eleição",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Quem passa de 50%",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗳️",
+   "texto": "Para *presidente* e *governador*, é preciso mais de *50%* dos votos *válidos*",
+   "fonte": "Câmara / Band / Politize, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Sistema *majoritário*:",
+   "itens": [
+    {
+     "icone": "✅",
+     "texto": "Votos válidos: *sem* brancos e nulos"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Sem *50%+1*, vai ao *2º turno*"
+    },
+    {
+     "icone": "🏙️",
+     "texto": "Prefeito: só em cidades com *+200 mil* eleitores"
+    }
+   ],
+   "fonte": "Câmara / Band / Politize, 2026"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O voto no partido",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🧮",
+   "texto": "*Deputados* e *vereadores* são eleitos pelo sistema *proporcional*",
+   "fonte": "Câmara / Band / Politize, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Sistema *proporcional*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "O voto conta *também* para o *partido*"
+    },
+    {
+     "icone": "➗",
+     "texto": "*Votos válidos* ÷ *vagas*"
+    },
+    {
+     "icone": "🔟",
+     "texto": "Mínimo de *10%* do quociente"
+    }
+   ],
+   "fonte": "Câmara / Band / Politize, 2026"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Um exemplo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Com *100 mil* votos e *10 vagas*, cada vaga custa *10 mil* votos",
+   "fonte": "Câmara / Band / Politize, 2026",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Na *conta*:",
+   "itens": [
+    {
+     "icone": "➗",
+     "texto": "*100 mil* ÷ *10* = *10 mil*"
+    },
+    {
+     "icone": "🎯",
+     "texto": "Partido com *26 mil* votos: *2 vagas*"
+    },
+    {
+     "icone": "🥇",
+     "texto": "Entram os *mais votados*"
+    }
+   ],
+   "fonte": "Câmara / Band / Politize, 2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Um candidato *muito votado* pode ajudar a *eleger* colegas?",
+   "texto": "Sim: o voto vale também para o *partido*. Quem puxa muitos votos é o *puxador de votos*.",
+   "fonte": "Câmara / Band / Politize, 2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Emendas parlamentares",
+    "Como funciona uma CPI",
+    "Como funciona o impeachment"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

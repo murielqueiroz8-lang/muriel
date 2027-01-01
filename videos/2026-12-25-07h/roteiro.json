@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "China diz que EUA devem cessar ameaças de uso da força contra Cuba, segundo g1 e Estadão",
+  "Coreia do Sul: ataque hacker com IA expõe dados de 860 mil viajantes, segundo g1 e CNN Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 25/12 · 07h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Como é o *Natal* mais *quente* que você já viveu?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Calor", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌡️", "texto": "Natal tem *alerta vermelho de calor* do Inmet em vários estados", "sub": "O aviso vale pelo menos até 28/12, com temperatura até 5°C acima da média", "fonte": "CNN Brasil / Folha", "data": "25/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *dizem as matérias*:", "itens": [
+    {"icone": "📍", "texto": "Rio de Janeiro *inteiro* e mais *16 estados* no alerta"},
+    {"icone": "📈", "texto": "São Paulo teve *3 recordes seguidos*: *36°C* na quinta"},
+    {"icone": "⚠️", "texto": "Novo recorde *pode vir* hoje e no sábado"}
+  ], "fonte": "CNN Brasil / Folha"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Harry Potter", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Séries", "icone": "⚡", "texto": "Série *Harry Potter* da HBO estreia no dia de *Natal* na HBO Max", "sub": "Dois primeiros episódios já estão disponíveis", "fonte": "Folha / g1", "data": "25/12/2026"},
+  {"type": "fatos", "categoria": "Séries", "titulo": "O que *as críticas* relatam:", "itens": [
+    {"icone": "📖", "texto": "Os dois episódios cobrem cerca de *45% do livro*"},
+    {"icone": "🪄", "texto": "Mais tempo para a família *Dursley*, diz o g1"},
+    {"icone": "✊", "texto": "Parte dos fãs faz *boicote* por falas de J.K. Rowling"}
+  ], "fonte": "Folha / g1"},
+  {"type": "meme", "emoji": "🧙", "topo": "EU QUANDO A CARTA", "base": "DE HOGWARTS CHEGOU", "som": "tada", "duracao": 2.4},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Natal", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Curiosidade", "icone": "🎄", "texto": "Por que o *Natal* é no dia *25 de dezembro*? A Bíblia não diz", "sub": "A data foi fixada pela Igreja no século 4º", "fonte": "Folha / Estadão", "data": "25/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Curiosidade", "pergunta": "De onde vem a *data*?", "texto": "Uma hipótese é que a data tenha *substituído festas romanas* como a *Saturnália* e o *Sol Invictus*.", "fonte": "Folha / Estadão"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais chamou* sua atenção?", "opcoes": ["Calor no Natal", "Série Harry Potter", "Origem do Natal"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

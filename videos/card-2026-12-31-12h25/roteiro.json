@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Richard Silagi / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Aéreas dos EUA pedem a Trump que *não taxe* os aviões da *Embraer*",
+      "sub": "A proposta americana é de uma tarifa de 10%",
+      "fonte": "Folha / Estadão",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que as *aéreas* dizem:",
+      "itens": [
+        {
+          "icone": "💸",
+          "texto": "A tarifa *encareceria* os jatos regionais"
+        },
+        {
+          "icone": "📦",
+          "texto": "*Entregas* do modelo E175 correriam risco"
+        },
+        {
+          "icone": "📊",
+          "texto": "American Airlines estima custo de mais de *US$ 120 milhões* até 2030"
+        }
+      ],
+      "fonte": "Folha / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "E o *Brasil?*",
+      "itens": [
+        {
+          "icone": "🇧🇷",
+          "texto": "Governo diz que a medida *prejudicaria* a própria indústria dos EUA"
+        },
+        {
+          "icone": "👷",
+          "texto": "Embraer afirma contribuir para *12,7 mil* empregos americanos"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Por enquanto, a tarifa é uma *proposta*"
+        }
+      ],
+      "fonte": "Folha / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

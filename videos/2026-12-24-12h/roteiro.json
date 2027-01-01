@@ -1,0 +1,135 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "Zelensky pede que a Rússia prolongue o cessar-fogo até janeiro, segundo Poder360 e g1"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *vai comandar* a *Igualdade Racial* em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Metrô de Salvador",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Salvador, BA",
+   "bandeira": "🇧🇷",
+   "texto": "Metrô de Salvador vai ganhar *novos trens*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "🚇",
+   "texto": "Governo da Bahia fecha contrato de *R$ 632,7 milhões* para *10 novos trens* do metrô",
+   "sub": "Saiu no Diário Oficial do Estado",
+   "fonte": "A Tarde / Diário Oficial da BA",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏭",
+     "texto": "Trens da *Alstom*, feitos em *Taubaté (SP)*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Prazos de *entrega* ainda não foram divulgados"
+    }
+   ],
+   "fonte": "A Tarde"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Igualdade Racial",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Lula anuncia a deputada *Jack Rocha* (PT-ES) como ministra da *Igualdade Racial*",
+   "sub": "Ela assume em 2027, no quarto mandato",
+   "fonte": "g1 / Folha / Estadão",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Quem *é ela*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "Foi a *deputada mais votada* do Espírito Santo em 2026"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Relatora da *Lei da Igualdade Salarial*"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Chester",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🍗",
+   "texto": "O *Chester* foi criado em *1979* para competir com o *peru* na ceia de Natal",
+   "sub": "Ave misteriosa que virou tradição",
+   "fonte": "BBC Brasil / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Chester é *peru*, avestruz ou o quê?",
+   "texto": "É um *frango*, dizem a *Perdigão* e a *BBC*. Segundo a empresa, *1 em cada 2 aves* de Natal é Chester.",
+   "fonte": "BBC Brasil / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Novos trens do metrô de Salvador",
+    "Jack Rocha na Igualdade Racial",
+    "A história do Chester"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

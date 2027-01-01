@@ -1,0 +1,156 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Lula faz live com Janones; expectativa é de novos ministros, dizem g1 e Poder360"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *muda* no trânsito de Salvador e o que o *STF* decidiu?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Salvador, BA",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "📍",
+   "texto": "*VLT* fecha dois retornos na *Feira de São Joaquim* a partir de domingo",
+   "sub": "Mudança vale até 1º de fevereiro de 2027",
+   "fonte": "g1 Bahia / A Tarde",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "🚧",
+     "texto": "Retornos entre a *Jequitaia* e a *Oscar Pontes* ficam fechados"
+    },
+    {
+     "icone": "↩️",
+     "texto": "Desvios: *Forte da Lagartixa* e *Largo da Calçada*"
+    },
+    {
+     "icone": "🚌",
+     "texto": "Ponto de ônibus perto do retorno é *desativado*"
+    }
+   ],
+   "fonte": "g1 Bahia / A Tarde"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "*STF* derruba exigência de identificação para ver salários do MP",
+   "sub": "Votação foi unânime, com relatoria de Gilmar Mendes",
+   "fonte": "Estadão / InfoMoney / STF",
+   "data": "decisão de 04/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "Trechos de *resolução do CNMP* foram considerados inconstitucionais"
+    },
+    {
+     "icone": "🔎",
+     "texto": "Ação foi da *Abraji*, de jornalismo investigativo"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney / STF"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Belgrado, Sérvia",
+   "bandeira": "🇷🇸"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕯️",
+   "texto": "Explosões em fábrica na *Sérvia* deixam *11 mortos* e mais de *1.600 feridos*",
+   "sub": "Balanço do Ministério da Saúde sérvio, segundo o g1",
+   "fonte": "g1 / Folha / CNN Brasil",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏭",
+     "texto": "Fábrica de explosivos em *Baric*, perto de Belgrado"
+    },
+    {
+     "icone": "🏥",
+     "texto": "Ao menos *122 hospitalizados*, entre eles 41 crianças"
+    },
+    {
+     "icone": "🔍",
+     "texto": "Autoridades *investigam* a causa: acidente ou sabotagem"
+    }
+   ],
+   "fonte": "g1 / Poder360 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Obras do VLT em Salvador",
+    "STF e salários do MP",
+    "Explosões na Sérvia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

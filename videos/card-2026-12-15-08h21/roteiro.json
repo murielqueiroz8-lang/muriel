@@ -1,0 +1,19 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🚨", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Agência Senado from Brasilia, Brazil / CC BY 2.0 / Wikimedia Commons",
+     "texto": "PF deflagra a *12ª fase* da Operação Compliance Zero, sobre o caso Banco Master",
+     "sub": "11 mandados de busca e apreensão em 5 estados",
+     "fonte": "g1 / Estadão / Metrópoles", "data": "15/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+     "itens": [
+       {"icone": "📄", "texto": "Mandados *autorizados pelo STF*, no PI, SP, MG, MA e DF"},
+       {"icone": "🔎", "texto": "A PF apura suspeitas de *corrupção e lavagem de dinheiro*"},
+       {"icone": "⚖️", "texto": "Segundo g1 e Metrópoles, o *ex-governador do DF Ibaneis Rocha* é alvo de busca. Ninguém foi condenado"}
+     ],
+     "fonte": "g1 / Estadão / Metrópoles", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

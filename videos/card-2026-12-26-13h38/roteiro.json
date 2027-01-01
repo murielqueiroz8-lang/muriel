@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Bahia",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo (Governadoria, recortada): Sitenl / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "Jerônimo anuncia os *5 primeiros nomes* do secretariado do 2º mandato",
+      "sub": "Os cinco já ocupam os cargos e vão continuar",
+      "fonte": "g1 / A Tarde",
+      "data": "26/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Bahia",
+      "titulo": "Quem *continua*:",
+      "itens": [
+        { "icone": "🏥", "texto": "*Roberta Santana* na Saúde" },
+        { "icone": "🚓", "texto": "*Marcelo Werner* na Segurança Pública" },
+        { "icone": "🤝", "texto": "*Adolpho Loyola* nas Relações Institucionais" }
+      ],
+      "fonte": "g1 / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Bahia",
+      "titulo": "E também *seguem*:",
+      "itens": [
+        { "icone": "🏛️", "texto": "*José Castro* na Administração Penitenciária" },
+        { "icone": "⚖️", "texto": "*Bárbara Camardelli* na Procuradoria-Geral do Estado" },
+        { "icone": "🗓️", "texto": "O novo mandato começa em *janeiro de 2027*" }
+      ],
+      "fonte": "g1 / A Tarde",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

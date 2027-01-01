@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Lula confirma *Gilberto Kassab* como ministro das *Cidades* no próximo mandato",
+      "sub": "Anúncio foi feito no sábado (26); novo mandato começa em 5 de janeiro",
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "fonte": "Agência Brasil / g1",
+      "data": "26/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

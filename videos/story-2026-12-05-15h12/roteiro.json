@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "⚖️",
+      "texto": "EUA preparam o primeiro *fuzilamento* militar desde 1945, marcado para as 16h de Brasília",
+      "sub": "Suprema Corte negou adiar a execução de Nidal Hasan, condenado por matar 13 em Fort Hood",
+      "fonte": "g1 / BBC Brasil / CNN Brasil", "data": "05/12/2026", "duracao": 6.5 }
+  ]
+}

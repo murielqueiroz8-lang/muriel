@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Milei critica *Lula* no X e diz que ele \"abraçou\" os responsáveis por atentados",
+      "sub": "Milei não explicou a que se referia",
+      "fonte": "g1 / Folha",
+      "data": "06/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "O que é *quórum* e quantos votos o Congresso precisa para aprovar algo?",
+      "sub": "Domingo da Política: maioria simples, absoluta e três quintos",
+      "fonte": "Constituição Federal (arts. 47, 60 e 69)",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Três *maiorias* diferentes:",
+      "itens": [
+        {"icone": "🟢", "texto": "*Simples*: mais votos a favor, com a maioria dos membros presentes"},
+        {"icone": "🔵", "texto": "*Absoluta*: 257 deputados ou 41 senadores (leis complementares)"},
+        {"icone": "🟣", "texto": "*Três quintos*: 308 deputados e 49 senadores (PEC, em 2 turnos)"}
+      ],
+      "fonte": "Constituição Federal (arts. 47, 60 e 69)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Na *prática*:",
+      "itens": [
+        {"icone": "🚪", "texto": "*Quórum* é o número mínimo de presentes para a votação valer"},
+        {"icone": "🧮", "texto": "Maioria absoluta e três quintos contam sobre *todos os membros*, não só os presentes"},
+        {"icone": "📜", "texto": "A Câmara tem *513* deputados e o Senado, *81* senadores"}
+      ],
+      "fonte": "Constituição Federal e Congresso Nacional",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

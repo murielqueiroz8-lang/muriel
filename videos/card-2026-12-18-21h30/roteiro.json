@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Agro", "icone": "🌱", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Lucas Friederich / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Área de *soja* no Brasil deve crescer 24% em dez anos, projeta o governo",
+     "sub": "Ritmo será mais lento que na última década",
+     "fonte": "CNN Brasil / Folha (Reuters)", "data": "18/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Agro", "titulo": "O que *prevê* o estudo:",
+     "itens": [
+       {"icone": "🌾", "texto": "Área de soja de *60,4 milhões de hectares* em 2035/36"},
+       {"icone": "🚢", "texto": "Exportações de *147,7 milhões de toneladas*"},
+       {"icone": "📉", "texto": "Produção sobe *26,1%*, abaixo dos *79,2%* da última década"}
+     ],
+     "fonte": "Ministério da Agricultura, via CNN Brasil / Folha", "duracao": 5},
+    {"type": "fatos", "categoria": "Agro", "titulo": "E as *outras* lavouras?",
+     "itens": [
+       {"icone": "🌽", "texto": "Milho: área de *24,8 milhões de hectares*"},
+       {"icone": "🍬", "texto": "Cana: área colhida cresce *18,9%*"},
+       {"icone": "☕", "texto": "Café: área cai *6,5%*, para 1,81 milhão de hectares"}
+     ],
+     "fonte": "Ministério da Agricultura, via CNN Brasil / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

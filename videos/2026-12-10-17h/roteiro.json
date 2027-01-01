@@ -1,0 +1,137 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Streamings pagarão 3% de Condecine; redes sociais, 0,8%, segundo BBC e g1",
+  "Senado aprovou nesta quinta a PEC do ajuste fiscal em dois turnos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 10/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Imposto novo, um crime no ES e um *erro* no calendário",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "O *Senado* votou o pacote do ajuste fiscal",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Senado aprova texto-base de projeto que *taxa big techs* e eleva imposto sobre bancos",
+   "sub": "Placar de 47 a 25; texto volta à Câmara",
+   "fonte": "g1 / Estadão / Metrópoles",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *prevê* o projeto:",
+   "itens": [
+    {
+     "icone": "💻",
+     "texto": "*Cide de 5%* para as big techs"
+    },
+    {
+     "icone": "🏦",
+     "texto": "Tributo dos bancos sobe de *20% para 25%*"
+    },
+    {
+     "icone": "📈",
+     "texto": "*IR de 5%* em LCI e LCA emitidas em 2027"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "texto": "Padre desaparecido desde segunda é *encontrado morto* no Espírito Santo",
+   "fonte": "CNN Brasil / Estadão / Folha",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "⛪",
+     "texto": "Paulo Régis Silvestre, *65 anos*, era pároco em Vila Velha"
+    },
+    {
+     "icone": "🚓",
+     "texto": "Suspeito foi a *última pessoa vista* com ele"
+    }
+   ],
+   "fonte": "CNN Brasil / Estadão / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Curiosidade",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "⏳",
+   "texto": "Jesus provavelmente nasceu *antes do ano 1* do nosso calendário",
+   "fonte": "BBC Brasil / Folha",
+   "data": "10/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quem *criou* essa conta?",
+   "texto": "Foi o monge *Dionísio, o Exíguo*, no século 6. E não existe *ano zero*: o 1 a.C. vai direto para o 1 d.C.",
+   "fonte": "Folha / BBC Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Imposto das big techs",
+    "Caso do padre no ES",
+    "Jesus antes do ano 1"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🐔",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: agriculturasp / CC BY 2.0 / Wikimedia Commons",
+      "texto": "UE não chega a acordo e *frango do Brasil* segue fora do mercado europeu",
+      "sub": "Decisão vai para comitê de recurso; parecer deve ser pedido em janeiro de 2027",
+      "fonte": "g1 / Metrópoles / CNN Brasil",
+      "data": "09/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *aconteceu*:",
+      "itens": [
+        {
+          "icone": "🗳️",
+          "texto": "Proposta da Comissão Europeia *não teve maioria qualificada*, nem para aprovar nem para rejeitar"
+        },
+        {
+          "icone": "🚫",
+          "texto": "Exportações de aves e mel do Brasil à UE estão *suspensas desde 3 de setembro*"
+        },
+        {
+          "icone": "📣",
+          "texto": "ABPA fala em *\"surpresa e indignação\"* e pede medidas de reciprocidade"
+        }
+      ],
+      "fonte": "g1 / Metrópoles / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

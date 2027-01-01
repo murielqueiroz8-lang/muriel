@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Fica ligado", "fake": true, "icone": "📜",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Joalpe / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "É *falso* que Drummond escreveu o texto de Ano-Novo *Cortar o Tempo*",
+      "sub": "O começo, do ano cortado em fatias, é de Roberto Pompeu de Toledo",
+      "fonte": "Boatos.org (checagem) / Correio do Estado", "data": "31/12/2026", "duracao": 6.5 }
+  ]
+}

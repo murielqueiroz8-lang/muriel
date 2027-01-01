@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Fica ligado",
+      "fake": true,
+      "icone": "🌎",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Virtual-Pano / CC BY 4.0 / Wikimedia Commons",
+      "texto": "É *falso* que vídeos de tanques e de destroços mostrem o *ataque a Cuba*",
+      "sub": "São cenas antigas, gravadas em outros países",
+      "fonte": "g1 Fato ou Fake / Maldita.es (checagem)",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "O que é *verdade*:",
+      "itens": [
+        {
+          "icone": "✈️",
+          "texto": "Os destroços são da *queda de um avião* na Filadélfia (EUA), em 2025"
+        },
+        {
+          "icone": "📍",
+          "texto": "Os tanques foram filmados em *Beirute*, no Líbano, no início de dezembro"
+        },
+        {
+          "icone": "📰",
+          "texto": "O ataque dos EUA a Cuba *aconteceu*, mas esses vídeos não são dele"
+        }
+      ],
+      "fonte": "g1 Fato ou Fake / Maldita.es (checagem)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Fica ligado",
+      "titulo": "Antes de *compartilhar*:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "Procure a *data* em que o vídeo apareceu pela primeira vez"
+        },
+        {
+          "icone": "🔎",
+          "texto": "Confira se *veículos confiáveis* mostraram a mesma cena"
+        },
+        {
+          "icone": "✋",
+          "texto": "Ficou na dúvida? *Não repasse*"
+        }
+      ],
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "tickerComVoz": true,
+  "ticker": ["Nova série de Harry Potter da HBO estreou nesta sexta (25), segundo Folha e BBC Brasil"],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 25/12 · 21h"},
+    {"type": "hook", "etiqueta": "2 notícias em 1 minuto", "texto": "Por que o *El Niño* tem *nome de Natal*?", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 2, "titulo": "Clima", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Clima", "icone": "🌊", "texto": "O *El Niño* ganhou esse nome por causa do *Natal*, e agora ajuda a esquentar o Brasil", "sub": "Pescadores peruanos já notavam o mar mais quente perto do fim do ano", "fonte": "BBC Brasil / Folha", "data": "25/12/2026"},
+    {"type": "fatos", "categoria": "Clima", "titulo": "O que *se sabe*:", "itens": [{"icone": "🎣", "texto": "O nome vem de *el niño*, o menino Jesus, em espanhol"}, {"icone": "🌡️", "texto": "Há um *El Niño ativo*, que pode ser dos *mais fortes* da história"}, {"icone": "🔴", "texto": "O Inmet mantém *alerta vermelho* de calor até *28/12*"}], "fonte": "BBC Brasil / Folha"},
+    {"type": "curiosidade", "pergunta": "Você sabia?", "texto": "O nome foi apresentado em *1892*, em um congresso em *Lima*, pelo peruano Camilo Carrillo.", "fonte": "BBC Brasil / Folha"},
+    {"type": "capitulo", "numero": 2, "total": 2, "titulo": "Cultura", "duracao": 1.3},
+    {"type": "local", "lugar": "Paris, França", "bandeira": "🇫🇷"},
+    {"type": "manchete", "categoria": "Cultura", "icone": "⚗️", "texto": "O *Nicolas Flamel* de *Harry Potter* existiu, mas nunca foi alquimista", "sub": "Série da HBO estreou nesta sexta (25)", "fonte": "BBC Brasil / Folha", "data": "25/12/2026"},
+    {"type": "fatos", "categoria": "Cultura", "titulo": "A *história real*:", "itens": [{"icone": "📜", "texto": "Viveu em *Paris*, entre os anos *1330* e *1418*"}, {"icone": "🏛️", "texto": "Seu *testamento* está exposto no *Museu de Cluny*"}, {"icone": "📚", "texto": "A fama de alquimista *inspirou* Newton e J.K. Rowling"}], "fonte": "BBC Brasil / Folha"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* chamou sua atenção?", "opcoes": ["Nome do El Niño", "Flamel de verdade"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🎾",
+      "texto": "*João Fonseca* desiste do torneio de Brisbane para recuperar o *joelho*",
+      "sub": "Tenista mira a volta no Australian Open, em janeiro, mas ainda não garante presença",
+      "fonte": "CNN Brasil / Estadão / Folha", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

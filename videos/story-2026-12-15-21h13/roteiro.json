@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Lula se reúne com *Xi Jinping* no G20 e confirma ida ao Brics, na China, em 2027",
+      "sub": "Comércio com a China bateu recorde: mais de US$ 175 bilhões",
+      "fonte": "CNN Brasil / g1 / Folha", "data": "15/12/2026", "duracao": 6.5 }
+  ]
+}

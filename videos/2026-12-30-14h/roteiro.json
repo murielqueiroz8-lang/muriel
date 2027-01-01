@@ -1,0 +1,132 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, diz g1",
+  "Brasil fecha 12,7 mil vagas formais em novembro, informa o Ministério do Trabalho"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "São Paulo vai bater *recorde* de *calor* hoje?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Clima",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷",
+   "duracao": 3.0
+  },
+  {
+   "type": "manchete",
+   "categoria": "Clima",
+   "icone": "🌡️",
+   "texto": "São Paulo pode ter hoje a *maior temperatura* em *83 anos*",
+   "sub": "Previsão é de 38°C; o recorde atual é de 37,8°C",
+   "fonte": "g1 / CNN Brasil",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Clima",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔥",
+     "texto": "Ontem o Mirante de Santana marcou *37,2°C*"
+    },
+    {
+     "icone": "📅",
+     "texto": "A onda de calor deve durar até *7 de janeiro*"
+    }
+   ],
+   "fonte": "g1 (Climatempo e Inmet)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏛️",
+   "texto": "Cleitinho pede ao *TCU* que barre *aumento* do *auxílio-moradia* de senadores",
+   "sub": "Valor iria de R$ 5,5 mil para cerca de R$ 10,4 mil em fevereiro de 2027",
+   "fonte": "CNN Brasil / Estadão",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    "O reajuste foi publicado no *Boletim do Senado* em *22/12*",
+    "Cleitinho também questiona o *auxílio-mudança* de *R$ 46 mil*"
+   ],
+   "fonte": "CNN Brasil / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇺🇸",
+   "texto": "Trump deve enviar um *representante* à *posse de Lula*",
+   "sub": "Segundo a Folha, será Juan Pablo Segura, do Departamento de Estado; ainda sem confirmação oficial dos EUA",
+   "fonte": "Folha / g1",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    "A posse é em *5 de janeiro*, em *Brasília*",
+    "O novo embaixador dos EUA, *Daniel Perez*, também deve ir"
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Recorde de calor em SP",
+    "Auxílio-moradia no Senado",
+    "EUA na posse de Lula"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

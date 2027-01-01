@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "📊",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Banco Central do Brasil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Inadimplência nos bancos bate *recorde* em novembro, diz o Banco Central",
+      "sub": "Taxa média passou de 5,1% para 5,2%",
+      "fonte": "g1 / Folha",
+      "data": "28/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os números do *BC*:",
+      "itens": [
+        {
+          "icone": "👥",
+          "texto": "Pessoas físicas: atraso subiu de 6,1% para *6,3%*, recorde da série"
+        },
+        {
+          "icone": "🏠",
+          "texto": "Dívidas das famílias: recorde de *50,1%* da renda anual (outubro)"
+        },
+        {
+          "icone": "💳",
+          "texto": "Cartão rotativo: *R$ 425 bilhões* de janeiro a novembro"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "De olho no *rotativo*:",
+      "itens": [
+        {
+          "icone": "❓",
+          "texto": "Ele é acionado quando a fatura *não é paga por inteiro*"
+        },
+        {
+          "icone": "📈",
+          "texto": "Juro médio de *452,4% ao ano* em novembro"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "A partir de *julho de 2027*, bancos terão de reduzir o limite de quem recorre a ele com frequência"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

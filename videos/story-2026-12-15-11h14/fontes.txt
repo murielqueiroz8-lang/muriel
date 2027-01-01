@@ -1,0 +1,3 @@
+https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml
+https://www1.folha.uol.com.br/mercado/2026/12/copom-ve-inflacao-acelerar-e-aponta-percepcao-mais-negativa-do-mercado-sobre-atividade-mostra-ata.shtml
+Checagem: matérias lidas (ler.py); Selic 13,75% e inflação acima do teto batem nas duas; busca de boato/fake sem resultado sobre o tema; fonte primária é ata oficial do BC.

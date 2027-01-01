@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "📍",
+      "texto": "IPTU 2027 em Salvador: valores usados no cálculo são corrigidos em *4,82%*, pela inflação",
+      "sub": "Isenção residencial vai até R$ 151.477,02, se cumpridas as demais regras",
+      "fonte": "g1 / Bahia Notícias", "data": "28/12/2026",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Ridiculopathy / CC0 / Wikimedia Commons", "duracao": 6.5 }
+  ]
+}

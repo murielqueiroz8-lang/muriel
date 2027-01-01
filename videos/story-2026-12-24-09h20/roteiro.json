@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇺🇳",
+      "texto": "Catherine Pollard, da Guiana, será a *primeira mulher* a comandar a ONU, de forma interina",
+      "sub": "Mandato de 1º de janeiro a 28 de fevereiro de 2027",
+      "fonte": "Estadão / France 24", "data": "24/12/2026",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Jakub Hałun / CC BY 4.0 / Wikimedia Commons", "duracao": 6.5 }
+  ]
+}

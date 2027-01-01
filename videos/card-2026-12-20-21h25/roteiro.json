@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é a *ADI*? A ação que questiona no STF se uma lei respeita a Constituição",
+      "sub": "Política sem juridiquês: ação direta de inconstitucionalidade",
+      "fonte": "Lei 9.868/1999 (Planalto) / Constituição Federal / STF",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como a *ADI* funciona:",
+      "itens": [
+        {
+          "icone": "📜",
+          "texto": "Pede ao *STF* que analise se uma lei ou ato normativo *contraria a Constituição*"
+        },
+        {
+          "icone": "👥",
+          "texto": "Não é qualquer pessoa: só os *legitimados* da Constituição podem propor"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Entre eles: *Presidente*, Mesas do *Senado* e da *Câmara*, governadores, *PGR*, *OAB* e partidos com representação no Congresso"
+        }
+      ],
+      "fonte": "Lei 9.868/1999, art. 2º / Constituição, art. 103",
+      "duracao": 7
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E quando o STF *decide*?",
+      "itens": [
+        {
+          "icone": "🔢",
+          "texto": "Para declarar a lei inconstitucional, são necessários *pelo menos 6 ministros*"
+        },
+        {
+          "icone": "📍",
+          "texto": "O julgamento só ocorre com *8 ministros* presentes na sessão"
+        },
+        {
+          "icone": "🌎",
+          "texto": "A decisão vale *para todos* e vincula o Judiciário e a administração pública"
+        }
+      ],
+      "fonte": "Lei 9.868/1999, arts. 22, 23 e 28",
+      "duracao": 7
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

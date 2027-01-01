@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Esportes",
+      "icone": "⚽",
+      "texto": "Brasil estreia contra a *Nova Zelândia* no Maracanã na Copa feminina de 2027",
+      "sub": "Sorteio no Rio: Coreia do Norte e Áustria/El Salvador completam o Grupo A",
+      "fonte": "CNN Brasil / Estadão",
+      "data": "11/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

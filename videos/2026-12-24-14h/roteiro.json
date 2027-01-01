@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Salário mínimo vai a R$ 1.743 em 1º de janeiro de 2027, segundo Estadão e Agência Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que a *PGR* pediu ao *STF* sobre o caso *Master*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Caso Master",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "PGR pede que *Fachin* reassuma a relatoria de todos os processos do *caso Master* no STF",
+   "sub": "Fachin e Mendonça ainda não se manifestaram",
+   "fonte": "g1 / Estadão / CNN Brasil",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *a PGR pede*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "Pedido de *Paulo Gonet* ao presidente do STF, em *caráter cautelar*"
+    },
+    {
+     "icone": "🔀",
+     "texto": "Se Fachin não reassumir, *novo sorteio* sem quatro ministros"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Balanço do BRB",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "BRB promete publicar até o fim de *janeiro* o *balanço de 2025*, que está atrasado",
+   "sub": "Presidente do banco falou em entrevista coletiva",
+   "fonte": "g1 / InfoMoney",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *foi dito*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "Governo do DF cria *empresa pública* para assumir as dívidas"
+    },
+    {
+     "icone": "📅",
+     "texto": "Decreto deve sair *na próxima semana*, diz Celina Leão"
+    }
+   ],
+   "fonte": "g1 / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Estrela de Natal",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "⭐",
+   "texto": "Cientistas investigam o que pode ter sido a *estrela de Natal* guiando os reis magos",
+   "sub": "Cometa, conjunção de planetas ou explosão de estrela",
+   "fonte": "BBC Brasil / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Será que a estrela *era um cometa*?",
+   "texto": "Registros chineses apontam um *cometa brilhante* visível por *mais de 70 dias* no ano *5 a.C.* E o pintor *Giotto* pintou a estrela como um cometa.",
+   "fonte": "g1 / BBC Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "PGR e o caso Master",
+    "Balanço do BRB",
+    "Estrela de Natal"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

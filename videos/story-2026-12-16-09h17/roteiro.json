@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🇧🇷",
+      "texto": "Pacto de *Brasil, Canadá e México* não é ameaça, diz negociador comercial dos EUA",
+      "sub": "Acordo trata de comércio e minerais críticos",
+      "fonte": "CNN Brasil / g1 / Folha", "data": "16/12/2026", "duracao": 6.5 }
+  ]
+}

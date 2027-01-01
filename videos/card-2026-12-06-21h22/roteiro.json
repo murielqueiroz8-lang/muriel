@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "📜",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é *medida provisória* e por que ela vale antes de o Congresso votar?",
+      "sub": "Domingo da Política · sem juridiquês",
+      "fonte": "Agência Senado / Constituição (art. 62)",
+      "data": "06/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como a MP *funciona*:",
+      "itens": [
+        {
+          "icone": "⚡",
+          "texto": "O presidente edita em caso de *relevância e urgência*; vale na hora"
+        },
+        {
+          "icone": "⏳",
+          "texto": "Vigora por *60 dias*, prorrogáveis por mais 60"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Precisa ser aprovada por *Câmara e Senado*, ou perde a validade"
+        }
+      ],
+      "fonte": "Agência Senado / Constituição (art. 62)",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E depois dos *45 dias*?",
+      "itens": [
+        {
+          "icone": "🚧",
+          "texto": "A MP passa a *trancar a pauta* de votações da Casa onde está"
+        },
+        {
+          "icone": "👥",
+          "texto": "Antes, uma *comissão mista* de deputados e senadores analisa"
+        },
+        {
+          "icone": "📄",
+          "texto": "Se aprovada, vira *lei de conversão*"
+        }
+      ],
+      "fonte": "Agência Senado",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

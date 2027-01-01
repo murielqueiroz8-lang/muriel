@@ -1,0 +1,46 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Datafolha: 40% avaliam como ruim ou péssimo o trabalho dos ministros do STF, diz g1"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 26/12 · 16h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Quão *quente* ficou? E o *caso Master* no STF", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Brasil", "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌡️",
+   "texto": "Após o *Natal mais quente em 83 anos*, SP pode ter novo recorde neste sábado",
+   "sub": "Previsão de máxima perto de 37°C na capital",
+   "fonte": "Folha / Estadão / g1", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🔥", "texto": "No Natal, a capital marcou *36,6°C*"},
+    {"icone": "🚨", "texto": "Defesa Civil mantém *alerta* desde quarta (23)"},
+    {"icone": "🌧️", "texto": "No domingo, previsão de *chuva forte* à tarde"}
+   ], "fonte": "Folha / Estadão"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Política", "icone": "⚖️",
+   "texto": "Fachin dá *cinco dias* para Mendonça se manifestar sobre troca de relator do caso *Master*",
+   "sub": "O pedido é da PGR; o prazo começa em 7 de janeiro",
+   "fonte": "CNN Brasil / Folha / g1", "data": "26/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *foi decidido*:",
+   "itens": [
+    {"icone": "📨", "texto": "A PGR pediu a troca na *véspera de Natal*"},
+    {"icone": "🧾", "texto": "Fachin *ainda não analisou* o mérito do pedido"},
+    {"icone": "🗓️", "texto": "Mendonça pode responder *se quiser*"}
+   ], "fonte": "CNN Brasil / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Música", "duracao": 1.3},
+  {"type": "local", "lugar": "Reino Unido", "bandeira": "🇬🇧", "duracao": 2.4},
+  {"type": "manchete", "categoria": "Música", "icone": "🎄",
+   "texto": "*Last Christmas* bate recorde no Reino Unido, dez anos após a morte de George Michael",
+   "sub": "Terceira vez em 1º na parada britânica de Natal",
+   "fonte": "Estadão / InfoMoney", "data": "26/12/2026"},
+  {"type": "curiosidade", "pergunta": "Você sabia?", "etiqueta": "Curiosidade",
+   "texto": "A música superou *Bohemian Rhapsody*, do Queen, e virou a natalina mais ouvida por streaming no Reino Unido.",
+   "fonte": "Estadão / InfoMoney"},
+  {"type": "enquete", "pergunta": "Qual notícia você *quer acompanhar*?", "opcoes": ["Calor em SP", "Caso Master", "Last Christmas"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

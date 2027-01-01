@@ -1,0 +1,147 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 13/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 13/12",
+   "texto": "Como funciona um *impeachment*?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Quem pede",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "📝",
+   "texto": "Qualquer *cidadão* pode denunciar o presidente por *crime de responsabilidade*",
+   "sub": "A denúncia vai à Câmara dos Deputados",
+   "fonte": "Agência Câmara",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Na Câmara:",
+   "itens": [
+    {
+     "icone": "🗂️",
+     "texto": "Uma *comissão especial* dá o parecer"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Votação *nominal* no plenário"
+    }
+   ],
+   "fonte": "Agência Câmara"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Câmara",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "Para *autorizar* o processo, são precisos *2/3* dos deputados",
+   "sub": "São 342 dos 513 deputados",
+   "fonte": "Agência Câmara · Senado Federal",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Com a autorização:",
+   "itens": [
+    {
+     "icone": "📨",
+     "texto": "A decisão *segue ao Senado*"
+    },
+    {
+     "icone": "🧮",
+     "texto": "Em 2016, foram *367 votos a favor* e *137 contra*"
+    }
+   ],
+   "fonte": "Senado Federal"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Senado",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⚖️",
+   "texto": "O Senado julga, *comandado* pelo presidente do *STF*",
+   "sub": "Para condenar, são necessários *2/3* dos senadores",
+   "fonte": "Agência Câmara · Senado Federal",
+   "data": "Regras vigentes"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Se condenado:",
+   "itens": [
+    {
+     "icone": "🚫",
+     "texto": "Perde o *cargo*"
+    },
+    {
+     "icone": "⏳",
+     "texto": "*Inabilitação* por 8 anos para função pública"
+    },
+    {
+     "icone": "⏸️",
+     "texto": "Afastado por *até 180 dias* durante o processo"
+    }
+   ],
+   "fonte": "Agência Câmara · Agência Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantas páginas teve o processo de 2016?",
+   "texto": "Mais de *30 mil páginas*, *dez vezes* mais que o de 1992, e *130 dias* até o julgamento.",
+   "fonte": "Senado Federal · 26/08/2016"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Voto obrigatório"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

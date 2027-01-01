@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Clima",
+      "icone": "🇧🇷",
+      "texto": "São Paulo marca *37,4°C* e bate o *recorde de calor* para dezembro",
+      "sub": "Medição do Inmet no Mirante de Santana nesta quarta (30)",
+      "fonte": "g1 / Folha",
+      "data": "30/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Pedu0303 / CC0 / Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Brasil",
+      "icone": "🚔",
+      "texto": "PRF inicia a *Operação Natal* nesta quinta nas *rodovias federais*",
+      "sub": "De 24 a 27/12: cinto para todos e criança na cadeirinha",
+      "fonte": "PRF (gov.br) / Agência Brasil",
+      "data": "23/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

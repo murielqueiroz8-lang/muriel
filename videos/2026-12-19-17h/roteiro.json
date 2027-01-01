@@ -1,0 +1,146 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "tickerRotulo": "BRASIL",
+  "tickerComVoz": true,
+  "ticker": [
+    "Moraes revoga prisão preventiva de ex-chefe da Polícia Civil do Rio, que usará tornozeleira"
+  ],
+  "cenas": [
+    {
+      "type": "vinheta",
+      "texto": "notícia do dia · 19/12 · 17h"
+    },
+    {
+      "type": "hook",
+      "etiqueta": "3 notícias em 1 minuto",
+      "texto": "O que *mudou* neste sábado, 19?",
+      "sub": "Fica até o fim: tem enquete 👀"
+    },
+    {
+      "type": "capitulo",
+      "numero": 1,
+      "total": 3,
+      "titulo": "Economia",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Brasília, DF",
+      "bandeira": "🇧🇷",
+      "texto": "A *reforma tributária* pode ficar para março",
+      "duracao": 3.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🧾",
+      "texto": "Fazenda aceita pedir ao STF *adiar a reforma tributária* para março de 2027",
+      "sub": "Acordo com confederações precisa ser aprovado pelo Supremo",
+      "fonte": "g1 / Estadão / Folha",
+      "data": "19/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *muda* se o STF aceitar:",
+      "itens": [
+        {
+          "icone": "📅",
+          "texto": "Cobrança plena da *CBS* só em *1º de março*"
+        },
+        {
+          "icone": "🧪",
+          "texto": "Janeiro e fevereiro seguem como *teste*"
+        },
+        {
+          "icone": "⚠️",
+          "texto": "Até a decisão, vale o *1º de janeiro*"
+        }
+      ],
+      "fonte": "Ministério da Fazenda via g1 e Estadão"
+    },
+    {
+      "type": "capitulo",
+      "numero": 2,
+      "total": 3,
+      "titulo": "Mundo",
+      "duracao": 1.3
+    },
+    {
+      "type": "local",
+      "lugar": "Paris, França",
+      "bandeira": "🇫🇷",
+      "texto": "Protestos contra o *custo de vida* tomam o país",
+      "duracao": 3.4
+    },
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "✊",
+      "texto": "Polícia da França prende *662 pessoas* em protestos contra o custo de vida",
+      "sub": "Cerca de 73 mil foram às ruas, segundo o Ministério do Interior",
+      "fonte": "g1 / Folha",
+      "data": "19/12/2026"
+    },
+    {
+      "type": "curiosidade",
+      "etiqueta": "Você sabia?",
+      "pergunta": "E o *governo* disse o quê?",
+      "texto": "O ministro do Interior, Laurent Nuñez, declarou *\"missão cumprida\"* e disse que a polícia segue em vigilância à noite.",
+      "fonte": "g1 / Folha"
+    },
+    {
+      "type": "capitulo",
+      "numero": 3,
+      "total": 3,
+      "titulo": "Política",
+      "duracao": 1.3
+    },
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🕯️",
+      "texto": "Morre aos 98 anos *José Freire*, ex-deputado que ajudou a criar o *Tocantins*",
+      "sub": "Governo do estado decretou luto oficial de três dias",
+      "fonte": "g1 / Estadão / Metrópoles",
+      "data": "18–19/12/2026"
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "A *trajetória* dele:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "*Seis mandatos* de deputado federal"
+        },
+        {
+          "icone": "🗺️",
+          "texto": "Ajudou a criar o *Tocantins*, em 1988"
+        }
+      ],
+      "fonte": "g1 / Estadão"
+    },
+    {
+      "type": "enquete",
+      "pergunta": "Qual notícia *mais* chamou sua atenção?",
+      "opcoes": [
+        "Reforma tributária em março",
+        "Protestos na França",
+        "Morte de José Freire"
+      ]
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+    }
+  ]
+}

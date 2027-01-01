@@ -1,0 +1,96 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "aberturaPronta": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🔋",
+   "texto": "Primeiro leilão de *baterias* do Brasil contrata 824 MW e R$ 5,5 bilhões em projetos",
+   "sub": "Segunda etapa terminou nesta sexta",
+   "fonte": "CNN Brasil / Poder360 / Folha",
+   "data": "04/12/2026",
+   "contador": "1/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *foi contratado*:",
+   "itens": [
+    {
+     "icone": "🏗️",
+     "texto": "*24 projetos* em 7 estados, entre eles a *Bahia*"
+    },
+    {
+     "icone": "⚡",
+     "texto": "As baterias *guardam energia* para quando o consumo subir"
+    }
+   ],
+   "fonte": "CNN Brasil / Poder360"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📊",
+   "texto": "Jovens que *não estudam nem trabalham* caem ao menor nível desde 2012, diz IBGE",
+   "sub": "São 8",
+   "fonte": "IBGE / g1 / CNN Brasil",
+   "data": "04/12/2026",
+   "contador": "2/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "A *desigualdade* continua:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "*10% mais pobres*: 47,5%. *10% mais ricos*: 6,2%"
+    },
+    {
+     "icone": "👩",
+     "texto": "*Mulheres pretas ou pardas* são 44,1% do grupo"
+    }
+   ],
+   "fonte": "IBGE / g1 / CNN Brasil"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🌕",
+   "texto": "Ex-prestador da *Nasa* admite furtar roda de robô lunar e anunciar no Facebook",
+   "sub": "A peça foi oferecida por US$ 2 mil",
+   "fonte": "Estadão / Folha",
+   "data": "04/12/2026",
+   "contador": "3/3"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "titulo": "Como *descobriram*:",
+   "itens": [
+    {
+     "icone": "🔎",
+     "texto": "Um *funcionário da Nasa* viu o anúncio e avisou as autoridades"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A pena pode chegar a *10 anos* de prisão"
+    }
+   ],
+   "fonte": "Estadão / Folha"
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

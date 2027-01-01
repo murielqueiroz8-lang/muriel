@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidade", "icone": "🦖",
+      "texto": "Paleontóloga *brasileira* identifica nova espécie de pterossauro em fóssil guardado há mais de 150 anos",
+      "sub": "A tomografia revelou o cérebro do réptil alado",
+      "fonte": "BBC News Brasil / Folha", "data": "02/12/2026", "duracao": 7 }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "BRASIL",
+  "tickerComVoz": true,
+  "ticker": [
+    "Boulos, Erika Hilton e outros 14 deixam o PSOL e se filiam ao PT",
+    "SP: fim de semana de até 30°C com pancadas de chuva forte"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 19/12 · 07h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Lula chamou algo de *assalto*. O quê?", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+    {"type": "local", "lugar": "São Bernardo do Campo, SP", "bandeira": "🇧🇷", "texto": "Lula fez a crítica em *ato do PT*", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Política", "icone": "🏛️", "texto": "Lula diz que *R$ 68 bilhões* em emendas é *quase um assalto*", "sub": "Orçamento de 2027 foi aprovado pelo Congresso na quinta (17)", "fonte": "g1 / Estadão / Folha", "data": "18/12/2026"},
+    {"type": "fatos", "categoria": "Política", "titulo": "O que *aconteceu*:", "itens": [
+      {"icone": "💰", "texto": "Emendas somam *R$ 68,7 bi* em 2027"},
+      {"icone": "🗣️", "texto": "Lula: essa pode ser a *primeira briga* do mandato"},
+      {"icone": "⚖️", "texto": "Ele também criticou o *Judiciário*"}
+    ], "fonte": "g1 / Estadão"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Esportes", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Esportes", "icone": "⚽", "texto": "Jefté, do Palmeiras, é *suspenso por dois anos* por doping", "sub": "Teste positivo para furosemida, diurético proibido; ele alega uso involuntário", "fonte": "Estadão / CNN Brasil", "data": "18/12/2026"},
+    {"type": "fatos", "categoria": "Esportes", "titulo": "O que *se sabe*:", "itens": [
+      {"icone": "🧪", "texto": "Exame feito em *agosto*, resultado em outubro"},
+      {"icone": "⚖️", "texto": "Decisão do *TJD Antidopagem*"},
+      {"icone": "🇨🇭", "texto": "Cabe recurso à *Corte Arbitral do Esporte*"}
+    ], "fonte": "Estadão / CNN Brasil"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "local", "lugar": "Nova York, EUA", "bandeira": "🇺🇸", "texto": "O júri decidiu em *tribunal federal*", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Mundo", "icone": "⚖️", "texto": "Militar dos EUA é *condenado* por lucrar com apostas na captura de *Maduro*", "sub": "Ele ganhou cerca de US$ 400 mil; a pena ainda será definida", "fonte": "g1 / Estadão / Folha / CNN Brasil", "data": "18/12/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Onde ele *apostou*?", "texto": "Na *Polymarket*, plataforma em que se aposta se um fato vai acontecer ou não. Ele fez *13 apostas* antes da operação.", "fonte": "g1"},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Lula e as emendas", "Jefté suspenso", "Aposta na captura de Maduro"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

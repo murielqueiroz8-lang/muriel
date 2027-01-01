@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "🇧🇷",
+      "texto": "Governo confirma *salário mínimo de R$ 1.743* a partir de janeiro, alta de 7,52%",
+      "sub": "Hoje é R$ 1.621; decreto deve sair antes do Natal",
+      "fonte": "g1 / CNN Brasil / InfoMoney", "data": "18/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Suzano reduz gastos com manutenção e prevê investir R$ 10 bi em 2027"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 18/12 · 08h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Medina está a *uma vitória* do tetra? E quem *trocou de partido*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Surfe", "duracao": 1.3},
+  {"type": "local", "lugar": "Pipeline, Havaí", "bandeira": "🇺🇸"},
+  {"type": "manchete", "categoria": "Esportes", "icone": "🏄", "texto": "*Medina* fica a uma vitória do *tetra mundial* de surfe", "sub": "Yago Dora caiu nas oitavas do Pipe Masters", "fonte": "CNN Brasil / Metrópoles", "data": "17/12/2026"},
+  {"type": "fatos", "categoria": "Esportes", "titulo": "Como *chegou* lá:", "itens": [
+   {"icone": "🥇", "texto": "Medina lidera o *ranking mundial*"},
+   {"icone": "🇦🇺", "texto": "Nas quartas, enfrenta *Ethan Ewing*"},
+   {"icone": "🏆", "texto": "Vencendo, garante o *título*"}
+  ], "fonte": "CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "São Bernardo do Campo, SP", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Política", "icone": "🌹", "texto": "*Erika Hilton* deixa o PSOL e se filia ao *PT* após encontro com Lula", "sub": "Ato de filiação é hoje (18), com a presença de Lula e Dilma", "fonte": "CNN Brasil / Estadão / Folha", "data": "17-18/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *foi dito*:", "itens": [
+   {"icone": "🗣️", "texto": "Erika: entra no PT com *liberdade* para seguir seu trabalho"},
+   {"icone": "🤝", "texto": "Segundo ela, Lula disse que o PT saberá lidar com o *tamanho dela*"},
+   {"icone": "👥", "texto": "Outros *14 do PSOL* também vão migrar, diz o Estadão"}
+  ], "fonte": "Estadão / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Famosos", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Famosos", "icone": "👶", "texto": "*Zuckerberg* e Priscilla Chan anunciam o nascimento do quarto filho, *Leo*", "sub": "O casal já tem três filhas", "fonte": "g1 / Folha", "data": "17/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E tem um *brasileiro* nessa história", "texto": "O *Facebook* foi criado com colegas de Harvard, entre eles o brasileiro *Eduardo Saverin*.", "fonte": "g1"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Medina e o tetra", "Erika Hilton no PT", "Quarto filho de Zuckerberg"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

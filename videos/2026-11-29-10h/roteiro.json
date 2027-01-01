@@ -1,0 +1,156 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "Netanyahu e Eisenkot se reúnem neste domingo para discutir governo de união",
+  "Pedro Sánchez pede \"votação em massa\" na Espanha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 29/11 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Lula *correu* no domingo e a China *respondeu* Taiwan",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷",
+   "texto": "Lula participou da *Corrida do MEC*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏃",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Lula faz *caminhada de 3 km* na corrida de 96 anos do MEC",
+   "sub": "Evento na Esplanada teve ministros e a primeira-dama, Janja",
+   "fonte": "Metrópoles / Poder360",
+   "data": "29/11/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *Lula disse*:",
+   "itens": [
+    {
+     "icone": "🎓",
+     "texto": "Quer *universalizar* o Pé-de-Meia"
+    },
+    {
+     "icone": "📚",
+     "texto": "Promete o *Pé-de-Meia universitário*"
+    },
+    {
+     "icone": "😄",
+     "texto": "Brincou: só não é mais preparado que a *Janja*"
+    }
+   ],
+   "fonte": "Metrópoles / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌏",
+   "imagem": "foto2.jpg",
+   "creditoImagem": "Foto: CEphoto, Uwe Aranas / CC BY-SA 3.0 / Wikimedia Commons",
+   "texto": "China diz que a *\"reunificação\"* com Taiwan não pode ser impedida",
+   "sub": "Resposta veio após eleições locais em Taiwan",
+   "fonte": "CNN Brasil / InfoMoney",
+   "data": "29/11/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "O *DPP*, no poder, dobrou as cidades e condados que controla"
+    },
+    {
+     "icone": "🏙️",
+     "texto": "Mas *perdeu* a prefeitura de Taipé"
+    },
+    {
+     "icone": "🇹🇼",
+     "texto": "Taiwan diz que só o *povo* decide o futuro"
+    }
+   ],
+   "fonte": "CNN Brasil / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Famosos",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🕊️",
+   "texto": "*Fábio Assunção* relata a morte do irmão Fernando, aos 52 anos",
+   "sub": "Ator se despediu nas redes: \"Foi embora dormindo\"",
+   "fonte": "Folha / Metrópoles",
+   "data": "29/11/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💬",
+     "texto": "O ator, de 55 anos, fez um *relato emocionado*"
+    },
+    {
+     "icone": "🕯️",
+     "texto": "A perda vem *cinco meses* após a morte do pai"
+    }
+   ],
+   "fonte": "Folha / Metrópoles"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Lula na corrida do MEC",
+    "China e Taiwan",
+    "Fábio Assunção"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Curiosidades · Coisas anormais · Política",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

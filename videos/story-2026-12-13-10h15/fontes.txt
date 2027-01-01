@@ -1,0 +1,3 @@
+https://www12.senado.leg.br/noticias/glossario-legislativo/medida-provisoria
+https://www.congressonacional.leg.br/materias/medidas-provisorias
+Checagem: Story "Você sabia?" de civismo (Domingo da Política, tema 10h). Regra confirmada em 2 fontes oficiais (Senado e Congresso), lidas com ler.py; nenhuma notícia política nova além do G20, já publicado às 9h15.

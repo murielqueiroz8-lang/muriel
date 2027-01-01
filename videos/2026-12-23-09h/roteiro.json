@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Petrobras estende prazo de ajuste da política de preços até junho de 2027, segundo Folha e Estadão"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que a polícia *descobriu* sobre planos de ataque em *Brasília*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Segurança",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚨",
+   "texto": "Polícia do DF faz *operação* contra grupo suspeito de planejar ataques em Brasília",
+   "sub": "2 presos em flagrante",
+   "fonte": "g1 / Poder360 / InfoMoney",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que a polícia *informou*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "*15 mandados* de busca em 8 estados"
+    },
+    {
+     "icone": "🔒",
+     "texto": "*2 suspeitos* presos em flagrante"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Mensagens citavam *Congresso e Planalto*"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Saúde",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🩺",
+   "texto": "Goiás confirma a *primeira morte por mpox* do estado em 2026",
+   "sub": "Paciente vivia com HIV e não era vacinado",
+   "fonte": "g1 / CNN Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que a Secretaria de *Saúde* diz:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "*41 casos* confirmados no estado em 2026"
+    },
+    {
+     "icone": "💉",
+     "texto": "Vacina no SUS: *2 doses*, com 28 dias de intervalo"
+    },
+    {
+     "icone": "✅",
+     "texto": "A *maioria* dos casos tem boa recuperação"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⛏️",
+   "texto": "Enchentes ligadas ao *El Niño* deixam *35 mineiros presos* na Bolívia",
+   "sub": "Governo fala em 6 mortos no país",
+   "fonte": "g1 / Estadão",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que o governo *informou*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "Mina de ouro em *Mapiri*, norte de La Paz"
+    },
+    {
+     "icone": "🧗",
+     "texto": "Mineiros *subiram por chaminés* e esperam a água baixar"
+    },
+    {
+     "icone": "🚧",
+     "texto": "Resgate precisa de *maquinário especial*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Operação em Brasília",
+    "Mpox em Goiás",
+    "Mineiros na Bolívia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

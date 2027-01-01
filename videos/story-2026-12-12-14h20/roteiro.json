@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Entretenimento", "icone": "⚽",
+      "texto": "Zagueiro da *Inter de Milão* bate Lamborghini em poste e é cortado do próximo jogo",
+      "sub": "Yann Bisseck teve ferimentos leves; clube diz que o caso contraria seus padrões de conduta",
+      "fonte": "g1 / CNN Brasil", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}

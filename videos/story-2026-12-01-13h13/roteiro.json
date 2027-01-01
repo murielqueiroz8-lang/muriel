@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Saúde", "icone": "🇧🇷",
+      "texto": "Pela primeira vez em 40 anos, Brasil tem queda em *infecções por HIV*, casos e mortes por aids",
+      "sub": "Dados do Ministério da Saúde no Dia Mundial de Luta contra a Aids",
+      "fonte": "Agência Brasil / Folha", "data": "01/12/2026" }
+  ]
+}

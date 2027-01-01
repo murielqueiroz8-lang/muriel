@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Como o *voto* vira *eleito*? Dois jeitos de *eleger*",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Majoritário",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🗳️",
+   "texto": "Para *presidente*, *governador* e *prefeito*, vence quem tiver *mais da metade* dos *votos válidos*",
+   "sub": "Branco e nulo não entram na conta",
+   "fonte": "Agência Brasil, com TSE",
+   "data": "04/10/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como funciona:",
+   "itens": [
+    {
+     "icone": "➗",
+     "texto": "Maioria absoluta: *50% mais um*"
+    },
+    {
+     "icone": "🏁",
+     "texto": "Sem isso: *2º turno* com os *2 mais votados*"
+    },
+    {
+     "icone": "🧾",
+     "texto": "*Brancos* e *nulos* ficam fora"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quem tem 2º turno",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🔁",
+   "texto": "*Prefeito* só tem *2º turno* em cidade com *mais de 200 mil eleitores*",
+   "sub": "Senador: basta ter *mais votos*",
+   "fonte": "Agência Senado",
+   "data": "24/10/2024"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Regras por cargo:",
+   "itens": [
+    {
+     "icone": "🏙️",
+     "texto": "Cidade menor: *vence o mais votado*"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "Senado: *maioria simples*"
+    },
+    {
+     "icone": "👥",
+     "texto": "Conta *eleitores*, não habitantes"
+    }
+   ],
+   "fonte": "Rádio Senado e Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Proporcional",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "*Deputados* e *vereadores* são eleitos pelo *sistema proporcional*",
+   "sub": "Votos somados por partido ou federação",
+   "fonte": "Agência Brasil, com TSE",
+   "data": "04/10/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como funciona:",
+   "itens": [
+    {
+     "icone": "➕",
+     "texto": "Votos nos candidatos e *de legenda* somam"
+    },
+    {
+     "icone": "🪑",
+     "texto": "As *vagas* seguem o total do partido"
+    },
+    {
+     "icone": "🥇",
+     "texto": "Os *mais votados* do partido ocupam"
+    }
+   ],
+   "fonte": "Agência Brasil"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "O *mais votado* sempre se elege?",
+   "texto": "No proporcional, *nem sempre*: segundo a Rádio Senado, os votos do partido contam, e um candidato com *menos votos* pode ser eleito por um partido forte.",
+   "fonte": "Rádio Senado"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

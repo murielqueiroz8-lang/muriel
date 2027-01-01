@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Domingo da Política", "icone": "📜",
+      "texto": "Você sabia? Uma medida provisória vale por *60 dias* e pode ser prorrogada por mais *60*",
+      "sub": "Ela vira lei só se o Congresso aprovar nesse prazo",
+      "fonte": "Agência Senado / Congresso Nacional", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

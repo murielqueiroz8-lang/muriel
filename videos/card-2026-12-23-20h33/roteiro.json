@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "📜",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Indulto de Natal: *quem pode* e quem *não pode* receber o benefício em 2026",
+      "sub": "Decreto foi publicado em edição extra do Diário Oficial",
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "data": "23/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Ficam *de fora*:",
+      "itens": [
+        {
+          "icone": "🏛️",
+          "texto": "Condenados por crimes contra o *Estado Democrático de Direito*, como os do 8 de Janeiro"
+        },
+        {
+          "icone": "⛔",
+          "texto": "Líderes e membros relevantes de *facções* e crime organizado"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "*Crimes hediondos*, violência contra a mulher e tráfico de drogas, entre outros"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Quem *pode* receber:",
+      "itens": [
+        {
+          "icone": "🩺",
+          "texto": "Presos com *doenças graves* ou deficiência, conforme as regras do decreto"
+        },
+        {
+          "icone": "👩‍👧",
+          "texto": "*Mães e avós* condenadas por crimes sem violência, com condições específicas"
+        },
+        {
+          "icone": "📝",
+          "texto": "*Não é automático:* o pedido é analisado pela Justiça"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "👶",
+      "texto": "Licença-paternidade *dobra*: vai de 5 para *10 dias* a partir de 1º de janeiro",
+      "sub": "Vale em caso de nascimento, adoção ou guarda para adoção",
+      "fonte": "Agência Senado / Agência Brasil", "data": "25/12/2026", "duracao": 6.5 }
+  ]
+}

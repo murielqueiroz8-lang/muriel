@@ -1,0 +1,141 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Linha 7-Rubi opera em via única após deslizamento em Botujuru, na Grande SP"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que a *PF* fez hoje e como o brasileiro vê a *economia*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🚔",
+   "texto": "PF faz operação contra suposta *lavagem de dinheiro* com bets e empresas",
+   "sub": "Escritório do senador Flávio Bolsonaro está entre os alvos",
+   "fonte": "g1 / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📄",
+     "texto": "*21 mandados* autorizados pelo ministro Moraes"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "A defesa de Flávio e de Willer Tomaz *ainda não se manifestou*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "📉",
+   "texto": "Datafolha: só *16%* dizem que a economia melhorou nos últimos meses",
+   "sub": "Menor índice do terceiro mandato de Lula",
+   "fonte": "Folha / Poder360",
+   "data": "21/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "Eram *22%* em junho e *29%* há um ano"
+    },
+    {
+     "icone": "👎",
+     "texto": "*43%* acham que piorou e *39%* que ficou igual"
+    },
+    {
+     "icone": "🔮",
+     "texto": "*55%* esperam melhora na própria situação"
+    }
+   ],
+   "fonte": "Folha / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "EUA fazem *exercícios militares* perto de Guantánamo, em Cuba",
+   "sub": "Em meio à tensão entre os dois países",
+   "fonte": "g1 / Folha",
+   "data": "21–22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *aconteceu*:",
+   "itens": [
+    {
+     "icone": "🚢",
+     "texto": "Treino *marítimo e anfíbio*, com resgate de pessoal"
+    },
+    {
+     "icone": "🛡️",
+     "texto": "Cuba diz ter *atualizado* seus planos de defesa"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Operação da PF",
+    "Datafolha e a economia",
+    "EUA perto de Cuba"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

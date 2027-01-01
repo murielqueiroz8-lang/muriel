@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "POLÍTICA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Governadores eleitos em 2026 tomam posse em 6 de janeiro de 2027",
+  "Prefeito e vereadores têm mandato de 4 anos"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 27/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política",
+   "texto": "Quem manda no *estado* e quem manda na *cidade*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O estado",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🗺️",
+   "texto": "Cada *estado* é *autônomo* e tem *governador* e *Assembleia Legislativa*",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "No *estado*:",
+   "itens": [
+    {
+     "icone": "🧑‍💼",
+     "texto": "*Governador*: mandato de *4 anos*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "*Deputados estaduais*: mandato de *4 anos*"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Governadores eleitos em 2026 tomam posse em *6/1/2027*"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O município",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏙️",
+   "texto": "O *município* elege *prefeito* e *vereadores*, com mandato de *4 anos*",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "No *município*:",
+   "itens": [
+    {
+     "icone": "🧑‍💼",
+     "texto": "*Prefeito* chefia o *Executivo* local"
+    },
+    {
+     "icone": "📜",
+     "texto": "*Câmara de Vereadores* faz as leis municipais"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "A posse é no dia *1º de janeiro*"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Quem faz o quê",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🧩",
+   "texto": "*União*, *estados* e *municípios* são *autônomos*, nos termos da Constituição",
+   "fonte": "Constituição Federal (Planalto)",
+   "data": "regra em vigor"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Em resumo:",
+   "itens": [
+    {
+     "icone": "🇧🇷",
+     "texto": "*União*: nível *nacional*"
+    },
+    {
+     "icone": "🗺️",
+     "texto": "*Estados*: governador e Assembleia"
+    },
+    {
+     "icone": "🏙️",
+     "texto": "*Municípios*: prefeito e vereadores"
+    }
+   ],
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Os municípios têm uma *“constituição”* própria?",
+   "texto": "Têm: a *Lei Orgânica*, votada em *dois turnos* e aprovada por *dois terços* da Câmara Municipal.",
+   "fonte": "Constituição Federal (Planalto)"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "O que é foro privilegiado",
+    "Voto em branco x nulo",
+    "Quem pode propor uma lei"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

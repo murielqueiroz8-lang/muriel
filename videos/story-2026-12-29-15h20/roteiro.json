@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "fake": true, "categoria": "Fica ligado", "icone": "📵",
+      "texto": "É *golpe* a mensagem que ameaça *cancelar* sua linha e manda pagar por um link",
+      "sub": "Não clique. Confira a fatura só no app ou site oficial da operadora",
+      "fonte": "Checagem: Boatos.org (26/12) / Claro", "data": "29/12/2026", "duracao": 6.5 }
+  ]
+}

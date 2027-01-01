@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "📈",
+      "texto": "Mercado eleva de novo a previsão da inflação de 2026 para *5,2%*, acima do teto da meta",
+      "sub": "Boletim Focus do Banco Central: Selic deve ir a 13% no fim de 2027",
+      "fonte": "Agência Brasil / Estadão / InfoMoney", "data": "14/12/2026", "duracao": 6.5 }
+  ]
+}

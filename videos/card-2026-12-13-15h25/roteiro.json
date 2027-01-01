@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Como funciona o *impeachment* do presidente da República?",
+      "sub": "Política sem juridiquês · Domingo da Política",
+      "fonte": "Câmara / Agência Brasil",
+      "data": "13/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Etapa 1: a *Câmara* e o *Senado* abrem o processo",
+      "itens": [
+        {
+          "icone": "📝",
+          "texto": "Qualquer cidadão pode apresentar a *denúncia* por crime de responsabilidade"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "A Câmara precisa autorizar com *2/3*: *342* dos 513 deputados"
+        },
+        {
+          "icone": "⏸️",
+          "texto": "Se o Senado abrir o processo, o presidente é *afastado* por até *180 dias*"
+        }
+      ],
+      "fonte": "Câmara / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Etapa 2: o *julgamento* no Senado",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "A sessão é *presidida* pelo presidente do STF"
+        },
+        {
+          "icone": "🗳️",
+          "texto": "Condenação exige *54 votos*: 2/3 dos 81 senadores"
+        },
+        {
+          "icone": "🔒",
+          "texto": "Condenado perde o cargo e fica *8 anos* sem exercer função pública"
+        }
+      ],
+      "fonte": "Câmara / Agência Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "estilo": "seres",
+ "aberturaPronta": true,
+ "marca": {"handle": "@seres.hu","nome": "Muriel Queiroz","logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "manchete","categoria": "Economia","icone": "🏦","contador": "1/3",
+   "texto": "Governo do DF pede à Câmara Legislativa aval para *federalizar* ou *privatizar* o *BRB*",
+   "sub": "Projetos foram enviados nesta terça e podem ser votados ainda nesta semana","fonte": "g1, Folha e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Economia","itens": [
+    {"icone": "🏛️","texto": "A preferência é vender a participação à *Caixa* ou ao *Banco do Brasil*"},
+    {"icone": "⚖️","texto": "Sem federalização, o texto permite negociar com o *setor privado*; o *Banco Central* também precisa aprovar"}],
+   "fonte": "g1 / Folha"},
+  {"type": "manchete","categoria": "Salvador","icone": "🎺","contador": "2/3",
+   "texto": "Prefeito confirma o *pré-carnaval* de *Ivete Sangalo* no Comércio, em Salvador",
+   "sub": "Trio elétrico no dia 10 de janeiro, com apoio da Prefeitura","fonte": "g1 Bahia e A Tarde","data": "08/12/2026",
+   "imagem": "foto1.jpg","creditoImagem": "Foto: Ridiculopathy / CC0 / Wikimedia Commons"},
+  {"type": "fatos","categoria": "Salvador","itens": [
+    {"icone": "📍","texto": "O trio deve passar por pontos como o *Mercado Modelo* e o *Elevador Lacerda*"},
+    {"icone": "🗣️","texto": "O *Circuito de Mainha* ainda não é oficial: \"coisa para o futuro\", disse Bruno Reis"}],
+   "fonte": "g1 Bahia / A Tarde"},
+  {"type": "manchete","categoria": "Mundo","icone": "🇺🇸","contador": "3/3",
+   "texto": "Diretor de comunicação da *Casa Branca*, Steven Cheung, anuncia que vai *deixar o cargo*",
+   "sub": "Ele é aliado de Trump há dez anos e sai no início de 2027","fonte": "g1, Folha e Estadão","data": "08/12/2026"},
+  {"type": "fatos","categoria": "Mundo","itens": [
+    {"icone": "💼","texto": "Cheung diz que vai para o *setor privado* e para projetos pessoais"},
+    {"icone": "🚪","texto": "Antes dele, já saíram a porta-voz *Karoline Leavitt* e a chefe de gabinete *Susie Wiles*"}],
+   "fonte": "g1 / Folha"},
+  {"type": "cta","texto": "Segue o *Seres HU* para notícias todo dia","botao": "Seguir","sub": "Brasil · Política · Economia · Mundo","rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

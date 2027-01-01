@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Governo e saúde", "icone": "🇧🇷",
+      "texto": "Governo negocia desconto em *remédio contra o câncer* para ampliar o uso no SUS",
+      "sub": "Novas indicações do pembrolizumabe ainda dependem da Conitec, em janeiro",
+      "fonte": "Agência Brasil / g1 / CNN Brasil", "data": "23/12/2026", "duracao": 6.5 }
+  ]
+}

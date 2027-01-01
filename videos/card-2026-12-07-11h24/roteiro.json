@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "cenas": [
+    { "type": "manchete", "categoria": "Filmes", "icone": "🎬", "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Minnaert / Public domain / Wikimedia Commons",
+      "texto": "*A Odisseia*, de Christopher Nolan, lidera o Globo de Ouro 2027 com nove indicações",
+      "sub": "Brasil fica de fora da lista após dois anos de destaque",
+      "fonte": "g1 / Folha / Estadão / CNN Brasil", "data": "07/12/2026", "duracao": 5 },
+    { "type": "fatos", "categoria": "Filmes", "titulo": "Quem *mais* concorre:",
+      "itens": [
+        { "icone": "🥈", "texto": "*A Bola Preta* e *O Convite* vêm logo atrás, com sete indicações cada" },
+        { "icone": "📺", "texto": "Na TV, *Treta* é a mais lembrada, com cinco indicações" },
+        { "icone": "📅", "texto": "Cerimônia em *10 de janeiro*, com apresentação de *Nikki Glaser*" }
+      ],
+      "fonte": "g1 / Estadão / Folha", "duracao": 5 },
+    { "type": "fatos", "categoria": "Brasil", "icone": "🇧🇷", "titulo": "E o *Brasil*?",
+      "itens": [
+        { "icone": "🏆", "texto": "Esteve nas *duas edições anteriores*, com *Ainda Estou Aqui* e *O Agente Secreto*" },
+        { "icone": "🎞️", "texto": "*Feito Pipa*, de Allan Deberton, não foi indicado" },
+        { "icone": "🎬", "texto": "O País ainda busca *vaga no Oscar* com o filme" }
+      ],
+      "fonte": "Estadão / Folha / CNN Brasil", "duracao": 5 },
+    { "type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5 }
+  ]
+}

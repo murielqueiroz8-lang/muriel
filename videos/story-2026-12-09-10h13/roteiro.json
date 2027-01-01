@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "👶",
+      "texto": "Nascimentos *voltam a crescer* no Brasil: alta de 3% em 2025, após seis anos de queda",
+      "sub": "IBGE: 2,45 milhões de bebês; Acre lidera (9,4%)",
+      "fonte": "IBGE / g1 / Folha", "data": "09/12/2026", "duracao": 9 }
+  ]
+}

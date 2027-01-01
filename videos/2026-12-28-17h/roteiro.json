@@ -1,0 +1,146 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Mercado de carne suína: Filipinas, maior cliente do Brasil, prorrogam suspensão",
+  "Pesquisa Nexus mostra empate técnico na avaliação do governo Lula"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 28/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Pesquisa, carne e Cuba: o que *mudou* agora?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "📊",
+   "texto": "Nexus: governo Lula tem *49%* de aprovação e *47%* de desaprovação",
+   "sub": "Os números estão em empate técnico",
+   "fonte": "Estadão / Poder360",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "Como foi a *pesquisa*:",
+   "itens": [
+    {
+     "icone": "🗣️",
+     "texto": "*2.006* entrevistas presenciais, de 20 a 23/12"
+    },
+    {
+     "icone": "⚠️",
+     "texto": "Método *mudou* desde novembro"
+    }
+   ],
+   "fonte": "Estadão / Poder360"
+  },
+  {
+   "type": "curiosidade",
+   "categoria": "Política",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Economia do país ou *bolso*?",
+   "texto": "*49%* veem a economia do país como ruim ou péssima; só *18%* dizem isso das próprias finanças",
+   "fonte": "Estadão / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🐖",
+   "texto": "Filipinas *prorrogam* até 25 de fevereiro a suspensão da carne suína",
+   "sub": "Principal cliente da carne suína brasileira",
+   "fonte": "CNN Brasil / InfoMoney",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📦",
+     "texto": "Brasil vendeu *349,6 mil t* de janeiro a novembro"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Prorrogação de *30 dias*"
+    }
+   ],
+   "fonte": "InfoMoney / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🌎",
+   "texto": "América Latina *se divide* após o ataque dos EUA a Cuba",
+   "sub": "Segundo a BBC News Brasil, governos têm posições opostas",
+   "fonte": "BBC News Brasil / CNN Brasil",
+   "data": "28/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "Quem *disse* o quê:",
+   "itens": [
+    {
+     "icone": "🇧🇷",
+     "texto": "*Itamaraty* condena o ataque"
+    },
+    {
+     "icone": "🌐",
+     "texto": "*México* se opõe; *Argentina* apoia"
+    }
+   ],
+   "fonte": "BBC News Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* chamou sua atenção?",
+   "opcoes": [
+    "Pesquisa Nexus sobre o governo",
+    "Filipinas e a carne suína",
+    "América Latina dividida"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 13/12 · 13h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 13/12",
+   "texto": "*Deputado* ou *senador*: qual é a *diferença*?",
+   "sub": "O Congresso em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Quantos são",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+   "texto": "O Congresso tem *513 deputados* e *81 senadores*",
+   "sub": "Os deputados vêm da Câmara; os senadores, do Senado",
+   "fonte": "Agência Senado · Politize",
+   "data": "29/09/2026"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Como se divide:",
+   "itens": [
+    {
+     "icone": "👥",
+     "texto": "*Deputados*: vagas conforme a *população* de cada estado"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "*Senadores*: *3* por estado e pelo DF"
+    },
+    {
+     "icone": "🔢",
+     "texto": "Cada estado tem de *8 a 70* deputados"
+    }
+   ],
+   "fonte": "Agência Senado · Politize"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Quanto tempo ficam",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "⏳",
+   "texto": "Deputado tem mandato de *4 anos*; senador, de *8 anos*",
+   "sub": "Idade mínima: 21 anos para deputado e 35 para senador",
+   "fonte": "Agência Senado · Politize",
+   "data": "Constituição"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Renovação:",
+   "itens": [
+    {
+     "icone": "🔄",
+     "texto": "A Câmara muda *toda* a cada 4 anos"
+    },
+    {
+     "icone": "1️⃣",
+     "texto": "Senado: renova *27* (1/3), depois *54* (2/3)"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O que cada um faz",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Os dois votam leis, mas cada Casa tem funções próprias:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Câmara*: autoriza abrir *processo* contra o presidente"
+    },
+    {
+     "icone": "🧑‍⚖️",
+     "texto": "*Senado*: sabatina e vota *ministros do STF*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "*Senado*: julga o presidente em *crime de responsabilidade*"
+    }
+   ],
+   "fonte": "Agência Senado"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Quantas cadeiras do Senado foram disputadas em 2026?",
+   "texto": "Foram *54 das 81* cadeiras. Os eleitos assumem em *1º de fevereiro de 2027*, com mandato de *8 anos*.",
+   "fonte": "Agência Senado · TRE-SP · 2026"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Voto obrigatório"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

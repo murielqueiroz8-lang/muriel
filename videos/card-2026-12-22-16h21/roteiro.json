@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Tecnologia",
+      "icone": "🔐",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto ilustrativa: Eugenio Hansen, OFS / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Comprou passagem pela *ClickBus*? Empresa confirma *ataque hacker*",
+      "sub": "Houve acesso não autorizado a parte dos dados de clientes",
+      "fonte": "Folha / Estadão",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Tecnologia",
+      "titulo": "O que foi *exposto*:",
+      "itens": [
+        {
+          "icone": "📧",
+          "texto": "*Nome e e-mail*; em alguns casos, também o *CPF*"
+        },
+        {
+          "icone": "💳",
+          "texto": "Em parcela menor: dados de *reembolso* e *parte* do cartão"
+        },
+        {
+          "icone": "✅",
+          "texto": "Número completo do cartão e *CVV não* foram afetados, diz a empresa"
+        }
+      ],
+      "fonte": "Estadão / nota da ClickBus",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Tecnologia",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        {
+          "icone": "🔑",
+          "texto": "*Troque a senha* da conta e de onde usa a mesma"
+        },
+        {
+          "icone": "🚫",
+          "texto": "*Desconfie* de e-mails pedindo dados ou pagamento"
+        },
+        {
+          "icone": "🚌",
+          "texto": "Passagens compradas *continuam válidas*"
+        }
+      ],
+      "fonte": "Folha / Estadão",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Economia · Mundo",
+      "duracao": 5
+    }
+  ]
+}

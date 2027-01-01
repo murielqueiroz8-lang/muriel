@@ -1,0 +1,28 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Salvador", "icone": "🏛️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto de arquivo (Praça Municipal): Portal da Copa/ME (victoria.camara) / CC BY 3.0 br / Wikimedia Commons",
+     "texto": "Prefeitura de Salvador vai mudar para o *Palácio da Sé* em 2027",
+     "sub": "Confirmação foi feita pelo prefeito Bruno Reis", "fonte": "Bahia Notícias / BNews", "data": "31/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Salvador", "icone": "⚖️", "titulo": "Por que *mudar*?",
+     "itens": [
+       {"icone": "📜", "texto": "Há *decisão judicial definitiva*, sem recurso, segundo o prefeito"},
+       {"icone": "📍", "texto": "A nova sede fica na *Praça da Sé*, no Centro Histórico"},
+       {"icone": "🛠️", "texto": "O prefeito diz que faltam *ajustes finais* no prédio"}
+     ], "fonte": "Bahia Notícias / BNews", "duracao": 5},
+    {"type": "fatos", "categoria": "Salvador", "icone": "🏗️", "titulo": "E a *Câmara*?",
+     "itens": [
+       {"icone": "🎭", "texto": "Vai para o antigo *Cine Excelsior*"},
+       {"icone": "📅", "texto": "Previsão: licitação até *10/1* e obra até *10/3*"},
+       {"icone": "🔑", "texto": "Entrega prevista para *julho de 2028*"}
+     ], "fonte": "Bahia Notícias / BNews", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

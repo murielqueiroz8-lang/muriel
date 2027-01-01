@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Justiça",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Luis Dantas / Public domain / Wikimedia Commons",
+      "texto": "*STM* elege o almirante *Leonardo Puntel* como novo presidente da corte",
+      "sub": "Eleição foi por unanimidade; posse prevista para março de 2027",
+      "fonte": "Folha / CNN Brasil / Poder360",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Justiça",
+      "titulo": "O que *você precisa saber*:",
+      "itens": [
+        {"icone": "🗳️", "texto": "Eleito *por unanimidade*; votação durou menos de 3 minutos"},
+        {"icone": "👩‍⚖️", "texto": "Vice: *Verônica Sterman*, ministra civil"},
+        {"icone": "📅", "texto": "Substitui *Maria Elizabeth Rocha*; posse em *12/03/2027*"}
+      ],
+      "fonte": "Folha / CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Justiça",
+      "titulo": "Como *funciona* o rodízio:",
+      "itens": [
+        {"icone": "🔄", "texto": "Presidência *alterna* entre Marinha, Exército, Aeronáutica e civis"},
+        {"icone": "🤝", "texto": "Se o presidente é militar, o *vice é civil*"},
+        {"icone": "⏳", "texto": "Mandato de *2 anos*"}
+      ],
+      "fonte": "Poder360 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

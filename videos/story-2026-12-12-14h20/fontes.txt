@@ -1,0 +1,3 @@
+g1: https://g1.globo.com/carros/noticia/2026/12/12/acidente-yann-bisseck-lamborghini-conheca-o-carro.ghtml
+CNN Brasil: https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/jogador-da-inter-de-milao-bate-lamborghini-em-poste-de-luz-na-italia/
+Checagem: matérias lidas (ler.py); ambas citam a agência ANSA; nota da Inter (cortado do jogo vs Torino) reproduzida pelo g1; busca por boato/falso sem checagem contrária. Tema sensível (acidente): tom sóbrio, sem selo, sem foto, sem citar teste de álcool. Notícia anterior descartada: filho de CR7 (só Calciomercato, rumor). Jeff Machado já postado em 11/12.

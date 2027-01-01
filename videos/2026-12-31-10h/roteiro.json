@@ -1,0 +1,135 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro, informam CNN Brasil e InfoMoney",
+  "Réveillon de Fortaleza tem shows hoje no Aterro da Praia de Iracema, informa o g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 31/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem é o *Rei da América*? E os *roubos* caíram em SP?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Esporte",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "👑",
+   "texto": "Paredes, do Boca, é o *Rei da América* 2026 e supera Messi",
+   "fonte": "Folha / Metrópoles",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "Quem *ganhou*:",
+   "itens": [
+    {
+     "icone": "🗳️",
+     "texto": "Paredes teve *70 votos* (28%) de 250 jornalistas de 16 países"
+    },
+    {
+     "icone": "⚽",
+     "texto": "Gómez e Flaco López, do *Palmeiras*, ficaram atrás dele"
+    }
+   ],
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Segurança",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "📊",
+   "texto": "Roubos caem 17% no estado de São Paulo e chegam ao menor nível desde 2001",
+   "fonte": "Estadão / CNN Brasil / SSP-SP",
+   "data": "31/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📉",
+     "texto": "De *149.531* para *124.079* roubos em um ano"
+    },
+    {
+     "icone": "🚗",
+     "texto": "Roubos de veículos caíram *30,1%*"
+    }
+   ],
+   "fonte": "Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🚗",
+   "texto": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+   "fonte": "g1 / CNN Brasil",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *diz* a lei:",
+   "itens": [
+    {
+     "icone": "🛡️",
+     "texto": "Motivo citado: *segurança nacional* e empregos"
+    },
+    {
+     "icone": "🚛",
+     "texto": "Caminhões e ônibus chineses ficam barrados até *2032*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Rei da América",
+    "Roubos em SP",
+    "Carros chineses"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

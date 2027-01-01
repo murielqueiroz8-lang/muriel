@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Moraes reduz pena de mais 57 condenados pelo 8 de Janeiro; 336 já foram beneficiados, segundo Agência Brasil e Estadão",
+  "Trump diz que decidirá em algumas semanas sobre possível ação militar contra Cuba, segundo Estadão e Folha"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 25/12 · 09h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *Carminha* vai fazer de *novo* em 2027?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Avenida Brasil 2",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Novelas",
+   "icone": "📺",
+   "texto": "Trailer de *Avenida Brasil 2* sai hoje; novela estreia em *25/01*",
+   "sub": "Exibição no intervalo de Quem Ama Cuida, na TV Globo",
+   "fonte": "CNN Brasil / Folha",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Novelas",
+   "titulo": "O que *já se sabe*:",
+   "itens": [
+    {
+     "icone": "⏳",
+     "texto": "A trama se passa *14 anos depois* da original, de 2012"
+    },
+    {
+     "icone": "🎭",
+     "texto": "*Adriana Esteves*, *Murilo Benício* e *Cauã Reymond* voltam"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Petrobras",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🛢️",
+   "texto": "Plataforma *P-79* da Petrobras atinge *180 mil barris por dia*",
+   "sub": "Meta veio mais de dois meses antes do previsto",
+   "fonte": "Agência Brasil / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Marca alcançada na *quarta (23)*, com o 4º poço produtor"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Búzios é o *maior campo do país* em reservas e produção"
+    }
+   ],
+   "fonte": "Agência Brasil / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Trégua de Natal",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Rússia e Ucrânia *trocam acusações* de violar a trégua de Natal",
+   "sub": "Ucrânia relata 2 mortos e 14 feridos em 24 horas",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "25/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *diz cada lado*:",
+   "itens": [
+    {
+     "icone": "🇷🇺",
+     "texto": "A Rússia diz que a Ucrânia violou o acordo *3.210 vezes*"
+    },
+    {
+     "icone": "🇺🇦",
+     "texto": "Zelensky diz que Moscou usou *drones e artilharia*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Trailer de Avenida Brasil 2",
+    "P-79 bate meta no pré-sal",
+    "Trégua de Natal na Ucrânia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

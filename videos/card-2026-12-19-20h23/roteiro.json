@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Agência Brasília / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Lula assina *MP* com garantias jurídicas para o acordo de socorro ao *BRB*",
+   "sub": "Acordo foi homologado por Fux, do STF, na sexta (18)",
+   "fonte": "g1 / CNN Brasil",
+   "data": "19/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *prevê* a medida:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Caixa libera linha de *R$ 3 bilhões* ao BRB, após adesão ao acordo"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Depósitos judiciais passam a uma *nova estatal* do DF"
+    },
+    {
+     "icone": "📜",
+     "texto": "A União *não assume* obrigações do DF nem do BRB"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Próximos *passos*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "*5 Tribunais de Justiça* precisam aderir ao plano"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "A MP tem até *120 dias* para ser votada no Congresso"
+    },
+    {
+     "icone": "🏖️",
+     "texto": "O prazo fica *suspenso* no recesso, de 23/12 a 1º/1"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

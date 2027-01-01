@@ -1,0 +1,31 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "💵", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Wilfredo Rodríguez (Wilfredor) / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "*Dólar* fecha 2026 a *R$ 5,72* e sobe mais de 4% no ano",
+     "sub": "Ibovespa também termina o ano com alta de mais de 4%",
+     "fonte": "g1 / Folha / InfoMoney", "data": "30/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O ano da *Bolsa*:",
+     "itens": [
+       {"icone": "📊", "texto": "Ibovespa fecha perto dos *168 mil pontos*"},
+       {"icone": "🚀", "texto": "Recorde no ano: *209 mil pontos*, em 9 de outubro"},
+       {"icone": "🔙", "texto": "Em 2025, a alta tinha sido de quase *34%*"}
+     ],
+     "fonte": "g1 / Folha / InfoMoney", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "titulo": "O que *mexeu* com o mercado:",
+     "itens": [
+       {"icone": "🌍", "texto": "Guerra no *Oriente Médio*"},
+       {"icone": "🇺🇸", "texto": "Expectativa de *juros* nos Estados Unidos"},
+       {"icone": "🇧🇷", "texto": "*Eleições* e dúvidas sobre as *contas públicas*"}
+     ],
+     "fonte": "g1 / Folha / InfoMoney", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "categoria": "Mundo",
+   "icone": "🥩",
+   "type": "manchete",
+   "texto": "EUA abrem investigação antitruste sobre *JBS* e *National Beef*",
+   "sub": "Sem acusação formal; JBS diz que vai cooperar",
+   "fonte": "g1 / CNN Brasil / Reuters",
+   "data": "09/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

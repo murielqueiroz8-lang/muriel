@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Saúde",
+      "icone": "💉",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Jefferson Rudy/Agência Senado / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Ministério da Saúde recebe *25 mil doses* da vacina contra *mpox* para o SUS",
+      "sub": "Remessa reforça o estoque estratégico, com foco em grupos prioritários",
+      "fonte": "Agência Brasil / CNN Brasil",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Saúde",
+      "titulo": "O que *você precisa saber*:",
+      "itens": [
+        {
+          "icone": "💉",
+          "texto": "Cada frasco rende *até 5 aplicações*: dá para vacinar *mais de 60 mil pessoas*"
+        },
+        {
+          "icone": "🩺",
+          "texto": "Esquema de *2 doses*, com intervalo de *28 dias*, para os *grupos prioritários* da OMS"
+        },
+        {
+          "icone": "📊",
+          "texto": "Em 2026, o Brasil registrou *2.604 casos* e *2 mortes* de mpox"
+        }
+      ],
+      "fonte": "Agência Brasil / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

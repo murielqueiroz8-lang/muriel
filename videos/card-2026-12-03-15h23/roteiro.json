@@ -1,0 +1,53 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Cultura",
+      "icone": "🪶",
+      "texto": "Ritual *Yaokwa*, dos Enawenê Nawê, vira Patrimônio da Humanidade",
+      "sub": "Unesco decidiu na madrugada desta quinta, na China",
+      "fonte": "Agência Brasil / Iphan / Metrópoles",
+      "data": "03/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cultura",
+      "titulo": "O que é o *Yaokwa*:",
+      "itens": [
+        {
+          "icone": "🐟",
+          "texto": "Pescarias coletivas, cantos, danças e *oferendas de alimentos* aos espíritos Yakairiti"
+        },
+        {
+          "icone": "📅",
+          "texto": "Dura cerca de *7 meses* e marca o início do calendário anual do povo, em Mato Grosso"
+        },
+        {
+          "icone": "🌊",
+          "texto": "Já estava na lista de *salvaguarda urgente* desde 2011; o povo cita ameaças ao território e aos rios"
+        }
+      ],
+      "fonte": "Agência Brasil / Iphan",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

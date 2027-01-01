@@ -1,0 +1,155 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "ticker": [
+  "Domingo da Política: toda semana um tema explicado de forma simples"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "Domingo da Política · 20/12 · 19h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "Domingo da Política · 20/12",
+   "texto": "Governador, *prefeito* e *vereador*: quem faz o quê?",
+   "sub": "Em 1 minuto · Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "O governador",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏛️",
+   "texto": "O *governador* comanda o *Estado*, e a *Assembleia Legislativa* faz as leis estaduais",
+   "sub": "Mandato de 4 anos, com reeleição por um único período",
+   "fonte": "Constituição, arts. 25, 27, 28 e 14 (Câmara dos Deputados)",
+   "data": "texto atualizado"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Para ser governador:",
+   "itens": [
+    {
+     "icone": "🎂",
+     "texto": "Ter *30 anos* ou mais"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Ser eleito para *4 anos*"
+    },
+    {
+     "icone": "🔁",
+     "texto": "Reeleição *uma vez*"
+    }
+   ],
+   "fonte": "Constituição, arts. 14 e 28"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "O prefeito",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏙️",
+   "texto": "O *prefeito* cuida da *cidade*, e toma posse em *1º de janeiro*",
+   "sub": "Mandato de 4 anos, com reeleição por um único período",
+   "fonte": "Constituição, arts. 14 e 29 (Câmara dos Deputados)",
+   "data": "texto atualizado"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Cabe ao município:",
+   "itens": [
+    {
+     "icone": "🚌",
+     "texto": "Organizar o *transporte coletivo*"
+    },
+    {
+     "icone": "🏫",
+     "texto": "Manter *creches* e ensino fundamental"
+    },
+    {
+     "icone": "📜",
+     "texto": "Cuidar do que é *interesse local*"
+    }
+   ],
+   "fonte": "Constituição, art. 30"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "O vereador",
+   "duracao": 1.3
+  },
+  {
+   "categoria": "Política",
+   "type": "manchete",
+   "icone": "🏘️",
+   "texto": "O *vereador* faz leis da *cidade* e *fiscaliza* a prefeitura",
+   "sub": "Ele trabalha na Câmara Municipal",
+   "fonte": "Constituição, arts. 29, 30 e 31 (Câmara dos Deputados)",
+   "data": "texto atualizado"
+  },
+  {
+   "categoria": "Política",
+   "type": "fatos",
+   "titulo": "Resumindo:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Governador*: Estado"
+    },
+    {
+     "icone": "🏙️",
+     "texto": "*Prefeito*: cidade"
+    },
+    {
+     "icone": "🏘️",
+     "texto": "*Vereador*: leis e fiscalização local"
+    }
+   ],
+   "fonte": "Constituição, arts. 28, 29 e 31"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Brasília tem *prefeito*?",
+   "texto": "Não. O *Distrito Federal* não pode ser dividido em municípios: ele tem *governador* e *Câmara Legislativa*.",
+   "fonte": "Constituição, art. 32"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual tema você quer ver na *semana*?",
+   "opcoes": [
+    "Constituição",
+    "Partidos políticos",
+    "Tribunal de Contas"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Bahia",
+   "icone": "🌡️",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto de arquivo (Barreiras, BA): Wesley Melo / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "Mais de *200 cidades da Bahia* estão sob alerta máximo de calor no Natal",
+   "sub": "Aviso do Inmet vale até segunda (28), às 18h",
+   "fonte": "Inmet / Correio / A Tarde",
+   "data": "24/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "O que diz o *alerta*:",
+   "itens": [
+    {
+     "icone": "🔴",
+     "texto": "Nível *grande perigo*, o mais alto da escala do Inmet"
+    },
+    {
+     "icone": "🌡️",
+     "texto": "Temperaturas *5°C acima da média* por mais de cinco dias"
+    },
+    {
+     "icone": "📍",
+     "texto": "Inclui *Barreiras, Juazeiro, Irecê* e Bom Jesus da Lapa. *Salvador está fora*"
+    }
+   ],
+   "fonte": "Inmet / Correio / A Tarde",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Bahia",
+   "titulo": "Como se *cuidar*:",
+   "itens": [
+    {
+     "icone": "💧",
+     "texto": "Beba *água* ao longo do dia"
+    },
+    {
+     "icone": "🧴",
+     "texto": "Use *protetor solar* e fique em locais arejados"
+    },
+    {
+     "icone": "📞",
+     "texto": "Em caso de necessidade, chame a *Defesa Civil: 199*"
+    }
+   ],
+   "fonte": "Inmet / Correio / bahia.ba",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

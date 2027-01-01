@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula chama de *asneira* a fala de Macron de que a carne brasileira é \"dopada\"",
+      "sub": "Declaração foi em live neste domingo (6); Macron não respondeu nas matérias",
+      "fonte": "g1 / CNN Brasil", "data": "06/12/2026", "duracao": 9 }
+  ]
+}

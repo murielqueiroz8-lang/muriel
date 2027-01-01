@@ -1,0 +1,24 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "urgente": "PLANTÃO",
+   "categoria": "Você sabia?",
+   "icone": "⏳",
+   "texto": "No *recesso* do Congresso, o prazo da *medida provisória* para de contar",
+   "sub": "Ela continua valendo; o recesso vai até 1º de fevereiro",
+   "fonte": "Portal da Câmara / Agência Senado",
+   "data": "27/12/2026",
+   "duracao": 6.5
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "⚖️",
+      "texto": "Moraes concede *prisão domiciliar* a Bacellar, ex-presidente da Alerj, por *saúde*",
+      "sub": "Soltura depende de tornozeleira; decisão é do STF",
+      "fonte": "g1 / CNN Brasil / Metrópoles", "data": "17/12/2026", "duracao": 8 }
+  ]
+}

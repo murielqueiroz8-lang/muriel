@@ -1,0 +1,28 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "👶", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto de arquivo (Congresso): Senado Federal / CC BY 2.0 / Wikimedia Commons",
+     "texto": "Licença-paternidade *dobra* em 1º de janeiro: de 5 para *10 dias*",
+     "sub": "Lei 15.371/2026 amplia o prazo aos poucos", "fonte": "Agência Senado / g1", "data": "25/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "Como *aumenta*:",
+     "itens": [
+       {"icone": "📅", "texto": "*10 dias* a partir de 1º de janeiro de 2027"},
+       {"icone": "📅", "texto": "*15 dias* a partir de 2028"},
+       {"icone": "📅", "texto": "*20 dias* em 2029, se a meta fiscal for cumprida"}
+     ], "fonte": "Agência Senado / g1 / BBC News Brasil", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que mais a lei *garante*:",
+     "itens": [
+       {"icone": "👨‍🍼", "texto": "Vale para nascimento, *adoção* e guarda para adoção"},
+       {"icone": "🧰", "texto": "Cria o salário-paternidade, que alcança também *MEIs* e domésticos"},
+       {"icone": "🛡️", "texto": "*Estabilidade* no emprego até um mês após a licença"}
+     ], "fonte": "Agência Gov / Agência Senado", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

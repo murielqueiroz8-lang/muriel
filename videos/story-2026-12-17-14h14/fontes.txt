@@ -1,0 +1,3 @@
+https://www1.folha.uol.com.br/ilustrada/2026/12/diretor-de-vingadores-rebate-criticas-negativas-e-diz-que-faz-filmes-arriscados.shtml
+https://www.estadao.com.br/minha-serie/play/diretor-de-novo-vingadores-responde-a-criticas-negativas-forme-suas-proprias-opinioes/
+Checagem: 2 veículos (Folha e Estadão) lidos com ler.py; 44% no Rotten Tomatoes segundo Estadão (WebSearch/Exame confirma 44%); sem boato ou checagem contrária; sem repetição hoje.

@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Agência Senado from Brasilia, Brazil / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é o *habeas corpus*? O pedido que protege a liberdade de ir e vir",
+      "sub": "Política sem juridiquês: art. 5º da Constituição",
+      "fonte": "Constituição Federal / TJDFT / Politize",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Como o *habeas corpus* funciona:",
+      "itens": [
+        {
+          "icone": "🔓",
+          "texto": "Vale quando alguém é *preso ilegalmente* ou está *ameaçado* de sofrer coação ilegal na liberdade"
+        },
+        {
+          "icone": "🧾",
+          "texto": "Pode ser *repressivo* (já houve a prisão) ou *preventivo*, o *salvo-conduto*"
+        },
+        {
+          "icone": "🆓",
+          "texto": "A ação é *gratuita*, e a lei não exige advogado para pedir"
+        }
+      ],
+      "fonte": "TJDFT / Constituição Federal, art. 5º, LXVIII e LXXVII / Politize",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quando a prisão é *ilegal*?",
+      "itens": [
+        {
+          "icone": "📄",
+          "texto": "Quando *não há justa causa* para a prisão"
+        },
+        {
+          "icone": "⏱️",
+          "texto": "Quando a pessoa fica presa *além do tempo* que a lei permite"
+        },
+        {
+          "icone": "🏛️",
+          "texto": "Quando quem mandou prender *não tinha competência* para isso"
+        }
+      ],
+      "fonte": "Código de Processo Penal, art. 648 / TJDFT",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌎",
+      "texto": "OMC aprova *painel* para analisar as tarifas dos EUA contra produtos do Brasil",
+      "sub": "A abertura do painel não suspende as tarifas",
+      "fonte": "g1 / CNN Brasil", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

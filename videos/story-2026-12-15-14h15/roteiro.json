@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🕊️",
+      "texto": "Morre o cacique *Raoni*, aos 94 anos; Lula e James Cameron lamentam a perda",
+      "sub": "Líder indígena morreu na segunda (14); governo decretou luto oficial de 3 dias",
+      "fonte": "g1 / Folha / CNN Brasil", "data": "15/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🇧🇷",
+      "texto": "Calor: Confederação de Atletismo pede que a *São Silvestre* largue até *duas horas* mais cedo",
+      "sub": "Prova é quinta (31); organização promete se manifestar hoje, às 18h",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Marcelo N Valente / CC BY-SA 4.0 / Wikimedia Commons (recortada)",
+      "fonte": "CNN Brasil / Estadão", "data": "28/12/2026", "duracao": 6.5 }
+  ]
+}

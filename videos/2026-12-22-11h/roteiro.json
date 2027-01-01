@@ -1,0 +1,129 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Defesa Civil de SP alerta para temporais e calor no começo do verão"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 22/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O que *muda* na cobrança dos novos impostos?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "Reforma tributária *começa só em março*: acordo segue valendo no STF",
+   "sub": "Julgamento só volta em fevereiro",
+   "fonte": "g1 / Estadão / CNN Brasil",
+   "data": "21–22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *você precisa saber*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Início passa de *1º de janeiro* para *1º de março de 2027*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Dino pediu destaque; o caso vai ao *plenário físico*, em fevereiro"
+    }
+   ],
+   "fonte": "g1 / Estadão / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Brasil",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🚌",
+   "texto": "Prefeitura de SP autoriza *R$ 7,24 bilhões* em subsídio aos ônibus em 2027",
+   "sub": "É o maior repasse do tipo já feito, diz a CNN",
+   "fonte": "CNN Brasil / Metrópoles",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Entenda o *subsídio*:",
+   "itens": [
+    {
+     "icone": "🎟️",
+     "texto": "Mantém a tarifa *abaixo do custo* real do sistema"
+    },
+    {
+     "icone": "📈",
+     "texto": "Nunes diz que a tarifa, hoje *R$ 5,30*, deve subir em 2027"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🎧",
+   "texto": "Por que é tão difícil entrar na *Berghain*, boate famosa de Berlim?",
+   "sub": "Os critérios nunca foram divulgados",
+   "fonte": "BBC News Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "categoria": "Mundo",
+   "etiqueta": "Você sabia?",
+   "pergunta": "E o celular?",
+   "texto": "Na entrada, a câmera do celular é *coberta com adesivo*, e a fila pode passar de *5 horas*.",
+   "fonte": "BBC News Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Reforma tributária em março",
+    "Subsídio aos ônibus de SP",
+    "Fila da Berghain"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

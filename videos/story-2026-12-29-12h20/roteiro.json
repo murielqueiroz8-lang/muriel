@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Salvador", "icone": "⛴️",
+      "texto": "*Ferry-boat* de Salvador: fila para carros passa de *4 horas* na manhã desta terça",
+      "sub": "Espera no Terminal São Joaquim; a travessia a pé seguia tranquila",
+      "fonte": "g1 Bahia / A Tarde", "data": "29/12/2026", "duracao": 6.5 }
+  ]
+}

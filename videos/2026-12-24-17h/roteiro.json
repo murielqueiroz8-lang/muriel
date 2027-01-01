@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "ECONOMIA",
+ "ticker": [
+  "Conselho da Equatorial aprova aporte de R$ 3,2 bi do Itaú em subsidiária, segundo Folha e CNN Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 17h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Qual *variante* da covid já é a *mais comum* no Brasil?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Covid",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "🦠",
+   "texto": "Variante *PJ.2.1* da covid já é a *mais frequente* no Brasil, diz a *Fiocruz*",
+   "sub": "Ela respondeu por 66% das amostras analisadas entre 15/11 e 12/12",
+   "fonte": "g1 / Estadão",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "O que *a Fiocruz* informou:",
+   "itens": [
+    {
+     "icone": "🧬",
+     "texto": "*273 de 411* amostras tinham a variante"
+    },
+    {
+     "icone": "💉",
+     "texto": "*Sem evidência* de maior gravidade; vacinas e testes seguem eficazes"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Lei da Dosimetria",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "Moraes reduz a pena de *mais 57 condenados* do *8 de Janeiro*; já são *336*",
+   "sub": "A decisão aplica a Lei da Dosimetria, aprovada pelo Congresso",
+   "fonte": "Folha / InfoMoney",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *as matérias* relatam:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "A lei *não soma* as penas de golpe e de abolição do Estado de Direito"
+    },
+    {
+     "icone": "👥",
+     "texto": "Prevê *redução de 1/3 a 2/3* em crimes de multidão"
+    }
+   ],
+   "fonte": "Folha / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Óculos da Meta",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Tecnologia",
+   "icone": "🕶️",
+   "texto": "Justiça da Holanda *suspende a venda* dos *óculos inteligentes* da Meta",
+   "sub": "Tribunal vê risco à privacidade; a Meta diz que vai recorrer",
+   "fonte": "Poder360 / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Dado",
+   "pergunta": "E se a Meta *descumprir*?",
+   "texto": "Multa de *€ 100 mil por dia*, com teto de *€ 10 milhões*, a partir de *18 de janeiro*.",
+   "fonte": "Poder360 / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Variante PJ.2.1 da covid",
+    "Pena reduzida no 8 de Janeiro",
+    "Óculos da Meta suspensos"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

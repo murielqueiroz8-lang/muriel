@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Bahia",
+      "icone": "🚗",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Hentzer / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "IPVA 2027 na Bahia: pagar à vista até *12 de fevereiro* dá *15% de desconto*",
+      "sub": "Vale para todos os finais de placa",
+      "fonte": "Sefaz-BA · Correio · bahia.ba",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Bahia",
+      "icone": "💰",
+      "titulo": "Como ter *desconto*:",
+      "itens": [
+        {
+          "icone": "✅",
+          "texto": "*15%*: cota única até 12/02/2027"
+        },
+        {
+          "icone": "📅",
+          "texto": "*8%*: cota única até a data da 1ª parcela da sua placa"
+        },
+        {
+          "icone": "🔢",
+          "texto": "A 1ª parcela vence entre *março e julho*, pelo final da placa"
+        }
+      ],
+      "fonte": "Sefaz-BA · Correio · bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Bahia",
+      "icone": "🧾",
+      "titulo": "Antes de *pagar*:",
+      "itens": [
+        {
+          "icone": "💳",
+          "texto": "Até *5x sem desconto*, para valor a partir de R$ 120"
+        },
+        {
+          "icone": "⚠️",
+          "texto": "Perdeu a 1ª parcela, *perde o parcelamento*"
+        },
+        {
+          "icone": "🔒",
+          "texto": "Use canais oficiais: *ba.gov.br*, BB, Bradesco ou Sicoob"
+        }
+      ],
+      "fonte": "Sefaz-BA · Correio · bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Cidades",
+      "icone": "🚌",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: HVL / CC BY 4.0 / Wikimedia Commons",
+      "texto": "Justiça *suspende* aumento da passagem de ônibus para R$ 6 em Juiz de Fora",
+      "sub": "Tarifa segue em R$ 3,75 até nova decisão",
+      "fonte": "g1 / Tribuna de Minas",
+      "data": "14/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Cidades",
+      "titulo": "O que *a decisão* diz:",
+      "itens": [
+        {
+          "icone": "⚖️",
+          "texto": "Liminar do *TJMG* barra o reajuste de 60%, que valeria a partir de terça (15)"
+        },
+        {
+          "icone": "📄",
+          "texto": "Prefeitura tem *48 horas* para apresentar os estudos que justificam o valor"
+        },
+        {
+          "icone": "🔁",
+          "texto": "Decisão é *provisória*; a prefeitura diz que vai recorrer"
+        }
+      ],
+      "fonte": "g1 / Tribuna de Minas",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

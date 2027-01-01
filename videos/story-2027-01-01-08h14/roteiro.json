@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": false,
+  "cenas": [
+    { "type": "manchete", "categoria": "Salvador", "icone": "📍",
+      "texto": "Desabamento em festa de Réveillon no *Rio Vermelho*, em Salvador, deixa *uma pessoa morta*",
+      "sub": "Ao menos 10 feridos; bar foi interditado e a causa será investigada",
+      "fonte": "g1 / Metrópoles / A Tarde", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}

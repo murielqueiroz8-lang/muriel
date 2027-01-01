@@ -1,0 +1,30 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Fica ligado", "fake": true, "icone": "👨‍👩‍👧", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Mario Roberto Duran Ortiz / CC BY-SA 3.0 / Wikimedia Commons",
+     "texto": "É *falso* que o *Bolsa Família* vai acabar em março de 2027",
+     "sub": "Boato também fala em corte para R$ 350", "fonte": "Lupa (checagem)", "data": "25/11/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "O que é *verdade*:",
+     "itens": [
+       {"icone": "✅", "texto": "O ministério do programa *negou cortes*: não há suspensão nem redução anunciada"},
+       {"icone": "💰", "texto": "O valor mínimo por família é de *R$ 691* desde outubro"},
+       {"icone": "🏛️", "texto": "Orçamento de 2027 aprovado em 17/12 *reforça o programa* e seguiu para sanção"}
+     ],
+     "fonte": "MDS, via Lupa / Agência Brasil", "duracao": 5},
+    {"type": "fatos", "categoria": "Fica ligado", "titulo": "Para *manter* o benefício:",
+     "itens": [
+       {"icone": "📋", "texto": "Mantenha o *Cadastro Único* atualizado e a renda dentro das regras"},
+       {"icone": "💉", "texto": "Cumpra a *frequência escolar* e a *vacinação* exigidas"},
+       {"icone": "📱", "texto": "Consulte no app *Bolsa Família*, no *Caixa Tem* ou no *Disque 121*"}
+     ],
+     "fonte": "Lupa / Gazeta do Paraná", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}

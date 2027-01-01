@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🏛️", "imagem": "foto1.jpg", "creditoImagem": "Foto: Agência Senado / CC BY 2.0 / Wikimedia Commons",
+   "texto": "Wellington César é nomeado *ministro interino* da Segurança Pública",
+   "sub": "Ele segue à frente da Justiça; o decreto não fixa prazo",
+   "fonte": "Poder360 / Metrópoles", "data": "05/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *consta*:",
+   "itens": [
+    {"icone": "✍️", "texto": "Decreto assinado por *Alckmin*, presidente em exercício, com Lula no Mercosul"},
+    {"icone": "⚖️", "texto": "A nomeação *não o afasta* da Justiça: ele acumula as duas funções"}
+   ], "fonte": "Poder360 / Metrópoles"},
+  {"type": "manchete", "categoria": "Política", "icone": "🤝",
+   "texto": "Lula defende *responsabilidade fiscal* a serviço da justiça social no Mercosul",
+   "sub": "Com rouquidão, o presidente teve o discurso lido pelo chanceler Mauro Vieira",
+   "fonte": "Estadão / Folha", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "Na *cúpula*:",
+   "itens": [
+    {"icone": "🗣️", "texto": "Lula: \"A médica disse que eu só vou recuperar minha voz se eu parar de falar\""},
+    {"icone": "🔨", "texto": "Milei *quebrou o martelo* ao passar a presidência do bloco, agora da *Argentina*"}
+   ], "fonte": "Folha / g1 / Poder360"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🚇",
+   "texto": "Incêndio em túnel na China deixa *26 mortos*",
+   "sub": "Caminhão pegou fogo na província de Fujian, segundo a TV estatal CCTV",
+   "fonte": "g1 / Folha / CNN Brasil / Estadão", "data": "05/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🚌", "texto": "A maioria das vítimas estava em um *ônibus* que vinha atrás do caminhão"},
+    {"icone": "🔎", "texto": "O motorista do caminhão foi *detido* e uma investigação foi aberta"}
+   ], "fonte": "CNN Brasil / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

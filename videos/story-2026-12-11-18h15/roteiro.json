@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Congresso promulga a *PEC do ajuste fiscal* com economia prevista de R$ 70 bilhões",
+      "sub": "Texto original previa R$ 78,4 bi; Congresso reduziu corte de emendas de 30% para 10%",
+      "fonte": "CNN Brasil / g1",
+      "data": "11/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

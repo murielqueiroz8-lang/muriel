@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Esportes", "icone": "🏆",
+      "texto": "Grêmio e Palmeiras decidem a *Copa do Brasil* neste domingo, em jogo único, em Brasília",
+      "sub": "Domingo (6), às 16h, no Mané Garrincha; ingressos quase esgotados",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Mariordo / CC BY-SA 3.0 / Wikimedia Commons",
+      "fonte": "CNN Brasil / Poder360", "data": "05/12/2026", "duracao": 6.5 }
+  ]
+}

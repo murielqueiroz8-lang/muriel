@@ -1,0 +1,28 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Seu direito", "icone": "🎁",
+     "texto": "Presente veio com *defeito*? Veja os *prazos* para resolver",
+     "sub": "E o que muda nas compras pela internet",
+     "fonte": "g1 / Folha", "data": "26/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Seu direito", "titulo": "Se tiver *defeito*:",
+     "itens": [
+       {"icone": "🗓️", "texto": "Roupas e eletrônicos: *90 dias* para reclamar"},
+       {"icone": "🔧", "texto": "A empresa tem *até 30 dias* para resolver"},
+       {"icone": "🔁", "texto": "Não resolveu? *Troca, dinheiro de volta* ou desconto"}],
+     "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "fatos", "categoria": "Seu direito", "titulo": "E se *não* for defeito?",
+     "itens": [
+       {"icone": "💻", "texto": "Compra *online*: até *7 dias* para desistir"},
+       {"icone": "🏬", "texto": "Loja física: troca por gosto só se a loja *prometeu*"},
+       {"icone": "🧾", "texto": "Sem nota fiscal, *dá para comprovar* a compra de outra forma"}],
+     "fonte": "g1 / Folha", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

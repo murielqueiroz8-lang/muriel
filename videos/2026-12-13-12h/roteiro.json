@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "ticker": ["Domingo da Política: toda semana um tema explicado de forma simples"],
+ "tickerComVoz": true,
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 13/12 · 12h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 13/12", "texto": "Para *onde* vai o *dinheiro* do governo?", "sub": "O Orçamento da União em 1 minuto · Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Quem propõe", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📋", "imagem": "foto1.jpg", "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+   "texto": "O *Orçamento* da União é um plano de *quanto* e *onde* gastar o dinheiro público do ano",
+   "sub": "Quem escreve a proposta é o Poder Executivo", "fonte": "Câmara dos Deputados · Senado", "data": "Portais do Orçamento"},
+  {"categoria": "Política", "type": "fatos", "titulo": "São três leis:", "itens": [
+    {"icone": "🗓️", "texto": "*PPA*: plano para *4 anos*"},
+    {"icone": "🧭", "texto": "*LDO*: as *prioridades* do ano"},
+    {"icone": "💰", "texto": "*LOA*: o *orçamento* em si, com receitas e gastos"}],
+   "fonte": "Câmara dos Deputados · Senado"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Quem aprova", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🏛️", "texto": "O projeto vai ao *Congresso*, que pode *mudar* e depois *votar*",
+   "sub": "O projeto da LOA deve chegar até 31 de agosto", "fonte": "Senado · Câmara", "data": "Portal do Orçamento"},
+  {"categoria": "Política", "type": "fatos", "titulo": "No Congresso:", "itens": [
+    {"icone": "🧮", "texto": "A *CMO*, de deputados e senadores, analisa e faz *ajustes*"},
+    {"icone": "✋", "texto": "*Emendas* mudam o texto"},
+    {"icone": "🗳️", "texto": "A *sessão conjunta* vota o parecer"}],
+   "fonte": "Senado · Câmara"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Quem sanciona", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "✍️", "texto": "Aprovado, o texto volta ao *presidente*, que *sanciona* e vira *lei*",
+   "sub": "Só então começa a liberação das verbas", "fonte": "Câmara dos Deputados", "data": "Portal da Câmara"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Qual o tamanho do Orçamento de 2026?",
+   "texto": "Foi estimado em *R$ 6,54 trilhões*. Desse total, *R$ 1,8 trilhão* é para o *refinanciamento da dívida pública*.", "fonte": "Agência Câmara · 14/01/2026"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Constituição", "Partidos políticos", "Voto obrigatório"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

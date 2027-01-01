@@ -1,0 +1,25 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "barraProgresso": false,
+ "trilha": false,
+ "enfeites": true,
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🇧🇷",
+   "texto": "PF prende advogado investigado por incitar *atentado* contra Lula na *posse*",
+   "sub": "Prisão foi no sábado (26), em Minas; o caso segue em investigação",
+   "fonte": "Agência Brasil / Metrópoles",
+   "data": "27/12/2026",
+   "duracao": 6.5,
+   "imagem": "foto.jpg",
+   "creditoImagem": "Foto: Agência Senado / CC BY 2.0"
+  }
+ ]
+}

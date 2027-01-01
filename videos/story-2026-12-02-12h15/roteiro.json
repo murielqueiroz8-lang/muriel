@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Falcão Alado / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Dino dá *5 dias* para o governo explicar as regras do fim da escala 6x1",
+      "sub": "O despacho não suspende as regras; a nova jornada começa em 16/12",
+      "fonte": "g1 / Metrópoles", "data": "02/12/2026", "duracao": 6.5 }
+  ]
+}

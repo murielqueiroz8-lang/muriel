@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Política",
+      "icone": "🇧🇷",
+      "texto": "Lula confirma *Audo Faleiro* no Itamaraty, no lugar de Mauro Vieira, e mantém 3 ministros",
+      "sub": "Dweck (Gestão), Marinho (Trabalho) e Margareth Menezes (Cultura) seguem",
+      "fonte": "g1 / Folha / CNN Brasil",
+      "data": "20/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

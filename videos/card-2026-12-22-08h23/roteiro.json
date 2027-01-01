@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "⚖️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Jorge Luiz Castro / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Mendonça *pede vista* e para julgamento no STF sobre decisões individuais",
+      "sub": "Placar era de 1 a 1: Gilmar Mendes x Fux",
+      "fonte": "CNN Brasil / g1",
+      "data": "21/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Os *dois votos*:",
+      "itens": [
+        {
+          "icone": "1️⃣",
+          "texto": "*Gilmar*: um ministro não pode derrubar sozinho a decisão de um colega em outro processo"
+        },
+        {
+          "icone": "2️⃣",
+          "texto": "*Fux*: a questão de ordem não é o instrumento adequado"
+        },
+        {
+          "icone": "📘",
+          "texto": "Fux propõe tratar o tema como mudança no *Regimento* do STF"
+        }
+      ],
+      "fonte": "CNN Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "E *agora*?",
+      "itens": [
+        {
+          "icone": "⏸️",
+          "texto": "*Vista* é o pedido de mais tempo para analisar o caso"
+        },
+        {
+          "icone": "📅",
+          "texto": "Segundo a CNN Brasil, o julgamento fica *sem data* para voltar"
+        },
+        {
+          "icone": "🔎",
+          "texto": "O debate veio após decisões conflitantes no caso *Dallagnol*"
+        }
+      ],
+      "fonte": "CNN Brasil / g1",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

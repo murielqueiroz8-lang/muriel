@@ -1,0 +1,3 @@
+https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mell-muzzillo-vence-a-danca-dos-famosos-2026.ghtml
+https://f5.folha.uol.com.br/televisao/2026/12/mell-muzzillo-e-a-grande-vencedora-da-danca-dos-famosos-2026.shtml
+Checagem: grupo com 2 veículos (g1 e Folha) no noticias.py; g1 e Folha lidos; WebSearch (boato/falso) sem contestação, outros veículos (Terra, O Tempo, Área VIP) confirmam. Tema não sensível, sem foto. Bahia 8h11 sem assunto confirmado, seguiu editoria normal.

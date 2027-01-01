@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Mundo",
+      "icone": "⚖️",
+      "texto": "Justiça argentina condena *seis* da equipe médica pela morte de *Maradona*",
+      "sub": "Médico Leopoldo Luque pegou 10 anos; cabe recurso",
+      "fonte": "g1 / Folha / CNN Brasil",
+      "data": "22/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

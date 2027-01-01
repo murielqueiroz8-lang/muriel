@@ -1,0 +1,133 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "ticker": [
+  "Trump diz que assinará lei que restringe chips de IA à China, segundo g1, Folha e CNN Brasil"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem o *TRF-1* mandou *soltar* na véspera de *Natal*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "TRF-1",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasília, DF",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "TRF-1 manda soltar *ex-assessor do STJ* acusado de *venda de decisões*",
+   "sub": "Ele estava preso desde março; a defesa nega as acusações",
+   "fonte": "Folha / CNN Brasil / Poder360",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *diz a decisão*:",
+   "itens": [
+    {
+     "icone": "📍",
+     "texto": "*Tornozeleira* e sem contato com testemunhas"
+    },
+    {
+     "icone": "📄",
+     "texto": "Ele é *acusado* pela PGR; sem condenação"
+    }
+   ],
+   "fonte": "Folha / CNN Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Calor",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌡️",
+   "texto": "Rio chegou a *39,4°C* enquanto a *Groenlândia* marcou *−57,8°C*",
+   "sub": "São quase *100°C* de diferença entre os extremos",
+   "fonte": "Estadão / InfoMoney / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Curiosidade",
+   "pergunta": "Onde está o *frio extremo*?",
+   "texto": "Nove das dez regiões mais frias do mundo nesta quinta ficam na *Rússia*.",
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Vaticano",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "⛪",
+   "texto": "Papa Leão XIV pede *paz* na *Missa do Galo* e fala em *fios emaranhados* do mundo",
+   "sub": "Segunda Missa do Galo do seu pontificado",
+   "fonte": "Folha / g1",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *as matérias* relatam:",
+   "itens": [
+    {
+     "icone": "📞",
+     "texto": "Ligou a *Zelensky* pedindo *trégua duradoura*"
+    },
+    {
+     "icone": "🗓️",
+     "texto": "Sexta (25): *Urbi et Orbi*"
+    }
+   ],
+   "fonte": "Folha / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Soltura no TRF-1",
+    "Calor x frio extremo",
+    "Papa e a paz"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

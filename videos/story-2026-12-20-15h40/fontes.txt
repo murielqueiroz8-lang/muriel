@@ -1,0 +1,3 @@
+https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/
+https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/
+Checagem: matérias lidas com ler.py; fala citada igual nos 2 veículos; busca por boato/checagem sem resultado contrário.

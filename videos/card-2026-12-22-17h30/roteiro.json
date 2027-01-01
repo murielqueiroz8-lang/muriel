@@ -1,0 +1,56 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Fica ligado",
+   "fake": true,
+   "icone": "⚽",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Arne Müseler / CC BY-SA 3.0 de / Wikimedia Commons",
+   "texto": "É *falso* que o Flamengo esteja negociando com *Cristiano Ronaldo* para 2027",
+   "sub": "O vídeo usa uma voz que imita a de Romário",
+   "fonte": "Boatos.org (checagem)",
+   "data": "22/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Fica ligado",
+   "titulo": "O que é *verdade*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "CR7 tem contrato com o *Al-Nassr*, da Arábia Saudita, até *2027*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "*Não há anúncio* nem informação confiável sobre essa negociação"
+    },
+    {
+     "icone": "💰",
+     "texto": "Orçamento do Flamengo para 2027 *não prevê compra* de jogadores, diz o ge"
+    }
+   ],
+   "fonte": "Boatos.org / Band / Terra",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Famosos · Mundo",
+   "duracao": 5
+  }
+ ]
+}

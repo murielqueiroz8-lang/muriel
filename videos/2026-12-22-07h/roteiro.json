@@ -1,0 +1,36 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "BRASIL",
+  "tickerComVoz": true,
+  "ticker": [
+    "Vanessa Dolce de Faria será a secretária-geral do Itamaraty",
+    "Trump recebe novo premiê de Israel em Mar-a-Lago"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 22/12 · 07h"},
+    {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *ficou para 2027* e o que *esquenta* hoje", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+    {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "O Congresso encerrou o ano *sem votar* temas polêmicos", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Política", "icone": "🏛️", "texto": "Congresso adia para *2027* marco da IA, fim da reeleição e maioridade penal", "sub": "Votações voltam com os novos parlamentares, a partir de fevereiro", "fonte": "g1 / CNN Brasil", "data": "21–22/12/2026"},
+    {"type": "fatos", "categoria": "Política", "titulo": "O que *fica pendente*:", "itens": [
+      {"icone": "🤖", "texto": "Regras para *inteligência artificial*"},
+      {"icone": "🗳️", "texto": "Fim da *reeleição*"},
+      {"icone": "⚖️", "texto": "Maioridade penal e *misoginia*"}
+    ], "fonte": "g1 / CNN Brasil"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Clima", "duracao": 1.3},
+    {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "texto": "A capital paulista vive *calorão* nesta semana", "duracao": 3.4},
+    {"type": "manchete", "categoria": "Clima", "icone": "🌡️", "texto": "São Paulo *pode bater* o recorde de calor do ano nesta terça", "sub": "Previsão é superar 34 °C; o recorde atual é 34,6 °C, de 10 de janeiro", "fonte": "Folha / Estadão", "data": "22/12/2026"},
+    {"type": "fatos", "categoria": "Clima", "titulo": "O que dizem as *fontes*:", "itens": [
+      {"icone": "☀️", "texto": "Segunda chegou a *33,8 °C* no Mirante"},
+      {"icone": "🚨", "texto": "Defesa Civil pôs a cidade em *atenção*"},
+      {"icone": "⛈️", "texto": "Pancadas *fortes e rápidas* no fim da tarde"}
+    ], "fonte": "Folha / Estadão"},
+    {"type": "meme", "emoji": "🥵", "topo": "EU NO ÔNIBUS", "base": "COM 34 GRAUS", "som": "boing"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Mundo", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Mundo", "icone": "🚀", "texto": "Musk e SpaceX começam a *doar ações* a contas de crianças nos EUA", "sub": "Primeira parcela soma cerca de US$ 2,8 bilhões para 9,2 milhões de contas", "fonte": "CNN Brasil / Folha", "data": "21/12/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Qual o *tamanho* da promessa?", "texto": "Se todas as contas forem ativadas, a doação pode passar de *US$ 20 bilhões*.", "fonte": "CNN Brasil / Folha"},
+    {"type": "enquete", "pergunta": "Qual notícia mais te *surpreendeu*?", "opcoes": ["Congresso adia a IA", "Recorde de calor em SP", "Doação de Musk"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

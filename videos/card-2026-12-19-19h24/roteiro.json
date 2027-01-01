@@ -1,0 +1,28 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Bahia", "icone": "📍",
+     "texto": "Concurso da *PGE-BA* tem 135 vagas e salários de até R$ 11,2 mil",
+     "sub": "Inscrições abrem em 11 de janeiro; provas em Salvador",
+     "fonte": "A Tarde / Alô Alô Bahia / Diário Oficial", "data": "19/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Bahia", "titulo": "Quem *pode* concorrer:",
+     "itens": [
+       {"icone": "⚖️", "texto": "*20 vagas* de procurador (Direito + OAB): R$ 11.256,87"},
+       {"icone": "💼", "texto": "*65* de analista (superior): R$ 5.534,14"},
+       {"icone": "📝", "texto": "*50* de assistente (ensino médio): R$ 1.950,40"}
+     ], "fonte": "A Tarde / Alô Alô Bahia", "duracao": 5},
+    {"type": "fatos", "categoria": "Bahia", "titulo": "Anota as *datas*:",
+     "itens": [
+       {"icone": "🗓️", "texto": "Inscrições de *11/1 a 19/2/2027*, só no site da FCC"},
+       {"icone": "💸", "texto": "Taxa de *R$ 120 a R$ 240*; isenção de 11 a 15/1 (CadÚnico)"},
+       {"icone": "🏛️", "texto": "Provas em *Salvador*, em abril de 2027"}
+     ], "fonte": "A Tarde / Alô Alô Bahia", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

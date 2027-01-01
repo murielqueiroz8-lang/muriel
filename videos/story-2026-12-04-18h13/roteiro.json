@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "PGR *denuncia 20 pessoas*, entre elas o ex-presidente do INSS, por fraudes com aposentados",
+      "sub": "STF decide se aceita a denúncia",
+      "fonte": "g1 / CNN Brasil / Folha", "data": "04/12/2026", "duracao": 7 }
+  ]
+}

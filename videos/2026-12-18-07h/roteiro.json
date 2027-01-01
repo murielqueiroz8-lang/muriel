@@ -1,0 +1,38 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Erika Hilton confirma filiação ao PT após reunião com Lula",
+  "Sentença de Luigi Mangione será lida hoje em Nova York"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 18/12 · 07h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "Que *bancada nova* nasceu na Câmara? E o que os *EUA* decidiram sobre *carros chineses*?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Câmara", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️", "texto": "Câmara aprova a criação da *bancada cristã*, com *voz e voto* na reunião de líderes", "sub": "Mesmo direito das bancadas feminina e negra", "fonte": "g1 / Poder360", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *muda*:", "itens": [
+   {"icone": "🗣️", "texto": "Líder fala *5 minutos* por semana"},
+   {"icone": "⚖️", "texto": "PT diz que o *Estado é laico*; autores defendem a medida"}
+  ], "fonte": "g1 / Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "São Paulo", "duracao": 1.3},
+  {"type": "local", "lugar": "Itaim Paulista, SP", "bandeira": "🇧🇷"},
+  {"type": "manchete", "categoria": "Cidades", "icone": "🕯️", "texto": "Desabamento de casa mata *três pessoas da mesma família* no Itaim Paulista", "sub": "Duas crianças e um homem morreram; dois feridos foram socorridos", "fonte": "g1 / Folha / Metrópoles", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Cidades", "titulo": "O que se *sabe*:", "itens": [
+   {"icone": "🕐", "texto": "Foi na *madrugada* desta sexta (18)"},
+   {"icone": "🚒", "texto": "*Bombeiros* e Defesa Civil atuaram no local"},
+   {"icone": "❓", "texto": "*Causa* ainda não confirmada"}
+  ], "fonte": "g1 / Folha"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "EUA", "duracao": 1.3},
+  {"type": "local", "lugar": "Washington, EUA", "bandeira": "🇺🇸"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "🚗", "texto": "Congresso dos EUA aprova lei que *proíbe carros chineses* por pelo menos 15 anos", "sub": "Texto vai para sanção de Trump; China protesta", "fonte": "g1 / Estadão", "data": "18/12/2026"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *prevê*:", "itens": [
+   {"icone": "🚫", "texto": "Barra *importação, fabricação e venda*"},
+   {"icone": "🇨🇳", "texto": "Pequim pede *respeito ao mercado*"}
+  ], "fonte": "g1 / Estadão"},
+  {"type": "enquete", "pergunta": "Qual dessas notícias mais te *chamou atenção*?", "opcoes": ["Bancada cristã", "Desabamento em SP", "EUA e carros chineses"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

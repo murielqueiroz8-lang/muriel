@@ -1,0 +1,4 @@
+https://www.otempo.com.br/ciencia/2026/12/17/cientistas-identificam-novo-morcego-no-brasil-com-cara-de-cachorro
+https://ndmais.com.br/animais/nova-especie-morcego-descoberta-tcc-estudante-brasileira/
+https://jmonline.com.br/geral/novo-morcego-com-aparencia-de-cachorro-e-identificado-por-cientistas-no-brasil-1.694692
+Checagem: 3 matérias lidas (ler.py) batem em nome (Molossops olrogi), região e revista (Zoosystematics and Evolution, 03/12/2026); busca na web não achou checagem apontando falsidade; artigo original não foi lido.

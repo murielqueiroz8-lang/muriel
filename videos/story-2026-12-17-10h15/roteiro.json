@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Curiosidade", "icone": "🌧️",
+      "texto": "Homem arrastado por *enxurrada* em Cajamar, na Grande SP, é encontrado *dormindo* em casa",
+      "sub": "Prefeitura e Bombeiros confirmam que ele está em segurança",
+      "fonte": "CNN Brasil / Estadão", "data": "17/12/2026", "duracao": 6.5 }
+  ]
+}

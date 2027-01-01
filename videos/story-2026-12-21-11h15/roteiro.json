@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Economia", "icone": "💸",
+      "texto": "*Pix* bate novo recorde: 331,3 milhões de transações em um único dia",
+      "sub": "Sexta (18) movimentou R$ 220,7 bilhões, com o 13º salário, diz o BC",
+      "fonte": "g1 / CNN Brasil", "data": "21/12/2026", "duracao": 6.5 }
+  ]
+}

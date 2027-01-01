@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "💳",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Leandro Ciuffo / CC BY 2.0 / Wikimedia Commons",
+      "texto": "Câmara aprova o *Desenrola 3.0*, com desconto de 90% em dívidas",
+      "sub": "Texto também prorroga o Gás do Povo por 5 anos",
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *prevê* o programa:",
+      "itens": [
+        {
+          "icone": "💸",
+          "texto": "Dívidas de até *R$ 10 mil*, com *90%* de desconto"
+        },
+        {
+          "icone": "🗓️",
+          "texto": "Atraso entre *2 e 4,5 anos*; MEIs entram no texto"
+        },
+        {
+          "icone": "🔥",
+          "texto": "*Gás do Povo* prorrogado por mais 5 anos"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil / Poder360",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

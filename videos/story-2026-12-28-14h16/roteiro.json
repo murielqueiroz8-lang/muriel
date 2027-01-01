@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Música",
+      "icone": "🎶",
+      "texto": "*Sertanejo* domina as rádios em 2026, e *Cowgirl*, de Elis Justi, lidera ranking",
+      "sub": "Lista da Crowley. Na Connectmix, o 1º é Retrovisor, de Gusttavo Lima",
+      "fonte": "Folha / O Povo",
+      "data": "28/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

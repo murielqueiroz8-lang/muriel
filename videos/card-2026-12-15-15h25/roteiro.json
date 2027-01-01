@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🚢",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: CaptainDarwin / CC BY-SA 4.0 / Wikimedia Commons (Porto de Paranaguá)",
+      "texto": "Agro brasileiro exporta *US$ 15,4 bilhões* e bate *recorde para novembro*",
+      "sub": "Alta de 16,3% sobre novembro de 2025, segundo o Ministério da Agricultura",
+      "fonte": "g1 / CNN Brasil / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *puxou* o recorde:",
+      "itens": [
+        { "icone": "🌱", "texto": "Farelo de soja: *+124,8%*, para US$ 1,2 bilhão" },
+        { "icone": "🌽", "texto": "Milho: *+53,3%*, para US$ 1,6 bilhão" },
+        { "icone": "🥩", "texto": "Carne bovina fresca: recorde, *US$ 1,8 bilhão*" }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O *tamanho* do agro em 2026:",
+      "itens": [
+        { "icone": "📊", "texto": "*44,1%* de tudo que o Brasil vendeu ao exterior em novembro" },
+        { "icone": "💵", "texto": "*US$ 164,6 bi* de janeiro a novembro, alta de *6%*" },
+        { "icone": "🇨🇳", "texto": "China segue no topo: *US$ 3,5 bi*, mas comprou *7,4% menos*" }
+      ],
+      "fonte": "g1 / CNN Brasil / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

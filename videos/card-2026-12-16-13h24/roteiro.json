@@ -1,0 +1,46 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "✈️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Zima Savolainen / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "*Azul* fecha acordo com *Air France e KLM* para ampliar conexões no Brasil",
+      "sub": "Passageiros poderão combinar voos em uma única passagem",
+      "fonte": "g1 / CNN Brasil",
+      "data": "16/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "O que *muda* com o acordo:",
+      "itens": [
+        {"icone": "🎫", "texto": "Voos da Europa e domésticos da Azul na *mesma passagem*"},
+        {"icone": "📍", "texto": "Conexões a partir de *Guarulhos, Fortaleza, Salvador e Galeão*"},
+        {"icone": "🗺️", "texto": "*20 destinos* atendidos: 19 no Brasil e 1 no Uruguai"}
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

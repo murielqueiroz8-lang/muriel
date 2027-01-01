@@ -1,0 +1,138 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "PGR denuncia ex-assessor e 2 empresários por ajudar na fuga de Ramagem aos EUA",
+  "Trump diz que chapa Vance e Rubio em 2028 seria 'ótima'"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 21h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "O STF vai barrar as *pautas-bomba*? E por que as *motos* matam mais em SP?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "STF",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "⚖️",
+   "texto": "STF tem *7 votos* para barrar *pautas-bomba* do Congresso",
+   "sub": "Súmula vinculante de Gilmar Mendes; falta 1 voto",
+   "fonte": "CNN Brasil / g1",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *prevê*:",
+   "itens": [
+    {
+     "icone": "📜",
+     "texto": "Barra *gasto novo* sem estimativa de *impacto*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "Julgamento virtual termina *sexta (18)*"
+    }
+   ],
+   "fonte": "CNN Brasil / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Cidades",
+   "icone": "🏍️",
+   "texto": "Mortes de *motociclistas* sobem *56%* na capital paulista em novembro",
+   "sub": "39 mortes, contra 25 em novembro de 2025",
+   "fonte": "Folha / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Cidades",
+   "titulo": "Os *números*:",
+   "itens": [
+    {
+     "icone": "📊",
+     "texto": "*449 mortes* de motociclistas na capital em 2026"
+    },
+    {
+     "icone": "🛣️",
+     "texto": "No estado, *255* só em novembro (*+44,1%*)"
+    }
+   ],
+   "fonte": "Detran-SP / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Argentina",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🇦🇷",
+   "texto": "Justiça argentina manda *tirar a tornozeleira* de *Cristina Kirchner*",
+   "sub": "Ela cumpre prisão domiciliar desde junho de 2025",
+   "fonte": "CNN Brasil / Folha",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *mudou*:",
+   "itens": [
+    {
+     "icone": "🦶",
+     "texto": "Fim da *tornozeleira* e das *restrições de visitas*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "Foram *2 votos a 1*; cabe recurso"
+    }
+   ],
+   "fonte": "CNN Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Freio às pautas-bomba",
+    "Mortes de moto em SP",
+    "Kirchner sem tornozeleira"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

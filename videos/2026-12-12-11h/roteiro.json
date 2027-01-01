@@ -1,0 +1,149 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Prefeitura de São Luís libera estátua da Havan; alvará depende de taxa, diz o g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 12/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quanto custa ver a *Copa* e onde vai *chover* hoje?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasil",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "🎟️",
+   "texto": "Fifa reabre venda de *ingressos da Copa Feminina* na segunda (14)",
+   "sub": "Lote exclusivo para clientes do cartão Visa, a partir das 10h",
+   "fonte": "Agência Brasil / Poder360",
+   "data": "10–12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Ingressos a partir de *R$ 30*"
+    },
+    {
+     "icone": "🏟️",
+     "texto": "Lote cobre os *64 jogos*, até a final"
+    },
+    {
+     "icone": "📅",
+     "texto": "Vendas até *21/12*, só no site da Fifa"
+    }
+   ],
+   "fonte": "Agência Brasil / Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "⛈️",
+   "texto": "Inmet emite *alerta laranja de tempestade* para 5 estados neste fim de semana",
+   "sub": "MS, PR, RS, SC e SP; risco de granizo e ventos de até 100 km/h",
+   "fonte": "Estadão / g1 / Inmet",
+   "data": "12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🌧️",
+     "texto": "No Paraná, *todas as 399 cidades* estão sob alerta"
+    },
+    {
+     "icone": "📲",
+     "texto": "Defesa Civil do PR: *CEP por SMS* para o *40199*"
+    }
+   ],
+   "fonte": "Estadão / g1"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Kiev, Ucrânia",
+   "bandeira": "🇺🇦"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🕊️",
+   "texto": "Zelensky *renova convite* para Trump visitar a Ucrânia",
+   "sub": "Após Trump anunciar trégua de fim de ano e troca de presos",
+   "fonte": "Estadão / InfoMoney / g1",
+   "data": "11–12/12/2026"
+  },
+  {
+   "type": "fatos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📣",
+     "texto": "Trump diz que Putin aceitou *2 tréguas curtas*"
+    },
+    {
+     "icone": "📅",
+     "texto": "De *31/12 a 2/1* e de *6 a 8/1*"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Troca de *1.702 presos* de cada lado, diz Trump"
+    }
+   ],
+   "fonte": "Estadão / g1"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te chamou atenção?",
+   "opcoes": [
+    "Ingressos da Copa",
+    "Alerta de tempestade",
+    "Convite de Zelensky"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

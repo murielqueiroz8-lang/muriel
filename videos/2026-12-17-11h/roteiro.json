@@ -1,0 +1,145 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Governo torna permanente a Força Nacional do SUS",
+  "Premiê do Reino Unido propõe trocar a Câmara dos Lordes por um Senado"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 11h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem vai *comandar* a *Defesa*? E o que o *Congresso* quer *gastar*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🛡️",
+   "texto": "Lula anuncia *Márcio Elias Rosa* como próximo ministro da *Defesa*",
+   "sub": "Ele assume em janeiro de 2027, no lugar de José Múcio",
+   "fonte": "g1 / CNN Brasil / Poder360",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🔁",
+     "texto": "Hoje ele comanda o *Ministério da Indústria e Comércio*"
+    },
+    {
+     "icone": "📅",
+     "texto": "A posse do governo será em *5 de janeiro de 2027*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💰",
+   "texto": "Relator propõe *recorde* de quase *R$ 69 bilhões* em *emendas* no Orçamento de 2027",
+   "sub": "A votação está prevista para esta quinta-feira (17)",
+   "fonte": "g1 / Estadão / CNN Brasil",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📈",
+     "texto": "A proposta do governo era de *R$ 44,8 bilhões*"
+    },
+    {
+     "icone": "🗳️",
+     "texto": "O parecer ainda precisa ser *votado* no Congresso"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Entretenimento",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Balneário Camboriú, SC",
+   "bandeira": "🇧🇷",
+   "texto": "O show da *Shakira*",
+   "duracao": 3.2
+  },
+  {
+   "type": "manchete",
+   "categoria": "Famosos",
+   "icone": "🎤",
+   "texto": "Prefeitura diz que show da *Shakira* no Réveillon *não será* na *Praia Central*",
+   "sub": "Duas empresas deixaram o projeto; o show em outro local não foi descartado",
+   "fonte": "g1 / Estadão",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Famosos",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏢",
+     "texto": "Duas das três *empresas* parceiras saíram do projeto"
+    },
+    {
+     "icone": "🎟️",
+     "texto": "A confirmação cabe às empresas da *turnê*"
+    }
+   ],
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Novo ministro da Defesa",
+    "Emendas de R$ 69 bi",
+    "Show da Shakira"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

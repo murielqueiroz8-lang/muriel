@@ -1,0 +1,66 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "⛪",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+   "texto": "Quem vai comandar a *Arquidiocese de Salvador* agora?",
+   "sub": "Dom Sergio da Rocha foi nomeado arcebispo de São Paulo",
+   "fonte": "g1 / Alô Alô Bahia / A Tarde",
+   "data": "22/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "icone": "⛪",
+   "titulo": "Como fica a *transição*:",
+   "itens": [
+    {
+     "icone": "⏳",
+     "texto": "O *novo arcebispo* de Salvador ainda não foi anunciado"
+    },
+    {
+     "icone": "✝️",
+     "texto": "A escolha é do *papa Leão XIV*"
+    },
+    {
+     "icone": "📅",
+     "texto": "Dom Sergio segue como *administrador* até a posse em SP, prevista para 13/2/2027"
+    }
+   ],
+   "fonte": "g1 / Alô Alô Bahia",
+   "duracao": 5
+  },
+  {
+   "type": "curiosidade",
+   "categoria": "Salvador",
+   "icone": "⛪",
+   "etiqueta": "Você sabia?",
+   "pergunta": "Por que o arcebispo de Salvador é o *Primaz do Brasil*?",
+   "texto": "Salvador foi a *primeira diocese* do país, criada em 1551, e depois elevada a arquidiocese.",
+   "fonte": "Alô Alô Bahia",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Salvador · Bahia · Brasil · Mundo",
+   "duracao": 5
+  }
+ ]
+}

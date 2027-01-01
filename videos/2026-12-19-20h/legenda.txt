@@ -1,0 +1,19 @@
+🎭 Fim de um clássico da TV e golaço em 33 segundos: você viu? 👀
+
+3 notícias em 1 minuto 👇
+
+🎭 A) Carlos Alberto de Nóbrega diz que faltou diálogo no fim de "A Praça É Nossa"; o SBT diz que ele pediu a aposentadoria
+⚽ B) Raphinha faz 2 gols e o Barcelona vence a Real Sociedad por 3 a 0; o primeiro gol saiu aos 33 segundos
+🌎 C) Presidente de Cuba promete "inferno na Terra" a eventuais invasores e diz querer diálogo com os EUA
+
+Qual chamou mais sua atenção? Comenta A, B ou C 👇
+
+Segue para notícias todo dia!
+
+#brasil #noticias #praceenossa #raphinha #barcelona #cuba #sbt #seresHU
+
+Fontes (não postar)
+A) https://www1.folha.uol.com.br/ilustrada/2026/12/carlos-alberto-de-nobrega-diz-que-faltou-dialogo-com-sbt-no-fim-de-a-praca-e-nossa.shtml ; https://www.estadao.com.br/cultura/televisao/carlos-alberto-desabafa-em-carta-aberta-sobre-fim-da-praca-e-diz-que-faltou-dialogo-leia/ — Folha e Estadão lidas; busca de boato sem checagem contrária; fim confirmado em nota do SBT; tom neutro, posições dos dois lados.
+B) https://www.estadao.com.br/esportes/futebol/raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-na-ultima-vitoria-do-barcelona-em-2026/ ; https://www.metropoles.com/esportes/raphinha-brilha-e-barcelona-vence-a-real-sociedad-pelo-campeonato-espanhol — Estadão lida na íntegra; Metrópoles no agrupamento do noticias.py; resultado esportivo sem checagem contrária.
+C) https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml ; https://www.metropoles.com/mundo/cuba-diaz-canel-diz-que-se-eua-invadirem-o-pais-havera-inferno-na-terra — Folha lida; Metrópoles no agrupamento; declaração publicada, sem checagem de falsidade; tom neutro.
+Letreiro: chuva no Rio (g1, Agência Brasil) e alerta de calor em BH (Metrópoles, Estadão), via noticias.py.

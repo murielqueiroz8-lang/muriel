@@ -1,0 +1,25 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🇧🇷",
+      "texto": "Senado aprova pena de *4 a 8 anos* para falsificar bebidas e alimentos, mas sem crime *hediondo*",
+      "sub": "Texto inclui cigarros e volta para a Câmara dos Deputados",
+      "fonte": "Folha / Poder360 / Agência Senado",
+      "data": "09/12/2026",
+      "duracao": 6.5,
+      "imagem": "foto.jpg",
+      "creditoImagem": "Foto: Boaventuravinicius / CC BY-SA 4.0 / Wikimedia Commons"
+    }
+  ]
+}

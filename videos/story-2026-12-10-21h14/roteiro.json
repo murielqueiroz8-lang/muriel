@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Mundo", "icone": "🌍",
+      "texto": "Gadi *Eisenkot* assume como primeiro-ministro de Israel e encerra a era *Netanyahu*",
+      "sub": "Parlamento aprovou o novo governo por 58 votos a 50",
+      "fonte": "g1 / BBC News Brasil", "data": "10/12/2026", "duracao": 6.5 }
+  ]
+}

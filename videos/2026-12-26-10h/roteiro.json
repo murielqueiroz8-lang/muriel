@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Morre aos 95 anos o cantor Walmir Lima, pioneiro do samba baiano, diz g1"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 26/12 · 10h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Uma banda *se despede* e uma vilã *volta*",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Música",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Música",
+   "icone": "🎤",
+   "texto": "Roupa Nova anuncia o *fim da banda* após 46 anos",
+   "sub": "Grupo disse que chegou a hora de descansar dos palcos",
+   "fonte": "g1 / Folha / Metrópoles",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Música",
+   "titulo": "O que *diz a carta*:",
+   "itens": [
+    {
+     "icone": "📝",
+     "texto": "Anúncio saiu nas *redes da banda*, neste sábado"
+    },
+    {
+     "icone": "🎄",
+     "texto": "Dois dias após o *especial de Natal* na TV"
+    },
+    {
+     "icone": "🚫",
+     "texto": "*Sem turnê* de despedida, diz o g1"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Novela",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Novela",
+   "icone": "📺",
+   "texto": "*Avenida Brasil 2* ganha primeiro trailer com Carminha redimida",
+   "sub": "Trailer foi exibido pela Globo na sexta (25)",
+   "fonte": "g1 / Folha",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Novela",
+   "titulo": "O que *mostra o trailer*:",
+   "itens": [
+    {
+     "icone": "🤝",
+     "texto": "Carminha volta a *se aproximar* da família de Tufão"
+    },
+    {
+     "icone": "🤨",
+     "texto": "Nina e Monalisa *desconfiam* da mudança"
+    },
+    {
+     "icone": "📅",
+     "texto": "Estreia em *25 de janeiro*, diz o g1"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Finlândia",
+   "bandeira": "🇫🇮"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🛰️",
+   "texto": "Presidente da Finlândia diz que objeto abatido era *míssil de cruzeiro russo*",
+   "sub": "Stubb disse ser \"muito provavelmente\" um míssil, e que não há ameaça militar direta",
+   "fonte": "Estadão / InfoMoney",
+   "data": "26/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Objeto foi derrubado na *quarta (23)*"
+    },
+    {
+     "icone": "🔎",
+     "texto": "A investigação *segue em andamento*"
+    },
+    {
+     "icone": "📞",
+     "texto": "Finlândia *convocou* o embaixador russo"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia você *quer acompanhar*?",
+   "opcoes": [
+    "Fim do Roupa Nova",
+    "Trailer de Avenida Brasil 2",
+    "Míssil na Finlândia"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

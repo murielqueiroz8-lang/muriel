@@ -1,0 +1,128 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Canetas emagrecedoras: 11% dos brasileiros usavam em fevereiro, segundo pesquisa citada pelo g1"
+ ],
+ "tickerComVoz": true,
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 24/12 · 15h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Qual *prisão* foi decretada após o *desabamento* em Franco da Rocha?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Franco da Rocha",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🏚️",
+   "texto": "*Prisão preventiva* é decretada para responsável por obra vizinha a casa que *desabou*",
+   "sub": "Três da mesma família morreram em Franco da Rocha",
+   "fonte": "g1 / Agência Brasil / Folha",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🚧",
+     "texto": "A obra foi *embargada em julho* pela prefeitura"
+    },
+    {
+     "icone": "🏠",
+     "texto": "*Quatro imóveis* vizinhos foram interditados"
+    }
+   ],
+   "fonte": "g1 / Agência Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Bebê do Acre",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Saúde",
+   "icone": "👶",
+   "texto": "Bebê do Acre que tirou *milho do pulmão* recebe *alta* em SC",
+   "sub": "Ele está bem e brincando, diz a Secretaria de Saúde",
+   "fonte": "g1 / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Saúde",
+   "titulo": "A *trajetória*:",
+   "itens": [
+    {
+     "icone": "✈️",
+     "texto": "Viajou *quase 4 mil km* em UTI aérea"
+    },
+    {
+     "icone": "📅",
+     "texto": "Fica *15 dias* em casa de apoio; retorno em *4 de janeiro*"
+    }
+   ],
+   "fonte": "g1 / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "França em alerta",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🛡️",
+   "texto": "*França* reforça segurança em igrejas e mercados de Natal por *ameaça terrorista*",
+   "sub": "Medida vale até 6 e 7 de janeiro",
+   "fonte": "g1 / Estadão / Metrópoles",
+   "data": "24/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Dado",
+   "pergunta": "Por que a atenção a *igrejas*?",
+   "texto": "A França registrou *843 atos anticristãos* em *2025*, *9% a mais* do que em 2024, segundo o governo francês.",
+   "fonte": "g1 / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais chamou* sua atenção?",
+   "opcoes": [
+    "Prisão em Franco da Rocha",
+    "Alta do bebê do Acre",
+    "Segurança na França"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

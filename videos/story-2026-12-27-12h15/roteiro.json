@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Você sabia?", "icone": "🏛️",
+      "texto": "Sem aprovar a *LDO*, o Congresso não pode tirar o *recesso de julho*",
+      "sub": "LDO: a lei com as metas e regras do Orçamento",
+      "imagem": "foto.jpg", "creditoImagem": "Foto: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "fonte": "Câmara dos Deputados / Constituição, art. 57", "data": "27/12/2026", "duracao": 6.5 }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "BRASIL",
+ "ticker": [
+  "Gilmar Mendes diz que Alckmin é escolha acertada para a Segurança Pública",
+  "Kiev fecha todas as pontes pela primeira vez após alerta de ataque russo"
+ ],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 01/12 · 11h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "O que *muda* no seu trabalho e no ar?", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Trabalho", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "🗓️", "texto": "Fim da escala 6x1 começa em *16 de dezembro* e exige ajuste no eSocial", "sub": "Empresas e empregadores domésticos têm até 15 de janeiro para atualizar os dados", "fonte": "Agência Brasil / Poder360", "data": "01/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *muda*:", "itens": [
+   {"icone": "⏱️", "texto": "Jornada máxima de *42 horas* semanais"},
+   {"icone": "💰", "texto": "Horas acima disso são *extras*, com adicional de 50%"},
+   {"icone": "📅", "texto": "Em um ano, o limite cai para *40 horas*"}
+  ], "fonte": "Agência Brasil / Poder360"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Economia", "icone": "✈️", "texto": "Petrobras reajusta o querosene de aviação em *0,8%* em dezembro", "sub": "Alta de R$ 0,05 por litro para as distribuidoras", "fonte": "g1 / Estadão", "data": "01/12/2026"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "É o *maior* reajuste do ano?", "texto": "Não: segundo o Estadão, é o *menor* reajuste do QAV neste ano. Em outubro a alta foi de *11,8%* e em novembro, de *7,2%*.", "fonte": "Estadão"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Saúde", "duracao": 1.3},
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌫️", "texto": "Alerta de poluição do ar passa a *proteger aldeias* indígenas", "sub": "AlertAr Saúde Indígena foi lançado pela Fiocruz e pela Sesai", "fonte": "Agência Brasil / Poder360", "data": "01/12/2026"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "Como *funciona*:", "itens": [
+   {"icone": "🛰️", "texto": "Cruza dados de *poluição* com a localização das aldeias"},
+   {"icone": "⏳", "texto": "Identifica fenômenos com *120 horas* de antecedência"},
+   {"icone": "🏥", "texto": "Ajuda a *preparar* o atendimento de saúde"}
+  ], "fonte": "Agência Brasil / Poder360"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Fim da escala 6x1", "Querosene de aviação", "Alerta de poluição"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

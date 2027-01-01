@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Paul R. Burley / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Câmara de Salvador aprova *orçamento de R$ 15,77 bilhões* para 2027",
+      "sub": "Texto segue para sanção do prefeito Bruno Reis",
+      "fonte": "A Tarde / Bahia Notícias / bahia.ba",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "titulo": "Para onde *vai o dinheiro*:",
+      "itens": [
+        {
+          "icone": "🏥",
+          "texto": "*Saúde*: R$ 3,4 bi, com Maternidade e Hospital da Criança (200 leitos)"
+        },
+        {
+          "icone": "🎓",
+          "texto": "*Educação*: R$ 3,24 bi e 28,6 mil vagas em creches e pré-escolas"
+        },
+        {
+          "icone": "🚌",
+          "texto": "*Mobilidade*: 110 ônibus novos, 40 deles elétricos"
+        }
+      ],
+      "fonte": "A Tarde / Bahia Notícias / bahia.ba",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Salvador · Brasil · Política · Mundo",
+      "duracao": 5
+    }
+  ]
+}

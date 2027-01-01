@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "🇧🇷",
+      "texto": "Lula embarca para o *G20* nos EUA e prevê reuniões com China, México e Canadá",
+      "sub": "Cúpula em Miami é segunda (14) e terça (15); volta na madrugada de quarta",
+      "fonte": "Agência Brasil / Poder360", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

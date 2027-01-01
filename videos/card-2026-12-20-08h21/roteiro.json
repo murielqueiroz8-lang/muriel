@@ -1,0 +1,58 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Fbaraglia / Public domain / Wikimedia Commons",
+      "texto": "Política sem juridiquês: o que é *quórum* e por que ele decide uma votação?",
+      "sub": "Maioria simples, absoluta e qualificada",
+      "fonte": "Portal da Câmara dos Deputados",
+      "data": "20/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quórum é o *número mínimo* de votos ou presença:",
+      "itens": [
+        {"icone": "🙋", "texto": "*Maioria simples*: mais votos entre os presentes. Só vale com *257 deputados* no plenário"},
+        {"icone": "➕", "texto": "*Maioria absoluta*: metade dos membros mais um: *257* deputados ou *41* senadores"},
+        {"icone": "🔒", "texto": "*Três quintos*: *308* deputados e *49* senadores. É o número da *PEC*"}
+      ],
+      "fonte": "Portal da Câmara dos Deputados / Constituição",
+      "duracao": 6
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política",
+      "titulo": "Quando cada um *vale*:",
+      "itens": [
+        {"icone": "📜", "texto": "*Maioria simples*: a maior parte dos projetos de lei ordinária"},
+        {"icone": "⚖️", "texto": "*Maioria absoluta*: leis complementares e derrubada de vetos"},
+        {"icone": "🗳️", "texto": "*Três quintos*: emendas à Constituição, em dois turnos em cada Casa"}
+      ],
+      "fonte": "Portal da Câmara dos Deputados / Constituição",
+      "duracao": 6
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

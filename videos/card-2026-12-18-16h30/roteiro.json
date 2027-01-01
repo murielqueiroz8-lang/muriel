@@ -1,0 +1,23 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "♻️",
+     "texto": "Lula sanciona lei com *incentivos fiscais* para catadores de recicláveis",
+     "sub": "Sanção ocorreu no Natal dos Catadores, em São Paulo",
+     "fonte": "g1 / CNN Brasil", "data": "18/12/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *muda* com a lei:",
+     "itens": [
+       {"icone": "🏭", "texto": "Empresas que compram recicláveis de catadores e cooperativas ganham *mais créditos* de IBS e CBS"},
+       {"icone": "🧾", "texto": "A lei é o *PLP 321/2026*, aprovado pelo Senado em 16/12"},
+       {"icone": "💰", "texto": "Governo anunciou *R$ 274 milhões* para cooperativas e reciclagem"}
+     ],
+     "fonte": "g1 / CNN Brasil / Senado", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}

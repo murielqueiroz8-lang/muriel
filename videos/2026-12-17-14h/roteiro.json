@@ -1,0 +1,150 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Banco Central não descarta risco de recessão",
+  "TSE: Mendonça pede vista e suspende julgamento de Dallagnol"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 17/12 · 14h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem *fica* no governo *Lula*? E quanto custa o *Simples*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Política",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Política",
+   "icone": "🏥",
+   "texto": "Lula confirma *Padilha* na *Saúde* no próximo mandato",
+   "sub": "Quarto ministro anunciado para 2027",
+   "fonte": "g1 / CNN Brasil / Estadão",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Política",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🩺",
+     "texto": "Lula: *Padilha* continua ministro"
+    },
+    {
+     "icone": "🚑",
+     "texto": "A *Força Nacional do SUS* virou permanente"
+    },
+    {
+     "icone": "📋",
+     "texto": "Antes, anunciou *Defesa*, *Fazenda* e *Segurança*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🧾",
+   "texto": "Durigan diz que teto maior do *Simples* pode custar até *R$ 100 bi* por ano",
+   "sub": "Ministro da Fazenda é contra o projeto em discussão",
+   "fonte": "Estadão / CNN Brasil / InfoMoney",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *dizem*:",
+   "itens": [
+    {
+     "icone": "⚖️",
+     "texto": "Durigan: sem *compensação*, é inconstitucional"
+    },
+    {
+     "icone": "🧮",
+     "texto": "O relator na Câmara calcula *R$ 20 bi*"
+    },
+    {
+     "icone": "📊",
+     "texto": "O governo já falou em *R$ 50 bi* em dois anos"
+    }
+   ],
+   "fonte": "Estadão / InfoMoney"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Esportes",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Esportes",
+   "icone": "⚽",
+   "texto": "*Santos* e *Athletico-PR* conhecem os rivais da *pré-Libertadores*",
+   "sub": "Sorteio da Conmebol, no Paraguai",
+   "fonte": "Folha / Estadão / Metrópoles",
+   "data": "17/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Esportes",
+   "titulo": "Os *confrontos*:",
+   "itens": [
+    {
+     "icone": "🇨🇱",
+     "texto": "Santos pega o *Everton*, do Chile"
+    },
+    {
+     "icone": "🏔️",
+     "texto": "Athletico encara *Melgar* ou *Real Potosí*"
+    },
+    {
+     "icone": "🏆",
+     "texto": "Quem avançar vai à *fase de grupos*"
+    }
+   ],
+   "fonte": "Folha / Estadão"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Padilha na Saúde",
+    "Teto do Simples",
+    "Pré-Libertadores"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

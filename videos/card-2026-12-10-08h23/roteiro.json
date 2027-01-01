@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "⛽",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Moacir Ximenes / CC BY 3.0 br / Wikimedia Commons",
+      "texto": "Governo prorroga até *31 de dezembro* a desoneração da *gasolina* e do *etanol*",
+      "sub": "Decreto foi editado na quarta (9)",
+      "fonte": "g1 / CNN Brasil",
+      "data": "10/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "O que *continua* valendo:",
+      "itens": [
+        {
+          "icone": "⛽",
+          "texto": "Tributos federais da gasolina seguem *zerados*: redução de *R$ 0,89* por litro"
+        },
+        {
+          "icone": "🌽",
+          "texto": "Etanol: PIS/Cofins zerados (*R$ 0,19* por litro) e subvenção de *R$ 0,428*"
+        },
+        {
+          "icone": "💰",
+          "texto": "Custo de *R$ 1,84 bilhão*, compensado com receitas extras de petróleo"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

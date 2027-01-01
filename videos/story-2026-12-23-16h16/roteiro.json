@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "urgente": "PLANTÃO",
+      "categoria": "Brasil",
+      "icone": "🦇",
+      "texto": "Cientistas descrevem *nova espécie* de morcego com *cara de cachorro* no Brasil",
+      "sub": "Vive no Sul e no Sudeste e come insetos; estudo é de 3 de dezembro",
+      "fonte": "O Tempo / ND Mais",
+      "data": "21/12/2026",
+      "duracao": 6.5
+    }
+  ]
+}

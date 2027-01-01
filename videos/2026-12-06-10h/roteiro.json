@@ -1,0 +1,29 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "cenas": [
+  {"type": "vinheta", "texto": "Domingo da Política · 06/12 · 10h"},
+  {"type": "hook", "etiqueta": "Domingo da Política · 06/12", "texto": "O que é uma *medida provisória* e quanto tempo ela *vale*?", "sub": "Entenda em 1 minuto 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "O que é", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "📝", "imagem": "foto1.jpg", "creditoImagem": "Foto: Senado Federal / CC BY 2.0 / Wikimedia Commons", "texto": "A *MP* é uma norma com força de lei, editada pelo *presidente*", "sub": "Só em caso de relevância e urgência", "fonte": "Câmara dos Deputados · Congresso Nacional", "data": "Art. 62"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Como funciona:", "itens": [
+    {"icone": "⚡", "texto": "Vale *na hora*, desde a publicação no Diário Oficial"},
+    {"icone": "🏛️", "texto": "Mas precisa da *aprovação* da Câmara e do Senado"}
+   ], "fonte": "Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "O prazo", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "⏳", "texto": "A MP vale *60 dias*, prorrogáveis por mais *60*", "sub": "Se não for votada, perde a validade", "fonte": "Congresso Nacional · Câmara dos Deputados", "data": "Art. 62"},
+  {"categoria": "Política", "type": "fatos", "titulo": "Os prazos:", "itens": [
+    {"icone": "📅", "texto": "A prorrogação é *automática* se a votação não terminar"},
+    {"icone": "🔒", "texto": "Após *45 dias*, a MP passa a *trancar a pauta* da Casa"}
+   ], "fonte": "Congresso Nacional · Câmara dos Deputados"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "A votação", "duracao": 1.3},
+  {"categoria": "Política", "type": "manchete", "icone": "🗳️", "texto": "Uma *comissão mista* analisa e depois votam *Câmara* e *Senado*", "sub": "Se aprovada, vira lei", "fonte": "Congresso Nacional", "data": "Rito da MP"},
+  {"categoria": "Política", "type": "fatos", "titulo": "O caminho:", "itens": [
+    {"icone": "👥", "texto": "A comissão tem *12 deputados* e *12 senadores*"},
+    {"icone": "✅", "texto": "A votação é por *maioria simples*, começando pela Câmara"}
+   ], "fonte": "Congresso Nacional"},
+  {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "E se a MP perder a validade?", "texto": "Uma MP rejeitada ou que perdeu a eficácia por prazo *não pode ser reeditada* na mesma *sessão legislativa*.", "fonte": "Câmara dos Deputados"},
+  {"type": "enquete", "pergunta": "Qual tema você quer ver na *semana*?", "opcoes": ["Como funciona o STF", "O Orçamento", "Como é uma eleição"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

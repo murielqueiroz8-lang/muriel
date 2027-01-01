@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Mundo", "icone": "🌎",
+      "texto": "Argentina vai classificar *PCC* e *Comando Vermelho* como grupos terroristas",
+      "sub": "Anúncio do governo Milei; ainda não saiu no diário oficial",
+      "fonte": "g1 / Estadão", "data": "14/12/2026", "duracao": 7 }
+  ]
+}

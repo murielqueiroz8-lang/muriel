@@ -1,0 +1,34 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": ["Cidade de SP bate recorde de calor para dezembro, com 37,4°C, informam g1 e Estadão", "Fed: maioria considerou que novas altas de juros seriam apropriadas, diz ata (CNN Brasil e Folha)"],
+ "cenas": [
+  {"type": "vinheta", "texto": "notícia do dia · 30/12 · 18h"},
+  {"type": "hook", "etiqueta": "3 notícias em 1 minuto", "texto": "A *decisão* de Moraes e a *Virada* de Salvador", "sub": "Fica até o fim: tem enquete 👀"},
+  {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+  {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Politica", "icone": "⚖️", "texto": "*Moraes* mantém *penas* de *26 condenados* da trama golpista", "sub": "Ministro do STF decidiu que parte da Lei da Dosimetria não se aplica a eles", "fonte": "g1 / CNN Brasil / Folha", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Politica", "titulo": "O que *se sabe*:", "itens": [
+    {"icone": "📜", "texto": "A pena de *Bolsonaro* segue em *27 anos e 3 meses*"},
+    {"icone": "🧩", "texto": "Para Moraes, os crimes ocorreram em *contextos diferentes*"},
+    {"icone": "🔓", "texto": "Eles ainda podem usar a *progressão de regime* mais rápida"}], "fonte": "g1 / CNN Brasil"},
+  {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Salvador", "duracao": 1.3},
+  {"type": "local", "lugar": "Salvador, BA", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Salvador", "icone": "🎶", "texto": "*Virada Salvador* começa hoje na *Boca do Rio*, com *51 atrações*", "sub": "Festival é gratuito e vai até domingo (3)", "fonte": "g1 Bahia / A Tarde", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Salvador", "titulo": "Serviços *na festa*:", "itens": [
+    {"icone": "🚌", "texto": "*Três linhas especiais* de ônibus e outras *seis* com horário estendido"},
+    {"icone": "🛡️", "texto": "Cerca de *500 guardas municipais* por dia na arena"},
+    {"icone": "🚓", "texto": "Posto da *Polícia Civil* funciona das *19h às 7h*"}], "fonte": "g1 Bahia / A Tarde"},
+  {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Economia", "duracao": 1.3},
+  {"type": "local", "lugar": "São Paulo, SP", "bandeira": "🇧🇷", "duracao": 3.0},
+  {"type": "manchete", "categoria": "Economia", "icone": "🛒", "texto": "*Pão de Açúcar* fecha acordo de *R$ 10,2 bilhões* com a União", "sub": "Dívidas tributárias se arrastavam havia mais de 20 anos", "fonte": "CNN Brasil / Folha", "data": "30/12/2026"},
+  {"type": "fatos", "categoria": "Economia", "titulo": "O que *prevê* o acordo:", "itens": [
+    {"icone": "💵", "texto": "Cerca de *R$ 2,5 bilhões* em dinheiro, em *até 85 parcelas*"},
+    {"icone": "✂️", "texto": "Desconto médio de *61%* em multas, juros e encargos, diz a *PGFN*"},
+    {"icone": "🏬", "texto": "O *Assaí* será garantidor de parte das obrigações"}], "fonte": "CNN Brasil / Folha"},
+  {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Decisão de Moraes", "Virada Salvador", "Acordo do Pão de Açúcar"]},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

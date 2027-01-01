@@ -1,0 +1,4 @@
+https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml
+https://www.estadao.com.br/einvestidor/direto-da-faria-lima/itau-recebe-aval-do-fgc-americano-para-ter-um-banco-nos-eua/
+Checagem: g1 e Estadão lidos (ler.py); ambos citam nota do Itaú (aval do FDIC em 10/12, falta o Fed; OCC em agosto); Estadão diz que veio antes do esperado (previsto 1º-2º tri/2027). Busca de boato pendente/registrada abaixo.
+Boato: WebSearch 'é falso/boato/checagem' sem nenhuma checagem contrária; Seu Dinheiro, Terra e comunicado do Itaú confirmam.

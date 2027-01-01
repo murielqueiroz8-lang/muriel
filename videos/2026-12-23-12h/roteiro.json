@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Dólar abre perto da estabilidade com IPCA-15 e expectativa por inflação dos EUA, segundo g1, CNN Brasil e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 12h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quantos vão *pegar a estrada* na Bahia e quem *saiu* da Cultura de SP?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Salvador",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Salvador",
+   "icone": "🚌",
+   "texto": "Rodoviária de Salvador espera *936 mil embarques* no verão, *6,4% a mais* que no ano passado",
+   "sub": "Operação Verão vai de 21/12 a 20/03",
+   "fonte": "Agerba (Governo da Bahia)",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Salvador",
+   "titulo": "O que *esperar*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "*148 mil* embarques até 31/12"
+    },
+    {
+     "icone": "⛴️",
+     "texto": "*Ferry-Boat* funciona das *5h às 23h30*"
+    }
+   ],
+   "fonte": "Agerba"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🎄",
+   "texto": "Nunes exonera o *secretário de Cultura* de SP em meio a polêmica sobre a *decoração de Natal*",
+   "sub": "MP investiga contratos de R$ 19,7 milhões",
+   "fonte": "g1 / Poder360",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "🏛️",
+     "texto": "*Totó Parente* deixa a pasta após quase *2 anos*"
+    },
+    {
+     "icone": "⚖️",
+     "texto": "O *MP-SP* apura os contratos da decoração"
+    }
+   ],
+   "fonte": "g1 / Poder360"
+  },
+  {
+   "type": "curiosidade",
+   "pergunta": "E a exposição de manequins?",
+   "texto": "A mostra do Parque da Luz custou *R$ 588 mil* e foi *encerrada 17 dias antes* do prazo.",
+   "etiqueta": "Você sabia?",
+   "fonte": "Poder360"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cultura",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Filmes",
+   "icone": "🐆",
+   "texto": "*Marcha das Onças*, documentário narrado por *Fernanda Torres*, estreia na Netflix",
+   "sub": "Filme acompanha as onças Marcela e Rio no Pantanal",
+   "fonte": "BBC News Brasil / Folha",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Filmes",
+   "titulo": "Sobre o *filme*:",
+   "itens": [
+    {
+     "icone": "🎬",
+     "texto": "Direção de *Lawrence Wahba*"
+    },
+    {
+     "icone": "🛶",
+     "texto": "Para o diretor, o *ecoturismo* mudou a relação com a onça"
+    }
+   ],
+   "fonte": "BBC News Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Rodoviária de Salvador",
+    "Cultura de SP",
+    "Marcha das Onças"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

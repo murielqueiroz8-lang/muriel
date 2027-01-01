@@ -1,0 +1,35 @@
+{
+ "estilo": "seres",
+ "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+ "aberturaPronta": true,
+ "cenas": [
+  {"type": "manchete", "categoria": "Brasil", "icone": "🌎",
+   "texto": "*Milei* assume a presidência do Mercosul e defende acordos fora do bloco",
+   "sub": "Foi logo depois do discurso de Lula, que cobrou união",
+   "fonte": "g1 / Metrópoles", "data": "04/12/2026", "contador": "1/3"},
+  {"type": "fatos", "categoria": "Brasil", "titulo": "O que *foi dito*:",
+   "itens": [
+    {"icone": "🇦🇷", "texto": "Milei quer *mais liberdade* para negociar com o mundo"},
+    {"icone": "🇧🇷", "texto": "Lula disse que o Brasil pode *negociar sozinho* com outros países"}
+   ], "fonte": "g1 / Agência Brasil"},
+  {"type": "manchete", "categoria": "Política", "icone": "🏛️",
+   "texto": "Lula vai se reunir com o *presidente do MDB* na próxima semana",
+   "sub": "O assunto são os ministérios do próximo governo",
+   "fonte": "g1 / CNN Brasil", "data": "04/12/2026", "contador": "2/3"},
+  {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:",
+   "itens": [
+    {"icone": "🗓️", "texto": "A data do encontro ainda *não foi definida*"},
+    {"icone": "🚚", "texto": "A bancada do MDB no Senado escolheu *Renan Filho* para os Transportes"}
+   ], "fonte": "g1 / CNN Brasil"},
+  {"type": "manchete", "categoria": "Mundo", "icone": "💶",
+   "texto": "*Christine Lagarde* é eleita presidente do Fórum Econômico Mundial",
+   "sub": "Ela comanda hoje o Banco Central Europeu",
+   "fonte": "g1 / Folha / Estadão", "data": "04/12/2026", "contador": "3/3"},
+  {"type": "fatos", "categoria": "Mundo", "titulo": "O que *vem agora*:",
+   "itens": [
+    {"icone": "📅", "texto": "Ela assume na *2ª quinzena de março de 2027*"},
+    {"icone": "✅", "texto": "Antes, o *BCE* precisa avaliar a saída dela"}
+   ], "fonte": "g1 / Folha"},
+  {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+ ]
+}

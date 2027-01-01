@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Brasil tem *3.379 casos* de mpox em 2026 e ministério reforça a *prevenção* antes das festas",
+      "sub": "São 5 mortes no ano. Lesões na pele? Procure uma unidade de saúde",
+      "fonte": "Agência Brasil / Folha", "data": "22/12/2026", "duracao": 6.5 }
+  ]
+}

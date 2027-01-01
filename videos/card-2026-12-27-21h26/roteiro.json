@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Política sem juridiquês",
+      "icone": "🏛️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto de arquivo: Dária Baísa / CC BY 2.0 / Wikimedia Commons",
+      "texto": "O que é *intervenção federal*? Quando a União pode *intervir* em um estado",
+      "sub": "Em regra, não pode: a Constituição lista as exceções",
+      "fonte": "Constituição Federal (Planalto)",
+      "data": "27/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "*Algumas* das exceções:",
+      "itens": [
+        {
+          "icone": "🚨",
+          "texto": "Conter *grave comprometimento* da ordem pública"
+        },
+        {
+          "icone": "⚖️",
+          "texto": "Garantir o *livre exercício* dos Poderes no estado"
+        },
+        {
+          "icone": "📜",
+          "texto": "Fazer cumprir *lei* ou *decisão judicial*"
+        }
+      ],
+      "fonte": "Constituição, art. 34",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Política sem juridiquês",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {
+          "icone": "📝",
+          "texto": "O decreto fixa o *alcance*, o *prazo* e as condições"
+        },
+        {
+          "icone": "⏱️",
+          "texto": "Em regra, vai ao *Congresso* em até *24 horas*"
+        },
+        {
+          "icone": "🔒",
+          "texto": "Enquanto durar, a *Constituição* não pode ser emendada"
+        }
+      ],
+      "fonte": "Constituição, arts. 36 e 60",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

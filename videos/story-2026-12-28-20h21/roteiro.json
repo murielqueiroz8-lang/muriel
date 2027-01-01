@@ -1,0 +1,24 @@
+{
+  "estilo": "seres",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    {
+      "type": "manchete",
+      "duracao": 6.5,
+      "categoria": "Saúde",
+      "icone": "💉",
+      "texto": "Anvisa aprova nova *insulina semanal* para adultos com *diabetes tipo 2*",
+      "sub": "Ainda não há data para chegar às farmácias nem ao SUS",
+      "fonte": "Agência Brasil e Rádio Gov",
+      "data": "28/12/2026",
+      "urgente": "PLANTÃO"
+    }
+  ]
+}

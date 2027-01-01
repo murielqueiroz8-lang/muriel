@@ -1,0 +1,15 @@
+🚌 Passagem mais cara, multa só no celular e o Brasil na ONU: qual notícia te pegou?
+
+🚌 Ônibus metropolitanos da Grande BH sobem 7,88% a partir de 9 de janeiro (não vale para as linhas municipais de BH).
+📱 A partir de 1º de janeiro, quem usa o app CNH do Brasil passa a receber multas por ele; dá para desativar e continuar com a carta.
+🌎 O Conselho de Segurança da ONU se reúne sobre o ataque dos EUA a Cuba, com o Brasil presente. O Reino Unido diz não ver provas que justifiquem a ação.
+
+Comenta A, B ou C: qual notícia mais chamou sua atenção?
+Segue para notícias todo dia!
+
+#noticias #brasil #minasgerais #transito #cnhdobrasil #onu #cuba #seresHU #noticiadodia
+
+Fontes (não postar):
+- Minas: https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/governo-de-minas-anuncia-aumento-de-788percent-nas-passagens-de-onibus-da-grande-bh-veja-quando-comeca-a-valer.ghtml ; https://www.metropoles.com/minas-gerais/onibus-da-grande-bh-terao-reajuste-de-788-nas-passagens-em-janeiro . Checagem: g1 lido na íntegra (cita Resolução 80 da Seinfra, oficial); Metrópoles confirmou 7,88% no feed (texto não carregou no ler.py); busca de boato sem checagem contrária.
+- Multas: https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml ; https://www.agenciaminas.mg.gov.br/noticia/notificacoes-de-autuacoes-de-transito-do-detran-mg-serao-digitais-a-partir-de-112027 ; https://www.es.gov.br/notificacoes-de-transito-serao-automaticamente-eletronicas . Checagem: g1 + 2 fontes oficiais (Detran-MG/ES) lidas; o boato "novas multas hoje" é outro assunto e não foi usado.
+- Cuba/ONU: https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-reforca-papel-de-antagonista-de-trump-e-brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba.ghtml ; https://www.cnnbrasil.com.br/internacional/membro-permanente-do-conselho-de-seguranca-reino-unido-diz-nao-ver-provas-que-justifiquem-ataque-dos-eua-a-cuba/ ; https://www.estadao.com.br/internacional/reino-unido-diz-nao-ver-justificativa-para-ataque-dos-eua-a-cuba-e-descarta-envolvimento-militar-npr/ . Checagem: 3 veículos lidos (g1, CNN, Estadão), tema sensível, tom sóbrio, sem meme; nota conjunta Brasil/Canadá/México citada pelo g1.

@@ -1,0 +1,73 @@
+{
+ "estilo": "seres",
+ "formato": "4:5",
+ "voz": false,
+ "som": false,
+ "barraProgresso": false,
+ "transicao": "fade",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "cenas": [
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🔥",
+   "imagem": "foto1.jpg",
+   "creditoImagem": "Foto de arquivo (Santarém): Redbaobab / CC BY 4.0 / Wikimedia Commons",
+   "texto": "Governo anuncia *R$ 100 milhões* contra os incêndios florestais no *Pará*",
+   "sub": "Anúncio foi feito hoje, em Santarém",
+   "fonte": "Agência Brasil / O Liberal",
+   "data": "31/12/2026",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *muda*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "MPs abrem *R$ 103,1 milhões* para incêndios e fiscalização"
+    },
+    {
+     "icone": "🌳",
+     "texto": "*Ibama* fica com R$ 87,2 milhões e *ICMBio* com R$ 15,9 milhões"
+    },
+    {
+     "icone": "🧑‍🚒",
+     "texto": "Previsão de *mais brigadistas* no combate ao fogo"
+    }
+   ],
+   "fonte": "Agência Brasil",
+   "duracao": 5
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "Por que *Santarém*?",
+   "icone": "🌫️",
+   "itens": [
+    {
+     "icone": "😷",
+     "texto": "A fumaça já levou a mais de *1.500 atendimentos* na cidade em 2026"
+    },
+    {
+     "icone": "🚨",
+     "texto": "O município está em *situação de emergência*"
+    }
+   ],
+   "fonte": "g1",
+   "duracao": 5
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "duracao": 5
+  }
+ ]
+}

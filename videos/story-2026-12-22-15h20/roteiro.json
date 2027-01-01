@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Fica ligado", "icone": "✈️", "fake": true,
+      "texto": "É *golpe* a cobrança de *taxa de embarque* da Gol por WhatsApp",
+      "sub": "A Gol diz que não cobra por mensagem. Não clique no link nem faça Pix",
+      "fonte": "g1 Fato ou Fake / Olhar Digital", "data": "21/12/2026", "duracao": 7 }
+  ]
+}

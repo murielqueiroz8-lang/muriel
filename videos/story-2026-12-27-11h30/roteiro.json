@@ -1,0 +1,14 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Política", "icone": "⚖️",
+      "imagem": "foto.jpg", "creditoImagem": "Foto de arquivo (STF): Jorge Luiz Castro / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Fachin nega *acordão* com o Congresso e prevê o caso Master no plenário do STF *até março*",
+      "sub": "Em entrevista ao O Globo, presidente do STF defende transparência",
+      "fonte": "Folha / Estadão / Poder360", "data": "27/12/2026", "duracao": 6.5 }
+  ]
+}

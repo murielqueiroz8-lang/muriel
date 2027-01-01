@@ -1,0 +1,78 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Salvador",
+      "icone": "📍",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Ridiculopathy / CC0 / Wikimedia Commons",
+      "texto": "Salvador antecipa *R$ 339 milhões* que receberia de dívidas com impostos",
+      "sub": "Operação foi concluída na segunda (21), com o BTG Pactual",
+      "fonte": "Correio / Alô Alô Bahia",
+      "data": "22/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "💰",
+      "titulo": "Como *funciona*:",
+      "itens": [
+        {
+          "icone": "🔄",
+          "texto": "Parte da *dívida ativa*, que seria paga aos poucos, vira dinheiro agora"
+        },
+        {
+          "icone": "📈",
+          "texto": "A previsão é de mais *R$ 411 milhões* em cinco anos"
+        },
+        {
+          "icone": "🧾",
+          "texto": "Segundo a Prefeitura, *não é empréstimo* e não aumenta impostos"
+        }
+      ],
+      "fonte": "Correio / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Salvador",
+      "icone": "📌",
+      "titulo": "E o que *muda*?",
+      "itens": [
+        {
+          "icone": "👵",
+          "texto": "Pelo menos *50%* vão para a previdência municipal"
+        },
+        {
+          "icone": "🏗️",
+          "texto": "O restante pode bancar *obras e serviços*"
+        },
+        {
+          "icone": "⚠️",
+          "texto": "Quem deve *continua devendo*, e a cobrança segue com o município"
+        }
+      ],
+      "fonte": "Correio / Alô Alô Bahia",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

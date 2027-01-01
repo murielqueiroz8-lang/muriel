@@ -1,0 +1,5 @@
+g1: https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml
+Folha: https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml
+Poder360: https://www.poder360.com.br/poder-congresso/senado-aprova-regulacao-do-streaming-entenda/
+Estadão: https://www.estadao.com.br/economia/senado-aprova-projeto-que-tributa-plataformas-de-streaming-como-netflix-hbo-e-prime-em-ate-3/
+Checagem: g1, Folha e Poder360 lidos (cota 10%, taxa até 3%, vai à sanção); WebSearch "é falso/boato/checagem" sem nenhuma checagem contrária; 4 veículos no grupo.

@@ -1,0 +1,154 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "AGORA",
+ "tickerComVoz": true,
+ "ticker": [
+  "Corinthians fecha patrocínio de R$ 24 milhões com a Ademicon por três temporadas"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 18/12 · 20h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Trabuco já saiu do *Bradesco*? E a *chuva* volta a alagar SP?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏦",
+   "texto": "*Trabuco* renuncia à presidência do conselho do *Bradesco* para ir à *Fazenda*",
+   "sub": "*Alexandre Glüher* assume o comando do conselho",
+   "fonte": "g1 / Poder360 / Estadão / Folha",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *se sabe*:",
+   "itens": [
+    {
+     "icone": "📅",
+     "texto": "Ele presidia o conselho desde *outubro de 2017*"
+    },
+    {
+     "icone": "🤝",
+     "texto": "Glüher está no banco há *mais de 50 anos*"
+    },
+    {
+     "icone": "🏛️",
+     "texto": "Trabuco vai comandar a *Fazenda* em 2027"
+    }
+   ],
+   "fonte": "g1 / Poder360 / Estadão / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Cidades",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "São Paulo, SP",
+   "bandeira": "🇧🇷"
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "icone": "🌧️",
+   "texto": "Cidade de *São Paulo* entra em *estado de atenção* para alagamentos",
+   "sub": "Alerta vale para todas as regiões da capital",
+   "fonte": "g1 / Folha / Metrópoles",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *diz o CGE*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Alerta acionado às *18h44* desta sexta (18)"
+    },
+    {
+     "icone": "📱",
+     "texto": "Defesa Civil mandou *alerta ao celular*"
+    },
+    {
+     "icone": "🌩️",
+     "texto": "*Sábado e domingo* têm risco de chuva forte"
+    }
+   ],
+   "fonte": "g1 / Folha (dados do CGE)"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Curiosidade",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Curiosidade",
+   "icone": "🦐",
+   "texto": "O *krill antártico*, de *6 cm*, sustenta a vida no oceano *Antártico*",
+   "sub": "Segundo a BBC, sem ele o ecossistema entraria em colapso",
+   "fonte": "BBC Brasil / Folha",
+   "data": "18/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Curiosidade",
+   "titulo": "Você *sabia*?",
+   "itens": [
+    {
+     "icone": "🐋",
+     "texto": "Cerca de *200 espécies* se alimentam dele"
+    },
+    {
+     "icone": "✨",
+     "texto": "Ele tem *luz própria*: produz clarões azulados"
+    },
+    {
+     "icone": "🔢",
+     "texto": "Estima-se *800 trilhões* de krill no planeta"
+    }
+   ],
+   "fonte": "BBC Brasil / Folha"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual dessas notícias mais te *chamou atenção*?",
+   "opcoes": [
+    "Trabuco deixa o Bradesco",
+    "Alerta de chuva em SP",
+    "O krill da Antártida"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

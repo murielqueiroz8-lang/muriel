@@ -1,0 +1,144 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "MUNDO",
+ "tickerComVoz": true,
+ "ticker": [
+  "Trump recebe novo premiê de Israel e diz que não há plano imediato em relação ao Irã, segundo g1 e Folha"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 23/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Quem vai *comandar a Fazenda* e o que aconteceu em *Franco da Rocha*?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🏛️",
+   "texto": "Trabuco deve *anunciar a equipe da Fazenda* nesta quarta, com nomes sujeitos ao aval de Lula",
+   "sub": "O futuro ministro é esperado em Brasília",
+   "fonte": "g1 / CNN Brasil",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "Os nomes *previstos*:",
+   "itens": [
+    {
+     "icone": "🧩",
+     "texto": "George Santoro: *secretário-executivo*"
+    },
+    {
+     "icone": "📊",
+     "texto": "Samuel Pessôa: *Política Econômica*"
+    },
+    {
+     "icone": "💰",
+     "texto": "Felipe Salto: *Tesouro Nacional*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "São Paulo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Brasil",
+   "texto": "Imóvel de três andares *desaba* em Franco da Rocha, na Grande SP, e bombeiros fazem buscas",
+   "sub": "Ocorrência em andamento na manhã desta quarta",
+   "fonte": "g1 / CNN Brasil / Metrópoles",
+   "data": "23/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Brasil",
+   "titulo": "O que *se sabe até agora*:",
+   "itens": [
+    {
+     "icone": "🕒",
+     "texto": "O desabamento foi na *madrugada desta quarta* (23)"
+    },
+    {
+     "icone": "🚒",
+     "texto": "Bombeiros buscam vítimas *com cães farejadores*"
+    },
+    {
+     "icone": "🙏",
+     "texto": "Uma adolescente foi *resgatada com vida*"
+    }
+   ],
+   "fonte": "g1 / CNN Brasil / Metrópoles"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Cinema",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Mundo",
+   "icone": "🎬",
+   "texto": "Morre *Clint Eastwood*, astro e diretor de Hollywood, aos 96 anos",
+   "sub": "A morte foi confirmada por uma porta-voz da família",
+   "fonte": "Folha / CNN Brasil / g1",
+   "data": "22/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Mundo",
+   "titulo": "Uma carreira de *sete décadas*:",
+   "itens": [
+    {
+     "icone": "🏆",
+     "texto": "Ganhou *quatro Oscars*: dois de direção e dois de produção"
+    },
+    {
+     "icone": "🎥",
+     "texto": "Último filme dirigido: *Jurado Nº 2*, de 2024"
+    }
+   ],
+   "fonte": "CNN Brasil"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia mais te *chamou atenção*?",
+   "opcoes": [
+    "Equipe da Fazenda",
+    "Desabamento em SP",
+    "Morte de Clint Eastwood"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

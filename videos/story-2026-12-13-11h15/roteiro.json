@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Domingo da Política", "icone": "🇧🇷",
+      "texto": "Você sabia? O Senado tem *81 senadores*: *3 por estado* e *3 pelo Distrito Federal*",
+      "sub": "O mandato dura 8 anos, com eleição a cada 4 anos",
+      "fonte": "Senado Federal / Agência Brasil", "data": "13/12/2026", "duracao": 6.5 }
+  ]
+}

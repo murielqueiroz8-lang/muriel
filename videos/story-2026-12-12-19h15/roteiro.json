@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "categoria": "Saúde", "icone": "🏥",
+      "texto": "Sarney, de 96 anos, segue internado em São Luís com *bom estado geral* e sem previsão de alta",
+      "sub": "Boletim do hospital: tratamento de infecção urinária",
+      "fonte": "CNN Brasil / Poder360 / Estadão", "data": "12/12/2026", "duracao": 6.5 }
+  ]
+}

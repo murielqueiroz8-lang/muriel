@@ -1,0 +1,34 @@
+{
+  "estilo": "seres",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "tickerRotulo": "AGORA",
+  "ticker": [
+    "Terremoto de magnitude 5 sacode Los Angeles; não há feridos nem danos estruturais",
+    "Palmeiras vai enfrentar o Boca Juniors na Recopa Sul-Americana de 2027"
+  ],
+  "cenas": [
+    {"type": "vinheta", "texto": "notícia do dia · 28/11 · noite"},
+    {"type": "hook", "etiqueta": "3 notícias da noite", "texto": "Quem vai *ocupar* a vaga no Supremo?", "sub": "Fica até o fim: tem enquete 👀"},
+    {"type": "capitulo", "numero": 1, "total": 3, "titulo": "Política", "duracao": 1.3},
+    {"type": "local", "lugar": "Brasília, DF", "bandeira": "🇧🇷", "texto": "A vaga no *STF* segue aberta", "duracao": 3.2},
+    {"type": "manchete", "categoria": "Política", "icone": "⚖️", "texto": "Alcolumbre vai sugerir *Luis Felipe Salomão* a Lula para a vaga no STF", "sub": "Lula deve se reunir com ministros do Supremo e a cúpula do Congresso", "fonte": "Poder360 / Folha", "data": "28/11/2026"},
+    {"type": "fatos", "categoria": "Política", "titulo": "O que *se sabe*:", "itens": [
+      {"icone": "🪑", "texto": "Vaga aberta desde a saída de *Barroso*, em outubro de 2025"},
+      {"icone": "⏳", "texto": "Sem nome até a próxima semana, o *recesso* atrapalha"},
+      {"icone": "👤", "texto": "Salomão é o atual presidente do *STJ*"}
+    ], "fonte": "Poder360 / Folha"},
+    {"type": "capitulo", "numero": 2, "total": 3, "titulo": "Brasil e Argentina", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Mundo", "icone": "🤝", "texto": "Milei diz *não ter interesse* em ser convidado para a posse de Lula", "sub": "Cerimônia está marcada para 5 de janeiro, em Brasília", "fonte": "g1 / Folha / Estadão", "data": "28/11/2026"},
+    {"type": "fatos", "categoria": "Mundo", "titulo": "O *contexto*:", "itens": [
+      {"icone": "📰", "texto": "Jornal argentino disse que ele foi *desconvidado*"},
+      {"icone": "🇧🇷", "texto": "Fontes do governo: *não houve convite* antes"},
+      {"icone": "⚠️", "texto": "Os dois países vivem *crise diplomática*"}
+    ], "fonte": "g1 / Folha"},
+    {"type": "capitulo", "numero": 3, "total": 3, "titulo": "Curiosidade", "duracao": 1.3},
+    {"type": "manchete", "categoria": "Curiosidade", "icone": "🐆", "texto": "Leopardo *gordinho* famoso na China sai da dieta por causa da idade", "sub": "Pan Baobao vive em zoológico de Sichuan e virou estrela nas redes", "fonte": "g1 / Folha (AFP)", "data": "28/11/2026"},
+    {"type": "curiosidade", "etiqueta": "Você sabia?", "pergunta": "Ele ficou *famoso* por quê?", "texto": "Pan Baobao lembra o guepardo *Clawhauser*, do filme *Zootopia*, e virou celebridade da internet em 2024.", "fonte": "g1"},
+    {"type": "meme", "emoji": "🐆", "topo": "ELE: AGORA É SAÚDE", "base": "NÃO É MAIS DIETA", "som": "tada", "duracao": 2.6},
+    {"type": "enquete", "pergunta": "Qual notícia *mais* te chamou atenção?", "opcoes": ["Vaga no STF", "Milei e a posse de Lula", "Leopardo fora da dieta"]},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Curiosidades · Coisas anormais · Política", "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"}
+  ]
+}

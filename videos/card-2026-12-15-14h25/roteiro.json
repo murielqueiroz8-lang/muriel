@@ -1,0 +1,55 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Economia",
+      "icone": "🗓️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Cayambe / CC BY-SA 3.0 / Wikimedia Commons",
+      "texto": "Jornada de *42 horas* e escala 5x2 passam a valer nesta *quarta (16)*",
+      "sub": "Emenda Constitucional 141 entra em vigor; metade dos acordos coletivos já está adaptada",
+      "fonte": "g1 / Folha",
+      "data": "15/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Economia",
+      "titulo": "Os números do *Ministério do Trabalho*:",
+      "itens": [
+        {
+          "icone": "⏱️",
+          "texto": "Jornada cai de *44 para 42 horas* semanais, com 2 dias de descanso"
+        },
+        {
+          "icone": "✅",
+          "texto": "*19.634* de 36.878 acordos coletivos (*53,24%*) já estão adaptados"
+        },
+        {
+          "icone": "📅",
+          "texto": "Limite de *40 horas* está previsto para *outubro de 2027*"
+        }
+      ],
+      "fonte": "g1 / Folha",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

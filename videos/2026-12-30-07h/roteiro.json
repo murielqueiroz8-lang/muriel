@@ -1,0 +1,151 @@
+{
+ "estilo": "seres",
+ "marca": {
+  "handle": "@seres.hu",
+  "nome": "Muriel Queiroz",
+  "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+ },
+ "tickerRotulo": "BRASIL",
+ "tickerComVoz": true,
+ "ticker": [
+  "Mega da Virada: apostas até as 22h de 31/12; sorteio em 1º/01, às 11h",
+  "PIS/Pasep: último dia para sacar o abono salarial, hoje (30/12)"
+ ],
+ "cenas": [
+  {
+   "type": "vinheta",
+   "texto": "notícia do dia · 30/12 · 07h"
+  },
+  {
+   "type": "hook",
+   "etiqueta": "3 notícias em 1 minuto",
+   "texto": "Seu *dinheiro* tem prazo hoje. Você sabia?",
+   "sub": "Fica até o fim: tem enquete 👀"
+  },
+  {
+   "type": "capitulo",
+   "numero": 1,
+   "total": 3,
+   "titulo": "Economia",
+   "duracao": 1.3
+  },
+  {
+   "type": "local",
+   "lugar": "Brasil",
+   "bandeira": "🇧🇷",
+   "texto": "Último dia para sacar o *abono PIS/Pasep*",
+   "duracao": 3.4
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "💵",
+   "texto": "Prazo para sacar o *abono PIS/Pasep* termina hoje",
+   "sub": "Cerca de R$ 263 milhões ainda estão disponíveis, segundo o governo",
+   "fonte": "g1 / Folha",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Economia",
+   "titulo": "O que *saber*:",
+   "itens": [
+    {
+     "icone": "💰",
+     "texto": "Valor de *R$ 136 a R$ 1.621*"
+    },
+    {
+     "icone": "📱",
+     "texto": "Consulte no *gov.br* ou na Carteira de Trabalho Digital"
+    },
+    {
+     "icone": "⏳",
+     "texto": "Perdeu o prazo? Dá para *pedir regularização*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 2,
+   "total": 3,
+   "titulo": "Agro e mundo",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Economia",
+   "icone": "🌱",
+   "texto": "Lei *antidesmatamento* da Europa começa a valer hoje",
+   "sub": "Atinge soja, café, carne, cacau e madeira vendidos pelo Brasil à UE",
+   "fonte": "g1 / Folha",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "curiosidade",
+   "etiqueta": "Você sabia?",
+   "pergunta": "E o *café*?",
+   "texto": "A União Europeia compra *48%* do café exportado pelo Brasil, segundo a CNA.",
+   "fonte": "Folha"
+  },
+  {
+   "type": "capitulo",
+   "numero": 3,
+   "total": 3,
+   "titulo": "Loterias",
+   "duracao": 1.3
+  },
+  {
+   "type": "manchete",
+   "categoria": "Entretenimento",
+   "icone": "🍀",
+   "texto": "*Mega da Virada* tem prêmio estimado em R$ 1 bilhão",
+   "sub": "Sorteio será em 1º de janeiro, às 11h, em São Paulo",
+   "fonte": "g1 / Folha",
+   "data": "30/12/2026"
+  },
+  {
+   "type": "fatos",
+   "categoria": "Entretenimento",
+   "titulo": "Para *apostar*:",
+   "itens": [
+    {
+     "icone": "⏰",
+     "texto": "Até *22h de 31/12*"
+    },
+    {
+     "icone": "🎟️",
+     "texto": "Aposta simples custa *R$ 6*"
+    },
+    {
+     "icone": "🔁",
+     "texto": "O prêmio *não acumula*"
+    }
+   ],
+   "fonte": "g1 / Folha"
+  },
+  {
+   "type": "meme",
+   "emoji": "🤑",
+   "topo": "EU PLANEJANDO",
+   "base": "O QUE FAZER COM R$ 1 BI",
+   "som": "tada"
+  },
+  {
+   "type": "enquete",
+   "pergunta": "Qual notícia *mais* te interessou?",
+   "opcoes": [
+    "Prazo do PIS/Pasep",
+    "Lei antidesmatamento da UE",
+    "Mega da Virada"
+   ]
+  },
+  {
+   "type": "cta",
+   "texto": "Segue o *Seres HU* para notícias todo dia",
+   "botao": "Seguir",
+   "sub": "Brasil · Política · Economia · Mundo",
+   "rodape": "SE VOCÊ GOSTOU DO CONTEÚDO"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Brasil", "icone": "🇧🇷",
+      "texto": "Brasil tem *535 data centers* em operação, em *128 cidades*, mostra estudo inédito",
+      "sub": "Sudeste e Sul concentram 71%; o Nordeste tem 17%",
+      "fonte": "Cetic.br / g1 / Folha", "data": "09/12/2026", "duracao": 9 }
+  ]
+}

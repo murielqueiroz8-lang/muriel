@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Brasil",
+      "icone": "🌡️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Matthias Bethke / CC BY-SA 4.0 / Wikimedia Commons",
+      "texto": "Rio em *Calor 5*, o nível máximo: veja onde se *refrescar* e se hidratar",
+      "sub": "Máxima de 39,4°C nesta quinta, na Vila Militar (g1)",
+      "fonte": "Prefeitura do Rio (COR) / g1",
+      "data": "24/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Onde buscar *alívio*:",
+      "itens": [
+        {
+          "icone": "🌳",
+          "texto": "Pontos de resfriamento em *parques, vilas olímpicas e bibliotecas*"
+        },
+        {
+          "icone": "💧",
+          "texto": "Neles há *água potável*, banheiros e sombra ou ar-condicionado"
+        },
+        {
+          "icone": "🏥",
+          "texto": "UPAs e emergências municipais 24h seguem *abertas*"
+        }
+      ],
+      "fonte": "Centro de Operações Rio",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Brasil",
+      "titulo": "Como se *proteger*:",
+      "itens": [
+        {
+          "icone": "🚰",
+          "texto": "Beba *bastante água* e prefira locais frescos"
+        },
+        {
+          "icone": "☀️",
+          "texto": "Evite o sol direto, principalmente das *10h às 16h*"
+        },
+        {
+          "icone": "🚑",
+          "texto": "Tontura, fraqueza ou dor de cabeça forte e persistente? Procure uma *unidade de saúde*"
+        }
+      ],
+      "fonte": "Secretaria Municipal de Saúde do Rio",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}

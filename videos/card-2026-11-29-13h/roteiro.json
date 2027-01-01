@@ -1,0 +1,17 @@
+{
+  "estilo": "seres", "formato": "4:5", "voz": false, "som": false, "barraProgresso": false, "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Brasil", "icone": "🇷🇺",
+     "texto": "Atleta brasileira presa na *Rússia* envia carta a Lula e pede ajuda para voltar",
+     "sub": "Letícia Villar, do futebol de areia, está detida desde julho de 2025",
+     "fonte": "Estadão / CNN Brasil", "data": "29/11/2026", "duracao": 5},
+    {"type": "fatos", "categoria": "Brasil", "titulo": "O que *se sabe*:",
+     "itens": [
+       {"icone": "⚖️", "texto": "Condenada a *5 anos e 2 meses* por 6 g de haxixe; a defesa diz que era uso pessoal"},
+       {"icone": "✉️", "texto": "Na carta, relata trabalho das *6h às 21h* e pede expulsão ou extradição"},
+       {"icone": "🏛️", "texto": "A defesa diz *não ter recebido* posição do governo brasileiro"}
+     ], "fonte": "Estadão / CNN Brasil", "duracao": 6},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Famosos · Mundo", "duracao": 5}
+  ]
+}
