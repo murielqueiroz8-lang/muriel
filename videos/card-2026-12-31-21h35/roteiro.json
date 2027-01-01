@@ -1,0 +1,76 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {
+    "handle": "@seres.hu",
+    "nome": "Muriel Queiroz",
+    "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"
+  },
+  "cenas": [
+    {
+      "type": "manchete",
+      "categoria": "Paraná",
+      "icone": "🌬️",
+      "imagem": "foto1.jpg",
+      "creditoImagem": "Foto: Rodrigo Yoshioka / CC BY 2.0 / Wikimedia Commons",
+      "texto": "*Foz do Iguaçu* decreta *situação de emergência* após temporal",
+      "sub": "Vento atingiu a aduana na Ponte da Amizade e a rodoviária",
+      "fonte": "g1 / CNN Brasil",
+      "data": "31/12/2026",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Paraná",
+      "titulo": "O que *aconteceu*:",
+      "itens": [
+        {
+          "icone": "🌬️",
+          "texto": "Temporais nos dias *29 e 30* derrubaram árvores e postes e destelharam casas"
+        },
+        {
+          "icone": "💡",
+          "texto": "Cerca de *92 mil imóveis* ficaram sem energia"
+        },
+        {
+          "icone": "🔌",
+          "texto": "Na tarde de quinta, a Copel informava *66%* deles religados"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "fatos",
+      "categoria": "Paraná",
+      "titulo": "E *agora*?",
+      "itens": [
+        {
+          "icone": "📄",
+          "texto": "Decreto vale por *180 dias* e permite compras sem licitação para o atendimento"
+        },
+        {
+          "icone": "🏠",
+          "texto": "Defesa Civil distribui *lonas* a quem teve casa destelhada"
+        },
+        {
+          "icone": "🚫",
+          "texto": "A festa de *Réveillon* na Praça da Paz foi *cancelada*"
+        }
+      ],
+      "fonte": "g1 / CNN Brasil",
+      "duracao": 5
+    },
+    {
+      "type": "cta",
+      "texto": "Segue o *Seres HU* para notícias todo dia",
+      "botao": "Seguir",
+      "sub": "Brasil · Política · Famosos · Mundo",
+      "duracao": 5
+    }
+  ]
+}
