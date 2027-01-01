@@ -1,0 +1,13 @@
+{
+  "estilo": "seres",
+  "marca": { "handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png" },
+  "barraProgresso": false,
+  "trilha": false,
+  "enfeites": true,
+  "cenas": [
+    { "type": "manchete", "urgente": "PLANTÃO", "categoria": "Curiosidades", "icone": "🧛",
+      "texto": "Os filmes *Drácula* e *Frankenstein*, de 1931, entraram hoje em domínio público nos Estados Unidos",
+      "sub": "Vale para os EUA; em outros países, as regras podem ser diferentes",
+      "fonte": "CBS News / ABC7", "data": "01/01/2027", "duracao": 6.5 }
+  ]
+}
