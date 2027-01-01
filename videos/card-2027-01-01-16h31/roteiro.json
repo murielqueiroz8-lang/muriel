@@ -1,0 +1,26 @@
+{
+  "estilo": "seres",
+  "formato": "4:5",
+  "voz": false,
+  "som": false,
+  "barraProgresso": false,
+  "transicao": "fade",
+  "marca": {"handle": "@seres.hu", "nome": "Muriel Queiroz", "logo": "../../.claude/skills/video-motion/marcas/seres-hu/logo.png"},
+  "cenas": [
+    {"type": "manchete", "categoria": "Economia", "icone": "✈️", "imagem": "foto1.jpg",
+     "creditoImagem": "Foto: Sintegrity / CC BY-SA 4.0 / Wikimedia Commons",
+     "texto": "Petrobras corta em *20,9%* o preço do *querosene de aviação*",
+     "sub": "Novo preço para as distribuidoras vale desde 1º de janeiro", "fonte": "Estadão / CNN Brasil / Folha", "data": "01/01/2027", "duracao": 5},
+    {"type": "fatos", "categoria": "Economia", "icone": "⛽", "titulo": "Os *números* do corte:",
+     "itens": [
+       {"icone": "💰", "texto": "São *R$ 1,41 a menos* por litro em relação a dezembro"},
+       {"icone": "📅", "texto": "Os ajustes são feitos *todo começo de mês*, por contrato"},
+       {"icone": "🛢️", "texto": "Petrobras diz que o volume pedido para janeiro está *confirmado*"}
+     ], "fonte": "Estadão / CNN Brasil / Folha", "duracao": 5},
+    {"type": "manchete", "categoria": "Economia", "icone": "🛫", "imagem": "foto2.jpg",
+     "creditoImagem": "Foto de arquivo: Valter Campanato/ABr / CC BY 3.0 br / Wikimedia Commons",
+     "texto": "O combustível é um dos *principais custos* das companhias aéreas",
+     "sub": "Quem define o preço final para elas são as distribuidoras", "fonte": "CNN Brasil / Folha", "data": "01/01/2027", "duracao": 5},
+    {"type": "cta", "texto": "Segue o *Seres HU* para notícias todo dia", "botao": "Seguir", "sub": "Brasil · Política · Economia · Mundo", "duracao": 5}
+  ]
+}
